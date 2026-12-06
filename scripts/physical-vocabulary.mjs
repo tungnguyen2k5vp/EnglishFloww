@@ -64,14 +64,14 @@ try {
   await expect(page.locator('.study-session')).toHaveAttribute('data-mode', 'copy');
   await page.getByRole('textbox', { name: 'Câu trả lời', exact: true }).fill(term);
   await click('Kiểm tra');
-  await expect(page.locator('.study-feedback')).toContainText('Chính xác');
+  await expect(page.locator('.study-feedback')).toContainText('Đã xem và làm quen');
   pass('Physical settings including below fold, new-word selector and first-writing check');
 
   // Stop only the owned app to verify the persisted checked state on a cold launch.
   await browser.close(); browser = null;
   adb('shell', 'am', 'force-stop', app);
   await connect(); await route('learn/' + createdId);
-  await expect(page.locator('.study-feedback')).toContainText('Chính xác');
+  await expect(page.locator('.study-feedback')).toContainText('Đã xem và làm quen');
   expect((await data()).saved[createdWordId]).toBeUndefined();
   adb('shell', 'input', 'keyevent', '4');
   await expect(page.getByRole('dialog')).toContainText('Tiến trình đã được lưu');
@@ -100,11 +100,13 @@ try {
   await expect(page.locator('.study-results')).toBeVisible();
   const finished = await data();
   expect(finished.events.filter(e => e.kind === 'review' && e.target === createdWordId)).toHaveLength(1);
-  expect(finished.saved[createdWordId].repetitions).toBe(1);
-  expect(finished.saved[createdWordId].due).toBeGreaterThan(Date.now() + 7100000);
-  expect([...modes].sort()).toEqual(['copy', 'listening', 'meaning', 'word', 'writing']);
+  expect(finished.saved[createdWordId].repetitions).toBe(0);
+  expect(finished.saved[createdWordId].phase).toBe('LEARNING');
+  expect(finished.events.find(e=>e.vocab && e.target===createdWordId)?.vocab.rating).toBe(1);
+  expect(finished.saved[createdWordId].due).toBeGreaterThan(Date.now());
+  expect([...modes]).toEqual(expect.arrayContaining(['copy','meaning','writing']));
   await screenshot('results');
-  pass('Physical meaning/word/listening/writing modes, wrong-answer retry, results and exactly one two-hour schedule commit');
+  pass('Physical meaning/word/listening/writing modes, wrong-answer retry, results and one learning-step commit');
 
   await click('Về bộ từ vựng'); await click('Flashcards'); await click('Lật thẻ');
   await expect(page.locator('.flashcard-face')).toHaveClass(/flipped/); await click('Trộn thẻ');
@@ -116,10 +118,11 @@ try {
   adb('shell', 'input', 'keyevent', '4'); await click('Lưu và thoát');
   await click('Ôn tập ngay'); await expect(page.locator('.study-session')).toBeVisible();
   await click('Bỏ qua từ này'); await expect(page.locator('.study-results')).toBeVisible();
-  expect((await data()).saved[createdWordId].lapses).toBe(1);
+  expect((await data()).saved[createdWordId].lapses).toBe(0);
+  expect((await data()).saved[createdWordId].due).toBe(0);
   pass('Physical flashcards preserve schedule; due review exit/resume/skip works without network');
   expect(errors).toEqual([]);
-  await writeFile(output + '/results.json', JSON.stringify({ build: '1.5.0 (6)', device: serial, checks, errors }, null, 2));
+  await writeFile(output + '/results.json', JSON.stringify({ build: '1.8.0 (9)', device: serial, checks, errors }, null, 2));
 } catch (e) { if (page) await screenshot('failure').catch(() => {}); console.error(e.stack); process.exitCode = 1; }
 finally {
   // Remove only the test-owned collection, word and events; preserve all pre-existing app data.

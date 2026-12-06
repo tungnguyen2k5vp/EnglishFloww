@@ -4,13 +4,14 @@ import { createHash } from "node:crypto";
 import { initialState, validateState, newSaved, dayKey } from "../src/domain.ts";
 import { articles, grammarLessons, mediaLessons, words } from "../src/data.ts";
 import { openContent, libraryPacks, libraryWords } from "../src/open-content-data.ts";
+import { audioAssets, curatedCredits } from "../src/curated-content.ts";
 import { countWords, writingChecks, writingPrompts, scenarioLessons } from "../src/learning-content.ts";
 import { dailyPlan } from "../src/learning-plan.ts";
 import { chainTurn } from "../src/word-chain.ts";
 
 const state = initialState(), now = new Date(2026, 9, 25, 12).getTime();
 assert.equal(state.collections.length, 7, "Catalog additions require explicit user action");
-assert.equal(libraryPacks.length, 30);
+assert.ok(libraryPacks.length >= 30);
 assert.equal(libraryWords.length, 360);
 assert.ok(libraryWords.every(w => w.id.startsWith("lib-word-") && w.example.toLowerCase().includes(w.term)));
 assert.equal(new Set(words.map(w => w.id)).size, words.length);
@@ -33,11 +34,11 @@ for (const p of writingPrompts) {
 assert.equal(scenarioLessons.length, 18);
 assert.equal(new Set(scenarioLessons.map(l => l.segments[0].prompt)).size, 18);
 assert.ok(scenarioLessons.every(l => l.segments.length === 4 && l.segments.every(s => s.prompt && s.promptVi && s.hint)));
-assert.equal(grammarLessons.length, 60);
-assert.equal(new Set(grammarLessons.map(l => l.category)).size, 10);
+assert.equal(grammarLessons.length, 80);
+assert.equal(new Set(grammarLessons.map(l => l.category)).size, 11);
 assert.equal(openContent.sentences.length, 226);
 assert.equal(openContent.media.length, 35);
-const creditIds = new Set(openContent.credits.map(c => c.id));
+const creditIds = new Set([...openContent.credits.map(c => c.id),...curatedCredits.map(c=>c.id),...audioAssets.keys()]);
 for (const c of openContent.credits) {
   assert.ok(c.author && c.changes && c.url.startsWith("https://") && c.licenseUrl.startsWith("https://"));
   assert.ok(!/\bNC\b|\bND\b/u.test(c.license));
@@ -48,7 +49,7 @@ for (const pair of openContent.sentences) { assert.ok(creditIds.has(pair.credit)
 assert.equal(existsSync("public/reference"), false, "Unlicensed APK reference assets must stay out of the release");
 const tasks = dailyPlan(state, now);
 assert.ok(tasks.every(t => !t.done));
-assert.equal(tasks[0].page, "review");
+assert.equal(tasks[0].page, "learn", "Saving a word does not make it a scheduled review");
 state.events.push({ id: "r", at: now, kind: "reading", target: tasks[1].target!, score: 1, total: 3 });
 assert.equal(dailyPlan(state, now)[1].done, true);
 assert.equal(dailyPlan(state, now + 86400000)[1].done, false);

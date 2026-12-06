@@ -8,8 +8,9 @@ import {
   Upload,
 } from "lucide-react";
 import { initialState, validateState } from "./domain";
-import { download, useStore } from "./store";
+import { download, readStudyDraft, useStore } from "./store";
 import type { AppState } from "./model";
+import { MediaPacks } from "./MediaPacks";
 
 export function Settings() {
   const { state, update, notice } = useStore();
@@ -43,6 +44,7 @@ export function Settings() {
         </div>
       </div>
       <div className="settings-grid">
+        <MediaPacks/>
         <form
           className="panel"
           onSubmit={(e) => {
@@ -96,6 +98,7 @@ export function Settings() {
               value={level}
               onChange={(e) => setLevel(e.target.value as typeof level)}
             >
+              <option value="A1">A1 · Mới bắt đầu</option>
               <option value="A2">A2 · Sơ cấp</option>
               <option value="B1">B1 · Trung cấp</option>
               <option value="B2">B2 · Trên trung cấp</option>
@@ -136,7 +139,7 @@ export function Settings() {
                 onClick={() =>
                   download(
                     "englishflow-backup.json",
-                    JSON.stringify(state, null, 2),
+                    JSON.stringify(state.vocabulary?.session ? { ...state,vocabulary:{...state.vocabulary,session:{...state.vocabulary.session,answer:readStudyDraft(state.vocabulary.session)}} } : state),
                   )
                 }
               >
@@ -189,7 +192,6 @@ export function Settings() {
             )}
           </section>
           <section className="panel ai-settings">
-            <span className="eyebrow">OPTIONAL · AI TUTOR</span>
             <h3>Gia sư AI chưa được cấu hình</h3>
             <p>
               Chưa có máy chủ và thông tin nhà cung cấp. Bạn vẫn có thể sử dụng

@@ -14,13 +14,16 @@ import {
   BookmarkButton,
   Empty,
   LessonCard,
+  MediaRepeat,
   Quiz,
   SearchBox,
   TextLookup,
+  useTranscriptFollow,
 } from "./components";
 import { useStore } from "./store";
 import type { MediaLesson, Question } from "./model";
-import { device } from "./native";
+import { useMediaPath } from "./content-media";
+import { ContentPhoto } from "./ContentPhoto";
 
 export function Media({
   activeId,
@@ -85,7 +88,7 @@ export function Media({
           onChange={(e) => setLevel(e.target.value)}
         >
           <option value="all">Mọi trình độ</option>
-          <option>A2</option>
+          <option>A1</option><option>A2</option>
           <option>B1</option>
           <option>B2</option>
         </select>
@@ -130,6 +133,7 @@ export function Media({
             meta={l.duration}
             onOpen={() => onOpen(l.id)}
             id={l.id}
+            image={l.image}
             media
           />
         ))}
@@ -170,18 +174,7 @@ function Player({
   const [captions, setCaptions] = useState(true);
   const [speed, setSpeed] = useState(1);
   const [error, setError] = useState("");
-  const [source, setSource] = useState<string | undefined>(device() ? undefined : lesson.src);
-  useEffect(() => {
-    if (!device()) return;
-    const controller = new AbortController();
-    let localUrl: string | undefined;
-    // ponytail: packaged lessons are under 2 MB; stream through a native media provider for long videos.
-    fetch(lesson.src, { signal: controller.signal })
-      .then(response => { if (!response.ok) throw new Error("Missing bundled media"); return response.blob(); })
-      .then(blob => { if (!controller.signal.aborted) { localUrl = URL.createObjectURL(blob); setSource(localUrl); } })
-      .catch(() => { if (!controller.signal.aborted) setError("Không mở được bài nghe ngoại tuyến. Bạn vẫn có thể học bản chép lời."); });
-    return () => { controller.abort(); if (localUrl) URL.revokeObjectURL(localUrl); };
-  }, [lesson.src]);
+  const source=useMediaPath(lesson.src,lesson.src);
   const [mode, setMode] = useState<
     "comprehension" | "dictation" | "gap" | "shadowing"
   >("comprehension");
@@ -189,21 +182,17 @@ function Player({
   const active = lesson.segments.findIndex(
     (s) => time >= s.start && time < s.end,
   );
+  const [follow,setFollow]=useTranscriptFollow(active,".transcript-line.active");
   function save(at: number) {
     return update((s) => ({ ...s, media: { ...s.media, [lesson.id]: at } }));
   }
-  useEffect(
-    () => () => {
-      const media = player.current;
-      media?.pause();
-    },
-    [],
-  );
+  useEffect(() => { const media=player.current; const visibility=()=>{if(document.hidden)media?.pause();}; document.addEventListener("visibilitychange",visibility); return()=>{media?.pause();document.removeEventListener("visibilitychange",visibility);}; }, []);
   function replay(index: number) {
     const media = player.current;
     if (!media) return;
     const seg = lesson.segments[index];
     media.currentTime = seg.start;
+    media.dispatchEvent(new Event("englishflow-one-shot"));
     repeatEnd.current = seg.end;
     media
       .play()
@@ -248,7 +237,7 @@ function Player({
     },
     onError: () =>
       setError(
-        "Không tải được media. Kiểm tra các tệp trong public/media; bạn vẫn có thể học transcript và làm bài tập.",
+        "Chưa mở được audio/video trên thiết bị. Nhập gói học liệu trong Cài đặt; bản chép lời và câu hỏi vẫn dùng được.",
       ),
     onTimeUpdate: () => {
       const el = player.current;
@@ -294,14 +283,8 @@ function Player({
           >
             {lesson.type === "audio" && (
               <div className="audio-cover">
-                <Headphones size={56} />
-                <span className="eyebrow">ENGLISHFLOW ORIGINALS</span>
+                {lesson.image ? <ContentPhoto image={lesson.image}/> : <Headphones size={56} />}
                 <h2>{lesson.title}</h2>
-                <div className="audio-waves">
-                  {Array.from({ length: 24 }, (_, i) => (
-                    <i key={i} style={{ height: 12 + ((i * 17) % 45) }} />
-                  ))}
-                </div>
               </div>
             )}
             {lesson.type === "video" ? (
@@ -324,7 +307,7 @@ function Player({
           </div>
           {error && (
             <p role="alert" className="feedback bad">
-              {error}
+              {error} {lesson.src.startsWith("/optional-media/")&&<a href="#settings">Mở Cài đặt học liệu</a>}
             </p>
           )}
           <div className="row between media-controls">
@@ -355,6 +338,7 @@ function Player({
               Lưu vị trí {Math.floor(time)}s
             </button>
           </div>
+          <MediaRepeat mediaRef={player} source={source} time={time} onEnable={() => { repeatEnd.current = null; }} />
           {lesson.type === "video" && captions && (
             <div className="live-caption" aria-live="off">
               <p>
@@ -365,9 +349,7 @@ function Player({
             </div>
           )}
           <p className="hint">
-            Bài mẫu do EnglishFlow biên soạn · Giọng tổng hợp trên thiết bị ·
-            Video minh họa gốc. Shadowing là tự luyện; ứng dụng không ghi âm
-            hoặc chấm giọng nói.
+            {lesson.audioKind==="synthetic"?"Giọng tổng hợp · Văn bản và bản chép lời do EnglishFlow biên soạn.":lesson.credits?.some(c=>c.includes("tatoeba"))?"Bản thu câu ngắn từ Tatoeba · xem nguồn và giấy phép của từng bản thu.":"Xem nguồn bài học và loại giọng đọc bên dưới."} Shadowing: nghe, nhắc lại và tự đối chiếu.
           </p>
         </div>
         <div className="transcript-panel panel">
@@ -392,6 +374,7 @@ function Player({
             />{" "}
             Hiện transcript / phụ đề
           </label>
+          <label className="checkbox transcript-follow"><input type="checkbox" checked={follow} onChange={e=>setFollow(e.target.checked)}/>Theo đoạn đang phát</label>
           {captions &&
             lesson.segments.map((s, i) => (
               <div
@@ -401,7 +384,7 @@ function Player({
                 <div className="row between">
                   <button className="timestamp" onClick={() => replay(i)}>
                     <Play size={12} />
-                    {`0:${String(s.start).padStart(2, "0")}`}
+                    {`${Math.floor(s.start / 60)}:${String(Math.floor(s.start % 60)).padStart(2, "0")}`}
                   </button>
                   <button
                     className="icon-button"
@@ -412,7 +395,7 @@ function Player({
                   </button>
                 </div>
                 <p>
-                  <TextLookup text={s.en} onLookup={onLookup} />
+                  <TextLookup text={s.en} onLookup={onLookup} context={{kind:"media",id:lesson.id,title:lesson.title,en:s.en,vi:s.vi,position:s.start}} />
                 </p>
                 {translation && <small>{s.vi}</small>}
               </div>
@@ -421,7 +404,7 @@ function Player({
       </div>
       <div className="section-title">
         <h2>Nghe chủ động</h2>
-        <Badge>{lesson.segments.length} câu ngắn</Badge>
+        <Badge>{lesson.segments.length} đoạn nghe</Badge>
       </div>
       <div className="chips topicbar">
         {(

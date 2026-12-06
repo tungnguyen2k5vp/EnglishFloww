@@ -87,7 +87,7 @@ export function Reading({
           onChange={(e) => setLevel(e.target.value)}
         >
           <option value="all">Mọi trình độ</option>
-          <option>A2</option>
+          <option>A1</option><option>A2</option>
           <option>B1</option>
           <option>B2</option>
         </select>
@@ -132,6 +132,7 @@ export function Reading({
               level={a.level}
               topic={a.topic}
               scene={a.scene}
+              image={a.image}
               meta={`${a.minutes} phút đọc`}
               onOpen={() => onOpen(a.id)}
               id={a.id}
@@ -252,7 +253,7 @@ function Reader({
         </button>
       </div>
       <p className="hint">
-        Chạm từ gạch chân để tra nghĩa. Lưu vị trí ở cuối mỗi đoạn để đọc tiếp
+        Chạm từ bất kỳ để tra nghĩa; kéo chọn để tra cụm từ. Lưu vị trí ở cuối mỗi đoạn để đọc tiếp
         lần sau.
       </p>
       {article.paragraphs.map((p, i) => (
@@ -262,7 +263,7 @@ function Reader({
           key={i}
         >
           <p className="english-text">
-            <TextLookup text={p.en} onLookup={onLookup} />
+            <TextLookup text={p.en} onLookup={onLookup} context={{kind:"article",id:article.id,title:article.title,en:p.en,vi:p.vi,position:i}} />
           </p>
           {translation && <p className="translation">{p.vi}</p>}
           <button className="text-button small" onClick={() => mark(i)}>

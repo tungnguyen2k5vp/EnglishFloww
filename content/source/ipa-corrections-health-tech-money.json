@@ -1,0 +1,96 @@
+{
+  "plaster": {
+    "ipa": "/ˈplɑːstə/",
+    "source": "https://en.wiktionary.org/wiki/plaster#English",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English pronunciation section checked: Received Pronunciation /ˈplɑːstə/. Noun includes adhesive medical dressing; upstream has no matching noun pronunciation entry."
+  },
+  "toothbrush": {
+    "ipa": "/ˈtuːθ.bɹʌʃ/",
+    "source": "https://en.wiktionary.org/wiki/toothbrush#English",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun and Received Pronunciation checked against Wiktionary and its Kaikki structured extract; upstream has no matching noun pronunciation entry."
+  },
+  "touchscreen": {
+    "ipa": "/ˈtʌtʃ ˌskɹiːn/",
+    "source": "https://en.wiktionary.org/wiki/touch_screen#English",
+    "sourceName": "Wiktionary (entry checked)",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun entry lists touchscreen as an alternative spelling; exact IPA checked.",
+    "retrievedOn": "2026-12-04"
+  },
+  "hard drive": {
+    "ipa": "/ˈhɑːd ˌdraɪv/",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/hard-drive",
+    "sourceName": "Cambridge (pronunciation fact checked)",
+    "license": "Pronunciation fact; dictionary prose and audio not reused",
+    "note": "UK compound pronunciation checked from the pronunciation page. Independently authored meanings and examples.",
+    "retrievedOn": "2026-12-04"
+  },
+  "flash drive": {
+    "ipa": "/ˈflæʃ draɪv/",
+    "source": "https://www.oxfordlearnersdictionaries.com/us/definition/english/flash-drive",
+    "sourceName": "Oxford Learner’s Dictionaries (pronunciation fact checked)",
+    "license": "Pronunciation fact; dictionary prose and audio not reused",
+    "note": "Noun entry supplies this IPA for both regional recordings. No dictionary definitions or example sentences reused.",
+    "retrievedOn": "2026-12-04"
+  },
+  "memory card": {
+    "ipa": "/ˈmem.ər.i ˌkɑːd/",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/memory-card",
+    "sourceName": "Cambridge (pronunciation fact checked)",
+    "license": "Pronunciation fact; dictionary prose and audio not reused",
+    "note": "UK compound pronunciation checked; display-only spacing around optional r normalized.",
+    "retrievedOn": "2026-12-04"
+  },
+  "circuit board": {
+    "ipa": "/ˈsɜː.kɪt ˌbɔːd/",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/circuit-board",
+    "sourceName": "Cambridge (pronunciation fact checked)",
+    "license": "Pronunciation fact; dictionary prose and audio not reused",
+    "note": "UK compound pronunciation checked; dictionary prose and audio not reused.",
+    "retrievedOn": "2026-12-04"
+  },
+  "remote": {
+    "ipa": "/ɹɪˈməʊt/",
+    "source": "https://en.wiktionary.org/wiki/remote#English",
+    "sourceName": "Wiktionary (entry checked)",
+    "license": "CC BY-SA 4.0",
+    "note": "UK pronunciation checked; noun includes an elliptical remote control. Source brackets normalized to learner slash notation.",
+    "retrievedOn": "2026-12-04"
+  },
+  "gamepad": {
+    "ipa": "/ˈɡeɪm.pæd/",
+    "source": "https://en.wiktionary.org/wiki/gamepad#English",
+    "sourceName": "Wiktionary (entry checked)",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun pronunciation checked directly; upstream lacks a noun IPA entry.",
+    "retrievedOn": "2026-12-04"
+  },
+  "smartwatch": {
+    "ipa": "/ˈsmɑːt.wɒtʃ/",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/smartwatch",
+    "sourceName": "Cambridge (pronunciation fact checked)",
+    "license": "Pronunciation fact; dictionary prose and audio not reused",
+    "note": "UK pronunciation checked; dictionary prose and audio not reused.",
+    "retrievedOn": "2026-12-04"
+  },
+  "console": {
+    "ipa": "/ˈkɒn.səʊl/",
+    "source": "https://en.wiktionary.org/wiki/console#English",
+    "sourceName": "Wiktionary (entry checked)",
+    "license": "CC BY-SA 4.0",
+    "note": "English etymology 1 noun, Received Pronunciation checked. Replaces upstream verb-like stress /kənˈsəʊl/ for the gaming equipment sense.",
+    "retrievedOn": "2026-12-04"
+  },
+  "transistor": {
+    "ipa": "/tɹænˈzɪs.tɚ/",
+    "source": "https://en.wiktionary.org/wiki/transistor#English",
+    "sourceName": "Wiktionary (entry checked)",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun General American IPA checked directly. Replaces upstream generated final vowel /trænˈzɪstɜː/.",
+    "retrievedOn": "2026-12-04"
+  }
+}

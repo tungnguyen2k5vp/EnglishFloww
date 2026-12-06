@@ -8,7 +8,7 @@
   --green-dark: #12513d;
   --green-soft: #eaf1e9;
   --ink: #253a32;
-  --muted: #737e77;
+  --muted: #647164;
   --line: #e5e9e1;
   --surface: #fff;
   --background: #f8f9f6;
@@ -2733,13 +2733,13 @@ progress::-moz-progress-bar {
   margin: 9px 0;
 }
 .ai-settings > p {
-  font-size: 11px !important;
+  font-size: 14px;
 }
 .danger-zone h3 {
   color: var(--danger);
 }
 .danger-zone > p {
-  font-size: 11px !important;
+  font-size: 14px;
   margin: 7px 0 17px;
 }
 .toast {
@@ -4042,9 +4042,6 @@ progress::-moz-progress-bar {
 }
 
 /* Keep small supporting text readable against the light surfaces. */
-:root {
-  --muted: #647164;
-}
 .eyebrow,
 .card-body .eyebrow,
 .nav-label,

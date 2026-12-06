@@ -80,15 +80,23 @@ try {
   await expect(page.locator(".word-name")).toHaveCount(0);
   check("Create/edit collection and add/remove collection word");
   await go("review");
+  await expect(page.getByRole("button",{name:"Bắt đầu học",exact:true})).toBeDisabled();
+  await page.evaluate(() => {const k="englishflow.v1",s=JSON.parse(localStorage.getItem(k)); Object.assign(s.saved.habit,{phase:"REVIEW",repetitions:1,interval:1,due:0});localStorage.setItem(k,JSON.stringify(s));});
+  await page.reload();
+  await page.getByRole("button",{name:"Bắt đầu học",exact:true}).click();
   await page.getByRole("button", { name: "Hiện đáp án" }).click();
-  await expect(page.locator(".flashcard-answer")).toContainText("thói quen");
+  await expect(page.locator(".study-word")).toContainText("thói quen");
+  await page.screenshot({path:"test-results/desktop-vocabulary.png"});
+  await page.reload();
+  await expect(page.locator(".study-word")).toContainText("thói quen");
   await page.getByRole("button", { name: /Nhớ được/ }).click();
+  await page.getByRole("button",{name:"Tiếp tục",exact:true}).click();
   await expect(page.locator(".review-summary")).toBeVisible();
   const saved = await page.evaluate(
     () => JSON.parse(localStorage.getItem("englishflow.v1")).saved.habit,
   );
-  expect(saved.repetitions).toBe(1);
-  expect(saved.interval).toBe(1);
+  expect(saved.repetitions).toBe(2);
+  expect(saved.interval).toBe(6);
   expect(saved.due).toBeGreaterThan(Date.now() + 23 * 3600000);
   check("Real review result and future SM-2 scheduling");
   await go("reading/small-habits");

@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "present-simple",
+    "title": "Present simple",
+    "category": "Thì động từ",
+    "level": "A1",
+    "explanation": "Dùng hiện tại đơn cho thói quen, sự thật và lịch trình. Với he/she/it, thêm -s hoặc -es. Câu phủ định dùng do not / does not và động từ nguyên mẫu.",
+    "formula": "I / you / we / they + verb · He / she / it + verb-s",
+    "examples": [
+      "I read every morning.",
+      "She studies English after work.",
+      "He does not drink coffee."
+    ],
+    "questions": [
+      {
+        "id": "present-simple-practice-1",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "Every morning, Mai ___ an apple.",
+        "answer": "eats",
+        "acceptedAnswers": [
+          "eats"
+        ],
+        "options": [
+          "eats",
+          "eat",
+          "eating"
+        ],
+        "explanation": "Mai là chủ ngữ ngôi ba số ít; thói quen hiện tại dùng eats."
+      },
+      {
+        "id": "present-simple-practice-2",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "They ___ to school by bicycle.",
+        "answer": "go",
+        "acceptedAnswers": [
+          "go"
+        ],
+        "options": [
+          "goes",
+          "going",
+          "go"
+        ],
+        "explanation": "They đi với động từ nguyên mẫu trong hiện tại đơn: go."
+      },
+      {
+        "id": "present-simple-practice-3",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "Nam ___ work on Sundays.",
+        "answer": "does not",
+        "acceptedAnswers": [
+          "does not"
+        ],
+        "options": [
+          "is not",
+          "does not",
+          "do not"
+        ],
+        "explanation": "Phủ định với chủ ngữ Nam dùng does not + work, không dùng is not work."
+      },
+      {
+        "id": "present-simple-practice-4",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "___ your sister read every evening?",
+        "answer": "Does",
+        "acceptedAnswers": [
+          "Does"
+        ],
+        "options": [
+          "Does",
+          "Do",
+          "Is"
+        ],
+        "explanation": "Câu hỏi với động từ read và chủ ngữ your sister dùng Does + chủ ngữ + read."
+      },
+      {
+        "id": "present-simple-practice-5",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "My parents ___ in a small town.",
+        "answer": "live",
+        "acceptedAnswers": [
+          "live"
+        ],
+        "options": [
+          "lives",
+          "living",
+          "live"
+        ],
+        "explanation": "My parents là số nhiều nên động từ không thêm s."
+      },
+      {
+        "id": "present-simple-practice-6",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "The library ___ at nine every day.",
+        "answer": "opens",
+        "acceptedAnswers": [
+          "opens"
+        ],
+        "options": [
+          "opening",
+          "opens",
+          "open"
+        ],
+        "explanation": "The library là số ít; lịch mở cửa thường lệ dùng opens."
+      },
+      {
+        "id": "present-simple-practice-7",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "Chọn câu diễn tả thói quen đúng.",
+        "answer": "She usually takes the bus.",
+        "acceptedAnswers": [
+          "She usually takes the bus."
+        ],
+        "options": [
+          "She usually takes the bus.",
+          "She usually take the bus.",
+          "She usually taking the bus."
+        ],
+        "explanation": "She dùng takes; usually đặt trước động từ thường."
+      },
+      {
+        "id": "present-simple-practice-8",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "Where ___ Ben keep his tickets?",
+        "answer": "does",
+        "acceptedAnswers": [
+          "does"
+        ],
+        "options": [
+          "do",
+          "is",
+          "does"
+        ],
+        "explanation": "Ben là số ít; dùng where does Ben keep, giữ keep ở nguyên mẫu."
+      },
+      {
+        "id": "present-simple-practice-9",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "Sửa câu: He doesn't eats breakfast.",
+        "answer": "He doesn't eat breakfast.",
+        "acceptedAnswers": [
+          "He doesn't eat breakfast."
+        ],
+        "options": [
+          "He isn't eat breakfast.",
+          "He doesn't eat breakfast.",
+          "He don't eats breakfast."
+        ],
+        "explanation": "Sau doesn't, động từ chính về nguyên mẫu eat; không đánh dấu ngôi ba hai lần."
+      },
+      {
+        "id": "present-simple-practice-10",
+        "lessonId": "present-simple",
+        "type": "choice",
+        "prompt": "Water ___ at 100°C at standard atmospheric pressure.",
+        "answer": "boils",
+        "acceptedAnswers": [
+          "boils"
+        ],
+        "options": [
+          "boils",
+          "boil",
+          "boiling"
+        ],
+        "explanation": "Sự thật khoa học dùng hiện tại đơn; water là danh từ không đếm được số ít nên dùng boils."
+      }
+    ],
+    "prerequisites": [],
+    "commonErrors": [
+      {
+        "incorrect": "He doesn't eats breakfast.",
+        "correct": "He doesn't eat breakfast.",
+        "why": "Sau does/doesn't dùng nguyên mẫu; không thêm -s lần nữa."
+      }
+    ],
+    "comparison": "Hiện tại đơn diễn tả thói quen/sự thật. Hiện tại tiếp diễn mô tả hành động đang diễn ra, thường dùng be + V-ing.",
+    "editorial": {
+      "version": 1,
+      "author": "EnglishFlow (AI-assisted authoring; answers editorially checked)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "review": "editorial"
+    }
+  },
+  {
+    "id": "past-simple",
+    "title": "Past simple",
+    "category": "Thì động từ",
+    "level": "A2",
+    "explanation": "Quá khứ đơn diễn tả hành động đã kết thúc. Động từ thường thêm -ed; động từ bất quy tắc cần học riêng. Sau did/did not dùng nguyên mẫu.",
+    "formula": "Subject + past verb · Subject + did not + base verb",
+    "examples": [
+      "We visited the garden yesterday.",
+      "I went home at six.",
+      "She did not borrow the book."
+    ],
+    "questions": [
+      {
+        "prompt": "We ___ the museum yesterday.",
+        "options": [
+          "visit",
+          "visited",
+          "visiting"
+        ],
+        "answer": "visited",
+        "explanation": "Yesterday chỉ thời điểm đã kết thúc, dùng visited."
+      },
+      {
+        "prompt": "He did not ___ the train.",
+        "options": [
+          "took",
+          "takes",
+          "take"
+        ],
+        "answer": "take",
+        "explanation": "Sau did not dùng động từ nguyên mẫu."
+      }
+    ]
+  },
+  {
+    "id": "articles",
+    "title": "A, an & the",
+    "category": "Cấu trúc cơ bản",
+    "level": "A2",
+    "explanation": "Dùng a/an trước danh từ đếm được số ít khi nhắc lần đầu. An đứng trước âm nguyên âm. The chỉ đối tượng cụ thể đã được xác định.",
+    "formula": "a book · an opportunity · the book on my desk",
+    "examples": [
+      "I have an idea.",
+      "She bought a book. The book is interesting."
+    ],
+    "questions": [
+      {
+        "id": "articles-practice-1",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "Mai buys ___ apple at the market.",
+        "answer": "an",
+        "acceptedAnswers": [
+          "an"
+        ],
+        "options": [
+          "a",
+          "two",
+          "an"
+        ],
+        "explanation": "Apple bắt đầu bằng âm nguyên âm; một quả được giới thiệu lần đầu dùng an."
+      },
+      {
+        "id": "articles-practice-2",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "There is ___ book on my desk.",
+        "answer": "a",
+        "acceptedAnswers": [
+          "a"
+        ],
+        "options": [
+          "many",
+          "a",
+          "an"
+        ],
+        "explanation": "Book bắt đầu bằng phụ âm /b/ và là danh từ đếm được số ít: a book."
+      },
+      {
+        "id": "articles-practice-3",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "I saw a dog. ___ dog was very small.",
+        "answer": "The",
+        "acceptedAnswers": [
+          "The"
+        ],
+        "options": [
+          "The",
+          "An",
+          "A"
+        ],
+        "explanation": "Con chó đã được nhắc ở câu trước, vì vậy lần sau dùng the dog."
+      },
+      {
+        "id": "articles-practice-4",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "She is ___ university student.",
+        "answer": "a",
+        "acceptedAnswers": [
+          "a"
+        ],
+        "options": [
+          "an",
+          "many",
+          "a"
+        ],
+        "explanation": "University bắt đầu bằng âm /j/ giống phụ âm, nên dùng a university student."
+      },
+      {
+        "id": "articles-practice-5",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "We waited for ___ hour.",
+        "answer": "an",
+        "acceptedAnswers": [
+          "an"
+        ],
+        "options": [
+          "many",
+          "an",
+          "a"
+        ],
+        "explanation": "Hour có h câm và bắt đầu bằng âm nguyên âm nên dùng an hour."
+      },
+      {
+        "id": "articles-practice-6",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "The bag contains ___ rice for dinner.",
+        "answer": "some",
+        "acceptedAnswers": [
+          "some"
+        ],
+        "options": [
+          "some",
+          "a",
+          "an"
+        ],
+        "explanation": "Rice không đếm được trong nghĩa thực phẩm nói chung nên không dùng a/an."
+      },
+      {
+        "id": "articles-practice-7",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "___ sun is bright today.",
+        "answer": "The",
+        "acceptedAnswers": [
+          "The"
+        ],
+        "options": [
+          "A",
+          "An",
+          "The"
+        ],
+        "explanation": "Trong ngữ cảnh thông thường, người nói và người nghe cùng xác định mặt trời, dùng the sun."
+      },
+      {
+        "id": "articles-practice-8",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "He has ___ orange and a banana.",
+        "answer": "an",
+        "acceptedAnswers": [
+          "an"
+        ],
+        "options": [
+          "many",
+          "an",
+          "a"
+        ],
+        "explanation": "Orange số ít bắt đầu bằng âm nguyên âm: an orange."
+      },
+      {
+        "id": "articles-practice-9",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "Sửa câu: I need an new notebook.",
+        "answer": "I need a new notebook.",
+        "acceptedAnswers": [
+          "I need a new notebook."
+        ],
+        "options": [
+          "I need a new notebook.",
+          "I need an new notebooks.",
+          "I need a new notebooks."
+        ],
+        "explanation": "Từ ngay sau mạo từ là new, bắt đầu bằng phụ âm /n/; notebook là số ít, dùng a new notebook."
+      },
+      {
+        "id": "articles-practice-10",
+        "lessonId": "articles",
+        "type": "choice",
+        "prompt": "We go to school by ___ bus. (Không điền mạo từ nếu không cần.)",
+        "answer": "—",
+        "acceptedAnswers": [
+          "—"
+        ],
+        "options": [
+          "a",
+          "an",
+          "—"
+        ],
+        "explanation": "Cụm chỉ phương tiện by bus không có mạo từ trong cách dùng chung này."
+      }
+    ],
+    "prerequisites": [
+      "present-simple"
+    ],
+    "commonErrors": [
+      {
+        "incorrect": "I need an new notebook.",
+        "correct": "I need a new notebook.",
+        "why": "Chọn a/an theo âm đầu của từ đứng ngay sau; new bắt đầu bằng /n/."
+      }
+    ],
+    "comparison": "A/an giới thiệu một danh từ đếm được số ít chưa xác định. The dùng khi người đọc xác định được đối tượng. Tên chất liệu không đếm được thường không đi với a/an.",
+    "editorial": {
+      "version": 1,
+      "author": "EnglishFlow (AI-assisted authoring; answers editorially checked)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "review": "editorial"
+    }
+  },
+  {
+    "id": "prepositions",
+    "title": "Time & place: in, on, at",
+    "category": "Cấu trúc cơ bản",
+    "level": "A2",
+    "explanation": "Về thời gian: at cho giờ, on cho ngày, in cho tháng/năm. Về nơi chốn: in cho bên trong không gian, on cho bề mặt và at cho điểm/vị trí.",
+    "formula": "at 8 o’clock · on Monday · in October",
+    "examples": [
+      "We meet at nine.",
+      "I study on Saturday.",
+      "The book is on the table."
+    ],
+    "questions": [
+      {
+        "id": "prepositions-practice-1",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "The train leaves ___ eight o'clock.",
+        "answer": "at",
+        "acceptedAnswers": [
+          "at"
+        ],
+        "options": [
+          "in",
+          "at",
+          "on"
+        ],
+        "explanation": "Giờ cụ thể đi với at: at eight o'clock."
+      },
+      {
+        "id": "prepositions-practice-2",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "Our lesson is ___ Monday.",
+        "answer": "on",
+        "acceptedAnswers": [
+          "on"
+        ],
+        "options": [
+          "on",
+          "at",
+          "in"
+        ],
+        "explanation": "Ngày trong tuần đi với on: on Monday."
+      },
+      {
+        "id": "prepositions-practice-3",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "It is often cold here ___ January.",
+        "answer": "in",
+        "acceptedAnswers": [
+          "in"
+        ],
+        "options": [
+          "on",
+          "at",
+          "in"
+        ],
+        "explanation": "Tháng đi với in: in January."
+      },
+      {
+        "id": "prepositions-practice-4",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "We usually read ___ the evening.",
+        "answer": "in",
+        "acceptedAnswers": [
+          "in"
+        ],
+        "options": [
+          "on",
+          "in",
+          "at"
+        ],
+        "explanation": "Cụm thời gian thông thường là in the evening; không có ngày cụ thể đi kèm."
+      },
+      {
+        "id": "prepositions-practice-5",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "The keys are ___ the table, resting on its surface.",
+        "answer": "on",
+        "acceptedAnswers": [
+          "on"
+        ],
+        "options": [
+          "on",
+          "in",
+          "under"
+        ],
+        "explanation": "Vật nằm trên bề mặt bàn dùng on the table; in chỉ ở bên trong."
+      },
+      {
+        "id": "prepositions-practice-6",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "The milk is ___ the fridge, behind the door.",
+        "answer": "in",
+        "acceptedAnswers": [
+          "in"
+        ],
+        "options": [
+          "on",
+          "above",
+          "in"
+        ],
+        "explanation": "Sữa ở bên trong tủ lạnh nên dùng in the fridge."
+      },
+      {
+        "id": "prepositions-practice-7",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "We will meet ___ the bus stop.",
+        "answer": "at",
+        "acceptedAnswers": [
+          "at"
+        ],
+        "options": [
+          "under",
+          "at",
+          "in"
+        ],
+        "explanation": "Điểm hẹn được xem là một vị trí xác định: at the bus stop."
+      },
+      {
+        "id": "prepositions-practice-8",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "Her birthday is ___ 12 June.",
+        "answer": "on",
+        "acceptedAnswers": [
+          "on"
+        ],
+        "options": [
+          "on",
+          "in",
+          "at"
+        ],
+        "explanation": "Ngày cụ thể có cả ngày và tháng dùng on: on 12 June."
+      },
+      {
+        "id": "prepositions-practice-9",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "I finished school ___ 2020.",
+        "answer": "in",
+        "acceptedAnswers": [
+          "in"
+        ],
+        "options": [
+          "on",
+          "at",
+          "in"
+        ],
+        "explanation": "Năm đi với in: in 2020."
+      },
+      {
+        "id": "prepositions-practice-10",
+        "lessonId": "prepositions",
+        "type": "choice",
+        "prompt": "Sửa câu: We arrived on nine o'clock.",
+        "answer": "We arrived at nine o'clock.",
+        "acceptedAnswers": [
+          "We arrived at nine o'clock."
+        ],
+        "options": [
+          "We arrived under nine o'clock.",
+          "We arrived at nine o'clock.",
+          "We arrived in nine o'clock."
+        ],
+        "explanation": "Mốc giờ cụ thể dùng at; on dùng cho ngày, in dùng cho tháng/năm và nhiều khoảng thời gian."
+      }
+    ],
+    "prerequisites": [
+      "present-simple"
+    ],
+    "commonErrors": [
+      {
+        "incorrect": "We arrived on nine o'clock.",
+        "correct": "We arrived at nine o'clock.",
+        "why": "Giờ cụ thể dùng at; on dùng với ngày và in dùng với tháng/năm."
+      }
+    ],
+    "comparison": "At chỉ mốc/điểm; on thường chỉ bề mặt hoặc ngày; in thường chỉ bên trong hoặc khoảng thời gian lớn. Học cả cụm, không dịch một-một từ tiếng Việt.",
+    "editorial": {
+      "version": 1,
+      "author": "EnglishFlow (AI-assisted authoring; answers editorially checked)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "review": "editorial"
+    }
+  },
+  {
+    "id": "modals",
+    "title": "Can, should & must",
+    "category": "Động từ khuyết thiếu",
+    "level": "B1",
+    "explanation": "Can nói về khả năng, should đưa lời khuyên, must thể hiện sự bắt buộc. Sau động từ khuyết thiếu dùng động từ nguyên mẫu không to.",
+    "formula": "Subject + can / should / must + base verb",
+    "examples": [
+      "You can borrow my map.",
+      "You should take a break.",
+      "We must arrive on time."
+    ],
+    "questions": [
+      {
+        "prompt": "You look tired. You ___ take a break.",
+        "options": [
+          "should",
+          "are",
+          "to"
+        ],
+        "answer": "should",
+        "explanation": "Should dùng để đưa lời khuyên."
+      },
+      {
+        "prompt": "She can ___ English.",
+        "options": [
+          "speaks",
+          "speak",
+          "speaking"
+        ],
+        "answer": "speak",
+        "explanation": "Sau can dùng động từ nguyên mẫu speak."
+      }
+    ]
+  },
+  {
+    "id": "conditionals",
+    "title": "First conditional",
+    "category": "Câu nâng cao",
+    "level": "B1",
+    "explanation": "Câu điều kiện loại một nói về khả năng thực tế trong tương lai. Mệnh đề if dùng hiện tại đơn; mệnh đề chính dùng will + động từ.",
+    "formula": "If + present simple, subject + will + base verb",
+    "examples": [
+      "If it rains, we will stay inside.",
+      "You will improve if you practice."
+    ],
+    "questions": [
+      {
+        "prompt": "If she practices, she ___ improve.",
+        "options": [
+          "will",
+          "would",
+          "did"
+        ],
+        "answer": "will",
+        "explanation": "Điều kiện thực tế trong tương lai dùng will."
+      },
+      {
+        "prompt": "If it ___, we will stay home.",
+        "options": [
+          "will rain",
+          "rains",
+          "rained"
+        ],
+        "answer": "rains",
+        "explanation": "Mệnh đề if dùng hiện tại đơn, không dùng will."
+      }
+    ]
+  },
+  {
+    "id": "passive",
+    "title": "The passive voice",
+    "category": "Câu nâng cao",
+    "level": "B2",
+    "explanation": "Câu bị động nhấn mạnh người/vật chịu tác động. Chia be theo thì rồi dùng quá khứ phân từ. Có thể thêm by để nói ai thực hiện.",
+    "formula": "Subject + be + past participle (+ by + agent)",
+    "examples": [
+      "The garden is maintained by neighbors.",
+      "The tickets were booked yesterday."
+    ],
+    "questions": [
+      {
+        "prompt": "The report ___ written yesterday.",
+        "options": [
+          "is",
+          "was",
+          "were"
+        ],
+        "answer": "was",
+        "explanation": "Yesterday dùng quá khứ; report số ít nên dùng was."
+      },
+      {
+        "prompt": "English is ___ in this class.",
+        "options": [
+          "teach",
+          "teaching",
+          "taught"
+        ],
+        "answer": "taught",
+        "explanation": "Bị động dùng be + quá khứ phân từ taught."
+      }
+    ]
+  },
+  {
+    "id": "reported",
+    "title": "Reported speech",
+    "category": "Câu nâng cao",
+    "level": "B2",
+    "explanation": "Khi thuật lại lời nói với said trong quá khứ, ta thường lùi thì: hiện tại đơn → quá khứ đơn; will → would. Đại từ thay đổi theo người nói.",
+    "formula": "She said (that) + subject + past verb",
+    "examples": [
+      "“I am tired.” → She said she was tired.",
+      "“I will help.” → He said he would help."
+    ],
+    "questions": [
+      {
+        "prompt": "“I am busy.” → She said she ___ busy.",
+        "options": [
+          "is",
+          "was",
+          "were"
+        ],
+        "answer": "was",
+        "explanation": "Am lùi thành was khi thuật lại với said."
+      },
+      {
+        "prompt": "“I will come.” → He said he ___ come.",
+        "options": [
+          "will",
+          "would",
+          "can"
+        ],
+        "answer": "would",
+        "explanation": "Will chuyển thành would trong lời nói gián tiếp."
+      }
+    ]
+  },
+  {
+    "id": "nouns",
+    "category": "Danh từ",
+    "title": "Danh từ và vị trí trong câu",
+    "explanation": "Danh từ gọi tên người, vật, nơi chốn hoặc ý tưởng. Danh từ có thể làm chủ ngữ trước động từ hoặc tân ngữ sau động từ. Một cụm danh từ có thể có từ hạn định và tính từ ở phía trước.",
+    "formula": "Determiner + adjective + noun",
+    "examples": [
+      "The new library opens today. → Thư viện mới mở hôm nay.",
+      "I like this quiet room. → Tôi thích căn phòng yên tĩnh này."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "Chọn danh từ trong câu: The library opens today.",
+        "options": [
+          "library",
+          "opens",
+          "today"
+        ],
+        "answer": "library",
+        "explanation": "Library gọi tên một nơi chốn và làm chủ ngữ trong câu."
+      }
+    ]
+  },
+  {
+    "id": "countable",
+    "category": "Danh từ",
+    "title": "Đếm được và không đếm được",
+    "explanation": "Danh từ đếm được có dạng số ít và số nhiều. Danh từ không đếm được thường không dùng a/an hoặc số đếm trực tiếp. Dùng đơn vị như a bottle of water để đếm lượng.",
+    "formula": "a book / two books · some water / a bottle of water",
+    "examples": [
+      "We need some information. → Chúng ta cần thông tin.",
+      "She bought two bottles of water. → Cô ấy mua hai chai nước."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "We need ___ information about the course.",
+        "options": [
+          "an",
+          "some",
+          "many"
+        ],
+        "answer": "some",
+        "explanation": "Information không đếm được, dùng some information, không dùng an information."
+      }
+    ]
+  },
+  {
+    "id": "plurals",
+    "category": "Danh từ",
+    "title": "Số nhiều và dạng bất quy tắc",
+    "explanation": "Phần lớn danh từ thêm -s; sau s, sh, ch, x thường thêm -es. Phụ âm + y đổi thành -ies. Một số từ có dạng riêng như child → children, person → people. Không đổi mọi từ kết thúc bằng y: day → days.",
+    "formula": "book → books · city → cities · child → children",
+    "examples": [
+      "Three children are playing. → Ba đứa trẻ đang chơi.",
+      "These cities have good libraries. → Những thành phố này có thư viện tốt."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "There are three ___ in the garden.",
+        "options": [
+          "childs",
+          "children",
+          "child"
+        ],
+        "answer": "children",
+        "explanation": "Số nhiều bất quy tắc của child là children."
+      }
+    ]
+  },
+  {
+    "id": "possessive-nouns",
+    "category": "Danh từ",
+    "title": "Sở hữu với ’s và of",
+    "explanation": "Dùng ’s sau danh từ số ít để nói quan hệ sở hữu. Với số nhiều đã kết thúc bằng s, đặt dấu nháy sau s. Of thường diễn tả quan hệ giữa các vật hoặc bộ phận; lựa chọn còn phụ thuộc cách dùng tự nhiên.",
+    "formula": "the teacher’s book · the students’ room · the roof of the house",
+    "examples": [
+      "This is Linh’s notebook. → Đây là vở của Linh.",
+      "The students’ bags are here. → Túi của các học sinh ở đây."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "The room belongs to two students. It is the ___ room.",
+        "options": [
+          "student’s",
+          "students’",
+          "students"
+        ],
+        "answer": "students’",
+        "explanation": "Students là số nhiều có s; chỉ cần thêm dấu nháy sau s."
+      }
+    ]
+  },
+  {
+    "id": "subject-pronouns",
+    "category": "Đại từ",
+    "title": "Đại từ chủ ngữ và tân ngữ",
+    "explanation": "I, you, he, she, it, we, they đứng ở vị trí chủ ngữ. Me, you, him, her, it, us, them dùng ở vị trí tân ngữ, kể cả sau giới từ. Không dùng me thay I trước động từ làm chủ ngữ.",
+    "formula": "She helps him. · They talk to us.",
+    "examples": [
+      "He called me yesterday. → Anh ấy gọi tôi hôm qua.",
+      "We study with them. → Chúng tôi học cùng họ."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "Please give the book to ___.",
+        "options": [
+          "I",
+          "me",
+          "my"
+        ],
+        "answer": "me",
+        "explanation": "Sau giới từ to cần đại từ tân ngữ me."
+      }
+    ]
+  },
+  {
+    "id": "possessive-pronouns",
+    "category": "Đại từ",
+    "title": "My, mine và từ chỉ sở hữu",
+    "explanation": "My, your, his, her, its, our, their cần một danh từ theo sau. Mine, yours, his, hers, ours, theirs thay cả cụm danh từ nên không cần lặp lại danh từ. Its chỉ sở hữu, khác it’s là it is/it has.",
+    "formula": "This is my bag. · This bag is mine.",
+    "examples": [
+      "Her desk is next to ours. → Bàn cô ấy ở cạnh bàn chúng tôi.",
+      "The cat is cleaning its paws. → Mèo đang làm sạch chân của nó."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "This is your pen. That one is ___.",
+        "options": [
+          "my",
+          "mine",
+          "me"
+        ],
+        "answer": "mine",
+        "explanation": "Mine thay cho my pen nên không cần danh từ theo sau."
+      }
+    ]
+  },
+  {
+    "id": "reflexives",
+    "category": "Đại từ",
+    "title": "Đại từ phản thân",
+    "explanation": "Myself, yourself, himself, herself, itself, ourselves, yourselves, themselves dùng khi chủ ngữ và tân ngữ cùng chỉ một đối tượng. By myself nghĩa là một mình/không có người giúp. Không dùng phản thân để thay chủ ngữ thông thường.",
+    "formula": "subject + verb + reflexive pronoun",
+    "examples": [
+      "She taught herself to swim. → Cô ấy tự học bơi.",
+      "We made it ourselves. → Chúng tôi tự làm nó."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "They prepared the meal by ___.",
+        "options": [
+          "them",
+          "their",
+          "themselves"
+        ],
+        "answer": "themselves",
+        "explanation": "By themselves diễn tả họ tự làm mà không có sự giúp đỡ."
+      }
+    ]
+  },
+  {
+    "id": "demonstratives",
+    "category": "Đại từ",
+    "title": "This, that, these, those",
+    "explanation": "This/that đi với số ít; these/those đi với số nhiều. This/these thường nói về đối tượng gần, that/those thường xa hơn hoặc đã nhắc tới. Chọn động từ số ít hoặc nhiều phù hợp.",
+    "formula": "this book is · these books are",
+    "examples": [
+      "These seats are free. → Những ghế này còn trống.",
+      "That building is a museum. → Tòa nhà kia là bảo tàng."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "___ books on my desk are new.",
+        "options": [
+          "This",
+          "These",
+          "That"
+        ],
+        "answer": "These",
+        "explanation": "Books là số nhiều nên dùng these."
+      }
+    ]
+  },
+  {
+    "id": "adjective-order",
+    "category": "Tính từ và trạng từ",
+    "title": "Tính từ trước danh từ và sau be",
+    "explanation": "Tính từ miêu tả danh từ, thường đứng trước danh từ hoặc sau be, seem, become. Tính từ tiếng Anh không thêm s khi danh từ số nhiều. Khi nhiều tính từ, ý kiến thường đứng trước đặc điểm khách quan.",
+    "formula": "a useful book · the books are useful",
+    "examples": [
+      "It is a beautiful old house. → Đó là một ngôi nhà cổ đẹp.",
+      "These lessons are useful. → Những bài học này hữu ích."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "These books are ___.",
+        "options": [
+          "useful",
+          "usefully",
+          "usefuls"
+        ],
+        "answer": "useful",
+        "explanation": "Sau are cần tính từ useful; tính từ không thêm s."
+      }
+    ]
+  },
+  {
+    "id": "adverbs",
+    "category": "Tính từ và trạng từ",
+    "title": "Trạng từ và tính từ",
+    "explanation": "Trạng từ thường miêu tả cách thực hiện hành động, nhiều từ có đuôi -ly. Tính từ miêu tả danh từ hoặc đứng sau động từ nối. Good là tính từ; well thường là trạng từ. Fast và hard có thể dùng làm trạng từ không thêm -ly.",
+    "formula": "a careful driver · drive carefully",
+    "examples": [
+      "She speaks clearly. → Cô ấy nói rõ ràng.",
+      "He is a good cook. He cooks well. → Anh ấy nấu ăn giỏi."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "Please speak ___.",
+        "options": [
+          "slow",
+          "slowly",
+          "slowness"
+        ],
+        "answer": "slowly",
+        "explanation": "Slowly là trạng từ bổ nghĩa cho động từ speak."
+      }
+    ]
+  },
+  {
+    "id": "comparatives",
+    "category": "Tính từ và trạng từ",
+    "title": "So sánh hơn",
+    "explanation": "Tính từ ngắn thường thêm -er; tính từ dài dùng more. Dùng than để nối đối tượng so sánh. Một số dạng bất quy tắc: good → better, bad → worse. Không dùng more cùng -er cho một tính từ.",
+    "formula": "A + be + adjective-er / more adjective + than B",
+    "examples": [
+      "This route is shorter than that one. → Đường này ngắn hơn đường kia.",
+      "The train is more comfortable than the bus. → Tàu thoải mái hơn xe buýt."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "This task is ___ than the last one.",
+        "options": [
+          "easy",
+          "easier",
+          "more easier"
+        ],
+        "answer": "easier",
+        "explanation": "Easy đổi y thành i rồi thêm -er: easier."
+      }
+    ]
+  },
+  {
+    "id": "superlatives",
+    "category": "Tính từ và trạng từ",
+    "title": "So sánh nhất và as…as",
+    "explanation": "So sánh nhất dùng the + -est hoặc the most để chọn một đối tượng trong nhóm. So sánh ngang bằng dùng as + tính từ/trạng từ + as. Với phủ định, not as…as diễn tả mức độ thấp hơn.",
+    "formula": "the tallest · the most useful · as quiet as",
+    "examples": [
+      "This is the best option. → Đây là lựa chọn tốt nhất.",
+      "My room is as large as yours. → Phòng tôi rộng bằng phòng bạn."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "This is ___ interesting book in the library.",
+        "options": [
+          "more",
+          "the most",
+          "as"
+        ],
+        "answer": "the most",
+        "explanation": "So sánh nhất với tính từ dài interesting dùng the most."
+      }
+    ]
+  },
+  {
+    "id": "conjunctions",
+    "category": "Liên từ và mệnh đề",
+    "title": "And, but, because, so",
+    "explanation": "And thêm ý; but nêu tương phản; because giới thiệu nguyên nhân; so giới thiệu kết quả. Không ghép because và so theo mẫu tiếng Việt trong cùng một cấu trúc câu đơn giản.",
+    "formula": "I stayed home because it rained. · It rained, so I stayed home.",
+    "examples": [
+      "I was tired, but I finished the task. → Tôi mệt nhưng vẫn hoàn thành việc.",
+      "She studies daily because she wants to improve. → Cô ấy học hằng ngày vì muốn tiến bộ."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "I took an umbrella ___ it was raining.",
+        "options": [
+          "because",
+          "so",
+          "but"
+        ],
+        "answer": "because",
+        "explanation": "Mệnh đề it was raining là nguyên nhân mang ô nên dùng because."
+      }
+    ]
+  },
+  {
+    "id": "relative-clauses",
+    "category": "Liên từ và mệnh đề",
+    "title": "Mệnh đề quan hệ xác định",
+    "explanation": "Who nói về người, which nói về vật; that thường thay who/which trong mệnh đề xác định. Mệnh đề này xác định rõ danh từ trước nó, thường không có dấu phẩy. Có thể bỏ đại từ quan hệ khi nó làm tân ngữ, không bỏ khi làm chủ ngữ.",
+    "formula": "the person who helped me · the book (that) I borrowed",
+    "examples": [
+      "The woman who lives next door is a doctor. → Người phụ nữ sống cạnh nhà là bác sĩ.",
+      "This is the book that I need. → Đây là cuốn sách tôi cần."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "The person ___ called you is my teacher.",
+        "options": [
+          "who",
+          "where",
+          "when"
+        ],
+        "answer": "who",
+        "explanation": "Who thay cho người và làm chủ ngữ của called."
+      }
+    ]
+  },
+  {
+    "id": "although-despite",
+    "category": "Liên từ và mệnh đề",
+    "title": "Although và despite",
+    "explanation": "Although/even though đứng trước mệnh đề có chủ ngữ và động từ. Despite/in spite of đứng trước danh từ hoặc V-ing. Không dùng despite of; không dùng although và but cho cùng một cặp mệnh đề.",
+    "formula": "Although + clause · despite + noun / V-ing",
+    "examples": [
+      "Although it rained, we walked home. → Dù mưa, chúng tôi vẫn đi bộ về.",
+      "Despite the rain, we walked home. → Mặc dù có mưa, chúng tôi vẫn đi bộ về."
+    ],
+    "level": "B2",
+    "questions": [
+      {
+        "prompt": "___ being tired, she continued studying.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because"
+        ],
+        "answer": "Despite",
+        "explanation": "Being tired là cụm V-ing, phù hợp với despite."
+      }
+    ]
+  },
+  {
+    "id": "time-clauses",
+    "category": "Liên từ và mệnh đề",
+    "title": "When, until và as soon as",
+    "explanation": "Khi mệnh đề thời gian nói về tương lai sau when, until, before, after, as soon as, thường dùng hiện tại đơn thay vì will. Mệnh đề chính vẫn có thể dùng will.",
+    "formula": "I will call you when I arrive.",
+    "examples": [
+      "We will wait until the bus comes. → Chúng tôi sẽ đợi đến khi xe buýt tới.",
+      "As soon as I finish, I will help you. → Vừa xong tôi sẽ giúp bạn."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "I will text you when I ___ home.",
+        "options": [
+          "will get",
+          "get",
+          "got"
+        ],
+        "answer": "get",
+        "explanation": "Sau when trong mệnh đề thời gian tương lai dùng hiện tại đơn get."
+      }
+    ]
+  },
+  {
+    "id": "yes-no",
+    "category": "Câu hỏi",
+    "title": "Câu hỏi Yes/No",
+    "explanation": "Đưa be hoặc trợ động từ lên trước chủ ngữ để tạo câu hỏi. Với động từ thường ở hiện tại đơn dùng do/does; quá khứ đơn dùng did. Sau do/does/did, động từ chính ở nguyên mẫu.",
+    "formula": "Do/Does/Did + subject + base verb?",
+    "examples": [
+      "Does she work here? → Cô ấy làm ở đây à?",
+      "Were they at home? → Họ đã ở nhà à?"
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "___ he live near the station?",
+        "options": [
+          "Do",
+          "Does",
+          "Is"
+        ],
+        "answer": "Does",
+        "explanation": "He là ngôi thứ ba số ít, động từ thường live cần trợ động từ does."
+      }
+    ]
+  },
+  {
+    "id": "wh-questions",
+    "category": "Câu hỏi",
+    "title": "Who, what, where, when, why, how",
+    "explanation": "Wh-word hỏi thông tin cụ thể. Câu hỏi tân ngữ thường cần trợ động từ như Where do you live? Khi who/what làm chủ ngữ, không thêm do/does chỉ để tạo câu hỏi: Who lives here?",
+    "formula": "Wh-word + auxiliary + subject + verb?",
+    "examples": [
+      "Where did you buy this book? → Bạn mua cuốn này ở đâu?",
+      "Who opened the window? → Ai đã mở cửa sổ?"
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "___ do you go to work? — By bus.",
+        "options": [
+          "How",
+          "Who",
+          "When"
+        ],
+        "answer": "How",
+        "explanation": "By bus trả lời về phương tiện/cách thức nên hỏi bằng how."
+      }
+    ]
+  },
+  {
+    "id": "question-tags",
+    "category": "Câu hỏi",
+    "title": "Câu hỏi đuôi",
+    "explanation": "Câu khẳng định thường có đuôi phủ định; câu phủ định có đuôi khẳng định. Chọn trợ động từ và đại từ theo mệnh đề trước. I am có đuôi aren’t I? trong cách dùng phổ biến.",
+    "formula": "She is here, isn’t she? · You don’t drive, do you?",
+    "examples": [
+      "They work here, don’t they? → Họ làm ở đây, đúng không?",
+      "You can swim, can’t you? → Bạn biết bơi, phải không?"
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "She likes tea, ___?",
+        "options": [
+          "does she",
+          "doesn’t she",
+          "isn’t she"
+        ],
+        "answer": "doesn’t she",
+        "explanation": "Likes là hiện tại đơn khẳng định, chủ ngữ she nên đuôi doesn’t she."
+      }
+    ]
+  },
+  {
+    "id": "indirect-questions",
+    "category": "Câu hỏi",
+    "title": "Câu hỏi gián tiếp lịch sự",
+    "explanation": "Sau Could you tell me…, Do you know… dùng trật tự chủ ngữ + động từ trong phần hỏi gián tiếp. Không đảo trợ động từ lần nữa. Câu hỏi Yes/No dùng if hoặc whether.",
+    "formula": "Could you tell me where the station is?",
+    "examples": [
+      "Do you know when the shop opens? → Bạn biết khi nào cửa hàng mở không?",
+      "Could you tell me if this seat is free? → Bạn cho tôi biết ghế này còn trống không?"
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "Do you know where ___?",
+        "options": [
+          "is the library",
+          "the library is",
+          "does the library"
+        ],
+        "answer": "the library is",
+        "explanation": "Mệnh đề hỏi gián tiếp dùng trật tự khẳng định: the library is."
+      }
+    ]
+  },
+  {
+    "id": "gerunds",
+    "category": "Động từ và cấu trúc",
+    "title": "V-ing sau động từ và giới từ",
+    "explanation": "Sau enjoy, avoid, finish thường dùng V-ing. Sau giới từ như in, at, about cũng dùng V-ing khi cần một động từ. Không áp dụng máy móc cho mọi động từ: want thường cần to-infinitive.",
+    "formula": "enjoy doing · interested in learning",
+    "examples": [
+      "I enjoy reading on the train. → Tôi thích đọc trên tàu.",
+      "She is good at explaining ideas. → Cô ấy giỏi giải thích ý tưởng."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "He enjoys ___ in the morning.",
+        "options": [
+          "walk",
+          "walking",
+          "to walking"
+        ],
+        "answer": "walking",
+        "explanation": "Enjoy đi với động từ dạng V-ing."
+      }
+    ]
+  },
+  {
+    "id": "infinitives",
+    "category": "Động từ và cấu trúc",
+    "title": "To + động từ nguyên mẫu",
+    "explanation": "Want, decide, hope, plan thường đi với to + nguyên mẫu. To-infinitive cũng chỉ mục đích, trả lời câu hỏi để làm gì. Sau động từ khuyết thiếu như can không thêm to.",
+    "formula": "want to learn · go to the library to study",
+    "examples": [
+      "We decided to take the train. → Chúng tôi quyết định đi tàu.",
+      "I went outside to get some air. → Tôi ra ngoài để hít thở."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "She hopes ___ a new language.",
+        "options": [
+          "learn",
+          "learning",
+          "to learn"
+        ],
+        "answer": "to learn",
+        "explanation": "Hope theo sau bởi to + động từ nguyên mẫu."
+      }
+    ]
+  },
+  {
+    "id": "there-is",
+    "category": "Động từ và cấu trúc",
+    "title": "There is và there are",
+    "explanation": "Dùng there is với danh từ số ít hoặc không đếm được, there are với số nhiều để nói có một thứ ở đâu. Trong bài viết chuẩn, không dùng there is cho một danh từ số nhiều.",
+    "formula": "There is a library. · There are two parks.",
+    "examples": [
+      "There is some water in the bottle. → Có nước trong chai.",
+      "Are there any seats available? → Có ghế nào còn trống không?"
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "There ___ two windows in my room.",
+        "options": [
+          "is",
+          "are",
+          "be"
+        ],
+        "answer": "are",
+        "explanation": "Two windows là số nhiều nên dùng there are."
+      }
+    ]
+  },
+  {
+    "id": "used-to",
+    "category": "Động từ và cấu trúc",
+    "title": "Used to và be used to",
+    "explanation": "Used to + nguyên mẫu nói về thói quen/trạng thái trước đây đã thay đổi. Be used to + danh từ/V-ing nói về sự quen thuộc hiện tại. Sau did/didn’t, dùng use to theo cách viết chuẩn trong câu hỏi/phủ định.",
+    "formula": "used to work · be used to working",
+    "examples": [
+      "I used to live near the sea. → Tôi từng sống gần biển.",
+      "She is used to getting up early. → Cô ấy quen dậy sớm."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "I am used to ___ early.",
+        "options": [
+          "wake",
+          "waking",
+          "woke"
+        ],
+        "answer": "waking",
+        "explanation": "Be used to theo sau bởi danh từ hoặc V-ing."
+      }
+    ]
+  },
+  {
+    "id": "present-continuous",
+    "category": "Thì động từ",
+    "title": "Hiện tại tiếp diễn",
+    "explanation": "Diễn tả việc đang xảy ra hoặc tình huống tạm thời. Chia am/is/are theo chủ ngữ và thêm V-ing. Những động từ chỉ trạng thái như know, believe thường dùng hiện tại đơn trong nghĩa thông thường.",
+    "formula": "Subject + am/is/are + V-ing",
+    "examples": [
+      "I am reading a book now. → Tôi đang đọc sách.",
+      "They are staying with friends this week. → Tuần này họ đang ở nhà bạn."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "Look! She ___ across the street.",
+        "options": [
+          "walks",
+          "is walking",
+          "walk"
+        ],
+        "answer": "is walking",
+        "explanation": "Look nhấn mạnh hành động đang diễn ra nên dùng hiện tại tiếp diễn."
+      }
+    ]
+  },
+  {
+    "id": "present-perfect",
+    "category": "Thì động từ",
+    "title": "Hiện tại hoàn thành",
+    "explanation": "Dùng have/has + quá khứ phân từ để nối việc trong quá khứ với hiện tại, chẳng hạn kinh nghiệm hoặc tình huống kéo dài tới nay. Since chỉ mốc bắt đầu, for chỉ khoảng thời gian. Không dùng với thời điểm quá khứ đã kết thúc như yesterday.",
+    "formula": "Subject + have/has + past participle",
+    "examples": [
+      "I have lived here for three years. → Tôi đã sống ở đây ba năm và vẫn còn sống ở đây.",
+      "She has just finished her work. → Cô ấy vừa làm xong việc."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "She has worked here ___ 2020.",
+        "options": [
+          "for",
+          "since",
+          "during"
+        ],
+        "answer": "since",
+        "explanation": "2020 là mốc thời gian nên dùng since."
+      }
+    ]
+  },
+  {
+    "id": "past-continuous",
+    "category": "Thì động từ",
+    "title": "Quá khứ tiếp diễn",
+    "explanation": "Was/were + V-ing nói về hành động đang diễn ra ở một thời điểm quá khứ. Có thể kết hợp quá khứ đơn cho việc xen vào. Khi hai việc cùng diễn ra, cả hai mệnh đề có thể dùng tiếp diễn.",
+    "formula": "Subject + was/were + V-ing",
+    "examples": [
+      "I was cooking when the phone rang. → Tôi đang nấu ăn thì điện thoại reo.",
+      "They were studying at eight last night. → Họ đang học lúc tám giờ tối qua."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "We ___ dinner when she arrived.",
+        "options": [
+          "were having",
+          "have",
+          "are having"
+        ],
+        "answer": "were having",
+        "explanation": "Hành động ăn đang diễn ra trong quá khứ khi cô ấy tới nên dùng were having."
+      }
+    ]
+  },
+  {
+    "id": "future-forms",
+    "category": "Thì động từ",
+    "title": "Will và be going to",
+    "explanation": "Will thường dùng cho quyết định lúc nói, lời hứa và dự đoán. Be going to thường nói về ý định đã có hoặc dự đoán dựa trên dấu hiệu hiện tại. Ngữ cảnh quyết định lựa chọn; có trường hợp cả hai đều phù hợp.",
+    "formula": "will + base verb · am/is/are going to + base verb",
+    "examples": [
+      "I’ll carry that bag for you. → Để tôi mang túi giúp bạn.",
+      "We are going to visit our cousins next week. → Chúng tôi dự định thăm anh chị em họ tuần tới."
+    ],
+    "level": "A2",
+    "questions": [
+      {
+        "prompt": "Look at those dark clouds. It ___ rain.",
+        "options": [
+          "is going to",
+          "going",
+          "was"
+        ],
+        "answer": "is going to",
+        "explanation": "Có dấu hiệu hiện tại là mây đen, dùng be going to để dự đoán."
+      }
+    ]
+  },
+  {
+    "id": "must-have-to",
+    "category": "Động từ khuyết thiếu",
+    "title": "Mustn’t và don’t have to",
+    "explanation": "Mustn’t diễn tả điều bị cấm. Don’t/doesn’t have to diễn tả không bắt buộc, vẫn có thể làm. Must/have to đều có thể diễn tả nghĩa vụ; have to chia được theo nhiều thì.",
+    "formula": "must not = prohibited · do not have to = optional",
+    "examples": [
+      "You mustn’t park here. → Bạn không được đỗ ở đây.",
+      "You don’t have to come early. → Bạn không cần phải tới sớm."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "It is optional. You ___ do it.",
+        "options": [
+          "mustn’t",
+          "don’t have to",
+          "must"
+        ],
+        "answer": "don’t have to",
+        "explanation": "Optional nghĩa là tự chọn, không bắt buộc; dùng don’t have to."
+      }
+    ]
+  },
+  {
+    "id": "might-could",
+    "category": "Động từ khuyết thiếu",
+    "title": "May, might và could",
+    "explanation": "May/might/could + nguyên mẫu diễn tả khả năng có thể xảy ra. Could cũng dùng để hỏi lịch sự. Không thêm s sau modal và không thêm to trước động từ theo sau trong cấu trúc này.",
+    "formula": "might / may / could + base verb",
+    "examples": [
+      "It might rain later. → Lát nữa có thể mưa.",
+      "Could you help me with this form? → Bạn có thể giúp tôi với mẫu này không?"
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "She might ___ late.",
+        "options": [
+          "arrives",
+          "arrive",
+          "to arrive"
+        ],
+        "answer": "arrive",
+        "explanation": "Sau might dùng nguyên mẫu không to."
+      }
+    ]
+  },
+  {
+    "id": "second-conditional",
+    "category": "Câu nâng cao",
+    "title": "Điều kiện loại hai",
+    "explanation": "Dùng để tưởng tượng tình huống khó xảy ra hoặc trái với hiện tại. Mệnh đề if dùng quá khứ đơn; mệnh đề chính dùng would + nguyên mẫu. Với lời khuyên If I were you…, were là cách dùng chuẩn phổ biến.",
+    "formula": "If + past simple, subject + would + base verb",
+    "examples": [
+      "If I had more time, I would read more. → Nếu có thêm thời gian, tôi sẽ đọc nhiều hơn.",
+      "If I were you, I would ask for help. → Nếu là bạn, tôi sẽ nhờ giúp."
+    ],
+    "level": "B1",
+    "questions": [
+      {
+        "prompt": "If I had a bike, I ___ cycle to work.",
+        "options": [
+          "will",
+          "would",
+          "did"
+        ],
+        "answer": "would",
+        "explanation": "Đây là tình huống giả định hiện tại nên mệnh đề chính dùng would."
+      }
+    ]
+  },
+  {
+    "id": "third-conditional",
+    "category": "Câu nâng cao",
+    "title": "Điều kiện loại ba",
+    "explanation": "Tưởng tượng kết quả khác của một việc quá khứ không thể đổi. Mệnh đề if dùng had + quá khứ phân từ; mệnh đề chính dùng would have + quá khứ phân từ. Phân biệt với loại hai nói về hiện tại/tương lai giả định.",
+    "formula": "If + had + past participle, subject + would have + past participle",
+    "examples": [
+      "If we had left earlier, we would have caught the train. → Nếu đi sớm hơn, chúng tôi đã kịp tàu.",
+      "She would have helped if she had known. → Cô ấy đã giúp nếu biết chuyện."
+    ],
+    "level": "B2",
+    "questions": [
+      {
+        "prompt": "If I had studied, I ___ passed the test.",
+        "options": [
+          "would have",
+          "will have",
+          "would"
+        ],
+        "answer": "would have",
+        "explanation": "Kết quả giả định trong quá khứ dùng would have + quá khứ phân từ."
+      }
+    ]
+  },
+  {
+    "id": "ef-small-quantities",
+    "category": "Danh từ",
+    "title": "A few, few, a little và little",
+    "level": "B1",
+    "explanation": "Few/a few đi với danh từ đếm được số nhiều; little/a little đi với danh từ không đếm được. Có a thường nhấn mạnh vẫn có một ít; không có a thường nhấn mạnh sự ít ỏi. Sắc thái còn phụ thuộc ngữ cảnh, không chỉ số lượng tuyệt đối.",
+    "formula": "a few books · few books · a little time · little time",
+    "examples": [
+      "We have a little time, so let us check. → Vẫn có chút thời gian nên hãy kiểm tra.",
+      "Few people understood the instructions. → Ít người hiểu hướng dẫn."
+    ],
+    "questions": [
+      {
+        "prompt": "Chọn cụm đúng với danh từ time: We still have ___ time.",
+        "options": [
+          "a few",
+          "a little",
+          "many"
+        ],
+        "answer": "a little",
+        "explanation": "Time ở nghĩa thời gian không đếm được, dùng a little."
+      },
+      {
+        "prompt": "There were very ___ visitors at the exhibition.",
+        "options": [
+          "few",
+          "little",
+          "much"
+        ],
+        "answer": "few",
+        "explanation": "Visitors là danh từ đếm được số nhiều, dùng few."
+      }
+    ]
+  },
+  {
+    "id": "ef-noun-modifiers",
+    "category": "Danh từ",
+    "title": "Danh từ bổ nghĩa cho danh từ",
+    "level": "B1",
+    "explanation": "Một danh từ có thể đứng trước danh từ chính để chỉ loại hoặc chức năng. Danh từ bổ nghĩa thường dùng số ít, nhưng có ngoại lệ cố định như sports centre. Trong cụm a three-day trip, day không thêm s vì cả cụm số–danh từ làm tính từ trước trip.",
+    "formula": "noun modifier + head noun · a three-day trip",
+    "examples": [
+      "a bus station → một nhà ga xe buýt",
+      "a two-hour meeting → cuộc họp kéo dài hai giờ"
+    ],
+    "questions": [
+      {
+        "prompt": "Chọn cách viết chuẩn: It was a ___.",
+        "options": [
+          "two-hours meeting",
+          "two-hour meeting",
+          "two hour's meeting"
+        ],
+        "answer": "two-hour meeting",
+        "explanation": "Cụm bổ nghĩa trước danh từ dùng hour số ít và dấu nối."
+      },
+      {
+        "prompt": "Trong cụm a language course, danh từ chính là từ nào?",
+        "options": [
+          "language",
+          "course",
+          "a"
+        ],
+        "answer": "course",
+        "explanation": "Course chỉ sự vật chính; language cho biết loại khóa học."
+      }
+    ]
+  },
+  {
+    "id": "ef-reflexive",
+    "category": "Đại từ",
+    "title": "Đại từ phản thân và by oneself",
+    "level": "B1",
+    "explanation": "Dùng myself, yourself, herself… khi chủ ngữ và tân ngữ cùng chỉ một người, hoặc để nhấn mạnh người tự làm. By oneself có nghĩa một mình hoặc không có trợ giúp tùy ngữ cảnh. Không tự động dùng đại từ phản thân thay me/him trong mọi vị trí tân ngữ.",
+    "formula": "subject + verb + reflexive pronoun · by + reflexive pronoun",
+    "examples": [
+      "She taught herself to draw. → Cô ấy tự học vẽ.",
+      "I made the cake myself. → Chính tôi làm chiếc bánh."
+    ],
+    "questions": [
+      {
+        "prompt": "She taught ___ to use the program.",
+        "options": [
+          "herself",
+          "myself",
+          "ourselves"
+        ],
+        "answer": "herself",
+        "explanation": "Đại từ phản thân phải phù hợp chủ ngữ she."
+      },
+      {
+        "prompt": "He completed the task by himself. Cách hiểu phù hợp là gì?",
+        "options": [
+          "Anh ấy làm mà không có người giúp.",
+          "Anh ấy làm cho chính tôi.",
+          "Anh ấy chưa làm nhiệm vụ."
+        ],
+        "answer": "Anh ấy làm mà không có người giúp.",
+        "explanation": "By himself trong ngữ cảnh làm nhiệm vụ thường chỉ không có trợ giúp."
+      }
+    ]
+  },
+  {
+    "id": "ef-whose",
+    "category": "Đại từ",
+    "title": "Whose và who's",
+    "level": "B1",
+    "explanation": "Whose hỏi hoặc biểu thị sự sở hữu. Who's là dạng viết tắt của who is hoặc who has. Có thể thử thay who's bằng who is/who has để kiểm tra; nếu cần ý sở hữu thì dùng whose.",
+    "formula": "Whose + noun…? · who's = who is / who has",
+    "examples": [
+      "Whose bag is this? → Đây là túi của ai?",
+      "Who is ready? = Who's ready? → Ai sẵn sàng?"
+    ],
+    "questions": [
+      {
+        "prompt": "___ notebook is on the table?",
+        "options": [
+          "Whose",
+          "Who's",
+          "Whom"
+        ],
+        "answer": "Whose",
+        "explanation": "Câu hỏi về người sở hữu notebook cần whose."
+      },
+      {
+        "prompt": "Who's already finished? có thể viết đầy đủ thế nào?",
+        "options": [
+          "Who has already finished?",
+          "Whose already finished?",
+          "Who have already finished?"
+        ],
+        "answer": "Who has already finished?",
+        "explanation": "Who's ở đây là who has, đi với quá khứ phân từ finished."
+      }
+    ]
+  },
+  {
+    "id": "ef-ed-ing",
+    "category": "Tính từ và trạng từ",
+    "title": "Tính từ -ed và -ing",
+    "level": "A2",
+    "explanation": "Với nhiều cặp như interested/interesting, dạng -ed mô tả cảm giác của người trải nghiệm; dạng -ing mô tả điều gây cảm giác. Người cũng có thể là interesting nếu người ấy tạo hứng thú; không nên hiểu máy móc rằng người luôn dùng -ed.",
+    "formula": "be interested in… · an interesting topic",
+    "examples": [
+      "I was bored because the task was repetitive. → Tôi chán vì nhiệm vụ lặp lại.",
+      "She is an interesting speaker. → Cô ấy là người nói chuyện thú vị."
+    ],
+    "questions": [
+      {
+        "prompt": "The lecture was very ___. It held my attention.",
+        "options": [
+          "interesting",
+          "interested",
+          "interest"
+        ],
+        "answer": "interesting",
+        "explanation": "Bài giảng tạo hứng thú nên dùng interesting."
+      },
+      {
+        "prompt": "I was ___ by the unexpected answer.",
+        "options": [
+          "surprised",
+          "surprising",
+          "surprise"
+        ],
+        "answer": "surprised",
+        "explanation": "Người nói trải nghiệm sự ngạc nhiên, dùng surprised."
+      }
+    ]
+  },
+  {
+    "id": "ef-too-enough",
+    "category": "Tính từ và trạng từ",
+    "title": "Too, enough và vị trí",
+    "level": "B1",
+    "explanation": "Too + tính từ/trạng từ chỉ vượt mức thích hợp, không chỉ đơn thuần rất. Enough đứng sau tính từ/trạng từ nhưng trước danh từ. Too much đi với danh từ không đếm được; too many đi với danh từ đếm được số nhiều.",
+    "formula": "too + adjective · adjective + enough · enough + noun",
+    "examples": [
+      "The bag is too heavy to carry. → Túi quá nặng để mang.",
+      "We have enough chairs. → Chúng ta có đủ ghế."
+    ],
+    "questions": [
+      {
+        "prompt": "The room is not ___ for the whole group.",
+        "options": [
+          "large enough",
+          "enough large",
+          "too enough large"
+        ],
+        "answer": "large enough",
+        "explanation": "Enough đứng sau tính từ large."
+      },
+      {
+        "prompt": "There are ___ cars on this narrow street.",
+        "options": [
+          "too much",
+          "too many",
+          "much too"
+        ],
+        "answer": "too many",
+        "explanation": "Cars đếm được số nhiều nên dùng too many."
+      }
+    ]
+  },
+  {
+    "id": "ef-remember-try",
+    "category": "Động từ và cấu trúc",
+    "title": "Remember và try với hai cấu trúc",
+    "level": "B2",
+    "explanation": "Remember doing thường là nhớ việc đã làm; remember to do là nhớ thực hiện việc cần làm. Try doing thường gợi thử một cách để xem có hiệu quả; try to do nhấn mạnh cố gắng làm. Ngữ cảnh quyết định ý, không chỉ hình thức động từ.",
+    "formula": "remember doing / remember to do · try doing / try to do",
+    "examples": [
+      "I remember locking the door. → Tôi nhớ mình đã khóa cửa.",
+      "Try restarting the device. → Thử khởi động lại thiết bị xem."
+    ],
+    "questions": [
+      {
+        "prompt": "You must send the form tomorrow. Remember ___ it.",
+        "options": [
+          "to send",
+          "sending",
+          "sent"
+        ],
+        "answer": "to send",
+        "explanation": "Đây là việc cần nhớ thực hiện, dùng remember to send."
+      },
+      {
+        "prompt": "Ý nào phù hợp với Try using a different cable?",
+        "options": [
+          "Thử một cách khác để xem có hiệu quả.",
+          "Nhớ việc đã dùng cáp.",
+          "Chắc chắn cáp mới sẽ hiệu quả."
+        ],
+        "answer": "Thử một cách khác để xem có hiệu quả.",
+        "explanation": "Try doing đề xuất thử một phương pháp, không bảo đảm kết quả."
+      }
+    ]
+  },
+  {
+    "id": "ef-causative",
+    "category": "Động từ và cấu trúc",
+    "title": "Have/get something done",
+    "level": "B2",
+    "explanation": "Have hoặc get + vật + quá khứ phân từ thường diễn tả sắp xếp để người khác làm một việc. Cấu trúc cũng có thể mô tả trải nghiệm ngoài ý muốn như had my bag stolen; cần đọc ngữ cảnh. Thì nằm ở have/get, không đổi quá khứ phân từ theo chủ ngữ.",
+    "formula": "have/get + object + past participle",
+    "examples": [
+      "I had my bicycle repaired. → Tôi nhờ sửa xe đạp.",
+      "We are getting the windows replaced. → Chúng tôi đang cho thay cửa sổ."
+    ],
+    "questions": [
+      {
+        "prompt": "I had my phone ___ at a repair shop.",
+        "options": [
+          "repair",
+          "repaired",
+          "repairing"
+        ],
+        "answer": "repaired",
+        "explanation": "Have + object + past participle: had my phone repaired."
+      },
+      {
+        "prompt": "Ai thường thực hiện việc sửa trong I had my bicycle repaired?",
+        "options": [
+          "Một người khác được sắp xếp làm.",
+          "Luôn là chính người nói.",
+          "Không ai sửa xe."
+        ],
+        "answer": "Một người khác được sắp xếp làm.",
+        "explanation": "Cấu trúc thường chỉ thuê hoặc nhờ người khác thực hiện."
+      }
+    ]
+  },
+  {
+    "id": "ef-future-perfect",
+    "category": "Thì động từ",
+    "title": "Tương lai hoàn thành",
+    "level": "B2",
+    "explanation": "Will have + quá khứ phân từ nhìn một hành động như đã hoàn tất trước một mốc tương lai. By thường chỉ hạn hoàn thành. Không dùng dạng này chỉ vì câu có tomorrow; điều quan trọng là quan hệ hoàn tất trước mốc được xét.",
+    "formula": "will have + past participle + by + future point",
+    "examples": [
+      "By Friday, I will have finished the draft. → Đến thứ Sáu tôi sẽ hoàn thành bản nháp.",
+      "Will you have arrived by noon? → Trước trưa bạn sẽ đến nơi chưa?"
+    ],
+    "questions": [
+      {
+        "prompt": "Chọn dạng tương lai hoàn thành: By June, she ___ the course.",
+        "options": [
+          "will have completed",
+          "has completing",
+          "will have complete"
+        ],
+        "answer": "will have completed",
+        "explanation": "Cần will have + completed, là quá khứ phân từ."
+      },
+      {
+        "prompt": "Trong câu mẫu, by Friday nhấn mạnh điều gì?",
+        "options": [
+          "Hoàn tất trước hoặc vào mốc thứ Sáu.",
+          "Chỉ bắt đầu sau thứ Sáu.",
+          "Lặp lại mỗi thứ Sáu."
+        ],
+        "answer": "Hoàn tất trước hoặc vào mốc thứ Sáu.",
+        "explanation": "By đặt mốc hạn hoàn thành, khác với on Friday chỉ thời điểm."
+      }
+    ]
+  },
+  {
+    "id": "ef-perfect-continuous",
+    "category": "Thì động từ",
+    "title": "Hiện tại hoàn thành tiếp diễn",
+    "level": "B1",
+    "explanation": "Have/has been + V-ing nhấn mạnh quá trình kéo dài tới gần hoặc tới hiện tại. Dạng đơn thường nhấn kết quả hoặc số lượng hoàn thành. Một số động từ trạng thái như know thường dùng dạng đơn thay vì tiếp diễn.",
+    "formula": "have/has been + V-ing",
+    "examples": [
+      "I have been reading for an hour. → Tôi đã đọc suốt một giờ.",
+      "I have read three chapters. → Tôi đã đọc xong ba chương."
+    ],
+    "questions": [
+      {
+        "prompt": "Chọn cấu trúc nhấn quá trình: She ___ all morning.",
+        "options": [
+          "has been studying",
+          "has be studying",
+          "have been studied"
+        ],
+        "answer": "has been studying",
+        "explanation": "She dùng has; sau been cần studying."
+      },
+      {
+        "prompt": "Câu nào nhấn số lượng đã hoàn thành?",
+        "options": [
+          "I have written three emails.",
+          "I have been writing emails.",
+          "I am writing an email."
+        ],
+        "answer": "I have written three emails.",
+        "explanation": "Dạng hoàn thành đơn với three emails nhấn kết quả, số lượng."
+      }
+    ]
+  },
+  {
+    "id": "ef-past-deduction",
+    "category": "Động từ khuyết thiếu",
+    "title": "Suy đoán về quá khứ",
+    "level": "B2",
+    "explanation": "Must have + quá khứ phân từ thể hiện suy luận mạnh rằng việc đã xảy ra. Might/may/could have thể hiện khả năng tùy ngữ cảnh; can't have thể hiện suy luận rằng việc không thể đã xảy ra. Đây là mức chắc chắn của người nói, không tự biến suy đoán thành sự thật.",
+    "formula": "must/might/can't + have + past participle",
+    "examples": [
+      "She must have left already. → Hẳn cô ấy đã đi rồi.",
+      "He might have missed the bus. → Có thể anh ấy đã lỡ xe."
+    ],
+    "questions": [
+      {
+        "prompt": "Chọn cấu trúc đúng: They might ___ the message.",
+        "options": [
+          "have missed",
+          "had miss",
+          "have missing"
+        ],
+        "answer": "have missed",
+        "explanation": "Sau might have dùng missed, là quá khứ phân từ."
+      },
+      {
+        "prompt": "Must have left thể hiện điều gì?",
+        "options": [
+          "Suy luận mạnh của người nói về quá khứ.",
+          "Mệnh lệnh rời đi ngay.",
+          "Một lịch hẹn tương lai đã xác nhận."
+        ],
+        "answer": "Suy luận mạnh của người nói về quá khứ.",
+        "explanation": "Must have + V3 dùng cho suy đoán quá khứ trong ngữ cảnh này."
+      }
+    ]
+  },
+  {
+    "id": "ef-neednt-didnt",
+    "category": "Động từ khuyết thiếu",
+    "title": "Needn't have và didn't need to",
+    "level": "B2",
+    "explanation": "Needn't have done cho biết đã làm nhưng không cần thiết. Didn't need to do chỉ không có nhu cầu hoặc sự cần thiết; bản thân cấu trúc không luôn xác nhận có làm hay không, phải đọc phần còn lại. Phân biệt này giúp tránh suy diễn quá mức.",
+    "formula": "needn't have + V3 · didn't need to + V",
+    "examples": [
+      "You needn't have bought bread; we already had some. → Bạn đã mua dù không cần.",
+      "I didn't need to drive, so I walked. → Không cần lái nên tôi đi bộ."
+    ],
+    "questions": [
+      {
+        "prompt": "You needn't have called. Câu này thường xác nhận điều gì?",
+        "options": [
+          "Bạn đã gọi nhưng việc gọi không cần thiết.",
+          "Bạn chắc chắn chưa gọi.",
+          "Bạn phải gọi ngay bây giờ."
+        ],
+        "answer": "Bạn đã gọi nhưng việc gọi không cần thiết.",
+        "explanation": "Needn't have + V3 nhắc việc đã thực hiện mà không cần."
+      },
+      {
+        "prompt": "Chọn dạng đúng: We didn't need ___ early.",
+        "options": [
+          "to leave",
+          "have leaving",
+          "left"
+        ],
+        "answer": "to leave",
+        "explanation": "Sau didn't need dùng to + động từ nguyên mẫu."
+      }
+    ]
+  },
+  {
+    "id": "ef-indirect-questions",
+    "category": "Câu hỏi",
+    "title": "Câu hỏi gián tiếp lịch sự",
+    "level": "B1",
+    "explanation": "Sau Could you tell me… hoặc Do you know…, mệnh đề hỏi dùng trật tự chủ ngữ–động từ, không đảo như câu hỏi trực tiếp. Câu yes/no gián tiếp thường dùng if hoặc whether. Toàn câu vẫn có thể là câu hỏi nên dùng dấu hỏi ở cuối.",
+    "formula": "Could you tell me + question word + subject + verb?",
+    "examples": [
+      "Where is the station? → Could you tell me where the station is?",
+      "Is it open? → Do you know if it is open?"
+    ],
+    "questions": [
+      {
+        "prompt": "Could you tell me where ___?",
+        "options": [
+          "the bank is",
+          "is the bank",
+          "does the bank"
+        ],
+        "answer": "the bank is",
+        "explanation": "Mệnh đề gián tiếp dùng the bank + is."
+      },
+      {
+        "prompt": "Do you know ___ the museum is open today?",
+        "options": [
+          "if",
+          "what",
+          "who"
+        ],
+        "answer": "if",
+        "explanation": "Câu hỏi có/không chuyển sang mệnh đề if hoặc whether."
+      }
+    ]
+  },
+  {
+    "id": "ef-subject-question",
+    "category": "Câu hỏi",
+    "title": "Hỏi chủ ngữ và hỏi tân ngữ",
+    "level": "A2",
+    "explanation": "Khi who/what làm chủ ngữ, câu hỏi thường không thêm do/does/did ở dạng khẳng định. Khi hỏi tân ngữ của động từ thường, cần trợ động từ phù hợp. Câu hỏi phủ định hoặc nhấn mạnh có thể có cấu trúc khác.",
+    "formula": "Who called you? · Who did you call?",
+    "examples": [
+      "Who broke the window? → Ai làm vỡ cửa sổ?",
+      "What did she buy? → Cô ấy đã mua gì?"
+    ],
+    "questions": [
+      {
+        "prompt": "Hỏi ai gọi bạn: Who ___ you yesterday?",
+        "options": [
+          "called",
+          "did called",
+          "does called"
+        ],
+        "answer": "called",
+        "explanation": "Who là chủ ngữ, dùng called trực tiếp ở quá khứ."
+      },
+      {
+        "prompt": "Hỏi bạn đã gọi ai: Who did you ___?",
+        "options": [
+          "call",
+          "called",
+          "calling"
+        ],
+        "answer": "call",
+        "explanation": "Sau did dùng động từ nguyên mẫu call."
+      }
+    ]
+  },
+  {
+    "id": "ef-despite-although",
+    "category": "Liên từ và mệnh đề",
+    "title": "Despite, in spite of và although",
+    "level": "B1",
+    "explanation": "Although đi với mệnh đề có chủ ngữ và động từ. Despite/in spite of thường đi với danh từ hoặc V-ing. Có thể dùng despite the fact that + mệnh đề, nhưng không dùng despite of trong cấu trúc chuẩn.",
+    "formula": "although + clause · despite/in spite of + noun/V-ing",
+    "examples": [
+      "Although it rained, we walked. → Dù mưa, chúng tôi vẫn đi bộ.",
+      "Despite the rain, we walked. → Bất chấp mưa, chúng tôi đi bộ."
+    ],
+    "questions": [
+      {
+        "prompt": "___ the rain, the event continued.",
+        "options": [
+          "Despite",
+          "Despite of",
+          "Although"
+        ],
+        "answer": "Despite",
+        "explanation": "The rain là cụm danh từ nên dùng despite."
+      },
+      {
+        "prompt": "Although ___ tired, she finished the task.",
+        "options": [
+          "she was",
+          "the tiredness",
+          "being was"
+        ],
+        "answer": "she was",
+        "explanation": "Although theo sau bởi mệnh đề she was tired."
+      }
+    ]
+  },
+  {
+    "id": "ef-relative-omission",
+    "category": "Liên từ và mệnh đề",
+    "title": "Lược bỏ đại từ quan hệ",
+    "level": "B2",
+    "explanation": "Trong mệnh đề quan hệ xác định, thường có thể bỏ đại từ khi nó làm tân ngữ. Không bỏ nếu nó là chủ ngữ. Quy tắc này không áp dụng tương tự cho mệnh đề không xác định có dấu phẩy.",
+    "formula": "the book (that) I borrowed · the person who called",
+    "examples": [
+      "The book I borrowed is useful. → Đại từ quan hệ tân ngữ được bỏ.",
+      "The person who called is here. → Who là chủ ngữ, không bỏ."
+    ],
+    "questions": [
+      {
+        "prompt": "Câu nào có thể bỏ that mà vẫn đúng?",
+        "options": [
+          "The book that I borrowed is useful.",
+          "The bus that stops here is late.",
+          "The dog that barked is outside."
+        ],
+        "answer": "The book that I borrowed is useful.",
+        "explanation": "Trong I borrowed the book, the book là tân ngữ."
+      },
+      {
+        "prompt": "Trong the person who called, who làm chức năng gì?",
+        "options": [
+          "Chủ ngữ của called.",
+          "Tân ngữ của a preposition.",
+          "Từ chỉ nơi chốn."
+        ],
+        "answer": "Chủ ngữ của called.",
+        "explanation": "Who là người thực hiện hành động called nên không thể lược bỏ."
+      }
+    ]
+  },
+  {
+    "id": "ef-reported-questions",
+    "category": "Câu nâng cao",
+    "title": "Tường thuật câu hỏi",
+    "level": "B1",
+    "explanation": "Câu hỏi được tường thuật dùng trật tự chủ ngữ–động từ. Với động từ tường thuật ở quá khứ, thì có thể lùi theo ngữ cảnh, nhưng không máy móc đổi thông tin vẫn còn đúng trong mọi trường hợp. Đại từ và từ chỉ thời gian cần phù hợp góc nhìn người kể.",
+    "formula": "asked + object + question word/if + subject + verb",
+    "examples": [
+      "She asked me where I lived. → Cô ấy hỏi tôi sống ở đâu.",
+      "He asked if I was ready. → Anh ấy hỏi tôi đã sẵn sàng chưa."
+    ],
+    "questions": [
+      {
+        "prompt": "She asked me where ___ at that time.",
+        "options": [
+          "I lived",
+          "did I live",
+          "do I lived"
+        ],
+        "answer": "I lived",
+        "explanation": "Câu hỏi tường thuật không đảo trợ động từ trước chủ ngữ."
+      },
+      {
+        "prompt": "He asked ___ I was ready.",
+        "options": [
+          "if",
+          "what",
+          "where"
+        ],
+        "answer": "if",
+        "explanation": "Câu hỏi yes/no được dẫn bằng if hoặc whether."
+      }
+    ]
+  },
+  {
+    "id": "ef-negative-inversion",
+    "category": "Câu nâng cao",
+    "title": "Đảo ngữ sau trạng từ hạn định",
+    "level": "B2",
+    "explanation": "Khi một số trạng từ phủ định hoặc hạn định như never, rarely, not until được đưa lên đầu để nhấn mạnh, mệnh đề chính thường đảo trợ động từ trước chủ ngữ. Nếu chưa có trợ động từ, dùng do/does/did phù hợp. Cách dùng này thường trang trọng.",
+    "formula": "Rarely + auxiliary + subject + main verb",
+    "examples": [
+      "Rarely do I travel alone. → Hiếm khi tôi đi một mình.",
+      "Never have I seen such a view. → Chưa bao giờ tôi thấy cảnh như vậy."
+    ],
+    "questions": [
+      {
+        "prompt": "Chọn đảo ngữ hiện tại đơn: Rarely ___ this route.",
+        "options": [
+          "do we use",
+          "we do use",
+          "we uses"
+        ],
+        "answer": "do we use",
+        "explanation": "Rarely đầu câu cần do + we + use trong dạng này."
+      },
+      {
+        "prompt": "Never ___ such a quiet room.",
+        "options": [
+          "have I seen",
+          "I have seen",
+          "has I seen"
+        ],
+        "answer": "have I seen",
+        "explanation": "Đảo have lên trước chủ ngữ I sau never ở đầu câu."
+      }
+    ]
+  },
+  {
+    "id": "ef-cleft-emphasis",
+    "category": "Câu nâng cao",
+    "title": "Câu chẻ nhấn mạnh",
+    "level": "B2",
+    "explanation": "It is/was…that/who… giúp nhấn mạnh một thành phần. Who thường dùng khi nhấn người; that dùng rộng hơn. Chú ý thì của be và mệnh đề để diễn đạt đúng thời gian. Dùng vừa phải để tránh câu nặng nề không cần thiết.",
+    "formula": "It is/was + focused element + that/who + clause",
+    "examples": [
+      "It was Linh who found the key. → Chính Linh tìm thấy chìa khóa.",
+      "It was yesterday that we met. → Chính hôm qua chúng tôi gặp."
+    ],
+    "questions": [
+      {
+        "prompt": "It was Mai ___ organised the event.",
+        "options": [
+          "who",
+          "where",
+          "when"
+        ],
+        "answer": "who",
+        "explanation": "Mai là người nên dùng who trong câu nhấn mạnh này."
+      },
+      {
+        "prompt": "It was yesterday that we met nhấn mạnh thành phần nào?",
+        "options": [
+          "Thời gian gặp.",
+          "Người tổ chức.",
+          "Nơi ở của người nói."
+        ],
+        "answer": "Thời gian gặp.",
+        "explanation": "Yesterday là thành phần được đặt vào vị trí nhấn mạnh."
+      }
+    ]
+  },
+  {
+    "id": "ef-hedging",
+    "category": "Câu nâng cao",
+    "title": "Diễn đạt mức độ chắc chắn",
+    "level": "B2",
+    "explanation": "May, might, appear to, tend to và các cụm như the evidence suggests giúp nêu mức chắc chắn phù hợp. Từ dè dặt không thay thế bằng chứng và không phải thêm càng nhiều càng tốt. Chọn cách diễn đạt phản ánh đúng phạm vi dữ liệu.",
+    "formula": "may/might + V · appear to + V · the evidence suggests…",
+    "examples": [
+      "The results suggest a possible link. → Kết quả gợi một liên hệ có thể có.",
+      "This may depend on local conditions. → Việc này có thể tùy điều kiện địa phương."
+    ],
+    "questions": [
+      {
+        "prompt": "Với dữ liệu còn hạn chế, câu nào thận trọng hơn?",
+        "options": [
+          "The results may indicate a link.",
+          "The results prove every case.",
+          "The results guarantee success."
+        ],
+        "answer": "The results may indicate a link.",
+        "explanation": "May indicate nêu khả năng thay vì tuyên bố chắc chắn quá mức."
+      },
+      {
+        "prompt": "The method appears ___ useful in this setting.",
+        "options": [
+          "to be",
+          "being was",
+          "be to"
+        ],
+        "answer": "to be",
+        "explanation": "Cấu trúc appear to + động từ nguyên mẫu: appears to be."
+      }
+    ]
+  }
+]

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import {
   ArrowRight,
   Bookmark,
@@ -11,13 +11,47 @@ import {
   Volume2,
   X,
 } from "lucide-react";
-import { words } from "./data";
-import { event, newSaved, normalize } from "./domain";
+import { vocabWords as allWords } from "./vocabulary-library";
+import { removeMember, saveWord, senseKey, wordIndex } from "./vocabulary-library";
+import { event, normalize, questionAnswer } from "./domain";
 import { useStore } from "./store";
-import type { Question, StudyEvent, Word } from "./model";
-import { dictionaryService, lookupDictionary } from "./dictionary-service";
+import type { LookupHandler, Question, SenseImage, StudyEvent, Word, WordContext } from "./model";
+import { lookupDictionary } from "./dictionary-service";
 import { device } from "./native";
-export const allWords = (custom: Word[]) => [...words, ...custom];
+import { ContentPhoto, WordPhotoEditor } from "./ContentPhoto";
+import { englishFormCandidates } from "./english-morphology";
+import "./content.css";
+export { allWords };
+export function useTranscriptFollow(active: number, selector: string) {
+  const [follow,setFollow]=useState(false), manualUntil=useRef(0);
+  useEffect(()=>{if(!follow)return;const pause=()=>{manualUntil.current=Date.now()+8000;};window.addEventListener("wheel",pause,{passive:true});window.addEventListener("touchmove",pause,{passive:true});return()=>{window.removeEventListener("wheel",pause);window.removeEventListener("touchmove",pause);};},[follow]);
+  useEffect(()=>{if(follow&&Date.now()>=manualUntil.current)document.querySelector(selector)?.scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});},[active,follow,selector]);
+  return [follow,setFollow] as const;
+}
+export function MediaRepeat({ mediaRef, source, time, onEnable }: { mediaRef: RefObject<HTMLMediaElement | null>; source: string; time: number; onEnable?: () => void }) {
+  const [a, setA] = useState<number | null>(null), [b, setB] = useState<number | null>(null), [enabled, setEnabled] = useState(false), [ready, setReady] = useState(false);
+  const { notice } = useStore();
+  useEffect(() => { setA(null); setB(null); setEnabled(false); setReady(false); }, [source]);
+  useEffect(() => {
+    const el = mediaRef.current;
+    if (!el) return;
+    // ponytail: timeupdate bounds repetition to the browser's media clock; use frame callbacks for frame-accurate video drills.
+    const repeat = () => { if (enabled && a !== null && b !== null && (el.currentTime >= b || el.currentTime < a)) el.currentTime = a; };
+    const ended = () => { if (enabled && a !== null && b !== null) { el.currentTime = a; void el.play().catch(() => notice("Chạm Phát để lặp đoạn A–B.")); } };
+    const stop = () => setEnabled(false);
+    const metadata = () => setReady(Number.isFinite(el.duration));
+    metadata(); el.addEventListener("loadedmetadata", metadata);
+    el.addEventListener("timeupdate", repeat); el.addEventListener("ended", ended); el.addEventListener("englishflow-one-shot", stop);
+    return () => { el.removeEventListener("loadedmetadata", metadata); el.removeEventListener("timeupdate", repeat); el.removeEventListener("ended", ended); el.removeEventListener("englishflow-one-shot", stop); };
+  }, [a, b, enabled, mediaRef, source, notice]);
+  const stamp = (n: number) => Math.floor(n / 60) + ":" + String(Math.floor(n % 60)).padStart(2, "0");
+  return <div className="media-repeat" role="group" aria-label="Lặp đoạn A–B">
+    <button className="text-button" disabled={!ready} onClick={() => { setA(mediaRef.current?.currentTime ?? 0); setB(null); setEnabled(false); }}>{a === null ? "Đặt A" : "A " + stamp(a)}</button>
+    <button className="text-button" disabled={a === null || time < a + .5} onClick={() => { const at=mediaRef.current?.currentTime??time;if(a!==null&&at>=a+.5){setB(at);setEnabled(false);} }}>{b === null ? "Đặt B" : "B " + stamp(b)}</button>
+    <button className="text-button" disabled={a === null || b === null} aria-pressed={enabled} onClick={() => { const el = mediaRef.current; if (!enabled && el && a !== null && b !== null) { onEnable?.(); el.loop = false; if (el.currentTime < a || el.currentTime >= b) el.currentTime = a; void el.play().catch(() => notice("Chạm Phát để lặp đoạn A–B.")); } setEnabled(!enabled); }}>Lặp A–B</button>
+    {a !== null && <button className="text-button" aria-label="Xóa mốc lặp A–B" onClick={() => { setA(null); setB(null); setEnabled(false); }}>Xóa</button>}
+  </div>;
+}
 export function Scene({
   kind = "garden",
   className = "",
@@ -117,26 +151,28 @@ export function BookmarkButton({ id }: { id: string }) {
 export function TextLookup({
   text,
   onLookup,
+  context,
 }: {
   text: string;
-  onLookup: (term: string) => void;
+  onLookup: LookupHandler;
+  context?: WordContext;
 }) {
-  const { state } = useStore();
-  const terms = new Set(
-    allWords(state.customWords).map((w) => normalize(w.term)),
-  );
+  const root=useRef<HTMLSpanElement>(null), [phrase,setPhrase]=useState("");
+  const {state}=useStore(),index=wordIndex(state),savedTerms=new Set(Object.keys(state.saved).map(id=>normalize(index.get(id)?.term??"")));
+  useEffect(()=>{const selected=()=>{const selection=window.getSelection(), value=selection?.toString().trim()??"";setPhrase(root.current?.contains(selection?.anchorNode??null)&&value.length<=100&&/\s/.test(value)?value:"");};document.addEventListener("selectionchange",selected);return()=>document.removeEventListener("selectionchange",selected);},[]);
   return (
-    <>
+    <span ref={root} className="lookup-text">
       {text.split(/([\p{L}]+(?:['’-][\p{L}]+)*)/u).map((token, i) =>
-        terms.has(normalize(token)) ? (
-          <button key={i} className="word-link" onClick={() => onLookup(token)}>
+        /^[\p{L}]+(?:['’-][\p{L}]+)*$/u.test(token) ? (
+          <button key={i} className={"word-link"+(savedTerms.has(normalize(token))?" is-saved":"")} onClick={() => onLookup(token,context)}>
             {token}
           </button>
         ) : (
           token
         ),
       )}
-    </>
+      {phrase&&<button className="phrase-lookup text-button" onPointerDown={e=>e.preventDefault()} onClick={()=>onLookup(phrase,context)}>Tra cụm “{phrase}”</button>}
+    </span>
   );
 }
 export function stopSpeech() {
@@ -178,12 +214,19 @@ export function WordPronunciation({ word }: { word: Word }) {
   const pronunciations = word.pronunciations?.length ? word.pronunciations : word.ipa ? [{ ipa: word.ipa, region: "" }] : [];
   return <div className="word-pronunciation"><div>{pronunciations.map((p, i) => <small key={i}>{p.region && p.region + " "}{p.ipa}</small>)}</div><div className="row">{(["en-GB", "en-US"] as const).map(accent => <button type="button" className="text-button" key={accent} aria-label={"Nghe " + (accent === "en-GB" ? "UK" : "US")} onClick={() => speak(word.term, notice, accent)}><Volume2 size={18} />{accent === "en-GB" ? "UK" : "US"}</button>)}</div></div>;
 }
-export function DictionaryEntry({ word, initialCollectionId }: { word: Word; initialCollectionId?: string }) {
+export function DictionaryEntry({ word: incoming, initialCollectionId, context }: { word: Word; initialCollectionId?: string; context?: WordContext }) {
   const { state, update, notice } = useStore();
+  const word = wordIndex(state).get(incoming.id) ?? state.customWords.find(w => senseKey(w) === senseKey(incoming)) ?? incoming;
   const saved = state.saved[word.id];
+  const [image,setImage]=useState(word.image);
+  function changeImage(next:SenseImage) {
+    setImage(next);
+    if(wordIndex(state).has(word.id)) update(s=>({...s,wordEdits:{...s.wordEdits,[word.id]:{meaning:word.meaning,example:word.example,ipa:word.ipa,pos:word.pos,...s.wordEdits?.[word.id],image:next}}}));
+  }
   const [collection, setCollection] = useState(
-    saved?.collectionId ?? state.collections.find(c => c.id === initialCollectionId)?.id ?? state.collections[0].id,
+    state.collections.find(c => c.id === initialCollectionId)?.id || saved?.collectionId || state.collections[0].id,
   );
+  const member = !!saved && state.collections.find(c => c.id === collection)?.wordIds.includes(word.id);
   return (
     <div className="dictionary-entry">
       <div className="row between">
@@ -205,11 +248,18 @@ export function DictionaryEntry({ word, initialCollectionId }: { word: Word; ini
       <div className="definition">
         {!word.source && <Badge>{word.level}</Badge>}
         <h3>{word.meaning}</h3>
+        {word.definition&&<p lang="en">{word.definition}</p>}
         <p>“{word.example}”</p>
+        {word.exampleVi&&<p className="translation">{word.exampleVi}</p>}
+        {!!word.collocations?.length&&<p className="word-collocations">{word.collocations.join(" · ")}</p>}
         <WordPronunciation word={word} />
+        <small>Phát âm: giọng TTS tiếng Anh trên thiết bị.{word.ipaSource&&<> <a href={word.ipaSource} target="_blank" rel="noreferrer">Nguồn IPA</a></>}</small>
         {word.lemma && <p>Dạng của {word.lemma} · chọn nghĩa theo ngữ cảnh.</p>}
         {word.source && <small>{word.source} · IPA theo mục từ; ví dụ từ nguồn có nội dung được tạo tự động. <a href="/dictionary/attribution.html" target="_blank" rel="noreferrer">Nguồn dữ liệu</a></small>}
       </div>
+      <WordPhotoEditor word={{...word,image}} onChange={changeImage}/>
+      {context&&<blockquote className="saved-context"><strong>Từ {context.title}</strong><p lang="en">{context.en}</p>{context.vi&&<p className="translation">{context.vi}</p>}</blockquote>}
+      {!context&&saved?.contexts?.map((c,i)=><blockquote className="saved-context" key={i}><strong>{c.title}</strong><p>{c.en}</p>{c.vi&&<p className="translation">{c.vi}</p>}</blockquote>)}
       <label className="field">
         Bộ từ vựng
         <select
@@ -227,21 +277,16 @@ export function DictionaryEntry({ word, initialCollectionId }: { word: Word; ini
         className={saved ? "button secondary full" : "button full"}
         onClick={() => {
           if (
-            update((s) => {
-              const copy = { ...s.saved };
-              if (copy[word.id]) delete copy[word.id];
-              else copy[word.id] = newSaved(word.id, collection);
-              return { ...s, saved: copy, customWords: allWords(s.customWords).some(w => w.id === word.id) ? s.customWords : [...s.customWords, word] };
-            })
+            update(s => member ? removeMember(s,collection,word.id) : saveWord(s,{...word,image},collection,context))
           )
             notice(
-              saved
-                ? "Đã bỏ từ khỏi danh sách ôn tập."
-                : "Đã lưu từ. Sẵn sàng cho lần ôn đầu tiên!",
+              member
+                ? "Đã bỏ từ khỏi bộ đã chọn."
+                : "Đã lưu nghĩa và ngữ cảnh. Từ nằm trong phần Chưa học.",
             );
         }}
       >
-        {saved ? (
+        {member ? (
           <>
             <Check size={17} /> Đã lưu · Bỏ lưu
           </>
@@ -278,26 +323,32 @@ export function LookupDialog({
   onClose,
   onLookup,
   initialCollectionId,
+  context,
 }: {
   term: string;
   onClose: () => void;
-  onLookup: (s: string) => void;
+  onLookup: LookupHandler;
   initialCollectionId?: string;
+  context?: WordContext;
 }) {
   const { state } = useStore();
   const dialog = useRef<HTMLDialogElement>(null);
   const [query, setQuery] = useState(term);
-  const local = dictionaryService.lookup(allWords(state.customWords), term);
+  const all=allWords(state), exact=all.find(w=>w.id===term);
+  const keys=new Set([normalize(term),...englishFormCandidates(normalize(term)).map(f=>f.lemma)]);
+  const local=exact?[exact]:all.filter(w=>keys.has(normalize(w.term))).sort((a,b)=>Number(!!b.image)-Number(!!a.image));
   const [found, setFound] = useState<Word[]>([]), [loading, setLoading] = useState(false), [lookupError, setLookupError] = useState("");
   const [sense, setSense] = useState("");
   const [retry, setRetry] = useState(0);
-  const entry = local ?? found.find(w => w.id === sense) ?? found[0];
+  const choices=[...new Map([...local,...found].map(w=>[w.id,w])).values()];
+  const entry = choices.find(w=>w.id===sense)??choices[0];
   useEffect(() => {
     let active = true;
-    setFound([]); setSense(""); setLookupError(""); setLoading(!local);
-    if (!local) lookupDictionary(term).then(rows => { if (active) setFound(rows); }).catch(() => { if (active) setLookupError("Không mở được từ điển. Hãy thử lại."); }).finally(() => { if (active) setLoading(false); });
+    setFound([]); setSense(""); setLookupError(""); setLoading(!local.length);
+    if (!exact) lookupDictionary(term).then(rows => { if (active) setFound(rows); }).catch(() => { if (active&&!local.length) setLookupError("Không mở được từ điển. Hãy thử lại."); }).finally(() => { if (active) setLoading(false); });
+    else setLoading(false);
     return () => { active = false; stopSpeech(); };
-  }, [term, local?.id, retry]);
+  }, [term, exact?.id, retry]);
   useEffect(() => {
     dialog.current?.showModal();
     return () => dialog.current?.close();
@@ -319,9 +370,9 @@ export function LookupDialog({
       >
         <X />
       </button>
-      {found.length > 1 && <label className="field">Chọn nghĩa<select aria-label="Chọn nghĩa từ điển" value={entry?.id} onChange={e => setSense(e.target.value)}>{found.map(w => <option key={w.id} value={w.id}>{w.pos} · {w.meaning}</option>)}</select></label>}
+      {choices.length > 1 && <label className="field">Chọn nghĩa trong ngữ cảnh<select aria-label="Chọn nghĩa từ điển" value={entry?.id} onChange={e => setSense(e.target.value)}>{choices.map(w => <option key={w.id} value={w.id}>{w.term} · {w.pos} · {w.meaning}</option>)}</select></label>}
       {loading ? <p role="status">Đang tra từ…</p> : lookupError ? <p role="alert">{lookupError}<button className="text-button" onClick={() => setRetry(retry + 1)}>Thử lại</button></p> : entry ? (
-        <DictionaryEntry key={entry.id} word={entry} initialCollectionId={initialCollectionId} />
+        <DictionaryEntry key={entry.id} word={entry} initialCollectionId={initialCollectionId} context={context} />
       ) : (
         <Empty title={`Chưa tìm thấy “${term}” trong từ điển`}>
           Kiểm tra chính tả hoặc bổ sung nghĩa trong bộ từ cá nhân.
@@ -368,7 +419,7 @@ export function Quiz({
   const [mistakes, setMistakes] = useState<string[]>([]);
   const [finished, setFinished] = useState(false);
   const question = questions[index];
-  const correct = normalize(answer) === normalize(question.answer);
+  const correct = questionAnswer(question,answer,mode);
   function next() {
     const nextResults = [...results, correct];
     const nextMistakes = correct
@@ -488,6 +539,7 @@ export function Quiz({
           <input
             className="typed-answer"
             aria-label="Đáp án của bạn"
+            maxLength={2000}
             placeholder="Nhập đáp án bằng tiếng Anh…"
             value={answer}
             disabled={checked}
@@ -526,6 +578,7 @@ export function LessonCard({
   onOpen,
   id,
   media = false,
+  image,
 }: {
   title: string;
   subtitle: string;
@@ -536,6 +589,7 @@ export function LessonCard({
   onOpen: () => void;
   id: string;
   media?: boolean;
+  image?: SenseImage;
 }) {
   return (
     <article className="lesson-card">
@@ -546,7 +600,7 @@ export function LessonCard({
           aria-label={`Mở ${title}`}
           onClick={onOpen}
         >
-          <Scene kind={scene} />
+          {image?<ContentPhoto image={image}/>:<Scene kind={scene} />}
           {media && (
             <span className="play-bubble">
               <Play size={23} fill="currentColor" />

@@ -1,22 +1,22 @@
-# EnglishFlow 1.7.0
+# EnglishFlow 1.9.0-beta.4
 
 Ứng dụng học tiếng Anh ngoại tuyến cho Android, dùng React + TypeScript + Vite trong WebView Android. Bản dựng độc lập, có nội dung tự biên soạn và nguồn mở ghi rõ tác giả/giấy phép. Không dùng máy chủ hay tài khoản của 4English.
 
 ## Cài thử
 
-Build Android tạo `releases/EnglishFlow-Android-1.7.0.apk` để cài thử trên Android 9 trở lên. APK khoảng 308 MB vì đóng gói mô hình phát âm ngoại tuyến. Package `com.englishflow.mobile` dùng chữ ký debug. Cài đè bằng APK cùng chữ ký giữ dữ liệu học.
+Build Android tạo `releases/EnglishFlow-Android-1.9.0-beta.4.apk` cho Android 9 trở lên. APK khoảng 302 MiB vì giữ mô hình phát âm ngoại tuyến; media mở rộng nằm trong các tệp `.efpack` có phiên bản đi kèm. Package `com.englishflow.mobile` dùng chữ ký debug. Cài đè bằng APK cùng chữ ký giữ dữ liệu học.
 
-[Xem ảnh bản cài mới](releases/Learning-preview-1.7.0.jpg) · [Kết quả kiểm thử](docs/TEST_RESULTS.md) · [SHA-256 và bằng chứng](releases/verification-1.7.0.json).
+[Thay đổi, kiểm thử và giới hạn beta.4](docs/RELEASE-1.9.0-beta.4.md) · [Số lượng thực tế](docs/CONTENT_QUALITY.json). Các ảnh và báo cáo 1.7/1.8 trong repository là bằng chứng lịch sử.
 
 ## Có thể học ngay
 
 - Từ điển 104.703 mục từ / 175.735 nghĩa, nhận diện dạng từ và chọn nghĩa khi nhập danh sách. UK/US TTS dùng giọng ngoại tuyến đã cài trong Android.
-- 7 bộ từ ban đầu và 30 bộ chủ đề với 360 từ có nghĩa/ví dụ được biên tập. Xem trước rồi thêm vào thư viện; lọc theo trình độ. Nhập → tra → sửa/xóa/khôi phục từ nháp → nhấn Thêm từ mới lưu chính thức.
+- 60 bộ trong kho, gồm 9 bộ TOEIC và 9 bộ IELTS chia A2/B1/B2, mỗi bộ chuyên biệt 50 mục. Kho có 1.860 lượt xếp từ, 1.589 nghĩa duy nhất; 30 bộ cũ vẫn nhỏ hơn 50 mục. Xem trước rồi thêm vào thư viện; lọc mục tiêu/trình độ, luyện theo nhánh thi. Nhập → tra → sửa/xóa từ nháp → nhấn Thêm từ mới lưu chính thức. Ảnh là tùy chọn; giữ 498 nghĩa có ảnh đã kiểm tra và cho thêm ảnh cá nhân.
 - Học từ mới, luyện nghe/viết/ngữ cảnh, flashcards và lịch ôn SM-2; phiên đang học khôi phục được, Back không lặp chi tiết–học.
-- 22 bài đọc song ngữ có tra từ, dịch, đánh dấu và câu hỏi. Sáu bài tham khảo NASA/Wikimedia có nguồn và thay đổi; 12 bài bổ sung tự biên soạn về đời sống.
-- 38 bài nghe/video: 3 bài gốc dùng lời đọc tổng hợp và 35 câu thu âm Tatoeba có giấy phép riêng. Transcript, tua, tốc độ, lặp, điền từ, trắc nghiệm, lọc trình độ/chủ đề và shadowing.
+- 100 bài đọc song ngữ có ảnh bìa, từ mục tiêu, tra từ theo ngữ cảnh và ít nhất năm câu hỏi có lời giải.
+- 60 bài nghe dài (20 bản thu người thật, 40 giọng tổng hợp), 20 video VOA được chọn đoạn có quyền phù hợp và một video cũ. 35 câu Tatoeba được tách thành luyện câu. Transcript Anh–Việt, tua, tốc độ, lặp A–B, theo đoạn phát, điền từ, nghe hiểu và shadowing. Mốc bản thu người thật/video là ước lượng ASR, chưa tuyên bố căn thời gian thủ công.
 - 226 câu song ngữ theo chủ đề: tra từ, lọc trình độ, hiện/ẩn nghĩa, nghe bản thu khi có hoặc giọng hệ thống, tự gõ lại câu.
-- 60 bài ngữ pháp trong 10 nhóm, giải thích, ví dụ, bài kiểm tra và lời giải do EnglishFlow biên soạn.
+- 80 bài ngữ pháp, mỗi bài ít nhất 10 câu, ví dụ Anh–Việt, lỗi thường gặp, phân biệt, kiến thức trước và luyện lại điểm yếu. Tổng 2.815 câu hỏi duy nhất gồm bài học và luyện từ theo ngữ cảnh.
 - 20 đề viết A2–B2: dàn ý, bản nháp tự lưu, đếm giờ/từ, nộp bài, bài minh họa và xuất văn bản. Chấm cục bộ bằng từ điển 84.921 từ và các quy tắc: chính tả, lỗi ngữ pháp phổ biến, độ dài, cấu trúc đo được và đa dạng từ. Áp dụng từng gợi ý rồi chấm lại. Chưa đánh giá sâu lập luận/đáp ứng đề hoặc quy đổi band IELTS.
 - 18 hội thoại hướng dẫn, mỗi tình huống 4 lượt riêng. Ghi âm tối đa 30 giây và nghe lại. APK chấm bản ghi 0,4–15 giây bằng mô hình âm vị Wav2Vec2 + CMU, trả phản hồi từng từ/âm và lưu lịch sử luyện. Chỉ số thực nghiệm chưa hiệu chuẩn với giáo viên; không chấm ngữ điệu hay câu trả lời tự do. Bản ghi ở vùng riêng của app, bị bỏ khi đóng Activity hoặc mở lần sau; không tải lên mạng.
 - Kế hoạch hằng ngày dựa trên trình độ, từ đến hạn và sự kiện học thật. Tiến độ, thời gian, chuỗi học, mục tiêu, giao diện sáng/tối, sao lưu/khôi phục có kiểm tra dữ liệu.
@@ -54,6 +54,9 @@ npm ci
 npm run dev
 # http://127.0.0.1:5178/mobile.html
 npm test
+npm run test:content
+# Tạo tệp .efpack từ media đã có trong repository, không cần cache biên tập
+node scripts/build-media-pack.mjs
 npm run build
 npm run preview
 npm run test:learning
@@ -73,7 +76,7 @@ npm run test:collection-editor
 npm run test:android
 ```
 
-Android đóng gói toàn bộ nội dung, không yêu cầu quyền Internet. Web production cache nội dung/media/font sau lần mở đầu; các shard từ điển web cache sau khi được tra. Bản Android có đầy đủ shard sẵn. Bản web desktop dùng chung dữ liệu; màn luyện viết/nói/kế hoạch mới ở `/mobile.html`.
+Android đóng gói bộ khởi đầu, từ điển và mô hình phát âm; media mở rộng được nhập từ các tệp `.efpack`. Web production cache bộ khởi đầu và tải/cài nội dung bổ sung theo nhu cầu; các shard từ điển web cache sau khi được tra. Bản Android có đầy đủ shard sẵn. Bản web desktop dùng chung dữ liệu; màn luyện viết/nói/kế hoạch mới ở `/mobile.html`.
 
 ## Dữ liệu và giới hạn đã biết
 

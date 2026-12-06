@@ -52,6 +52,8 @@ try {
   const old = initialState(); old.profile.name = 'Upgrade 1.5';
   const custom = JSON.parse(await readFile('public/dictionary/pa.json', 'utf8')).passport[0];
   old.customWords.push(custom); old.collections[0].wordIds.push(custom.id); old.saved[custom.id] = { ...newSaved(custom.id, 'daily'), repetitions: 3, interval: 8, note: 'Keep my progress' };
+  delete old.vocabularyVersion; delete old.saved[custom.id].phase; delete old.saved[custom.id].algorithm;
+  const migrated = { ...old.saved, [custom.id]:{...old.saved[custom.id],algorithm:2,phase:'REVIEW'} };
   await putState(old); await page.reload();
   await expect(page.locator('.recovery')).toHaveCount(0);
   await go('catalog'); await page.getByRole('button', { name: /Du lịch tự tin/ }).click();
@@ -60,7 +62,7 @@ try {
   await shot('pack-preview');
   await click('Thêm bộ từ vào thư viện');
   expect((await readState()).collections).toHaveLength(8);
-  expect((await readState()).saved).toEqual(old.saved);
+  expect((await readState()).saved).toEqual(migrated);
   await page.reload(); expect((await readState()).collections).toHaveLength(8);
   pass('Upgrade keeps 1.5 custom IDs, notes and schedules; catalog preview/add persists without starting reviews');
 
@@ -136,7 +138,7 @@ try {
   for (const route of ['writing/email-friend','writing/learning-opinion','speaking/scenario-hotel','sentences','sources','plan','collection/lib-pack-travel']) {
     await go(route); expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route).toBe(true);
   }
-  expect((await readState()).saved).toEqual(old.saved);
+  expect((await readState()).saved).toEqual(migrated);
   if (!serial) {
     const ranges = await page.evaluate(async () => Promise.all(['bytes=0-1023','bytes=-32','bytes=999999999-'].map(async range => { const r = await fetch('/media/morning.wav', { headers: { Range: range } }); return { status: r.status, bytes: (await r.arrayBuffer()).byteLength }; })));
     expect(ranges).toEqual([{status:206,bytes:1024},{status:206,bytes:32},{status:416,bytes:0}]);

@@ -14,7 +14,8 @@ const files = [
   "/icon.svg",
   "/manifest.webmanifest",
   ...assets,
-  ...(await Promise.all(["content", "fonts", "art", "books", "media"].map(bundled))).flat(),
+  ...(await Promise.all(["content", "fonts", "art"].map(bundled))).flat(),
+  ...JSON.parse(await readFile("dist/content/starter-files.json","utf8")).files,
 ];
 const hash = createHash("sha256");
 for (const file of files.filter(file => file !== "/"))
@@ -38,7 +39,7 @@ self.addEventListener('fetch',event=>{
   }));
   else if(event.request.mode==='navigate')event.respondWith(fetch(event.request).catch(()=>caches.match(new URL(event.request.url).pathname==='/mobile.html'?'/mobile.html':'/index.html')));
   else if(FILES.includes(new URL(event.request.url).pathname))event.respondWith(caches.match(event.request,{ignoreVary:true}).then(cached=>cached||fetch(event.request)));
-  else if(new URL(event.request.url).pathname.startsWith('/dictionary/'))event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request).then(response=>{if(response.ok){const copy=response.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put(event.request,copy)));}return response;})));
+  else if(['dictionary','books','media','photos','lessons','optional-media'].some(dir=>new URL(event.request.url).pathname.startsWith('/'+dir+'/')))event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request).then(response=>{if(response.status===200&&Number(response.headers.get('Content-Length')||0)<10000000){const copy=response.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put(event.request,copy)));}return response;})));
 });
 `,
 );

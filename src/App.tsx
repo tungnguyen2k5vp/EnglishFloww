@@ -55,7 +55,7 @@ export default function App() {
   const { state, update } = useStore();
   const [current, setCurrent] = useState(route);
   const [menu, setMenu] = useState(false);
-  const [lookup, setLookup] = useState<string | null>(null);
+  const [lookup, setLookup] = useState<{term:string;context?:import("./model").WordContext} | null>(null);
   const [query, setQuery] = useState("");
   const [help, setHelp] = useState(false);
   const stats = statistics(state);
@@ -88,8 +88,8 @@ export default function App() {
     location.hash = page + (id ? "/" + encodeURIComponent(id) : "");
     setMenu(false);
   };
-  function onLookup(term: string) {
-    setLookup(term.slice(0, 100));
+  function onLookup(term: string, context?:import("./model").WordContext) {
+    setLookup({term:term.slice(0,100),context});
     update((s) => ({
       ...s,
       searches: [term, ...s.searches.filter((w) => w !== term)].slice(0, 8),
@@ -330,7 +330,8 @@ export default function App() {
       </nav>
       {lookup && (
         <LookupDialog
-          term={lookup}
+          term={lookup.term}
+          context={lookup.context}
           onLookup={onLookup}
           onClose={() => setLookup(null)}
         />

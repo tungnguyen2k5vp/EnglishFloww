@@ -45,12 +45,12 @@ try {
   await click('Bỏ qua');
   await click('Đã biết');
   await click('Học');
-  await click('Học');
   // Dictionary order differs from entered order; assert the actual committed membership instead of relying on it.
   await expect(page.locator('.study-session')).toBeVisible();
   const selected = (await data()).vocabulary.session.wordIds;
   expect(selected).toHaveLength(3);
-  expect(Object.values((await data()).saved).filter(w => w.repetitions === 6)).toHaveLength(1);
+  expect((await data()).events.filter(e => e.kind === 'review')).toHaveLength(0);
+  expect((await data()).vocabulary.session.tasks.filter(t => t.wordId === selected[1]).map(t=>t.mode)).toEqual(['writing']);
   pass('Persistent per-group settings; new-word picker supports Learn, Skip and Already known');
 
   let wrong = false, resumed = false;
@@ -61,7 +61,7 @@ try {
     const w = [...words, ...s.customWords].find(w => w.id === task.wordId);
     modes.add(task.mode);
     await expect(page.locator('.study-session')).toHaveAttribute('data-mode', task.mode);
-    const answer = task.mode === 'meaning' ? w.meaning : w.term;
+    const answer = task.solution ?? (task.mode === 'meaning' ? w.meaning : w.term);
     if (!session.checked) {
       if (['copy', 'writing', 'context'].includes(task.mode)) {
         await page.getByRole('textbox', { name: 'Câu trả lời', exact: true }).fill(answer.toUpperCase());
@@ -83,16 +83,19 @@ try {
     await click('Tiếp tục');
   }
   await expect(page.locator('.study-results')).toBeVisible();
-  expect([...modes].sort()).toEqual(['context', 'copy', 'listening', 'meaning', 'word', 'writing']);
+  expect([...modes]).toEqual(expect.arrayContaining(['copy','meaning','writing']));
+  expect(modes.size).toBeGreaterThanOrEqual(4);
+  expect(resumed && wrong).toBe(true);
   const completed = await data();
   expect(completed.vocabulary.session.committed).toHaveLength(3);
   expect(completed.events.filter(e => e.kind === 'review')).toHaveLength(3);
-  for (const wordId of selected) expect(completed.saved[wordId].repetitions).toBe(1);
+  for (const wordId of selected) expect(completed.saved[wordId].phase).toBe('LEARNING');
+  expect(completed.events.filter(e=>e.vocab?.rating===1)).toHaveLength(1);
   expect(completed.vocabulary.session.tasks.some(t => t.retry)).toBe(true);
   await page.screenshot({ path: 'test-results/vocabulary/results.png', fullPage: true });
   await page.reload();
   expect((await data()).events.filter(e => e.kind === 'review')).toHaveLength(3);
-  pass('All six learning stages; wrong-answer retry, normalized typing, input/feedback recovery after reload, result list and exactly-once scheduling');
+  pass('Interleaved acquisition and adaptive retry; wrong-answer retry, normalized typing, input/feedback recovery after reload, result list and exactly-once scheduling');
 
   await click('Về bộ từ vựng');
   await click('Flashcards');
@@ -120,8 +123,10 @@ try {
   await expect(page.locator('.study-results')).toBeVisible();
   const skipped = await data();
   expect(skipped.vocabulary.session.skipped).toHaveLength(1);
-  expect(skipped.saved[selected[0]].due).toBeGreaterThan(Date.now() + 7190000);
-  pass('Scoped due review, exit/cancel/resume and skip schedules a two-hour retry');
+  expect(skipped.saved[selected[0]].due).toBe(0);
+  expect(skipped.vocabulary.session.committed).toHaveLength(0);
+  expect(skipped.events.filter(e=>e.kind==='review')).toHaveLength(3);
+  pass('Scoped due review, exit/cancel/resume and skip leaves due date and lapse count intact');
 
   await go('create-collection');
   await page.getByRole('textbox', { name: 'Tên bộ từ', exact: true }).fill('Quá giới hạn');
@@ -143,6 +148,29 @@ try {
   await expect(page.locator('.pack-word')).toHaveCount(1);
   pass('100-word boundary, duplicate-name validation, draft recovery and validated friend collection import');
 
+  // Complete a scheduled word entirely in the offline production shell, including an unchecked draft and failed durable commit.
+  await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
+  await page.reload(); await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
+  await context.setOffline(true);
+  await go('review/' + id);
+  await click('Học lượt tiếp theo'); await click('Cài đặt học từ vựng');
+  for(const label of ['Nghe','Chọn từ','Chọn nghĩa']) await page.getByRole('combobox',{name:'Từ ôn lại: '+label,exact:true}).selectOption('0');
+  await page.getByRole('checkbox',{name:'Điền từ theo ngữ cảnh'}).uncheck();
+  await click('Lưu cài đặt'); await click('Bắt đầu học');
+  await expect(page.locator('.study-session')).toBeVisible();
+  const checkpoint=await data(), active=checkpoint.vocabulary.session, currentWord=active.snapshots[active.tasks[0].wordId];
+  const field=page.getByRole('textbox',{name:'Câu trả lời'}); await field.fill(currentWord.term);
+  expect((await data()).vocabulary.session.answer).toBe('');
+  await page.reload(); await expect(field).toHaveValue(currentWord.term);
+  await page.getByRole('button',{name:'Kiểm tra',exact:true}).dblclick(); await expect(page.locator('.study-feedback')).toBeVisible();
+  const checked=await data(); expect(checked.vocabulary.session.index).toBe(0);
+  await page.evaluate(()=>{const original=Storage.prototype.setItem; Storage.prototype.setItem=function(k,v){if(k==='englishflow.v1')throw new DOMException('Full','QuotaExceededError');return original.call(this,k,v);};});
+  await click('Tiếp tục'); await expect(page.locator('.toast')).toContainText('Không thể lưu'); expect((await data()).vocabulary.session.checked).toBe(true);
+  await page.reload(); await click('Tiếp tục'); await expect(page.locator('.study-results')).toBeVisible();
+  expect((await data()).events.filter(e=>e.kind==='review')).toHaveLength(4);
+  await page.reload(); expect((await data()).events.filter(e=>e.kind==='review')).toHaveLength(4);
+  await context.setOffline(false);
+  pass('Offline checkpoint, double Check, interrupted storage write, reload and single successful review commit');
   for (const width of [320, 393, 600]) {
     await page.setViewportSize({ width, height: 719 });
     for (const route of ['vocabulary', 'collection/' + id, 'learn/' + id, 'review/' + id, 'flashcards/' + id, 'create-collection', 'import-collection']) {

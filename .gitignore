@@ -2,6 +2,7 @@ node_modules/
 /dist/
 /test-results/
 /artifacts/
+/.artifacts/
 __pycache__/
 .env
 .env.*
@@ -19,3 +20,5 @@ __pycache__/
 /releases/*
 !/releases/Learning-preview-1.7.0.jpg
 !/releases/verification-1.7.0.json
+!/releases/verification-1.9.0-beta.4.json
+!/releases/EnglishFlow-1.9.0-beta.4-content-quality.json

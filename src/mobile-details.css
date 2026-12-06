@@ -14,7 +14,7 @@
 .mobile-app .phone-main h2 { overflow-wrap: anywhere; }
 .popular-words { display: flex; gap: 12px; overflow-x: auto; margin: 0 -16px; padding: 10px 16px 14px; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .popular-word { flex: 0 0 240px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 7px; padding: 15px; border-radius: 14px; background: var(--surface); box-shadow: 0 3px 12px #18233120; scroll-snap-align: start; }
-.pos-pill { font-size: 13px; text-transform: capitalize; background: #f0f4ff; color: #3474fa; padding: 4px 13px; border-radius: 5px; }
+.pos-pill { font-size: 13px; text-transform: capitalize; background: #f0f4ff; color: #215ec7; padding: 4px 13px; border-radius: 5px; }
 .popular-word > .text-button { color: var(--ink); padding: 0; font-size: 29px; margin: 0 0 6px; }
 .popular-word > .row { width: 100%; gap: 10px; }
 .popular-word .row > small { color: #3474fa; font-size: 12px; font-weight: 700; }
@@ -27,9 +27,9 @@
 .recommendations > button > .scene, .recommendations img, .recommend-speaking { width: 76px; height: 68px; flex-shrink: 0; border-radius: 8px; object-fit: cover; }
 .recommend-speaking { display: grid; place-items: center; background: #b8eef1; color: #268399; }
 .recommendations > button > span:last-child { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
-.recommendations small { background: #def5e6; color: #279851; border-radius: 20px; align-self: flex-start; padding: 2px 12px; font-size: 11px; }
-.recommendations > button:nth-child(2) small { background: #ffeded; color: #d55151; }
-.recommendations > button:nth-child(3) small { background: #def6f7; color: #1c9caa; }
+.recommendations small { background: #def5e6; color: #176b38; border-radius: 20px; align-self: flex-start; padding: 2px 12px; font-size: 11px; }
+.recommendations > button:nth-child(2) small { background: #ffeded; color: #a93030; }
+.recommendations > button:nth-child(3) small { background: #def6f7; color: #126773; }
 .recommendations strong { font-size: 14px; line-height: 1.35; }
 .recommendations p { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .catalog-more { margin-bottom: 8px; margin-left: auto; }
@@ -112,7 +112,7 @@
 .exercise-mode { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; background: #193e79; color: white; border-radius: 8px; }.exercise-mode select { max-width: 72%; min-height: 44px; background: transparent; color: white; border: 0; }.exercise-mode option { color: #18223e; }
 .exercise-heading { font: 700 25px/1.4 Georgia,serif; margin: 22px 0; }.exercise-cover { height: 170px; }.exercise-cover .scene { width: 100%; height: 100%; }
 .gap-article { font: 19px/2 Georgia,serif; padding: 18px 0; }.gap-article > p { margin: 0 0 20px; }.gap-article input { width: 92px; min-height: 36px; border: 0; border-bottom: 2px solid #8f9aaa; border-radius: 0; background: transparent; padding: 2px 7px; color: var(--ink); text-align: center; }.gap-article .gap-correct { border-color: #169954; color: #169954; opacity: 1; }.gap-article .gap-incorrect { border-color: #e3454c; color: #ba3434; opacity: 1; }.gap-article small { display: block; margin-top: 10px; font: 15px/1.8 InterTight,Arial,sans-serif; }
-.phone-app[data-page="exercises"]:has(.audio-dock) .phone-main, .with-audio-dock { padding-bottom: 150px; }
+.phone-app[data-page="exercises"]:has(.audio-dock) .phone-main, .with-audio-dock { padding-bottom: 235px; }
 .audio-dock { position: fixed; left: 50%; transform: translateX(-50%); bottom: 0; width: min(100%,620px); background: var(--surface); border-top: 1px solid var(--line); z-index: 21; padding: 13px 16px max(13px,env(safe-area-inset-bottom)); box-shadow: 0 -2px 8px #14223c0a; }
 .audio-dock > .row:first-of-type { gap: 10px; font-size: 12px; color: var(--muted); }.audio-dock input[type="range"] { flex: 1; min-width: 0; padding: 0; accent-color: #3474fa; height: 30px; }.audio-dock .between { margin-top: 7px; }.audio-dock select { min-height: 42px; border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 25px; padding: 0 8px; width: 68px; }.dock-play { width: 56px; height: 56px; border-radius: 50%; border: 2px solid #3474fa; background: transparent; color: #3474fa; display: grid; place-items: center; }.audio-dock button[aria-pressed="true"] { color: #3474fa; background: #eaf1ff; }.audio-dock [role="alert"] { font-size: 12px; color: #b43030; margin-bottom: 8px; }
 .reader-actions { display: flex; justify-content: flex-end; gap: 3px; position: sticky; top: 66px; z-index: 19; background: var(--surface); margin: -14px -16px 0; padding: 5px 10px; border-bottom: 1px solid var(--line); }

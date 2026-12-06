@@ -6,8 +6,9 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import type { AppState } from "./model";
-import { initialState, STORAGE_KEY, validateState, event } from "./domain";
+import type { AppState, VocabSession } from "./model";
+import { dayKey, initialState, STORAGE_KEY, validateState, event } from "./domain";
+import { activeSeconds } from "./activity-clock";
 
 type Store = {
   state: AppState;
@@ -16,6 +17,21 @@ type Store = {
 };
 const Context = createContext<Store>(null!);
 const readStored = () => window.EnglishFlowDevice?.readState?.() || localStorage.getItem(STORAGE_KEY);
+const draftKey = "englishflow.study-draft";
+export function readStudyDraft(x: VocabSession) {
+  if (x.checked) return x.answer;
+  try {
+    const d = JSON.parse(window.EnglishFlowDevice?.readDraft?.() || localStorage.getItem(draftKey) || "null");
+    if (d?.id === x.id && d.index === x.index && typeof d.text === "string" && d.text.length <= 1000) return d.text as string;
+  } catch { /* A damaged optional draft cannot invalidate the previous checkpoint. */ }
+  return x.answer;
+}
+export function writeStudyDraft(x: VocabSession, text: string) {
+  const json = JSON.stringify({id:x.id,index:x.index,text:text.slice(0,1000)});
+  if (window.EnglishFlowDevice?.saveDraft) {
+    if (!window.EnglishFlowDevice.saveDraft(json)) throw Error("Android chưa lưu bản nháp");
+  } else localStorage.setItem(draftKey,json);
+}
 export const useStore = () => useContext(Context);
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [startupError, setStartupError] = useState("");
@@ -28,6 +44,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     }
   });
   const current = useRef(state);
+  const storedRaw = useRef<string | null>(null);
   const blocked = useRef(false);
   const [message, setMessage] = useState("");
   useEffect(() => {
@@ -39,6 +56,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     try {
       const raw = readStored();
       if (raw) validateState(JSON.parse(raw));
+      storedRaw.current = raw;
     } catch {
       blocked.current = true;
       setStartupError(
@@ -54,12 +72,23 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       return false;
     }
     try {
+      const raw = readStored();
+      if (raw !== storedRaw.current) {
+        current.current = raw ? validateState(JSON.parse(raw)) : initialState();
+        storedRaw.current = raw;
+        setState(current.current);
+      }
       const next = fn(current.current);
+      if (next === current.current) return true;
+      if(raw&&!window.EnglishFlowDevice&&!localStorage.getItem("englishflow.before-learning-v1")) {
+        const prior=JSON.parse(raw);if(prior.learningVersion===undefined)localStorage.setItem("englishflow.before-learning-v1",raw);
+      }
       const json = JSON.stringify(next);
       if (window.EnglishFlowDevice?.saveState) {
         if (!window.EnglishFlowDevice.saveState(json)) throw Error("Android chưa lưu được dữ liệu");
         try { localStorage.setItem(STORAGE_KEY, json); } catch { /* Android is authoritative; the WebView copy is only a cache. */ }
       } else localStorage.setItem(STORAGE_KEY, json);
+      storedRaw.current = json;
       current.current = next;
       setState(next);
       return true;
@@ -73,26 +102,40 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const updateRef = useRef(update);
   updateRef.current = update;
   useEffect(() => {
-    let last = Date.now();
+    let last = performance.now(), interaction = last, visible = !document.hidden;
+    const target = () => document.querySelector(".study-session") ? "vocabulary" : "study";
+    let section = target();
+    const playheads=new WeakMap<HTMLMediaElement,number>();
     const tick = () => {
-      const now = Date.now();
-      const seconds = Math.min(15, Math.floor((now - last) / 1000));
-      last = now;
-      if (document.visibilityState === "visible" && seconds > 0)
-        updateRef.current((s) => ({
-          ...s,
-          events: [...s.events, event("time", "study", { seconds })],
-        }));
+      const now = performance.now();
+      if(visible) document.querySelectorAll<HTMLMediaElement>("audio,video").forEach(el=>{const old=playheads.get(el);if(!el.paused&&!el.ended&&old!==undefined&&el.currentTime>old+.1)interaction=now;playheads.set(el,el.currentTime);});
+      const seconds = activeSeconds(last,now,interaction,visible);
+      if (visible && seconds > 0) {
+        const name = section, at = Date.now();
+        updateRef.current(s => {
+          const events = [...s.events];
+          let prior = events.length - 1;
+          while (prior >= 0 && !(events[prior].kind === "time" && events[prior].target === name && dayKey(events[prior].at) === dayKey(at))) prior--;
+          if (prior >= 0) events[prior] = { ...events[prior], seconds:(events[prior].seconds ?? 0)+seconds };
+          else events.push(event("time",name,{seconds,at}));
+          return {...s,events};
+        });
+      }
+      last = now; visible = !document.hidden; section = target();
     };
-    const visibility = () => {
-      last = Date.now();
-    };
+    const visibility = tick;
+    const interact = (e: Event) => { if (e.isTrusted && !document.hidden) { const now=performance.now(); if (now-interaction>60000) tick(); interaction=now; } };
+    const interactions = ["pointerdown","keydown","scroll","touchstart"];
+    interactions.forEach(name => window.addEventListener(name,interact,{passive:true,capture:true}));
+    window.addEventListener("pagehide",tick);
+    window.addEventListener("englishflow-study-clock",tick);
     const id = setInterval(tick, 15000);
     document.addEventListener("visibilitychange", visibility);
     const sync = (e: StorageEvent) => {
       if (e.key === STORAGE_KEY && e.newValue) {
         try {
           const next = validateState(JSON.parse(e.newValue));
+          storedRaw.current = e.newValue;
           current.current = next;
           setState(next);
         } catch {
@@ -105,8 +148,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     window.addEventListener("storage", sync);
     return () => {
       clearInterval(id);
+      window.removeEventListener("pagehide",tick);
+      window.removeEventListener("englishflow-study-clock",tick);
       document.removeEventListener("visibilitychange", visibility);
       window.removeEventListener("storage", sync);
+      interactions.forEach(name => window.removeEventListener(name,interact,true));
     };
   }, []);
   useEffect(() => {

@@ -8,6 +8,7 @@ import type {
 } from "./model";
 import { libraryWords, openArticles, openMedia } from "./open-content-data.ts";
 import { extraGrammar } from "./curriculum.ts";
+import { curatedArticles, curatedGrammar, curatedMedia, curatedWords } from "./curated-content.ts";
 
 const rows = [
   ["love", "lʌv", "noun", "tình yêu, tình thương", "Love brings people together.", "A2", "Daily English"],
@@ -337,7 +338,7 @@ const rows = [
     "Travel",
   ],
 ] as const;
-export const words: Word[] = [...rows.map(
+export const words: Word[] = [...new Map([...rows.map(
   ([term, ipa, pos, meaning, example, level, topic]) => ({
     id: term.replaceAll(" ", "-"),
     term,
@@ -348,7 +349,7 @@ export const words: Word[] = [...rows.map(
     level,
     topic,
   }),
-), ...libraryWords];
+), ...libraryWords, ...curatedWords].map(w=>[w.id,w] as const)).values()];
 export const seedCollections: Collection[] = [
   {
     id: "daily",
@@ -439,7 +440,7 @@ const q = (
   answer: string,
   explanation: string,
 ): Question => ({ prompt, options, answer, explanation });
-export const articles: Article[] = [
+const baseArticles: Article[] = [
   ...openArticles,
   {
     id: "small-habits",
@@ -611,7 +612,10 @@ export const articles: Article[] = [
   },
 ];
 
+export const articles: Article[] = [...curatedArticles,...baseArticles.filter(a=>!curatedArticles.some(c=>c.id===a.id))];
+
 export const mediaLessons: MediaLesson[] = [
+  ...curatedMedia,
   {
     id: "morning-audio",
     title: "A slower kind of morning",
@@ -744,7 +748,7 @@ export const mediaLessons: MediaLesson[] = [
   ...openMedia,
 ];
 
-export const grammarLessons: GrammarLesson[] = [
+const baseGrammar: GrammarLesson[] = [
   {
     id: "present-simple",
     title: "Present simple",
@@ -967,3 +971,4 @@ export const grammarLessons: GrammarLesson[] = [
   },
   ...extraGrammar,
 ];
+export const grammarLessons: GrammarLesson[] = [...baseGrammar.map(l=>curatedGrammar.find(c=>c.id===l.id)??l),...curatedGrammar.filter(c=>!baseGrammar.some(l=>l.id===c.id))];

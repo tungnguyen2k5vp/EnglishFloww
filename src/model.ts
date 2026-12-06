@@ -1,4 +1,8 @@
-export type Level = "A2" | "B1" | "B2";
+export type Level = "A1" | "A2" | "B1" | "B2";
+export type SenseImage = { assetId: string; alt: string; kind: "literal" | "context"; caption?: string };
+export type WordContext = { kind: "article" | "media" | "book" | "sentence"; id: string; title: string; en: string; vi?: string; position?: number };
+export type LookupHandler = (term: string, context?: WordContext) => void;
+export type Editorial = { version: number; author: string; license: string; licenseUrl: string; review: "automated" | "editorial"; sourceUrl?: string };
 export type Word = {
   id: string;
   term: string;
@@ -10,15 +14,32 @@ export type Word = {
   topic: string;
   source?: string;
   lemma?: string;
+  spellings?: string[];
+  meanings?: string[];
   pronunciations?: { ipa: string; region: string }[];
+  lemmaId?: string;
+  definition?: string;
+  exampleVi?: string;
+  image?: SenseImage;
+  collocations?: string[];
+  ipaSource?: string;
+  audio?: { kind: "device-tts" | "synthetic" | "human"; assetId?: string; provider: string };
+  editorial?: Editorial;
 };
 export type Question = {
+  id?: string;
+  type?: "choice" | "gap" | "typed" | "order" | "correction";
+  acceptedAnswers?: string[];
+  lessonId?: string;
   prompt: string;
   options: string[];
   answer: string;
   explanation: string;
 };
 export type Article = {
+  image?: SenseImage;
+  targetWordIds?: string[];
+  editorial?: Editorial;
   credits?: string[];
   id: string;
   title: string;
@@ -33,6 +54,11 @@ export type Article = {
 };
 export type Segment = { start: number; end: number; en: string; vi: string; prompt?: string; promptVi?: string; hint?: string };
 export type MediaLesson = {
+  image?: SenseImage;
+  targetWordIds?: string[];
+  audioKind?: "human" | "synthetic" | "sentence";
+  editorial?: Editorial;
+  online?: { url: string; provider: string };
   credits?: string[];
   id: string;
   title: string;
@@ -47,6 +73,10 @@ export type MediaLesson = {
   questions: Question[];
 };
 export type GrammarLesson = {
+  prerequisites?: string[];
+  commonErrors?: { incorrect: string; correct: string; why: string }[];
+  comparison?: string;
+  editorial?: Editorial;
   id: string;
   title: string;
   category: string;
@@ -66,8 +96,20 @@ export type SavedWord = {
   repetitions: number;
   lapses: number;
   added: number;
+  phase: Phase;
+  algorithm: 2;
+  suspended?: boolean;
+  startedAt?: number;
+  lastReview?: number;
+  skills?: Partial<Record<Skill, SkillEvidence>>;
+  skips?: number;
+  contexts?: WordContext[];
 };
 export type Collection = {
+  exam?: "TOEIC" | "IELTS";
+  stage?: string;
+  image?: SenseImage;
+  editorial?: Editorial;
   id: string;
   name: string;
   description: string;
@@ -81,6 +123,7 @@ export type StudyEvent = {
   kind: "review" | "reading" | "listening" | "grammar" | "practice" | "time";
   target: string;
   correct?: boolean;
+  vocab?: { purpose: StudyKind; prior: Phase; rating?: Rating; first: number; hits: number; retries: number; recovered: number; hints: number; errors: Mistake[]; confused: string[] };
   seconds?: number;
   score?: number;
   total?: number;
@@ -90,6 +133,8 @@ export type AppState = {
   writing?: Record<string, { text: string; elapsed: number; submitted?: boolean; checked?: boolean }>;
   vocabulary?: { settings: VocabSettings; session?: VocabSession };
   version: 1;
+  vocabularyVersion: 2;
+  learningVersion?: 1;
   profile: {
     name: string;
     goal: number;
@@ -99,21 +144,37 @@ export type AppState = {
   saved: Record<string, SavedWord>;
   collections: Collection[];
   customWords: Word[];
+  wordEdits?: Record<string, Pick<Word,"meaning" | "example" | "ipa" | "pos"> & Partial<Pick<Word,"image" | "exampleVi" | "definition">>>;
   bookmarks: string[];
   reading: Record<string, number>;
   media: Record<string, number>;
   searches: string[];
   events: StudyEvent[];
 };
-export type VocabMode = "meaning" | "word" | "listening" | "writing" | "context";
+export type Phase = "NEW" | "LEARNING" | "REVIEW" | "RELEARNING";
+export type Rating = 1 | 3 | 4 | 5;
+export type StudyKind = "learn" | "review" | "early" | "practice" | "mixed";
+export type Skill = "recognition" | "meaningRecall" | "wordRecall" | "spelling" | "listening" | "dictation" | "context";
+export type SkillEvidence = { attempts: number; hits: number; spaced: number; last: number; lastHit?: number; misses: number };
+export type Mistake = "meaning" | "recall" | "spelling" | "listening" | "confusion" | "form" | "context" | "hint";
+export type Focus = "mistakes" | "spelling" | "listening" | "lapses" | "confusion" | "flashcard";
+export type VocabMode = "meaning" | "word" | "listening" | "writing" | "context" | "dictation" | "flashcard";
 export type VocabSettings = {
   fresh: { limit: number; meaning: number; word: number; listening: number; writing: number };
   review: { limit: number; meaning: number; word: number; listening: number; writing: number };
+  dailyNew: number; dailyReview: number; maxInterval: number; pauseBacklog: boolean;
   firstWriting: boolean; random: boolean; autoAudio: boolean; context: boolean;
 };
-export type VocabTask = { wordId: string; mode: VocabMode | "intro" | "copy"; retry?: boolean };
+export type Observation = { correct: boolean; error?: Mistake; detail?: string; confused?: string; rating?: Rating; ms?: number };
+export type VocabTask = {
+  wordId: string; mode: VocabMode | "intro" | "copy"; retry?: boolean;
+  options?: string[]; optionIds?: string[]; gap?: string; solution?: string;
+  primed?: boolean; hinted?: boolean; revealed?: boolean; compared?: boolean; result?: Observation;
+};
 export type VocabSession = {
-  id: string; collectionId: string; kind: "learn" | "review"; started: number;
+  id: string; collectionId: string; kind: StudyKind; started: number;
+  seed: number; snapshots: Record<string, Word>; focus?: Focus; paused?: boolean;
+  originalDue: Record<string, number | null>;
   wordIds: string[]; tasks: VocabTask[]; index: number; answer: string;
   checked: boolean; correct: boolean; mistakes: string[]; skipped: string[];
   committed: string[]; attempts: number; hits: number;

@@ -7,7 +7,9 @@ import {
   PencilLine,
   Sparkles,
 } from "lucide-react";
-import { grammarLessons, words } from "./data";
+import { grammarLessons } from "./data";
+import { curatedWords } from "./curated-content";
+import { seeded, shuffle, vocabularyPracticeQuestion } from "./vocabulary-questions";
 import {
   Badge,
   Empty,
@@ -17,7 +19,8 @@ import {
   allWords,
 } from "./components";
 import { useStore } from "./store";
-import type { Question } from "./model";
+import { weakGrammarIds } from "./domain";
+import { libraryPacks } from "./open-content-data";
 
 export function Practice({
   onLookup,
@@ -35,36 +38,20 @@ export function Practice({
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
   const [level, setLevel] = useState("all");
+  const [onlyWeak,setOnlyWeak]=useState(false), weak=weakGrammarIds(state);
   const [mode, setMode] = useState<"choice" | "gap" | "typed" | "spelling">(
     initialMode ?? "choice",
   );
   const [started, setStarted] = useState(false);
+  const [source, setSource] = useState("curated"), [wordTopic, setWordTopic] = useState("all"), [wordLevel, setWordLevel] = useState("all"), [round, setRound] = useState(0);
   const lesson = grammarLessons.find((l) => l.id === activeId);
-  const dictionary = allWords(state.customWords);
+  const dictionary = allWords(state);
   const saved = dictionary.filter((w) => state.saved[w.id]);
-  const practiceWords = saved.length ? saved.slice(0, 10) : words.slice(0, 6);
-  const questions: Question[] = practiceWords.map((w) => ({
-    prompt:
-      mode === "gap"
-        ? w.example.replace(
-            new RegExp(w.term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"),
-            "_____",
-          )
-        : mode === "spelling"
-          ? `Nghe và viết lại từ · Gợi ý: ${w.meaning}`
-          : mode === "typed"
-            ? `Từ tiếng Anh nào có nghĩa là “${w.meaning}”?`
-            : `“${w.term}” có nghĩa là gì?`,
-    answer: mode === "choice" ? w.meaning : w.term,
-    options: [
-      w.meaning,
-      ...dictionary
-        .filter((x) => x.id !== w.id)
-        .slice(0, 3)
-        .map((x) => x.meaning),
-    ].sort((a, b) => a.localeCompare(b, "vi")),
-    explanation: `${w.term}: ${w.meaning}. ${w.example}`,
-  }));
+  const examIds=new Set(libraryPacks.filter(p=>p.exam===source&&(!wordLevel||wordLevel==="all"||p.level===wordLevel)).flatMap(p=>p.wordIds));
+  const practiceBank=source==="saved"?saved:source==="TOEIC"||source==="IELTS"?dictionary.filter(w=>examIds.has(w.id)):curatedWords;
+  const pool = practiceBank.filter(w => (wordTopic === "all" || w.topic === wordTopic) && (source==="TOEIC"||source==="IELTS"||wordLevel === "all" || w.level === wordLevel));
+  const practiceWords = shuffle(pool, seeded(round)).slice(0, 10);
+  const questions = practiceWords.map(w => vocabularyPracticeQuestion(state, w, mode));
   if (lesson)
     return (
       <>
@@ -88,6 +75,9 @@ export function Practice({
                 <TextLookup text={ex} onLookup={onLookup} />
               </p>
             ))}
+            {lesson.commonErrors?.length ? <><h3>Lỗi thường gặp</h3><ul className="grammar-mistakes">{lesson.commonErrors.map((error,i)=><li key={i}><p><del>{error.incorrect}</del> → <strong>{error.correct}</strong></p><p>{error.why}</p></li>)}</ul></> : null}
+            {lesson.comparison&&<><h3>Phân biệt cách dùng</h3><p>{lesson.comparison}</p></>}
+            {!!lesson.prerequisites?.length&&<><h3>Ôn kiến thức trước</h3><div className="grammar-prerequisites">{lesson.prerequisites.map(id=><button className="text-button" key={id} onClick={()=>onOpen(id)}>{grammarLessons.find(l=>l.id===id)?.title}</button>)}</div></>}
           </div>
           <Quiz
             key={lesson.id}
@@ -104,13 +94,12 @@ export function Practice({
         .toLowerCase()
         .includes(query.toLowerCase()) &&
       (category === "all" || l.category === category) &&
-      (level === "all" || l.level === level),
+      (level === "all" || l.level === level) && (!onlyWeak||weak.has(l.id)),
   );
   return (
     <>
       <div className="page-heading">
         <div>
-          <span className="eyebrow">UNDERSTAND IT. USE IT. REMEMBER IT.</span>
           <h1>
             Luyện tập mỗi ngày<span className="heading-dot">.</span>
           </h1>
@@ -148,7 +137,7 @@ export function Practice({
               onChange={(e) => setLevel(e.target.value)}
             >
               <option value="all">Mọi trình độ</option>
-              <option>A2</option>
+              <option>A1</option><option>A2</option>
               <option>B1</option>
               <option>B2</option>
             </select>
@@ -163,6 +152,7 @@ export function Practice({
               ))}
             </select>
           </div>
+          <label className="checkbox transcript-follow"><input type="checkbox" checked={onlyWeak} onChange={e=>setOnlyWeak(e.target.checked)}/>Chỉ bài cần củng cố ({weak.size})</label>
           <div className="grammar-grid">
             {filtered.map((l, i) => {
               const done = state.events.some(
@@ -201,20 +191,22 @@ export function Practice({
           </div>
           {!filtered.length && (
             <Empty title="Không tìm thấy chủ điểm">
-              Hãy thử một bộ lọc khác.
+              Hãy thử một bộ lọc khác. <button className="text-button" onClick={()=>{setQuery("");setCategory("all");setLevel("all");setOnlyWeak(false);}}>Xóa bộ lọc</button>
             </Empty>
           )}
         </>
       ) : (
         <>
           <div className="panel practice-intro">
-            <span className="eyebrow">PRACTICE YOUR WAY</span>
             <h2>Nhớ từ theo cách của bạn</h2>
             <p>
-              {saved.length
-                ? `Luyện với ${practiceWords.length} từ đã lưu của bạn.`
-                : "Bài luyện sử dụng 6 từ mẫu. Lưu từ riêng để luyện theo bộ của bạn."}
+              {pool.length} từ phù hợp · Mỗi lượt tối đa 10 từ. Luyện tập không thay đổi lịch ôn.
             </p>
+            <div className="filterbar">
+              <label className="field">Nguồn từ<select aria-label="Nguồn từ luyện tập" value={source} onChange={e => { setSource(e.target.value); setWordTopic("all"); setStarted(false); }}><option value="curated">Kho từ biên tập</option><option value="TOEIC">TOEIC</option><option value="IELTS">IELTS</option><option value="saved">Từ đã lưu ({saved.length})</option></select></label>
+              <label className="field">Chủ đề<select aria-label="Chủ đề từ luyện tập" value={wordTopic} onChange={e => { setWordTopic(e.target.value); setStarted(false); }}><option value="all">Mọi chủ đề</option>{[...new Set(practiceBank.map(w => w.topic))].sort((a,b)=>a.localeCompare(b,"vi")).map(t=><option key={t}>{t}</option>)}</select></label>
+              <label className="field">Trình độ<select aria-label="Trình độ từ luyện tập" value={wordLevel} onChange={e => { setWordLevel(e.target.value); setStarted(false); }}><option value="all">Mọi trình độ</option>{["A1","A2","B1","B2"].map(l=><option key={l}>{l}</option>)}</select></label>
+            </div>
             <div className="chips">
               {(
                 [
@@ -236,13 +228,14 @@ export function Practice({
                 </button>
               ))}
             </div>
-            <button className="button" onClick={() => setStarted(true)}>
-              Bắt đầu <ArrowRight size={17} />
+            {!pool.length && <p role="status">Chưa có từ phù hợp. Hãy chọn chủ đề khác hoặc lưu từ vào thư viện.</p>}
+            <button className="button" disabled={!pool.length} onClick={() => { setRound(Date.now() >>> 0); setStarted(true); }}>
+              {started ? "Lượt từ khác" : "Bắt đầu"} <ArrowRight size={17} />
             </button>
           </div>
           {started && (
             <Quiz
-              key={mode}
+              key={mode + round}
               questions={questions}
               mode={mode}
               target={`vocabulary:${mode}`}

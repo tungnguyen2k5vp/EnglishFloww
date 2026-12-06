@@ -1,0 +1,3551 @@
+{
+  "version": 1,
+  "rightsPolicy": {
+    "url": "https://learningenglish.voanews.com/p/6861.html",
+    "quote": "Learning English texts, MP3s, photos and videos are in the public domain. You are allowed to reprint them for educational and commercial purposes, with credit to learningenglish.voanews.com.",
+    "exclusion": "However, stories, photos and video images from news agencies such as AP, Reuters and AFP are copyrighted, so you are not allowed to republish them.",
+    "attribution": "VOA Learning English — learningenglish.voanews.com"
+  },
+  "lessons": [
+    {
+      "id": "ef2-video-voa-12",
+      "title": "Meet My Family — VOA dialogue",
+      "level": "A2",
+      "topic": "Gia đình",
+      "scene": "garden",
+      "description": "Đoạn hội thoại phim học tiếng Anh gốc của VOA: Anna kể với Marsha về gia đình. Giữ các khoảng luyện nói có trong video. Bản dịch và câu hỏi do EnglishFlow biên soạn; mốc phụ đề ước lượng bằng nhận dạng giọng nói.",
+      "targetWordIds": [
+        "ef2-family-mother",
+        "ef2-family-father",
+        "ef2-family-photo",
+        "ef2-family-laugh",
+        "ef2-kitchen-spoon",
+        "ef2-animals-sheep",
+        "ef2-clothes-sweater"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-12-meet-my-family/3301733.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2016/05/6/67/671fbaf2-668e-49a3-9828-a0639d1ce3d5_mobile.mp4?cb=ecfb9e304",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-12.mp4",
+      "originalSha256": "bcde56fd7b3ccf8a54523aaf522c4eb3e08f9bcd3a056f74ecd88f7b389ab404",
+      "clipStart": 30.42,
+      "clipEnd": 223.06,
+      "segments": [
+        {
+          "start": 30.42,
+          "end": 40,
+          "en": "Marsha: Anna, here's your coffee. Anna: Thanks, Marsha. Marsha: What's wrong?",
+          "vi": "Marsha: Anna, cà phê của bạn đây. Anna: Cảm ơn Marsha. Marsha: Có chuyện gì vậy?"
+        },
+        {
+          "start": 40,
+          "end": 49.88,
+          "en": "Anna: I'm thinking about my family. I'm feeling homesick. Marsha: Do you want to talk about it?",
+          "vi": "Anna: Mình đang nghĩ về gia đình. Mình thấy nhớ nhà. Marsha: Bạn có muốn nói về chuyện đó không?"
+        },
+        {
+          "start": 49.88,
+          "end": 58.96,
+          "en": "Anna: Sure! I have some photos. Marsha: Yes. Yes, you do! Anna: Photos really help.",
+          "vi": "Anna: Có chứ! Mình có vài bức ảnh. Marsha: Đúng. Bạn có thật! Anna: Ảnh thực sự giúp ích."
+        },
+        {
+          "start": 58.96,
+          "end": 76.62,
+          "en": "Anna: This is my mother and this is my father. They are rodeo clowns. Marsha: What do rodeo clowns do? Anna: They make jokes at a rodeo. They make people laugh.",
+          "vi": "Anna: Đây là mẹ mình, còn đây là bố. Họ là những chú hề trong hội thi cưỡi ngựa, bò rodeo. Marsha: Những chú hề rodeo làm gì? Anna: Họ pha trò ở hội thi rodeo. Họ làm mọi người cười."
+        },
+        {
+          "start": 76.62,
+          "end": 91.78,
+          "en": "Marsha: What do rodeo clowns do? Practice voice: Speak. [Pause for speaking; bell.]",
+          "vi": "Marsha: Những chú hề rodeo làm gì? Giọng hướng dẫn: Hãy nói. [Khoảng dừng để luyện nói; tiếng chuông.]"
+        },
+        {
+          "start": 91.78,
+          "end": 105.5,
+          "en": "Anna: They make jokes at a rodeo. Practice voice: Speak. [Pause for speaking; bell.]",
+          "vi": "Anna: Họ pha trò ở hội thi rodeo. Giọng hướng dẫn: Hãy nói. [Khoảng dừng để luyện nói; tiếng chuông.]"
+        },
+        {
+          "start": 105.5,
+          "end": 115,
+          "en": "Marsha: That, that's very different. Who is that woman in the picture?",
+          "vi": "Marsha: Điều đó thật khác biệt. Người phụ nữ trong ảnh là ai?"
+        },
+        {
+          "start": 115,
+          "end": 129.24,
+          "en": "Anna: That is my Aunt Lavender. She is my mom's sister. She loves gardening and makes spoons. Marsha: She makes spoons? Anna: Of course.",
+          "vi": "Anna: Đó là dì Lavender. Dì là chị em gái của mẹ mình. Dì thích làm vườn và làm thìa. Marsha: Dì làm thìa à? Anna: Tất nhiên rồi."
+        },
+        {
+          "start": 129.24,
+          "end": 140.8,
+          "en": "Marsha: That, too, is very different. Anna: Oh! This is my Uncle John. He is my father's brother. Marsha: What does Uncle John do?",
+          "vi": "Marsha: Điều đó cũng rất khác biệt. Anna: Ồ! Đây là chú John. Chú là anh em trai của bố mình. Marsha: Chú John làm gì?"
+        },
+        {
+          "start": 140.8,
+          "end": 149,
+          "en": "Anna: He's a chicken farmer and makes guitars. He's awesome, and I'm his favorite niece.",
+          "vi": "Anna: Chú nuôi gà và làm đàn ghi-ta. Chú rất tuyệt, và mình là cô cháu gái chú yêu quý nhất."
+        },
+        {
+          "start": 149,
+          "end": 155.6,
+          "en": "Marsha: Who are they? Anna: They are my cousins. They are my Uncle John's daughter and son.",
+          "vi": "Marsha: Họ là ai? Anna: Họ là các anh chị em họ của mình. Họ là con gái và con trai chú John."
+        },
+        {
+          "start": 155.6,
+          "end": 173.76,
+          "en": "Anna: They are my cousins. Practice voice: Speak. [Pause for speaking; bell.]",
+          "vi": "Anna: Họ là các anh chị em họ của mình. Giọng hướng dẫn: Hãy nói. [Khoảng dừng để luyện nói; tiếng chuông.]"
+        },
+        {
+          "start": 173.76,
+          "end": 184.7,
+          "en": "Anna: They are my uncle's daughter and son. Practice voice: Speak. [Pause for speaking; bell.]",
+          "vi": "Anna: Họ là con gái và con trai của chú mình. Giọng hướng dẫn: Hãy nói. [Khoảng dừng để luyện nói; tiếng chuông.]"
+        },
+        {
+          "start": 184.7,
+          "end": 197.4,
+          "en": "Marsha: What do they do? Anna: They raise sheep and make sweaters. Marsha: Yeah, that's not a surprise.",
+          "vi": "Marsha: Họ làm gì? Anna: Họ nuôi cừu và làm áo len. Marsha: Ừ, điều đó không có gì bất ngờ."
+        },
+        {
+          "start": 197.4,
+          "end": 216.2,
+          "en": "Marsha: Thanks for showing me your family photos. Your family is very different. Anna: I do feel better. Thanks for listening. I have many more photos! Marsha: Yeah. Yeah, you do.",
+          "vi": "Marsha: Cảm ơn đã cho mình xem ảnh gia đình. Gia đình bạn thật khác biệt. Anna: Mình thật sự thấy khá hơn. Cảm ơn vì đã lắng nghe. Mình còn rất nhiều ảnh nữa! Marsha: Ừ. Bạn có nhiều thật."
+        },
+        {
+          "start": 216.2,
+          "end": 223.06,
+          "en": "Anna: Washington, D.C. is my new home. But I like remembering my old home, too.",
+          "vi": "Anna: Washington, D.C. là ngôi nhà mới của mình. Nhưng mình cũng thích nhớ về ngôi nhà cũ."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is Anna feeling sad?",
+          "answer": "She is homesick.",
+          "options": [
+            "She is homesick.",
+            "She has lost her coffee.",
+            "She is late for a train."
+          ],
+          "explanation": "Anna nói đang nghĩ về gia đình và thấy nhớ nhà."
+        },
+        {
+          "prompt": "What do Anna's parents do?",
+          "answer": "They are rodeo clowns.",
+          "options": [
+            "They are rodeo clowns.",
+            "They make sweaters.",
+            "They work at a library."
+          ],
+          "explanation": "Anna giới thiệu bố mẹ là những chú hề rodeo, làm khán giả cười."
+        },
+        {
+          "prompt": "How is Aunt Lavender related to Anna?",
+          "answer": "She is Anna's mother's sister.",
+          "options": [
+            "She is Anna's mother's sister.",
+            "She is Anna's daughter.",
+            "She is Marsha's mother."
+          ],
+          "explanation": "Anna nói dì Lavender là chị em gái của mẹ mình."
+        },
+        {
+          "prompt": "What does Uncle John do?",
+          "answer": "He raises chickens and makes guitars.",
+          "options": [
+            "He raises chickens and makes guitars.",
+            "He works as a rodeo clown.",
+            "He sells coffee in the park."
+          ],
+          "explanation": "Anna mô tả chú John nuôi gà và làm đàn ghi-ta."
+        },
+        {
+          "prompt": "What do Anna's cousins do?",
+          "answer": "They raise sheep and make sweaters.",
+          "options": [
+            "They raise sheep and make sweaters.",
+            "They build trains.",
+            "They teach at a library."
+          ],
+          "explanation": "Anna nói các anh chị em họ nuôi cừu và làm áo len."
+        },
+        {
+          "prompt": "What helps Anna feel better?",
+          "answer": "Sharing family photos and talking with Marsha.",
+          "options": [
+            "Sharing family photos and talking with Marsha.",
+            "Leaving without talking.",
+            "Throwing away all her photos."
+          ],
+          "explanation": "Anna cảm ơn Marsha đã lắng nghe và nói mình thấy khá hơn sau khi xem ảnh, kể về gia đình."
+        }
+      ],
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Source page embedded player is credited to VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160,
+          180,
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "note": "Official original course drama. Page copyright-credit fields contain no third-party attribution. Sampled frames show VOA cast dialogue, original course graphics and family illustrations; no AP, Reuters or AFP credit observed. Only the continuous conversation is retained; subsequent family-tree narration is excluded."
+      },
+      "transcriptReview": "Compared official Conversation text with Whisper base.en output and sampled burned-in captions; retained repeat-and-speak practice is transcribed too. Segment boundaries and clip limits are ASR estimates, not a claimed manual listening audit.",
+      "coverTimestamp": 40,
+      "coverAlt": "Anna và Marsha trò chuyện trong công viên",
+      "coverReview": "Frame40s shows the two VOA actors talking in the park; actual scene from this dialogue, not a generic family portrait."
+    },
+    {
+      "id": "ef2-video-voa-14",
+      "title": "How About This? — VOA clothing dialogue",
+      "level": "A2",
+      "topic": "Trang phục",
+      "scene": "home",
+      "description": "Phim hội thoại học tiếng Anh do VOA sản xuất: Anna và nhân vật Genie thử các trang phục đi nhà hát. Đoạn phim giữ cả phần nghe–nói lặp lại có trong bản gốc. Mốc phụ đề là ước lượng ASR; không tuyên bố đã kiểm âm thủ công.",
+      "targetWordIds": [
+        "ef2-clothes-jeans",
+        "ef2-clothes-dress",
+        "lib-word-clothes-shirt",
+        "ef2-clothes-skirt",
+        "ef2-clothes-tie",
+        "ef2-clothes-belt",
+        "ef2-clothes-jacket"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-14-how-about-this/3323771.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/3/3d/3d8d63a8-2984-4469-9737-d34b0d519506_240p.mp4?cb=edc3fa9f5",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-14.mp4",
+      "originalSha256": "103a122a621bd6c2a1e70a676b7d493abe686e03257cd63b530e52a2e7494abf",
+      "clipStart": 28.6,
+      "clipEnd": 280.56,
+      "segments": [
+        {
+          "start": 28.6,
+          "end": 38.08,
+          "en": "Anna: Tonight I am going to the theater with my friends. But I don't know what clothes to wear. Maybe this magazine can help.",
+          "vi": "Anna: Tối nay mình sẽ đến nhà hát với bạn bè. Nhưng mình không biết nên mặc gì. Có lẽ tạp chí này giúp được."
+        },
+        {
+          "start": 38.08,
+          "end": 45.1,
+          "en": "Anna: Her clothes are beautiful! I really want a friend like her to help me.",
+          "vi": "Anna: Quần áo của cô ấy đẹp quá! Mình thật sự muốn có người bạn như cô ấy giúp."
+        },
+        {
+          "start": 45.1,
+          "end": 58.68,
+          "en": "Anna: Who are you? Genie: I am Genie! You want help. I am here to help you find the right clothes!",
+          "vi": "Anna: Bạn là ai? Genie: Mình là Genie! Bạn muốn được giúp. Mình ở đây để giúp bạn tìm quần áo phù hợp!"
+        },
+        {
+          "start": 58.68,
+          "end": 71.56,
+          "en": "Anna: Awesome! How about jeans and a T-shirt? Genie: No! Jeans and a T-shirt are too casual. How about something more formal? Anna: Sure!",
+          "vi": "Anna: Tuyệt! Quần jean với áo phông thì sao? Genie: Không! Quần jean và áo phông quá xuề xòa. Thử thứ gì trang trọng hơn nhé? Anna: Được!"
+        },
+        {
+          "start": 71.56,
+          "end": 92.56,
+          "en": "Anna: Wow! Genie, this dress is beautiful. But it's not the right size. It's too small. Genie: Yes, it is too small. But green looks great on you. Anna: Thanks.",
+          "vi": "Anna: Chà! Genie, váy này đẹp quá. Nhưng không đúng cỡ. Nó nhỏ quá. Genie: Đúng, nhỏ quá. Nhưng màu xanh lá rất hợp với bạn. Anna: Cảm ơn."
+        },
+        {
+          "start": 92.56,
+          "end": 100.12,
+          "en": "Genie: Take off the green dress. Let's try a green shirt and a skirt.",
+          "vi": "Genie: Cởi chiếc váy xanh ra. Thử áo sơ mi xanh với chân váy nhé."
+        },
+        {
+          "start": 100.12,
+          "end": 123.28,
+          "en": "Practice voice: Listen. Anna: How about jeans and a T-shirt? Practice voice: Speak. [Speaking pause.] Practice voice: Listen. Genie: Let's try a green shirt and a skirt. Practice voice: Speak. [Speaking pause.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Anna: Quần jean và áo phông thì sao? Giọng hướng dẫn: Hãy nói. [Khoảng dừng luyện nói.] Giọng hướng dẫn: Hãy nghe. Genie: Thử áo sơ mi xanh với chân váy nhé. Giọng hướng dẫn: Hãy nói. [Khoảng dừng luyện nói.]"
+        },
+        {
+          "start": 123.28,
+          "end": 150.44,
+          "en": "Anna: Oh, Genie! This green shirt is too large and this orange skirt is too orange. Genie: Yes, the right size for you is medium. Let's try again.",
+          "vi": "Anna: Ôi Genie! Áo sơ mi xanh này rộng quá, còn chân váy cam này cam quá. Genie: Đúng, cỡ phù hợp với bạn là cỡ vừa. Thử lại nhé."
+        },
+        {
+          "start": 150.44,
+          "end": 163.04,
+          "en": "Anna: Oh, I don't like this outfit. Genie: No. That does not match. Anna: Nothing.",
+          "vi": "Anna: Ôi, mình không thích bộ này. Genie: Không. Chúng không hợp nhau. Anna: Chẳng có gì."
+        },
+        {
+          "start": 163.04,
+          "end": 181.4,
+          "en": "Anna: These clothes are formal: a suit jacket, a dress shirt and a tie! They look great! Genie: Those clothes look great for a man! Something is wrong.",
+          "vi": "Anna: Những món này trang trọng: áo vét, sơ mi trang trọng và cà vạt! Trông tuyệt! Genie: Những món đó hợp với một người đàn ông! Có gì đó không đúng."
+        },
+        {
+          "start": 181.4,
+          "end": 196.6,
+          "en": "Anna: Let me see. There. Now try. Genie: Oh. Thanks! Now these clothes look great on you!",
+          "vi": "Anna: Để mình xem. Đó. Giờ thử đi. Genie: Ồ, cảm ơn! Giờ bộ quần áo này trông rất hợp với bạn!"
+        },
+        {
+          "start": 196.6,
+          "end": 208.48,
+          "en": "Anna: They do! Um, Genie, can you put on a gold belt? Genie: Sure! That looks great.",
+          "vi": "Anna: Đúng vậy! Ừm Genie, bạn có thể đeo thêm một chiếc thắt lưng màu vàng không? Genie: Được chứ! Trông đẹp lắm."
+        },
+        {
+          "start": 208.48,
+          "end": 220.6,
+          "en": "Anna: Can you put on a jacket? Genie: Why not? Anna: I love the jacket! How about a hat? Genie: Why not?",
+          "vi": "Anna: Bạn mặc thêm áo khoác được không? Genie: Sao lại không? Anna: Mình rất thích chiếc áo khoác! Còn mũ thì sao? Genie: Sao lại không?"
+        },
+        {
+          "start": 220.6,
+          "end": 257.28,
+          "en": "Practice voice: Listen. Anna: I don't like this outfit. Practice voice: Speak. [Speaking pause.] Practice voice: Listen. Genie: These clothes look great on you. Practice voice: Speak. [Speaking pause.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Anna: Mình không thích bộ quần áo này. Giọng hướng dẫn: Hãy nói. [Khoảng dừng luyện nói.] Giọng hướng dẫn: Hãy nghe. Genie: Bộ quần áo này rất hợp với bạn. Giọng hướng dẫn: Hãy nói. [Khoảng dừng luyện nói.]"
+        },
+        {
+          "start": 257.28,
+          "end": 264,
+          "en": "Genie: Take off the hat. That's better.",
+          "vi": "Genie: Bỏ mũ ra. Thế tốt hơn."
+        },
+        {
+          "start": 264,
+          "end": 280.56,
+          "en": "Anna: Genie, these clothes look and feel great! Let's go to the theater! Genie: Sorry, Anna. I have to help other friends. Go to the magazine if you want me to help again. Anna: Thanks, Genie. Sure thing. Goodbye! Genie: Goodbye!",
+          "vi": "Anna: Genie, bộ này trông đẹp và mặc cũng dễ chịu! Đến nhà hát thôi! Genie: Xin lỗi Anna. Mình phải giúp những người bạn khác. Hãy tìm đến tạp chí nếu muốn mình giúp nữa. Anna: Cảm ơn Genie. Chắc chắn rồi. Tạm biệt! Genie: Tạm biệt!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Anna want help?",
+          "answer": "She does not know what to wear to the theater.",
+          "options": [
+            "She does not know what to wear to the theater.",
+            "She has lost her apartment keys.",
+            "She needs to repair a bus."
+          ],
+          "explanation": "Anna định tới nhà hát nhưng chưa biết chọn trang phục."
+        },
+        {
+          "prompt": "Why does Genie reject jeans and a T-shirt?",
+          "answer": "They are too casual.",
+          "options": [
+            "They are too casual.",
+            "They are the wrong colour in every situation.",
+            "They are too large for the room."
+          ],
+          "explanation": "Genie nói quần jean và áo phông quá xuề xòa cho lựa chọn đang tìm."
+        },
+        {
+          "prompt": "What is wrong with the first green dress?",
+          "answer": "It is too small.",
+          "options": [
+            "It is too small.",
+            "It is too large.",
+            "It has a broken zip."
+          ],
+          "explanation": "Anna và Genie đều xác nhận chiếc váy xanh đầu quá nhỏ."
+        },
+        {
+          "prompt": "Which size does Genie say is right for Anna?",
+          "answer": "Medium.",
+          "options": [
+            "Medium.",
+            "Extra small.",
+            "Extra large."
+          ],
+          "explanation": "Genie nói rõ cỡ phù hợp là medium, tức cỡ vừa."
+        },
+        {
+          "prompt": "Which belt does Anna request?",
+          "answer": "A gold belt.",
+          "options": [
+            "A gold belt.",
+            "A blue belt.",
+            "A broken leather belt."
+          ],
+          "explanation": "Anna hỏi về một chiếc thắt lưng màu vàng."
+        },
+        {
+          "prompt": "What does Genie finally say about the hat?",
+          "answer": "Take it off.",
+          "options": [
+            "Take it off.",
+            "Keep two hats on.",
+            "Give it to the bus driver."
+          ],
+          "explanation": "Sau khi thử mũ, Genie bảo bỏ ra vì như vậy tốt hơn."
+        }
+      ],
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official course page embeds a player credited to VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160,
+          180,
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "note": "Original staged VOA teaching dialogue with cast and course graphics. Page copyright-credit fields have no third-party attribution; sampled video frames show no AP, Reuters or AFP credit. General course intro and closing monologue are excluded; continuous clothing dialogue and its practice prompts are retained."
+      },
+      "transcriptReview": "Official page conversation compared with Whisper base.en output and sampled burned-in captions. Additional audible Listen/Speak prompts are retained. Exact segment/clip boundaries remain ASR estimates, not a manual listening audit.",
+      "coverTimestamp": 140,
+      "coverAlt": "Anna và Genie thử trang phục trong căn bếp",
+      "coverReview": "Frame140s shows Anna and Genie in the original staged clothing dialogue; both actors and their clothes are visible."
+    },
+    {
+      "id": "ef2-video-voa-11",
+      "title": "This Is My Neighborhood — VOA errands dialogue",
+      "level": "A2",
+      "topic": "Đời sống",
+      "scene": "travel",
+      "description": "Đoạn phim hội thoại nguyên bản của VOA về trả sách, gửi thư và tìm ngân hàng. Dùng lần hội thoại liên tục ở phần xem lại, không thay hình tĩnh cho video. Bản dịch đầy đủ; mốc phụ đề ước lượng bằng ASR.",
+      "targetWordIds": [
+        "neighborhood",
+        "ef2-school-book",
+        "lib-word-study-library",
+        "lib-word-city-street",
+        "lib-word-city-corner",
+        "lib-word-shopping-cash",
+        "ef2-travel-bank-money",
+        "lib-word-home-family"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-11-this-is-my-neighborhood/3293986.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2016/05/9/93/932ae001-a462-4158-8e25-399289a46ec9_mobile.mp4?cb=ecfb9e1b9",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-11.mp4",
+      "originalSha256": "2775f4d59dcb9674919b673cb46f584006c17e8aa219548d346942fffeef8950",
+      "clipStart": 174.92,
+      "clipEnd": 299.76,
+      "segments": [
+        {
+          "start": 174.92,
+          "end": 189.04,
+          "en": "Anna: Hello! D.C. is a city for walking. In our neighborhood, I can do all my errands. Marsha, before we get ice cream, I need to return three books to the library.",
+          "vi": "Anna: Xin chào! D.C. là thành phố thích hợp để đi bộ. Trong khu phố, mình làm được mọi việc lặt vặt cần thiết. Marsha, trước khi ăn kem, mình cần trả ba cuốn sách cho thư viện."
+        },
+        {
+          "start": 189.04,
+          "end": 198.72,
+          "en": "Anna: Where is the library? Marsha: It is on this street, on the corner. Anna: Awesome! Marsha: Let's go!",
+          "vi": "Anna: Thư viện ở đâu? Marsha: Nó ở trên phố này, ngay góc đường. Anna: Tuyệt! Marsha: Đi thôi!"
+        },
+        {
+          "start": 198.72,
+          "end": 214.32,
+          "en": "Anna: Marsha, I can return the books here. Marsha: Anna, what are those in the books? Anna: Marsha, these are letters to my family and friends back home.",
+          "vi": "Anna: Marsha, mình trả sách ở đây được. Marsha: Anna, những thứ trong sách là gì? Anna: Marsha, đây là thư cho gia đình và bạn bè ở quê nhà."
+        },
+        {
+          "start": 214.32,
+          "end": 234.32,
+          "en": "Anna: Four letters! Is there a post office near here? Marsha: Um, no. The post office is far from here. But there is a mailbox across from the store. Anna: Awesome! Let's go!",
+          "vi": "Anna: Bốn lá thư! Gần đây có bưu điện không? Marsha: Ừm, không. Bưu điện ở xa đây. Nhưng có hòm thư đối diện cửa hàng. Anna: Tuyệt! Đi thôi!"
+        },
+        {
+          "start": 234.32,
+          "end": 253.52,
+          "en": "Anna: Marsha, now I need to buy stamps. Marsha: Do you have cash? Anna: No. Is there a bank near here? Marsha: There is a bank behind you. Anna: Thanks, Marsha. You know our neighborhood so well.",
+          "vi": "Anna: Marsha, giờ mình cần mua tem. Marsha: Bạn có tiền mặt không? Anna: Không. Gần đây có ngân hàng không? Marsha: Có ngân hàng ngay sau bạn. Anna: Cảm ơn Marsha. Bạn biết khu phố của chúng ta rõ thật."
+        },
+        {
+          "start": 253.52,
+          "end": 262.4,
+          "en": "Anna: Now I have cash. I can buy stamps. Marsha: That store sells stamps. Anna: Wait here.",
+          "vi": "Anna: Giờ mình có tiền mặt rồi, có thể mua tem. Marsha: Cửa hàng đó bán tem. Anna: Chờ ở đây nhé."
+        },
+        {
+          "start": 262.4,
+          "end": 279.76,
+          "en": "Anna: I have stamps. Marsha: Wow, you're fast. Anna: Thank you, thank you, letters, for sending my words, my love to my family and friends back home.",
+          "vi": "Anna: Mình có tem rồi. Marsha: Chà, bạn nhanh thật. Anna: Cảm ơn, cảm ơn những lá thư đã mang lời nói và tình yêu của mình tới gia đình, bạn bè ở quê nhà."
+        },
+        {
+          "start": 279.76,
+          "end": 292.72,
+          "en": "Marsha: Do you have more cash? Anna: I do! Marsha and Anna: Ice cream! Anna: I love my new neighborhood! Everything is near our apartment.",
+          "vi": "Marsha: Bạn còn tiền mặt không? Anna: Có! Marsha và Anna: Kem! Anna: Mình rất thích khu phố mới! Mọi thứ đều gần căn hộ của chúng ta."
+        },
+        {
+          "start": 292.72,
+          "end": 299.76,
+          "en": "Anna: Even hair salons and ice cream! Until next time!",
+          "vi": "Anna: Kể cả tiệm làm tóc và kem! Hẹn lần sau!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What must Anna do before getting ice cream?",
+          "answer": "Return three library books.",
+          "options": [
+            "Return three library books.",
+            "Buy a new apartment.",
+            "Find a train ticket."
+          ],
+          "explanation": "Anna nói cần trả ba cuốn sách trước khi đi ăn kem."
+        },
+        {
+          "prompt": "Where is the library?",
+          "answer": "On this street, on the corner.",
+          "options": [
+            "On this street, on the corner.",
+            "Inside the bank.",
+            "Far beyond the airport."
+          ],
+          "explanation": "Marsha chỉ thư viện ở trên phố này, ngay góc đường."
+        },
+        {
+          "prompt": "How many letters does Anna have?",
+          "answer": "Four.",
+          "options": [
+            "Four.",
+            "Three.",
+            "One."
+          ],
+          "explanation": "Anna nói rõ four letters; ba là số sách cần trả."
+        },
+        {
+          "prompt": "Where is the mailbox?",
+          "answer": "Across from the store.",
+          "options": [
+            "Across from the store.",
+            "Inside Anna's apartment.",
+            "Behind the theater."
+          ],
+          "explanation": "Marsha nói có hòm thư đối diện cửa hàng."
+        },
+        {
+          "prompt": "Why does Anna look for a bank?",
+          "answer": "She needs cash to buy stamps.",
+          "options": [
+            "She needs cash to buy stamps.",
+            "She wants to borrow library books there.",
+            "She has lost her family photos."
+          ],
+          "explanation": "Anna chưa có tiền mặt để mua tem nên hỏi ngân hàng."
+        },
+        {
+          "prompt": "What does the store sell that Anna needs?",
+          "answer": "Stamps.",
+          "options": [
+            "Stamps.",
+            "Library cards.",
+            "Train tickets."
+          ],
+          "explanation": "Marsha xác nhận cửa hàng đó bán tem."
+        }
+      ],
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page and embedded video player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Sampled video shows the VOA cast acting an original neighbourhood dialogue, practical locations and course captions. Page copyright-credit fields contain no third-party attribution; no AP, Reuters or AFP credit observed in reviewed frames. The complete continuous replay conversation is retained."
+      },
+      "transcriptReview": "Official Conversation text compared with Whisper base.en full-video output and word-level pass, plus sampled burned-in captions. The replay has no inserted practice speech; it is retained continuously. Timing remains automatic estimates, not a claimed human listening audit.",
+      "coverTimestamp": 200,
+      "coverAlt": "Anna và Marsha đứng ngoài thư viện với sách",
+      "coverReview": "Frame200s shows both VOA actors outside the library during the replay dialogue; Anna is carrying books."
+    },
+    {
+      "id": "ef2-video-voa-18",
+      "title": "She Always Does That — fictional VOA newsroom exercise",
+      "level": "A2",
+      "topic": "Cảm xúc",
+      "scene": "office",
+      "description": "Kịch hội thoại học tiếng Anh của VOA về phân biệt cảm xúc và sự kiện khi luyện đọc tin. Các bản tin trong kịch bản là hư cấu để dạy ngôn ngữ, không phải tin thời sự đã xác minh. Giữ phần luyện nói; phụ đề được so văn bản nguồn và ASR.",
+      "targetWordIds": [
+        "lib-word-feelings-nervous",
+        "lib-word-feelings-feeling",
+        "lib-word-feelings-sad",
+        "lib-word-feelings-happy",
+        "ef2-school-book",
+        "ef2-family-mother",
+        "ef2-family-grandmother",
+        "lib-word-study-library"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-18-she-always-does-that/3357748.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/a/aa/aa81937e-fc02-4d62-9f34-e8b432538615_240p.mp4?cb=edc3fb36f",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-18.mp4",
+      "originalSha256": "4056eafed5f041825a06a8320c4035af379b30b66c3fa92321372d3d4ab881c3",
+      "clipStart": 15,
+      "clipEnd": 295.08,
+      "segments": [
+        {
+          "start": 15,
+          "end": 30.74,
+          "en": "Anna: Hello from Washington, D.C.! Today at work I am reading the news for the first time. I am really nervous, but my boss, Ms. Weaver, is here to help me.",
+          "vi": "Anna: Xin chào từ Washington, D.C.! Hôm nay ở chỗ làm, lần đầu mình đọc tin. Mình rất hồi hộp, nhưng sếp là cô Weaver ở đây để giúp."
+        },
+        {
+          "start": 30.74,
+          "end": 49.4,
+          "en": "Caty: Now, Anna, remember. When we read the news, we are always reading facts. We never show our feelings. Anna: Sure thing, Ms. Weaver. Caty: Great. Are you ready? Anna: Yes. Caty: Okay, let's try the first story!",
+          "vi": "Caty: Anna, nhớ nhé. Khi đọc tin, chúng ta luôn đọc sự kiện. Không thể hiện cảm xúc. Anna: Vâng, cô Weaver. Caty: Tốt. Sẵn sàng chưa? Anna: Rồi ạ. Caty: Được, thử tin đầu nhé!"
+        },
+        {
+          "start": 49.4,
+          "end": 70.48,
+          "en": "Anna: Hello, and welcome to The News. A new book is very popular with children and families. This is it. It is about a lost duckling. The duck's mother cannot find him.",
+          "vi": "Anna: Xin chào, mời đến với The News. Một cuốn sách mới rất được trẻ em và gia đình yêu thích. Đây là cuốn sách. Nó kể về vịt con bị lạc. Mẹ vịt không tìm thấy con."
+        },
+        {
+          "start": 70.48,
+          "end": 91.28,
+          "en": "Caty: Stop! Anna, when you say the words duck and duckling, you look really sad. Anna: I do? Caty: Yes. Sad is a feeling. Anna: Sad is not a fact. Sorry. Let me try again. Caty: Okay, she's trying again! And go.",
+          "vi": "Caty: Dừng! Anna, khi nói vịt và vịt con, em trông rất buồn. Anna: Em thế ạ? Caty: Đúng. Buồn là cảm xúc. Anna: Buồn không phải sự kiện. Xin lỗi. Để em thử lại. Caty: Được, cô ấy thử lại! Bắt đầu."
+        },
+        {
+          "start": 91.28,
+          "end": 114.52,
+          "en": "[Short music.] Anna: Hello, and welcome to The News. A new book is very popular with children and families. This is it. It is about a lost duckling. The duck's mother cannot find him, but a family gives him a home.",
+          "vi": "[Nhạc ngắn.] Anna: Xin chào, mời đến với The News. Một cuốn sách mới rất được trẻ em và gia đình yêu thích. Đây là cuốn sách. Nó kể về vịt con bị lạc. Mẹ vịt không tìm thấy con, nhưng một gia đình cho nó mái nhà."
+        },
+        {
+          "start": 114.52,
+          "end": 129.24,
+          "en": "Caty: Stop! Anna, you are doing it again. Anna: This story is very sad. Caty: I have an idea. Let's read the second story. She's reading the second story. And go!",
+          "vi": "Caty: Dừng! Anna, em lại làm thế. Anna: Chuyện này buồn quá. Caty: Cô có ý này. Đọc tin thứ hai nhé. Cô ấy đọc tin thứ hai. Bắt đầu!"
+        },
+        {
+          "start": 129.24,
+          "end": 142.78,
+          "en": "Caty: Okay, let's try the first story. She's reading the second story. [Practice pause; bells.]",
+          "vi": "Caty: Được, thử tin đầu tiên nhé. Cô ấy đang đọc tin thứ hai. [Khoảng dừng luyện tập; tiếng chuông.]"
+        },
+        {
+          "start": 142.78,
+          "end": 158.24,
+          "en": "Anna: Hello, and welcome to The News. In Indiana, a grandmother is the first 80-year-old woman to win The Race Car 500. That is awesome!",
+          "vi": "Anna: Xin chào, mời đến với The News. Ở Indiana, một người bà là phụ nữ tám mươi tuổi đầu tiên thắng cuộc đua The Race Car 500. Tuyệt quá!"
+        },
+        {
+          "start": 158.24,
+          "end": 176.68,
+          "en": "Caty: Stop! Stop! Anna, please, no feelings. Anna: Right. But it is awesome that an 80-year-old grandmother wins a car race. Caty: Just the facts, Anna. Anna: [Sighs.] Right.",
+          "vi": "Caty: Dừng! Dừng! Anna, làm ơn, không cảm xúc. Anna: Vâng. Nhưng một người bà tám mươi tuổi thắng đua xe thì tuyệt thật. Caty: Chỉ sự kiện thôi, Anna. Anna: [Thở dài.] Vâng."
+        },
+        {
+          "start": 176.68,
+          "end": 201.72,
+          "en": "Anna: Hello, and welcome to The News. In Indiana, a grandmother is the first 80-year-old woman to win The Race Car 500. She rarely talks to reporters. But when she does, she often says, 'Nothing can stop me now!' I am very happy for her!",
+          "vi": "Anna: Xin chào, mời đến với The News. Ở Indiana, một người bà là phụ nữ tám mươi tuổi đầu tiên thắng The Race Car 500. Bà hiếm khi nói với phóng viên, nhưng khi nói, bà thường bảo: Giờ không gì ngăn được tôi! Em rất vui cho bà!"
+        },
+        {
+          "start": 201.72,
+          "end": 223.8,
+          "en": "Caty: Stop, stop, stop! Anna, you cannot say you are happy. Anna: But I am happy. Caty: But you can't say it. Anna: Why? Caty: This is The News. Happy and sad are feelings. You can't have them in The News. Anna: Oh, okay. I got it.",
+          "vi": "Caty: Dừng, dừng! Anna, em không được nói mình vui. Anna: Nhưng em vui mà. Caty: Nhưng không được nói ra. Anna: Vì sao? Caty: Đây là The News. Vui và buồn là cảm xúc, không được có trong The News. Anna: Ồ, được. Em hiểu rồi."
+        },
+        {
+          "start": 223.8,
+          "end": 238.42,
+          "en": "Caty: Okay, let's try the third story. She's reading the third story! Let's try the third story. [Practice pause; bell.]",
+          "vi": "Caty: Được, thử tin thứ ba nhé. Cô ấy đang đọc tin thứ ba! Thử tin thứ ba nhé. [Khoảng dừng luyện tập; tiếng chuông.]"
+        },
+        {
+          "start": 238.42,
+          "end": 263,
+          "en": "Anna: Hello, and welcome to The News. City politicians in Big Town are using city money to have a big party on a cruise ship. They are taking money for the party from the children's library. What?! That makes me very angry.",
+          "vi": "Anna: Xin chào, mời đến với The News. Các chính trị gia ở Big Town đang dùng tiền thành phố tổ chức tiệc lớn trên tàu du lịch. Họ lấy tiền tiệc từ thư viện trẻ em. Gì cơ?! Điều đó làm em rất giận."
+        },
+        {
+          "start": 263,
+          "end": 284.64,
+          "en": "Caty: No, no, no! Anna, you cannot say you are angry! This is The News! Anna: What can I do, Ms. Weaver? Take out my feelings and put them here on the news desk? Caty: Yes. Yes, that's right! Now you've got it! Let's repeat the first story.",
+          "vi": "Caty: Không! Anna, em không được nói mình giận! Đây là The News! Anna: Em làm gì được, cô Weaver? Lấy cảm xúc ra đặt lên bàn tin tức ở đây à? Caty: Đúng. Đúng vậy! Giờ em hiểu rồi! Lặp lại tin đầu nhé."
+        },
+        {
+          "start": 284.64,
+          "end": 295.08,
+          "en": "Anna: This is going to be a very long day. Until next time! Hello, and welcome to The News.",
+          "vi": "Anna: Hôm nay sẽ là một ngày rất dài. Hẹn lần sau! Xin chào, mời đến với The News."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is Anna nervous at the start?",
+          "answer": "She is reading the news for the first time.",
+          "options": [
+            "She is reading the news for the first time.",
+            "She has lost her train ticket.",
+            "She is moving to Indiana."
+          ],
+          "explanation": "Anna nói đây là lần đầu mình đọc tin."
+        },
+        {
+          "prompt": "What does Ms. Weaver ask Anna to read?",
+          "answer": "Facts without showing her feelings.",
+          "options": [
+            "Facts without showing her feelings.",
+            "Only stories about food.",
+            "Her private diary."
+          ],
+          "explanation": "Cô Weaver yêu cầu đọc sự kiện và không biểu lộ cảm xúc."
+        },
+        {
+          "prompt": "What is the first practice story about?",
+          "answer": "A book about a lost duckling.",
+          "options": [
+            "A book about a lost duckling.",
+            "A real weather emergency.",
+            "A new railway bridge."
+          ],
+          "explanation": "Tin luyện tập đầu giới thiệu sách về vịt con bị lạc."
+        },
+        {
+          "prompt": "How does Anna react to the fictional grandmother racing story?",
+          "answer": "She says it is awesome and feels happy.",
+          "options": [
+            "She says it is awesome and feels happy.",
+            "She says it is boring.",
+            "She refuses to read any words."
+          ],
+          "explanation": "Anna khen chuyện đua xe tuyệt vời và nói vui cho người bà."
+        },
+        {
+          "prompt": "In the fictional third practice story, where is the party money taken from?",
+          "answer": "The children's library.",
+          "options": [
+            "The children's library.",
+            "Anna's salary.",
+            "A family restaurant."
+          ],
+          "explanation": "Lời đọc trong kịch bản nói lấy tiền từ thư viện trẻ em."
+        },
+        {
+          "prompt": "What does Ms. Weaver suggest at the end?",
+          "answer": "Repeat the first story.",
+          "options": [
+            "Repeat the first story.",
+            "Cancel every future show.",
+            "Ask Anna to buy a race car."
+          ],
+          "explanation": "Cuối đoạn, cô Weaver bảo lặp lại tin đầu."
+        }
+      ],
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original VOA course page and embedded player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Original filmed teaching drama, not a news report. Page copyright-credit fields have no third-party attribution. Sampled frames show VOA cast, stage newsroom and course story graphics; no AP, Reuters or AFP credit observed. Original course intro montage is excluded."
+      },
+      "transcriptReview": "Official Conversation text compared with Whisper base.en output and sampled burned-in captions. The third fictional practice story and repeated practice lines omitted from the page excerpt are included from actual video ASR/captions. Boundaries are automatic estimates, not a manual listening audit.",
+      "coverTimestamp": 80,
+      "coverAlt": "Anna và cô Weaver trong trường quay bản tin giả định",
+      "coverReview": "Frame80s shows Anna and Ms. Weaver facing each other in the fictional newsroom; actual cast dialogue, with no stock story photograph used as the cover."
+    },
+    {
+      "id": "ef2-video-voa-20",
+      "title": "What Can You Do? — VOA skills dialogue",
+      "level": "A2",
+      "topic": "Công việc",
+      "scene": "cafe",
+      "description": "Hội thoại diễn xuất gốc của VOA: Anna giúp Pete nhận ra kỹ năng qua các câu hỏi can/cannot. Giữ phần phát lại luyện nói trong đoạn phim liên tục. Phụ đề đối chiếu văn bản nguồn, ASR và các khung hình có chữ.",
+      "targetWordIds": [
+        "lib-word-study-skill",
+        "lib-word-feelings-sad",
+        "lib-word-feelings-feeling",
+        "lib-word-home-cook",
+        "lib-word-food-restaurant",
+        "ef2-travel-bus",
+        "lib-word-sport-race"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-20-what-can-you-do/3384429.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2016/06/5/5d/5d078c81-3fa1-4101-9d0f-9cbab2c671ce_mobile.mp4?cb=ecfb9e1dc",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-20.mp4",
+      "originalSha256": "76b4e9180e0b6690edda91a4f2a4a304fa33757471caa015bedcc344e996ea4b",
+      "clipStart": 46.94,
+      "clipEnd": 278.56,
+      "segments": [
+        {
+          "start": 46.94,
+          "end": 66.84,
+          "en": "Pete: Hi, Anna. Anna: You look different. Your beard is really big. Pete: You don't like it, do you? Anna: No, no. You just look different. So what's wrong? You look sad.",
+          "vi": "Pete: Chào Anna. Anna: Bạn trông khác quá. Râu của bạn rất dài. Pete: Bạn không thích phải không? Anna: Không, không. Chỉ là trông khác thôi. Có chuyện gì vậy? Bạn có vẻ buồn."
+        },
+        {
+          "start": 66.84,
+          "end": 85.64,
+          "en": "Pete: I don't have a job. Anna: Sorry, I can't hear you. Pete: I do not have a job! Anna: Oh, I'm sorry to hear that, Pete. Pete: I don't have a skill. Anna: Everyone has a skill. You need to find yours.",
+          "vi": "Pete: Mình không có việc. Anna: Xin lỗi, mình không nghe rõ. Pete: Mình không có việc! Anna: Ồ, mình rất tiếc khi nghe thế, Pete. Pete: Mình chẳng có kỹ năng. Anna: Ai cũng có kỹ năng. Bạn cần tìm ra kỹ năng của mình."
+        },
+        {
+          "start": 85.64,
+          "end": 95.68,
+          "en": "Pete: I don't know, Anna. Anna: Pete, I am good at asking questions. Let me ask you some. Pete: Really, Anna? Can you help me?",
+          "vi": "Pete: Mình không biết nữa, Anna. Anna: Pete, mình giỏi đặt câu hỏi. Để mình hỏi vài câu nhé. Pete: Thật sao Anna? Bạn giúp mình được không?"
+        },
+        {
+          "start": 95.68,
+          "end": 105.44,
+          "en": "[Practice replay.] Anna: I can't hear you. [On-screen speaking practice and pause.]",
+          "vi": "[Phát lại để luyện tập.] Anna: Mình không nghe rõ bạn. [Hướng dẫn luyện nói trên màn hình và khoảng dừng.]"
+        },
+        {
+          "start": 105.44,
+          "end": 110.44,
+          "en": "Anna: Yes, I can. Let me help. Pete: Sure, Anna. Maybe you can help me.",
+          "vi": "Anna: Có, mình có thể. Để mình giúp. Pete: Được Anna. Có lẽ bạn giúp được mình."
+        },
+        {
+          "start": 110.44,
+          "end": 134.4,
+          "en": "Anna: Can you write code? Pete: Sure, C-O-L-D. How is this going to help? Anna: No, not cold. Code, you know, for making phone apps or websites. You can make tons of money writing code. Pete: Tons of money? But I can't code.",
+          "vi": "Anna: Bạn viết mã được không? Pete: Được, C-O-L-D. Việc này giúp gì? Anna: Không, không phải cold. Code, mã để làm ứng dụng điện thoại hoặc trang web ấy. Viết mã có thể kiếm rất nhiều tiền. Pete: Rất nhiều tiền à? Nhưng mình không biết lập trình."
+        },
+        {
+          "start": 134.4,
+          "end": 154.88,
+          "en": "Anna: Next question. Can you drive? Pete: Do you mean drive a race car? It's really hard to be a race car driver. First, you need a race car. Anna: No, I mean drive a taxi or drive a bus. Pete: No, I always fall asleep when I drive. Anna: Oh, that's not good.",
+          "vi": "Anna: Câu tiếp. Bạn lái xe được không? Pete: Ý bạn là xe đua? Làm tay đua khó lắm. Trước hết phải có xe đua. Anna: Không, ý mình là taxi hoặc xe buýt. Pete: Không, mình luôn ngủ gật khi lái. Anna: Ồ, vậy không tốt."
+        },
+        {
+          "start": 154.88,
+          "end": 176.06,
+          "en": "[Practice replay.] Pete: Do you mean drive a race car? Anna: No, I mean drive a taxi or bus. [Speaking pause; brief music.]",
+          "vi": "[Phát lại để luyện tập.] Pete: Ý bạn là lái xe đua? Anna: Không, ý mình là lái taxi hoặc xe buýt. [Khoảng dừng luyện nói; nhạc ngắn.]"
+        },
+        {
+          "start": 176.06,
+          "end": 195.9,
+          "en": "Anna: Next question. Can you teach? You can be a teacher in a school. Pete: No, I cannot teach. Anna: Can you cook? You can be a chef in a restaurant. [Brief music.]",
+          "vi": "Anna: Câu tiếp. Bạn dạy được không? Bạn có thể làm giáo viên ở trường. Pete: Không, mình không dạy được. Anna: Bạn nấu ăn được không? Bạn có thể làm đầu bếp ở nhà hàng. [Nhạc ngắn.]"
+        },
+        {
+          "start": 195.9,
+          "end": 219,
+          "en": "Pete: No, I can't code! I can't teach! I can't cook! Anna, I can't do anything. This is sad. I'm gonna write about my feelings in my blog. Anna: You write a blog? Pete: Yeah, I write a blog.",
+          "vi": "Pete: Không, mình không lập trình được! Không dạy được! Không nấu được! Anna, mình chẳng làm được gì. Buồn thật. Mình sẽ viết về cảm xúc trên blog. Anna: Bạn viết blog à? Pete: Ừ, mình viết blog."
+        },
+        {
+          "start": 219,
+          "end": 241.36,
+          "en": "Anna: How many followers do you have? Pete: I don't know. 59,538. Anna: Pete, that's a lot of followers! You can make money writing. Pete: Writing is easy. Everyone can write. Anna: Not everyone can write well. You can be a writer!",
+          "vi": "Anna: Bạn có bao nhiêu người theo dõi? Pete: Mình không biết. 59.538. Anna: Pete, nhiều người theo dõi lắm đó! Bạn có thể kiếm tiền bằng viết. Pete: Viết dễ mà. Ai cũng viết được. Anna: Không phải ai cũng viết hay. Bạn có thể làm nhà văn!"
+        },
+        {
+          "start": 241.36,
+          "end": 256.56,
+          "en": "Pete: I can be a writer. I can be a writer! I can be a writer! Thanks, Anna. Marsha: Hi, Pete. Hi, Anna. Pete: Hi, Marsha.",
+          "vi": "Pete: Mình có thể làm nhà văn. Mình có thể làm nhà văn! Có thể làm nhà văn! Cảm ơn Anna. Marsha: Chào Pete. Chào Anna. Pete: Chào Marsha."
+        },
+        {
+          "start": 256.56,
+          "end": 278.56,
+          "en": "Pete: Excuse me, I have to go. Marsha: Where are you going? Pete: I'm going to be a writer! Marsha: Good luck, Pete! He does know that it's not easy to be a writer, doesn't he?",
+          "vi": "Pete: Xin phép, mình phải đi. Marsha: Bạn đi đâu? Pete: Mình sẽ trở thành nhà văn! Marsha: Chúc may mắn, Pete! Anh ấy biết làm nhà văn không dễ, đúng không?"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Pete feel sad?",
+          "answer": "He does not have a job.",
+          "options": [
+            "He does not have a job.",
+            "He has missed a flight.",
+            "He has lost a race car."
+          ],
+          "explanation": "Pete nói mình không có việc làm."
+        },
+        {
+          "prompt": "How does Anna try to help?",
+          "answer": "She asks questions about his skills.",
+          "options": [
+            "She asks questions about his skills.",
+            "She writes his blog for him.",
+            "She gives him a taxi."
+          ],
+          "explanation": "Anna đặt câu hỏi để tìm kỹ năng Pete có."
+        },
+        {
+          "prompt": "Why is driving not a good option for Pete in the dialogue?",
+          "answer": "He says he falls asleep when driving.",
+          "options": [
+            "He says he falls asleep when driving.",
+            "He says he already owns a bus company.",
+            "He says he has never seen a road."
+          ],
+          "explanation": "Pete nói luôn ngủ gật khi lái xe."
+        },
+        {
+          "prompt": "What does Pete already write?",
+          "answer": "A blog about his feelings.",
+          "options": [
+            "A blog about his feelings.",
+            "Restaurant menus for Anna.",
+            "News scripts for Ms. Weaver."
+          ],
+          "explanation": "Pete nói sẽ viết cảm xúc trên blog mình."
+        },
+        {
+          "prompt": "How many followers does Pete say he has?",
+          "answer": "59,538.",
+          "options": [
+            "59,538.",
+            "538.",
+            "59."
+          ],
+          "explanation": "Con số Pete đưa ra là59.538 người theo dõi."
+        },
+        {
+          "prompt": "What job does Anna suggest after hearing about the blog?",
+          "answer": "Writer.",
+          "options": [
+            "Writer.",
+            "Race car driver.",
+            "Chef."
+          ],
+          "explanation": "Anna nhận ra khả năng viết của Pete và gợi ý làm nhà văn."
+        }
+      ],
+      "coverTimestamp": 110,
+      "coverAlt": "Anna và Pete trò chuyện tại bàn trong quán",
+      "coverReview": "Frame110s shows Anna and Pete at the cafe table during the skills conversation; actual dialogue scene, not a stock workplace image.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          85,
+          90,
+          95,
+          98,
+          100,
+          103,
+          106,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Reviewed frames show the VOA cast performing the original cafe scene and course practice graphics. Page copyright-credit fields have no third-party attribution; no AP, Reuters or AFP credit observed. Retained continuous conversation excludes general intro/outro."
+      },
+      "transcriptReview": "Official Conversation text compared with Whisper base.en output and burned-in captions; detailed frames85–110 confirm an extra replay of I cannot hear you omitted from the page transcript. Replay is retained and labelled, including practice pauses. Boundaries remain automatic estimates, not a manual listening audit."
+    },
+    {
+      "id": "ef2-video-voa-19",
+      "title": "When Do I Start? — VOA work assignment dialogue",
+      "level": "A2",
+      "topic": "Công việc",
+      "scene": "office",
+      "description": "Kịch hội thoại học tiếng Anh của VOA: Anna hiểu nhầm tin thay đổi công việc rồi nhận nhiệm vụ làm chương trình trẻ em. Giữ cuộc gọi, hội thoại và các lượt luyện nói thực có trong video. Mốc phụ đề ước lượng bằng ASR.",
+      "targetWordIds": [
+        "lib-word-travel-arrive",
+        "lib-word-study-skill",
+        "lib-word-feelings-feeling",
+        "lib-word-weather-sunny",
+        "lib-word-education-assignment"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-19-when-do-you-start/3357760.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/8/87/87817c7f-1ceb-47ae-9e56-c90081179223_240p.mp4?cb=edc3fb68f",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-19.mp4",
+      "originalSha256": "f3bd377a22475ba4c8f139acb62f46770aec8d4416e2b9a2d36f8d35a6ccdda4",
+      "clipStart": 15,
+      "clipEnd": 292.8,
+      "segments": [
+        {
+          "start": 15,
+          "end": 45.88,
+          "en": "Anna: Hi there! Summer in Washington, D.C. is hot and sunny. I always ride the Metro to work. Riding the Metro is cool and fast. But today it's closed. So I am walking to work.",
+          "vi": "Anna: Chào bạn! Mùa hè ở Washington, D.C. nóng và có nắng. Mình luôn đi Metro tới chỗ làm. Đi Metro mát và nhanh, nhưng hôm nay đóng cửa nên mình đang đi bộ đi làm."
+        },
+        {
+          "start": 45.88,
+          "end": 63.88,
+          "en": "Anna: Ms. Weaver, I am late this morning. The Metro is closed, so I am walking to work. Caty: That's too bad. It's really hot today. Anna: Yes, it is. Caty: When you arrive, please come to my office. I have important news to tell you.",
+          "vi": "Anna: Cô Weaver, sáng nay em tới muộn. Metro đóng cửa nên em đang đi bộ. Caty: Tiếc quá. Hôm nay thật nóng. Anna: Vâng, đúng vậy. Caty: Khi tới, em vào phòng cô nhé. Cô có tin quan trọng muốn nói."
+        },
+        {
+          "start": 63.88,
+          "end": 81.6,
+          "en": "Anna: Of course. Goodbye. My boss has news for me. The question is: is it good news or bad news?",
+          "vi": "Anna: Tất nhiên ạ. Tạm biệt. Sếp có tin cho mình. Câu hỏi là: tin tốt hay xấu?"
+        },
+        {
+          "start": 81.6,
+          "end": 106.96,
+          "en": "Practice voice: Listen. Anna: The Metro is closed. Practice voice: Now you try it. [Speaking pause.] Practice voice: Listen. Caty: That's too bad. [Speaking pause.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Anna: Metro đóng cửa. Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng luyện nói.] Giọng hướng dẫn: Hãy nghe. Caty: Tiếc quá. [Khoảng dừng luyện nói.]"
+        },
+        {
+          "start": 106.96,
+          "end": 134.4,
+          "en": "Anna: Hello, Ms. Weaver. Caty: Anna, I have good news and I have bad news. Which do you want to hear first? Anna: The good news. No, okay, the bad news.",
+          "vi": "Anna: Chào cô Weaver. Caty: Anna, cô có tin tốt và xấu. Em muốn nghe tin nào trước? Anna: Tin tốt. Không, được rồi, tin xấu."
+        },
+        {
+          "start": 134.4,
+          "end": 150.6,
+          "en": "Caty: The bad news is you are not good at reading the news. Anna: Oh. I am very sorry to hear that. Caty: So, starting next month, you will not read the news.",
+          "vi": "Caty: Tin xấu là em không giỏi đọc tin. Anna: Ồ, em rất tiếc khi nghe thế. Caty: Vì vậy từ tháng sau em sẽ không đọc tin nữa."
+        },
+        {
+          "start": 150.6,
+          "end": 167.92,
+          "en": "Anna: Next month is July. You are firing me in July. Caty: No. I am not firing you in July, or in August or in September. That is the good news. Anna: Okay. You are not firing me. I am not reading the news.",
+          "vi": "Anna: Tháng sau là tháng Bảy. Cô sẽ sa thải em vào tháng Bảy. Caty: Không. Cô không sa thải em tháng Bảy, cũng không tháng Tám hay Chín. Đó là tin tốt. Anna: Được. Cô không sa thải em. Em không đọc tin nữa."
+        },
+        {
+          "start": 167.92,
+          "end": 190.16,
+          "en": "Anna: What will I be doing? Caty: Well, you are good at asking questions. You are good at talking to people. You are good at showing your feelings. And you are great at being silly. Anna: Thank you, Ms. Weaver. But what does all that mean?",
+          "vi": "Anna: Vậy em sẽ làm gì? Caty: Em giỏi đặt câu hỏi, nói chuyện với mọi người, thể hiện cảm xúc và làm những điều ngộ nghĩnh. Anna: Cảm ơn cô Weaver. Nhưng tất cả điều đó nghĩa là gì?"
+        },
+        {
+          "start": 190.16,
+          "end": 214.4,
+          "en": "Caty: I have a new assignment for you! Your skills are perfect for a new show, a children's show. Anna: A children's show! That is awesome! When do I start? Caty: You start next month. Start thinking of ideas for the show.",
+          "vi": "Caty: Cô có nhiệm vụ mới cho em! Kỹ năng của em hoàn toàn phù hợp chương trình mới, chương trình trẻ em. Anna: Chương trình trẻ em! Tuyệt quá! Khi nào em bắt đầu? Caty: Tháng sau. Hãy nghĩ ý tưởng cho chương trình."
+        },
+        {
+          "start": 214.4,
+          "end": 238.24,
+          "en": "Practice voice: Listen. Anna: When do I start? Practice voice: Now you try it. [Speaking pause.] Practice voice: Listen. Caty: You start next month.",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Anna: Khi nào em bắt đầu? Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng luyện nói.] Giọng hướng dẫn: Hãy nghe. Caty: Em bắt đầu tháng sau."
+        },
+        {
+          "start": 238.24,
+          "end": 258.76,
+          "en": "Practice voice: Now you try it. [Speaking pause.] Anna: I have tons of ideas! I can show children what it's like in outer space.",
+          "vi": "Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng luyện nói.] Anna: Em có rất nhiều ý tưởng! Em có thể cho trẻ thấy ngoài vũ trụ như thế nào."
+        },
+        {
+          "start": 258.76,
+          "end": 284.28,
+          "en": "Caty: Great. Anna: Or in the deep, dark ocean. Caty: Those are great ideas, Anna. Please go think of more at your desk. Anna: Yes. What other things can I show them? Mount Everest! Everyone has different skills.",
+          "vi": "Caty: Tốt. Anna: Hoặc trong đại dương sâu thẳm, tối tăm. Caty: Ý tưởng hay đó Anna. Em ra bàn mình nghĩ thêm nhé. Anna: Vâng. Còn cho trẻ xem gì nữa? Núi Everest! Mọi người có kỹ năng khác nhau."
+        },
+        {
+          "start": 284.28,
+          "end": 292.8,
+          "en": "Anna: You have skills. I have skills. The important thing is to know what you are good at. Until next time!",
+          "vi": "Anna: Bạn có kỹ năng. Mình có kỹ năng. Điều quan trọng là biết mình giỏi việc gì. Hẹn lần sau!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is Anna walking to work?",
+          "answer": "The Metro is closed.",
+          "options": [
+            "The Metro is closed.",
+            "She has sold her bicycle.",
+            "Ms. Weaver asks her to enter a race."
+          ],
+          "explanation": "Anna giải thích Metro đóng cửa nên phải đi bộ."
+        },
+        {
+          "prompt": "What does Ms. Weaver ask Anna to do when she arrives?",
+          "answer": "Come to her office.",
+          "options": [
+            "Come to her office.",
+            "Go straight home.",
+            "Buy a new television."
+          ],
+          "explanation": "Cô Weaver bảo Anna vào phòng cô khi tới."
+        },
+        {
+          "prompt": "What does Anna first fear about July?",
+          "answer": "That she will be fired.",
+          "options": [
+            "That she will be fired.",
+            "That the show will move to another city.",
+            "That the Metro will close forever."
+          ],
+          "explanation": "Anna hiểu nhầm việc ngừng đọc tin là sẽ bị sa thải."
+        },
+        {
+          "prompt": "What is the good news?",
+          "answer": "Anna is not being fired.",
+          "options": [
+            "Anna is not being fired.",
+            "Anna will keep reading every news report.",
+            "Anna has already finished the new show."
+          ],
+          "explanation": "Cô Weaver nói rõ không sa thải Anna."
+        },
+        {
+          "prompt": "What new assignment does Anna receive?",
+          "answer": "A children's show.",
+          "options": [
+            "A children's show.",
+            "A race car repair job.",
+            "A library catalogue."
+          ],
+          "explanation": "Kỹ năng của Anna được chọn cho chương trình trẻ em."
+        },
+        {
+          "prompt": "When will the new assignment begin in the story?",
+          "answer": "Next month.",
+          "options": [
+            "Next month.",
+            "That same evening.",
+            "In three years."
+          ],
+          "explanation": "Cô Weaver trả lời You start next month."
+        }
+      ],
+      "coverTimestamp": 170,
+      "coverAlt": "Anna trao đổi nhiệm vụ mới với cô Weaver tại bàn làm việc",
+      "coverReview": "Frame170s shows Anna and Ms. Weaver discussing the new assignment across the office desk; actual original scene, not a stock office photo.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          30,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Original filmed VOA work dialogue, course practice graphics and brief imagined-show visuals. Page copyright-credit fields have no third-party attribution; no AP, Reuters or AFP credit observed in reviewed frames. Intro montage excluded."
+      },
+      "transcriptReview": "Compared official Conversation text with Whisper base.en and sampled burned-in captions. Frame30 confirms Riding the Metro, correcting ASR Using. The phone explanation omitted from the page excerpt and actual practice lines are retained; outro restored from primary text where ASR misheard desk. Automatic boundaries, not a human listening audit."
+    },
+    {
+      "id": "ef2-video-voa-22",
+      "title": "Next Summer — VOA planning dialogue",
+      "level": "A2",
+      "topic": "Du lịch",
+      "scene": "travel",
+      "description": "Anna và Amelia diễn tập một chương trình trẻ em về nghỉ hè trong phim học tiếng Anh gốc VOA. Giữ cả kế hoạch, phần trình bày và các lượt nghe–nói, kể cả câu kết không có trong đoạn hội thoại trang web. Bản dịch đầy đủ; thời gian ASR ước lượng.",
+      "targetWordIds": [
+        "lib-word-weather-season",
+        "lib-word-home-cook",
+        "lib-word-hobbies-popular",
+        "ef2-nature-beach",
+        "lib-word-hobbies-music"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-22/3397314.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/6/6f/6f09d624-a8a7-4ce8-a972-1a7bfed06679_240p.mp4?cb=edc3fc2cc",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-22.mp4",
+      "originalSha256": "7c00ee17c72f8be661d736859254477dc94e973f07b5ea5d2931d37e743ba9bd",
+      "clipStart": 15,
+      "clipEnd": 295.32,
+      "segments": [
+        {
+          "start": 15,
+          "end": 29.1,
+          "en": "Anna: Washington, D.C. has four seasons: winter, spring, summer and autumn, or fall. My favorite season is summer because of summer vacation.",
+          "vi": "Anna: Washington, D.C. có bốn mùa: đông, xuân, hè và thu, còn gọi là fall. Mùa mình thích nhất là hè vì có kỳ nghỉ hè."
+        },
+        {
+          "start": 29.1,
+          "end": 53.64,
+          "en": "Anna: Hey, that will be a great subject for my new work assignment, the children's show. I can teach what families in the U.S. do during summer vacation. Today I'm planning the show with Amelia. This is the first time we are working together. I hope we can work well together.",
+          "vi": "Anna: Này, đó sẽ là chủ đề hay cho nhiệm vụ mới của mình, chương trình trẻ em. Mình có thể dạy các gia đình Mỹ làm gì trong kỳ nghỉ hè. Hôm nay mình lên kế hoạch với Amelia. Đây là lần đầu cùng làm. Mình hy vọng hai người hợp tác tốt."
+        },
+        {
+          "start": 53.64,
+          "end": 80.36,
+          "en": "Anna: Hi, Amelia! Amelia: Hi, Anna! So, what are we going to talk about on the first show? Anna: I want to talk about summer vacation. Amelia: That will be fun! Are you going on vacation this summer? Anna: No. This summer I am too busy. Amelia: That's too bad. Anna: It's okay. I can go on vacation next summer. This show will be a lot of fun too!",
+          "vi": "Anna: Chào Amelia! Amelia: Chào Anna! Chương trình đầu nói gì? Anna: Mình muốn nói về nghỉ hè. Amelia: Sẽ vui đó! Hè này bạn đi nghỉ không? Anna: Không, hè này bận quá. Amelia: Tiếc thật. Anna: Không sao. Mình đi hè sau được. Chương trình này cũng sẽ rất vui!"
+        },
+        {
+          "start": 80.36,
+          "end": 105.96,
+          "en": "Practice voice: Listen. Amelia: What are we going to talk about on the first show? Practice voice: Speak. [Pause.] Practice voice: Listen. Anna: I want to talk about summer vacation. Practice voice: Speak. [Pause.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Amelia: Chương trình đầu chúng ta nói gì? Giọng hướng dẫn: Hãy nói. [Khoảng dừng.] Giọng hướng dẫn: Hãy nghe. Anna: Mình muốn nói về nghỉ hè. Giọng hướng dẫn: Hãy nói. [Khoảng dừng.]"
+        },
+        {
+          "start": 105.96,
+          "end": 125.92,
+          "en": "Amelia: So, Anna, what's the plan for this show? Anna: First, we're going to introduce the subject. Then we can show pictures and video. Amelia: We can show tons of video! Anna: Right!",
+          "vi": "Amelia: Anna, kế hoạch chương trình này là gì? Anna: Đầu tiên giới thiệu chủ đề. Sau đó có thể chiếu hình và video. Amelia: Chiếu được rất nhiều video! Anna: Đúng!"
+        },
+        {
+          "start": 125.92,
+          "end": 141.8,
+          "en": "Anna: We can interview children and have guests, too. Amelia: Kids can ask us questions. Anna: Great idea! Finally, we can read the questions and tell them where to learn more. Amelia: Okay, let's try it! Anna: Let's do it!",
+          "vi": "Anna: Còn có thể phỏng vấn trẻ và mời khách. Amelia: Trẻ có thể hỏi chúng ta. Anna: Ý hay! Cuối cùng đọc câu hỏi và chỉ nơi tìm hiểu thêm. Amelia: Được, thử nhé! Anna: Làm thôi!"
+        },
+        {
+          "start": 141.8,
+          "end": 176.8,
+          "en": "Practice voice: Listen. Anna: First, we're going to introduce the subject. Practice voice: Speak. [Pause.] Anna: Then we can show pictures and video. Practice voice: Speak. [Pause.] Practice voice: Speak.",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Anna: Đầu tiên chúng ta sẽ giới thiệu chủ đề. Giọng hướng dẫn: Hãy nói. [Khoảng dừng.] Anna: Sau đó có thể chiếu hình và video. Giọng hướng dẫn: Hãy nói. [Khoảng dừng.] Giọng hướng dẫn: Hãy nói."
+        },
+        {
+          "start": 176.8,
+          "end": 197.36,
+          "en": "Anna: Hi there! And welcome to... Amelia, we don't have a name for the show. Amelia: We'll think of a name later. For now, we'll call it The Show. Anna: Great.",
+          "vi": "Anna: Xin chào! Chào mừng đến với... Amelia, chúng ta chưa có tên chương trình. Amelia: Để nghĩ tên sau. Bây giờ cứ gọi The Show, tức Chương trình. Anna: Tuyệt."
+        },
+        {
+          "start": 197.36,
+          "end": 215.52,
+          "en": "Anna: Hi there! And welcome to The Show. Today we are going to take you on a summer vacation! You will see popular things to do on vacation. One is camping. When you go camping, you cook, sleep and play outdoors.",
+          "vi": "Anna: Xin chào! Chào mừng đến với The Show. Hôm nay chúng tôi đưa bạn đi nghỉ hè! Bạn sẽ thấy các hoạt động nghỉ phổ biến. Một là cắm trại. Khi cắm trại, bạn nấu ăn, ngủ và chơi ngoài trời."
+        },
+        {
+          "start": 215.52,
+          "end": 226.72,
+          "en": "Amelia: When I go camping, Anna, I like to go hiking and fishing. Anna: Me, too. Those are fun things to do when you go camping. These people are hiking.",
+          "vi": "Amelia: Anna, khi cắm trại mình thích đi bộ đường dài và câu cá. Anna: Mình cũng vậy. Đó là việc vui lúc cắm trại. Những người này đang đi bộ đường dài."
+        },
+        {
+          "start": 226.72,
+          "end": 246.48,
+          "en": "Amelia: Okay, let's talk about the next vacation. Anna: Another popular summer vacation is going to an amusement park. At an amusement park, you go on rides and eat lots of fun food! Amelia: I love cotton candy! Anna: And roller coasters!",
+          "vi": "Amelia: Được, nói kiểu nghỉ tiếp theo nhé. Anna: Một kiểu nghỉ hè phổ biến khác là đến công viên giải trí. Ở đó bạn chơi các trò và ăn nhiều đồ thú vị! Amelia: Mình thích kẹo bông! Anna: Còn tàu lượn nữa!"
+        },
+        {
+          "start": 246.48,
+          "end": 259.92,
+          "en": "Amelia: This show is going to be a lot of fun. Anna: I know! This is riding a roller coaster! Amelia: Whoooo! What is the last vacation?",
+          "vi": "Amelia: Chương trình này sẽ rất vui. Anna: Mình biết! Đây là đi tàu lượn! Amelia: Oa! Kiểu nghỉ cuối là gì?"
+        },
+        {
+          "start": 259.92,
+          "end": 283.6,
+          "en": "Anna: One of the most popular summer vacations is going to the beach. I love the beach. When I see that blue ocean, I want to leave Washington, D.C. immediately and go to the beach. Maybe next summer.",
+          "vi": "Anna: Một trong các kiểu nghỉ hè phổ biến nhất là ra bãi biển. Mình rất thích biển. Thấy đại dương xanh ấy là mình muốn rời Washington, D.C. ngay để ra biển. Có lẽ hè sau."
+        },
+        {
+          "start": 283.6,
+          "end": 295.32,
+          "en": "Amelia: But right now, it's time to work! Anna: Right. Until next time. Amelia: So now we need some music to close it.",
+          "vi": "Amelia: Nhưng ngay bây giờ tới giờ làm việc rồi! Anna: Đúng. Hẹn lần sau. Amelia: Vậy giờ cần chút âm nhạc để kết thúc."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which season does Anna like best?",
+          "answer": "Summer.",
+          "options": [
+            "Summer.",
+            "Winter.",
+            "Autumn."
+          ],
+          "explanation": "Anna nói mùa yêu thích là mùa hè vì có kỳ nghỉ."
+        },
+        {
+          "prompt": "Why is Anna not taking a vacation this summer?",
+          "answer": "She is too busy.",
+          "options": [
+            "She is too busy.",
+            "She has lost her passport.",
+            "She dislikes all beaches."
+          ],
+          "explanation": "Anna nói hè này quá bận, có thể đi hè sau."
+        },
+        {
+          "prompt": "What will they do first in their show plan?",
+          "answer": "Introduce the subject.",
+          "options": [
+            "Introduce the subject.",
+            "Read every viewer question.",
+            "Close with music immediately."
+          ],
+          "explanation": "Kế hoạch bắt đầu bằng giới thiệu chủ đề."
+        },
+        {
+          "prompt": "What do Anna and Amelia both like when camping?",
+          "answer": "Hiking and fishing.",
+          "options": [
+            "Hiking and fishing.",
+            "Repairing cars.",
+            "Shopping for formal suits."
+          ],
+          "explanation": "Amelia thích đi bộ đường dài và câu cá; Anna nói mình cũng vậy."
+        },
+        {
+          "prompt": "Which vacation do they discuss last?",
+          "answer": "Going to the beach.",
+          "options": [
+            "Going to the beach.",
+            "Visiting an amusement park.",
+            "Camping."
+          ],
+          "explanation": "Bãi biển là lựa chọn nghỉ được nói cuối."
+        },
+        {
+          "prompt": "Why do they temporarily call the programme The Show?",
+          "answer": "They have not chosen a name yet.",
+          "options": [
+            "They have not chosen a name yet.",
+            "It is the name of Anna's old apartment.",
+            "Their guests demand that exact name."
+          ],
+          "explanation": "Hai người nhận ra chưa đặt tên nên dùng tên tạm."
+        }
+      ],
+      "coverTimestamp": 80,
+      "coverAlt": "Anna và Amelia bàn kế hoạch chương trình trong trường quay",
+      "coverReview": "Frame80s shows the VOA actors planning the show at the studio desk; actual scene from this video, not generic beach scenery.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Reviewed original VOA cast/studio dialogue, course practice graphics and brief vacation illustrations. No third-party copyright attribution on the page, and no AP, Reuters or AFP mark observed in the reviewed frames. Opening montage excluded."
+      },
+      "transcriptReview": "Official Conversation text compared with Whisper base.en and sampled burned-in captions. Extra practice lines, roller-coaster interjection and closing music discussion present in the video are retained. Automatic boundaries are estimates; no manual listening audit is claimed."
+    },
+    {
+      "id": "ef2-video-voa-23",
+      "title": "What Do You Want? — VOA food-truck orders",
+      "level": "A2",
+      "topic": "Đồ ăn",
+      "scene": "cafe",
+      "description": "Đoạn phim hội thoại gốc VOA về gọi món hết hàng, nhận tiền thừa và chọn tráng miệng. Dùng liên tục từ lúc gọi tôm/thịt bò tới lời kết, giữ các lượt luyện nói. Bản dịch đầy đủ; mốc phụ đề ASR được đối chiếu chữ trong khung hình.",
+      "targetWordIds": [
+        "ef2-food-beef",
+        "ef2-food-chicken",
+        "lib-word-food-delicious",
+        "lib-word-food-dessert",
+        "lib-word-shopping-buy",
+        "lib-word-hobbies-dance"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-23-what-do-you-want/3413753.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/e/e7/e7759765-b3e3-4624-a927-0cc2326eb311_240p.mp4?cb=edc3fc3cf",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-23.mp4",
+      "originalSha256": "f425fa80fe856401d4f2cdc5140abe9ba5fc7eb5c76d0bd107ca671d39577630",
+      "clipStart": 149.32,
+      "clipEnd": 295.48,
+      "segments": [
+        {
+          "start": 149.32,
+          "end": 161.32,
+          "en": "Jonathan: Excuse me, I'll have the shrimp. Oh, you're out of shrimp? Okay, I'll have the beef then.",
+          "vi": "Jonathan: Xin lỗi, cho tôi món tôm. Ồ, hết tôm rồi à? Vậy tôi lấy món thịt bò."
+        },
+        {
+          "start": 161.32,
+          "end": 170.52,
+          "en": "Anna: I want the chicken dish. Truck worker: We're out of chicken. Anna: You're out of chicken? Worker: Yep. Anna: I'll try another food truck. Thanks! Worker: You're welcome.",
+          "vi": "Anna: Tôi muốn món gà. Nhân viên xe đồ ăn: Hết gà rồi. Anna: Hết gà à? Nhân viên: Đúng. Anna: Tôi thử xe khác vậy. Cảm ơn! Nhân viên: Không có gì."
+        },
+        {
+          "start": 170.52,
+          "end": 178.74,
+          "en": "[Brief instrumental music while Anna visits another food truck.]",
+          "vi": "[Nhạc không lời ngắn trong lúc Anna đến xe đồ ăn khác.]"
+        },
+        {
+          "start": 178.74,
+          "end": 205.76,
+          "en": "Jonathan: Okay, here is your change. The dish costs seven dollars. So here is one, two, three dollars back from your ten. Caty: Great.",
+          "vi": "Jonathan: Được, tiền thừa của cô đây. Món ăn giá bảy đô-la. Đây là một, hai, ba đô-la trả lại từ mười đô của cô. Caty: Tốt."
+        },
+        {
+          "start": 205.76,
+          "end": 218.64,
+          "en": "Jonathan: Where's Anna? Is she dancing by that food truck? Caty: Yes. Yes, she is.",
+          "vi": "Jonathan: Anna đâu? Cô ấy đang nhảy cạnh xe đồ ăn đó à? Caty: Đúng, cô ấy đang nhảy."
+        },
+        {
+          "start": 218.64,
+          "end": 241.84,
+          "en": "Anna: Ms. Weaver, here is your change. The dish costs five dollars, so five dollars back. Caty: Thanks, Anna. But where is the food? Anna: I'm eating it. The Peruvian chicken is delicious! Try some!",
+          "vi": "Anna: Cô Weaver, tiền thừa của cô đây. Món ăn giá năm đô-la nên trả lại năm đô. Caty: Cảm ơn Anna. Nhưng thức ăn đâu? Anna: Em đang ăn. Gà Peru ngon quá! Cô thử đi!"
+        },
+        {
+          "start": 241.84,
+          "end": 266.98,
+          "en": "[Practice replay.] Anna: Here is your change. [Speaking pause; bell.] Anna: The dish costs five dollars. Here is five dollars back. [Speaking pause; bell.]",
+          "vi": "[Phát lại luyện tập.] Anna: Tiền thừa của cô đây. [Khoảng dừng luyện nói; tiếng chuông.] Anna: Món ăn giá năm đô-la. Trả lại cô năm đô. [Khoảng dừng luyện nói; tiếng chuông.]"
+        },
+        {
+          "start": 266.98,
+          "end": 284.48,
+          "en": "Caty: Well, we still have eight dollars. What do you want now? Anna: We can buy dessert! Caty: I'll buy dessert.",
+          "vi": "Caty: Vậy chúng ta vẫn còn tám đô-la. Giờ muốn gì? Anna: Có thể mua món tráng miệng! Caty: Cô sẽ mua món tráng miệng."
+        },
+        {
+          "start": 284.48,
+          "end": 295.48,
+          "en": "Anna: In Washington, D.C., you can travel around the world with food trucks, and it doesn't cost a lot. Until next time!",
+          "vi": "Anna: Ở Washington, D.C., bạn có thể đi vòng quanh thế giới bằng các xe đồ ăn mà không tốn nhiều tiền. Hẹn lần sau!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does Jonathan choose when shrimp is unavailable?",
+          "answer": "Beef.",
+          "options": [
+            "Beef.",
+            "A salad.",
+            "Bread."
+          ],
+          "explanation": "Jonathan chuyển từ tôm hết hàng sang thịt bò."
+        },
+        {
+          "prompt": "Why does Anna try another food truck?",
+          "answer": "The first truck has no chicken left.",
+          "options": [
+            "The first truck has no chicken left.",
+            "The first truck sells only dessert.",
+            "She has lost all her money."
+          ],
+          "explanation": "Nhân viên nói hết gà nên Anna tìm xe khác."
+        },
+        {
+          "prompt": "How much does Jonathan's dish cost?",
+          "answer": "Seven dollars.",
+          "options": [
+            "Seven dollars.",
+            "Five dollars.",
+            "Ten dollars."
+          ],
+          "explanation": "Jonathan nói rõ món ăn giá bảy đô-la."
+        },
+        {
+          "prompt": "How much change does Anna return?",
+          "answer": "Five dollars.",
+          "options": [
+            "Five dollars.",
+            "Three dollars.",
+            "Eight dollars."
+          ],
+          "explanation": "Anna trả lại năm đô-la vì món gà giá năm từ số tiền mười đô."
+        },
+        {
+          "prompt": "Where is Anna's food when Ms. Weaver asks?",
+          "answer": "Anna is already eating it.",
+          "options": [
+            "Anna is already eating it.",
+            "It is still at the first truck.",
+            "Jonathan has thrown it away."
+          ],
+          "explanation": "Anna trả lời I'm eating it rồi mời thử món gà."
+        },
+        {
+          "prompt": "What will they buy with the remaining money?",
+          "answer": "Dessert.",
+          "options": [
+            "Dessert.",
+            "A train ticket.",
+            "A new cooking pan."
+          ],
+          "explanation": "Hai người nói còn tám đô và quyết định mua tráng miệng."
+        }
+      ],
+      "coverTimestamp": 230,
+      "coverAlt": "Anna và đồng nghiệp trò chuyện bên xe bán đồ ăn",
+      "coverReview": "Frame230s shows the original VOA cast with their food and change beside the food trucks; actual retained scene, not a generic food stock photo.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          197,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Original VOA cast scene filmed around Washington food trucks, with course practice inserts. Page copyright-credit fields contain no third-party attribution; no AP, Reuters or AFP mark observed in reviewed frames. Only the continuous ordering/change conversation and close are retained."
+      },
+      "transcriptReview": "Official Conversation compared with Whisper base.en and sampled burned-in captions. Frame197 confirms The dish costs seven dollars where the page uses is. ASR tent corrected to ten from the caption and transaction. Practice replays are retained. Timing is automatic, not a manual listening audit."
+    },
+    {
+      "id": "ef2-video-voa-27",
+      "title": "I Can't Come In — VOA doctor phone dialogue",
+      "level": "A2",
+      "topic": "Sức khỏe",
+      "scene": "home",
+      "description": "Hội thoại diễn xuất học tiếng Anh của VOA: Anna gọi nhân vật bác sĩ, mô tả triệu chứng và đọc nhiệt kế. Nhiệt độ trong bối cảnh Mỹ dùng thang Fahrenheit; lời khuyên là lời nhân vật trong kịch. Giữ phần phát lại và lời kết của Anna.",
+      "targetWordIds": [
+        "lib-word-health-doctor",
+        "lib-word-health-rest",
+        "lib-word-health-sleep",
+        "ef2-home-bed",
+        "ef2-kitchen-cup",
+        "ef2-kitchen-thermometer",
+        "ef2-lit-water"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-27-i-cant-come-in/3457316.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/0/00/0025af70-3442-45fb-8417-f12d5592761a_240p.mp4?cb=edc3fcb90",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-27.mp4",
+      "originalSha256": "1a92c012c52a642dda3cef4d5b1cc16a6f7a93312cffd720a8901b06037ee15e",
+      "clipStart": 132.08,
+      "clipEnd": 293.92,
+      "segments": [
+        {
+          "start": 132.08,
+          "end": 146.04,
+          "en": "Dr. Bennett: Hello, this is Dr. Bennett. How can I help you? Anna: Hello, Dr. Bennett. This is Anna. Dr. Bennett: Oh, hi, Anna. How can I help you? Anna: I think I'm sick.",
+          "vi": "Bác sĩ Bennett: Xin chào, bác sĩ Bennett đây. Tôi giúp gì được? Anna: Chào bác sĩ Bennett. Tôi là Anna. Bác sĩ: Ồ, chào Anna. Tôi giúp gì được? Anna: Tôi nghĩ mình bị ốm."
+        },
+        {
+          "start": 146.04,
+          "end": 163.92,
+          "en": "Dr. Bennett: Let me ask you a couple of questions. Do you have a sore throat? Anna: Yes, I have a sore throat. Dr. Bennett: Do you have a cough? Anna: [Coughs.] Yes, I have a cough. Dr. Bennett: When did you start feeling sick?",
+          "vi": "Bác sĩ: Để tôi hỏi vài câu. Cô đau họng không? Anna: Có, tôi đau họng. Bác sĩ: Cô ho không? Anna: [Ho.] Có, tôi bị ho. Bác sĩ: Cô bắt đầu thấy ốm khi nào?"
+        },
+        {
+          "start": 163.92,
+          "end": 179.56,
+          "en": "Anna: This morning. Yesterday I felt great. In the morning I painted for hours. In the afternoon I cut wood. Dr. Bennett: Excuse me, Anna, but I don't need to know all that. Do you have a fever?",
+          "vi": "Anna: Sáng nay. Hôm qua tôi thấy khỏe. Buổi sáng tôi sơn nhiều giờ. Chiều tôi chặt gỗ. Bác sĩ: Xin lỗi Anna, tôi không cần biết tất cả điều đó. Cô có sốt không?"
+        },
+        {
+          "start": 179.56,
+          "end": 196.28,
+          "en": "Anna: My thermometer says 125 degrees?! What? Dr. Bennett: Yeah, that's not right. Anna: Oh, wait. The thermometer was in my hot cup of coffee. Dr. Bennett: Please take it again, Anna.",
+          "vi": "Anna: Nhiệt kế chỉ125 độ ư?! Gì cơ? Bác sĩ: Ừ, không đúng rồi. Anna: Ồ, khoan. Nhiệt kế ở trong tách cà phê nóng của tôi. Bác sĩ: Cô đo lại nhé, Anna."
+        },
+        {
+          "start": 196.28,
+          "end": 226.08,
+          "en": "[Anna retakes her temperature. Brief instrumental music and waiting.]",
+          "vi": "[Anna đo lại nhiệt độ. Nhạc không lời ngắn và khoảng chờ.]"
+        },
+        {
+          "start": 226.08,
+          "end": 239.64,
+          "en": "Anna: Okay, the thermometer says 100.5 degrees. Dr. Bennett: 100.5 degrees is not too high. I want you to drink lots of water. Rest in bed and get lots of sleep.",
+          "vi": "Anna: Được rồi, nhiệt kế chỉ100,5 độ. [Nhiệt độ theo thang Fahrenheit trong ngữ cảnh Mỹ.] Bác sĩ:100,5 độ không quá cao. Tôi muốn cô uống nhiều nước, nghỉ trên giường và ngủ nhiều."
+        },
+        {
+          "start": 239.64,
+          "end": 253.64,
+          "en": "Anna: That is what my boss said to do. Dr. Bennett, when can I go to work? Dr. Bennett: Don't go to work for a couple of days. Anna: Yes! I mean, I don't want to make my co-workers sick.",
+          "vi": "Anna: Đó cũng là điều sếp bảo. Bác sĩ Bennett, khi nào tôi đi làm được? Bác sĩ: Đừng đi làm trong vài ngày. Anna: Vâng! Ý tôi là không muốn làm đồng nghiệp ốm."
+        },
+        {
+          "start": 253.64,
+          "end": 260.56,
+          "en": "Dr. Bennett: That's right. Call me back in a couple of days. Anna: I will, Dr. Bennett. And thanks.",
+          "vi": "Bác sĩ: Đúng vậy. Vài ngày nữa gọi lại cho tôi. Anna: Tôi sẽ gọi, bác sĩ Bennett. Cảm ơn."
+        },
+        {
+          "start": 260.56,
+          "end": 267.34,
+          "en": "[Practice replay.] Dr. Bennett: When did you start feeling sick? [Speaking pause; bell.]",
+          "vi": "[Phát lại luyện tập.] Bác sĩ: Cô bắt đầu thấy ốm khi nào? [Khoảng dừng luyện nói; tiếng chuông.]"
+        },
+        {
+          "start": 267.34,
+          "end": 282.36,
+          "en": "Anna: Well, you heard the doctor. No work for a couple of days. I need water, sleep and lots of movies.",
+          "vi": "Anna: Bạn nghe bác sĩ rồi đó. Không đi làm trong vài ngày. Mình cần nước, giấc ngủ và thật nhiều phim."
+        },
+        {
+          "start": 282.36,
+          "end": 293.92,
+          "en": "Anna: Well, the doctor didn't say anything about movies, but it can't hurt. Until next time!",
+          "vi": "Anna: Thật ra bác sĩ không nói gì về phim, nhưng chắc cũng không hại. Hẹn lần sau!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What symptoms does Anna report to Dr. Bennett?",
+          "answer": "A sore throat and a cough.",
+          "options": [
+            "A sore throat and a cough.",
+            "A broken arm and toothache.",
+            "Only a problem with her shoes."
+          ],
+          "explanation": "Anna trả lời có đau họng và ho."
+        },
+        {
+          "prompt": "When does Anna say she began feeling sick?",
+          "answer": "That morning.",
+          "options": [
+            "That morning.",
+            "Three years earlier.",
+            "After the phone call ended."
+          ],
+          "explanation": "Anna nói bắt đầu thấy ốm vào sáng nay."
+        },
+        {
+          "prompt": "Why is the first thermometer reading wrong?",
+          "answer": "The thermometer was in hot coffee.",
+          "options": [
+            "The thermometer was in hot coffee.",
+            "The doctor cannot read numbers.",
+            "Anna has not found a thermometer."
+          ],
+          "explanation": "Anna nhận ra nhiệt kế ở trong tách cà phê nóng."
+        },
+        {
+          "prompt": "What does the thermometer show after the second measurement?",
+          "answer": "100.5 degrees.",
+          "options": [
+            "100.5 degrees.",
+            "125 degrees.",
+            "50 degrees."
+          ],
+          "explanation": "Sau khi đo lại, Anna đọc100,5 độ;125 là số sai trước đó."
+        },
+        {
+          "prompt": "In this scripted conversation, what does the doctor ask Anna to do?",
+          "answer": "Drink water, rest in bed and sleep.",
+          "options": [
+            "Drink water, rest in bed and sleep.",
+            "Run a marathon immediately.",
+            "Go back to work that afternoon."
+          ],
+          "explanation": "Nhân vật bác sĩ bảo uống nước, nghỉ trên giường và ngủ."
+        },
+        {
+          "prompt": "Which activity is Anna's own addition, not the doctor's instruction?",
+          "answer": "Watching lots of movies.",
+          "options": [
+            "Watching lots of movies.",
+            "Resting.",
+            "Drinking water."
+          ],
+          "explanation": "Anna tự thêm xem phim rồi thừa nhận bác sĩ không nói điều đó."
+        }
+      ],
+      "coverTimestamp": 140,
+      "coverAlt": "Anna nằm trên giường và gọi điện trong cảnh phim",
+      "coverReview": "Frame140s shows Anna holding her phone in the staged illness scene; actual retained footage, not a generic medical stock image.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Original VOA cast phone-call drama with course practice inserts. No third-party copyright attribution in the page fields and no AP, Reuters or AFP mark observed in reviewed frames. Complete doctor call and following practice/outro retained; prior boss call excluded."
+      },
+      "transcriptReview": "Whisper base.en compared with the official Conversation text and sampled burned-in captions. Doctor speech omitted from the page excerpt is included from the actual video. Source230s visibly shows100.5; degree notation clarified editorially in Vietnamese. Waiting and practice pauses retained. Automatic timing, not manual listening certification."
+    },
+    {
+      "id": "ef2-video-voa-4",
+      "title": "What Is It? — VOA bag and objects dialogue",
+      "level": "A1",
+      "topic": "Đồ vật",
+      "scene": "home",
+      "description": "Hội thoại phim gốc VOA: Anna tìm bút và lần lượt lấy nhiều đồ vật khỏi túi. Dùng trọn lần hội thoại xem lại, liên tục và không có đoạn thay ảnh tĩnh. Phụ đề so nguồn chính thức, ASR và hình có chữ.",
+      "targetWordIds": [
+        "ef2-school-pen",
+        "ef2-school-book",
+        "ef2-home-pillow",
+        "ef2-home-lamp",
+        "lib-word-travel-map"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2016/05/c/c8/c829a13b-9764-4b89-ad70-1edbdc3d8013_mobile.mp4?cb=ecfb9e17b",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-4.mp4",
+      "originalSha256": "147b02e362a9e1438b626e9117e2b0786d25e06945a9a5cd34d3c971532e316f",
+      "clipStart": 178.28,
+      "clipEnd": 294.72,
+      "segments": [
+        {
+          "start": 178.28,
+          "end": 191.6,
+          "en": "Anna: Pete, hi! Hi, we are here! Pete: Hi, Anna! Hi, Marsha! Anna: Hi! Pete: How are you two? Marsha: I am great!",
+          "vi": "Anna: Pete, chào! Chào, chúng mình ở đây! Pete: Chào Anna! Chào Marsha! Anna: Chào! Pete: Hai bạn khỏe không? Marsha: Mình rất khỏe!"
+        },
+        {
+          "start": 191.6,
+          "end": 206.88,
+          "en": "Anna: You know, Pete, I am new to D.C. The city is big. Pete: Yeah, but you learn a little more every day. How's the new apartment? Anna: The new apartment is great! Let's get coffee!",
+          "vi": "Anna: Pete này, mình mới đến D.C. Thành phố lớn quá. Pete: Ừ, nhưng mỗi ngày bạn biết thêm một chút. Căn hộ mới thế nào? Anna: Căn hộ mới tuyệt lắm! Đi uống cà phê nhé!"
+        },
+        {
+          "start": 206.88,
+          "end": 217.92,
+          "en": "Marsha: Anna, do you have a pen? Anna: Yes. I have a pen in my bag. I have a... [Brief music while she searches.]",
+          "vi": "Marsha: Anna, bạn có bút không? Anna: Có. Mình có bút trong túi. Mình có một... [Nhạc ngắn khi cô tìm.]"
+        },
+        {
+          "start": 217.92,
+          "end": 231.4,
+          "en": "Pete: It is not a pen. It is a book. It is a big book. Anna: Yes. Yes, it is, Pete. I know I have a pen, though.",
+          "vi": "Pete: Đó không phải bút. Đó là sách. Một cuốn sách lớn. Anna: Đúng. Đúng vậy Pete. Nhưng mình biết mình có bút."
+        },
+        {
+          "start": 231.4,
+          "end": 250.68,
+          "en": "Anna: I have a... [Pause and laughter.] Marsha: It is not a pen, Anna. A toy?",
+          "vi": "Anna: Mình có một... [Khoảng dừng và tiếng cười.] Marsha: Đó không phải bút, Anna. Đồ chơi à?"
+        },
+        {
+          "start": 250.68,
+          "end": 263.52,
+          "en": "Anna: I have a... Pete: And it is a pillow! Anna: Pete, Marsha, I know I have a pen.",
+          "vi": "Anna: Mình có một... Pete: Và đó là chiếc gối! Anna: Pete, Marsha, mình biết mình có bút."
+        },
+        {
+          "start": 263.52,
+          "end": 276.16,
+          "en": "Marsha: Anna, it is a map. Pete: Why do you have a map of the world?",
+          "vi": "Marsha: Anna, đó là bản đồ. Pete: Sao bạn có bản đồ thế giới?"
+        },
+        {
+          "start": 276.16,
+          "end": 289.4,
+          "en": "Anna: Pete, Marsha. Now I know I have a pen. Pete: And now you have a lamp.",
+          "vi": "Anna: Pete, Marsha. Giờ thì mình biết mình có bút. Pete: Còn giờ bạn có một chiếc đèn."
+        },
+        {
+          "start": 289.4,
+          "end": 294.72,
+          "en": "Marsha: Anna! Anna: I have a pen! Let's get coffee!",
+          "vi": "Marsha: Anna! Anna: Mình có bút! Đi uống cà phê thôi!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is Anna trying to find?",
+          "answer": "A pen.",
+          "options": [
+            "A pen.",
+            "A train ticket.",
+            "A cup of coffee in the bag."
+          ],
+          "explanation": "Marsha hỏi mượn bút và Anna tìm bút trong túi."
+        },
+        {
+          "prompt": "Where does Anna think the pen is?",
+          "answer": "In her bag.",
+          "options": [
+            "In her bag.",
+            "At the library.",
+            "On a bus."
+          ],
+          "explanation": "Anna nói I have a pen in my bag."
+        },
+        {
+          "prompt": "What is the first object she pulls out in the search?",
+          "answer": "A large book.",
+          "options": [
+            "A large book.",
+            "A lamp.",
+            "A pillow."
+          ],
+          "explanation": "Pete nhận ra vật đầu là một cuốn sách lớn, không phải bút."
+        },
+        {
+          "prompt": "Which object does Pete identify after the toy?",
+          "answer": "A pillow.",
+          "options": [
+            "A pillow.",
+            "A kettle.",
+            "A bicycle helmet."
+          ],
+          "explanation": "Sau đồ chơi, Pete nói đó là chiếc gối."
+        },
+        {
+          "prompt": "What kind of map does Pete mention?",
+          "answer": "A map of the world.",
+          "options": [
+            "A map of the world.",
+            "A map of only one classroom.",
+            "A diagram of a saucepan."
+          ],
+          "explanation": "Pete hỏi vì sao Anna mang bản đồ thế giới."
+        },
+        {
+          "prompt": "What do they want to get after finding the pen?",
+          "answer": "Coffee.",
+          "options": [
+            "Coffee.",
+            "New curtains.",
+            "Train tickets."
+          ],
+          "explanation": "Anna kết thúc bằng lời rủ đi uống cà phê."
+        }
+      ],
+      "coverTimestamp": 230,
+      "coverAlt": "Anna, Marsha và Pete với cuốn sách vừa lấy khỏi túi",
+      "coverReview": "Frame230s shows the VOA actors and the large book taken from the bag in the retained replay conversation; an actual scene, not a generic object collage.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original VOA course page and embedded player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Original filmed cast dialogue with physical props and course captions. Page has no explicit third-party copyright credit; no AP, Reuters or AFP mark observed in reviewed frames. Complete replay conversation retained; earlier practice version excluded."
+      },
+      "transcriptReview": "Official source dialogue recovered from page speaker lines and compared with Whisper base.en plus burned-in captions/visible world map. ASR mat/Mac corrected to map; speaker attribution restored from primary page. Replay has no extra spoken practice prompts. Boundaries are automatic estimates, not human listening certification."
+    },
+    {
+      "id": "ef2-video-voa-32",
+      "title": "Welcome to the Treehouse — VOA fictional show and feedback",
+      "level": "A2",
+      "topic": "Học tập",
+      "scene": "office",
+      "description": "Kịch giả tưởng gốc VOA có diễn viên thật: Anna cho đồng nghiệp xem chương trình trẻ em về thiết bị du hành thời gian. Đây là chuyện hư cấu, không phải bằng chứng về du hành thời gian. Giữ câu hỏi của khán giả và phần luyện nói thực có trong video.",
+      "targetWordIds": [
+        "lib-word-technology-device",
+        "lib-word-feelings-nervous",
+        "lib-word-feelings-excited",
+        "lib-word-relationships-partner",
+        "ef2-nature-mountain",
+        "ef2-animals-shark"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-32-welcome-treehouse/3547306.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/8/8e/8e1a9678-e224-4d51-b9ac-fa05d9991d16_240p.mp4?cb=edc40d74a",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-32.mp4",
+      "originalSha256": "433cebf1b420af101f0ac4919a447afceb5357b9586828b1801bd3922bbea67a",
+      "clipStart": 2.58,
+      "clipEnd": 295.68,
+      "segments": [
+        {
+          "start": 2.58,
+          "end": 19.98,
+          "en": "Anna: Hello! Today is a big day. My first children's show is on television. Woo-hoo! I'm excited and nervous.",
+          "vi": "Anna: Xin chào! Hôm nay là ngày quan trọng. Chương trình trẻ em đầu tiên của mình lên truyền hình. Hoan hô! Mình vừa háo hức vừa hồi hộp."
+        },
+        {
+          "start": 19.98,
+          "end": 42.04,
+          "en": "Caty: Hello, Anna. Anna: Hello, Ms. Weaver! Caty: Some people are going to watch your children's show. After they watch it, they'll tell me what they liked and what they didn't like. Anna: Oh, dear. Caty: They're in the conference room.",
+          "vi": "Caty: Chào Anna. Anna: Chào cô Weaver! Caty: Một số người sẽ xem chương trình trẻ em của em. Xem xong, họ sẽ nói cô biết điều thích và không thích. Anna: Ôi trời. Caty: Họ đang ở phòng họp."
+        },
+        {
+          "start": 42.04,
+          "end": 65.16,
+          "en": "Anna: Hello, everyone. I'm Anna, and thanks for coming! Today you are going to watch my new show. I hope you like it. Viewer: What is the show about? Anna: It's a children's show.",
+          "vi": "Anna: Chào mọi người. Tôi là Anna, cảm ơn đã đến! Hôm nay mọi người xem chương trình mới của tôi. Hy vọng mọi người thích. Người xem: Chương trình về gì? Anna: Chương trình trẻ em."
+        },
+        {
+          "start": 65.16,
+          "end": 84.84,
+          "en": "Viewer: But we are not children. Anna: But this children's show is different. I hope. Viewer: I don't really like children's shows. Anna: Shhh, please. The show is starting!",
+          "vi": "Người xem: Nhưng chúng tôi không phải trẻ em. Anna: Nhưng chương trình trẻ em này khác. Tôi hy vọng vậy. Người xem: Tôi không thật thích chương trình trẻ em. Anna: Suỵt, làm ơn. Chương trình bắt đầu rồi!"
+        },
+        {
+          "start": 84.84,
+          "end": 117.04,
+          "en": "Anna: Oh, hi! Just give me one minute. Oh, well. I can fix that later. Hello, I'm Anna! Welcome to The Time Traveling Treehouse! This is not a usual treehouse. It can time travel! That's why it's called The Time Traveling Treehouse.",
+          "vi": "Anna: Ồ, chào! Cho mình một phút thôi. Ôi, thôi vậy. Sửa sau được. Xin chào, mình là Anna! Chào mừng đến Nhà cây du hành thời gian! Đây không phải nhà cây thường. Nó du hành thời gian được! Vì vậy có tên Nhà cây du hành thời gian."
+        },
+        {
+          "start": 117.04,
+          "end": 140.52,
+          "en": "MINDY: Anna, do not forget me. Anna: Of course not! This is my partner, MINDY. MINDY: My name means Massive Information Navigation Device, for You. Anna: That means we can travel to many places and learn many things.",
+          "vi": "MINDY: Anna, đừng quên mình. Anna: Tất nhiên không! Đây là cộng sự MINDY. MINDY: Tên mình nghĩa là Thiết bị dẫn đường thông tin khổng lồ dành cho bạn. Anna: Nghĩa là có thể đến nhiều nơi và học nhiều điều."
+        },
+        {
+          "start": 140.52,
+          "end": 158.84,
+          "en": "Anna: Kids from all over the world ask us questions. We find them answers! MINDY: Woo-hoo! That is right, Anna. Anna: MINDY, what is our first question? MINDY: Layla asks us this question.",
+          "vi": "Anna: Trẻ khắp thế giới đặt câu hỏi. Chúng mình tìm câu trả lời! MINDY: Hoan hô! Đúng vậy Anna. Anna: MINDY, câu đầu là gì? MINDY: Layla hỏi câu này."
+        },
+        {
+          "start": 158.84,
+          "end": 176.56,
+          "en": "Layla: Hello, Anna! Hello, MINDY! I'd like to know, how do you play baseball? Anna: That is a great question! MINDY, we need to find her an answer! MINDY: I know that we can find it, Anna!",
+          "vi": "Layla: Chào Anna! Chào MINDY! Em muốn biết chơi bóng chày thế nào? Anna: Câu hỏi rất hay! MINDY, cần tìm câu trả lời cho em! MINDY: Mình biết tìm được mà, Anna!"
+        },
+        {
+          "start": 176.56,
+          "end": 196.12,
+          "en": "Anna: Oh, well. I can fix that later. [Groans while the fictional device moves her.] Where am I now?",
+          "vi": "Anna: Ôi, thôi vậy. Mình sửa sau được. [Kêu lên khi thiết bị hư cấu chuyển cô đi.] Giờ mình ở đâu?"
+        },
+        {
+          "start": 196.12,
+          "end": 214.08,
+          "en": "Anna: MINDY, now I am on a snowy mountain! MINDY: That is a good place to learn how to ski. Anna: Yes, MINDY, but it cannot teach us about baseball! And I don't know how to ski! MINDY: Sorry, Anna. Let's try again.",
+          "vi": "Anna: MINDY, giờ mình trên núi tuyết! MINDY: Chỗ tốt để học trượt tuyết. Anna: Đúng MINDY, nhưng không dạy bóng chày được! Mình cũng không biết trượt tuyết! MINDY: Xin lỗi Anna. Thử lại nhé."
+        },
+        {
+          "start": 214.08,
+          "end": 241.48,
+          "en": "Anna: Where am I now? MINDY, I am in the ocean! An ocean cannot teach us about baseball! MINDY: Please don't yell, Anna. The ocean can teach us about surfing. Anna: Yes, MINDY. It can teach us about surfing and sharks! [Screams.]",
+          "vi": "Anna: Giờ mình ở đâu? MINDY, mình trong đại dương! Đại dương không dạy bóng chày được! MINDY: Đừng hét Anna. Biển có thể dạy lướt sóng. Anna: Đúng MINDY. Dạy được lướt sóng và cá mập! [Hét.]"
+        },
+        {
+          "start": 241.48,
+          "end": 267.48,
+          "en": "MINDY: Anna, please wait. I need to fix my navigation device. [Practice replay.] MINDY: That is a good place to learn how to ski. [Pause; bell.] Anna: But it cannot teach us about baseball! Fix it faster and get me out of here now!",
+          "vi": "MINDY: Anna, chờ nhé. Mình cần sửa thiết bị dẫn đường. [Phát lại luyện tập.] MINDY: Chỗ tốt để học trượt tuyết. [Khoảng dừng; chuông.] Anna: Nhưng không dạy bóng chày được! Sửa nhanh hơn và đưa mình ra ngay!"
+        },
+        {
+          "start": 267.48,
+          "end": 276.8,
+          "en": "Announcer: Whoa! Is Anna going to be lost forever? Next week, you can watch part two of The Time Traveling Treehouse!",
+          "vi": "Người dẫn: Ôi! Anna sẽ lạc mãi sao? Tuần tới có thể xem phần hai của Nhà cây du hành thời gian!"
+        },
+        {
+          "start": 276.8,
+          "end": 284.6,
+          "en": "Viewer: Aw, man! Will the shark eat her? Viewer: Will Anna find the answer? Viewer: Please tell us the ending!",
+          "vi": "Người xem: Ôi trời! Cá mập ăn cô ấy sao? Người xem: Anna tìm được câu trả lời không? Người xem: Kể đoạn kết đi!"
+        },
+        {
+          "start": 284.6,
+          "end": 295.68,
+          "en": "Anna: So, you liked it? Viewers: Yes! Anna: Well, you can watch the ending next week! Viewers: No! Anna: Don't forget to watch next week!",
+          "vi": "Anna: Vậy mọi người thích chứ? Người xem: Có! Anna: Vậy tuần tới xem đoạn kết nhé! Người xem: Không! Anna: Đừng quên xem tuần tới!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is Anna excited and nervous?",
+          "answer": "Her first children's show is on television.",
+          "options": [
+            "Her first children's show is on television.",
+            "She has lost a suitcase.",
+            "She is taking a driving test."
+          ],
+          "explanation": "Anna nói chương trình trẻ em đầu tiên của mình lên truyền hình."
+        },
+        {
+          "prompt": "Why are the viewers initially doubtful?",
+          "answer": "They are adults watching a children's show.",
+          "options": [
+            "They are adults watching a children's show.",
+            "They have already watched every episode.",
+            "They cannot see a television."
+          ],
+          "explanation": "Một người nhắc họ không phải trẻ em và người khác không thích thể loại này."
+        },
+        {
+          "prompt": "Who is MINDY in the fictional show?",
+          "answer": "Anna's navigation-device partner.",
+          "options": [
+            "Anna's navigation-device partner.",
+            "The boss in the meeting room.",
+            "A real tour guide at a beach."
+          ],
+          "explanation": "Anna giới thiệu MINDY là cộng sự, tên có nghĩa thiết bị dẫn đường."
+        },
+        {
+          "prompt": "What does Layla want to learn?",
+          "answer": "How to play baseball.",
+          "options": [
+            "How to play baseball.",
+            "How to repair a lamp.",
+            "How to order a meal."
+          ],
+          "explanation": "Layla hỏi cách chơi bóng chày."
+        },
+        {
+          "prompt": "Why is the snowy mountain the wrong place for the question?",
+          "answer": "It is suited to skiing, not baseball.",
+          "options": [
+            "It is suited to skiing, not baseball.",
+            "There is no snow there.",
+            "The question was about cooking soup."
+          ],
+          "explanation": "MINDY nói núi phù hợp trượt tuyết; Anna cần học bóng chày."
+        },
+        {
+          "prompt": "How do the viewers react to the cliffhanger?",
+          "answer": "They want to know the ending immediately.",
+          "options": [
+            "They want to know the ending immediately.",
+            "They say they never want to watch again.",
+            "They leave before the show starts."
+          ],
+          "explanation": "Khán giả hỏi số phận Anna và xin được nghe đoạn kết."
+        }
+      ],
+      "coverTimestamp": 50,
+      "coverAlt": "Anna giới thiệu chương trình cho các đồng nghiệp trong phòng họp",
+      "coverReview": "Frame50s shows Anna and the original VOA cast seated in the feedback meeting; actual retained scene, not a still-image replacement for the video.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          277,
+          280,
+          283,
+          290
+        ],
+        "note": "Original VOA cast drama, fictional device graphics and course practice. Page copyright-credit fields have no third-party attribution; no AP, Reuters or AFP mark observed in reviewed frames. Complete spoken episode retained after the opening music."
+      },
+      "transcriptReview": "Official page text compared with Whisper base.en and burned-in captions. Detailed frames277/280/283 confirm viewer questions omitted from the page and correct ASR eat her/find the answer. Extra practice replay retained. Automatic timing estimates, not manual listening certification."
+    },
+    {
+      "id": "ef2-video-voa-35",
+      "title": "Let's Make Dinner — VOA shopping-list misunderstanding",
+      "level": "A2",
+      "topic": "Đồ ăn",
+      "scene": "cafe",
+      "description": "Đoạn hội thoại diễn xuất gốc VOA: Anna mua đúng một danh sách nhưng nhầm bữa ăn. Giữ liên tục từ lúc kiểm tra nguyên liệu tới lời đề nghị sửa tình huống, cùng các lượt nghe–nói. Không ghép ảnh tĩnh thành video; phụ đề dịch đầy đủ.",
+      "targetWordIds": [
+        "lib-word-home-breakfast",
+        "lib-word-home-dinner",
+        "lib-word-food-ingredient",
+        "lib-word-shopping-buy",
+        "ef2-food-banana",
+        "ef2-food-bread",
+        "ef2-kitchen-jar"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-35-lets-make-dinner/3571922.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/9/96/961080a9-4397-411e-a79f-dfa874e4c5ca_240p.mp4?cb=edc43ab4c",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-35.mp4",
+      "originalSha256": "e724273abd609cb05e813c7e17bf3e3882e60fe09a2751e57cea6d1695717746",
+      "clipStart": 151.2,
+      "clipEnd": 296.66,
+      "segments": [
+        {
+          "start": 151.2,
+          "end": 176.7,
+          "en": "Marsha: Our guests will be here soon! Anna: Don't worry, Marsha. I bought everything on the list. Marsha: Let me see. You bought a bunch of bananas, a box of pancake mix, a bag of coffee.",
+          "vi": "Marsha: Khách sắp tới rồi! Anna: Đừng lo Marsha. Mình mua đủ mọi thứ trong danh sách. Marsha: Để xem. Bạn mua một nải chuối, một hộp bột bánh kếp, một túi cà phê."
+        },
+        {
+          "start": 176.7,
+          "end": 194.94,
+          "en": "Marsha: Anna, this is all wrong! Anna: What do you mean wrong? I bought a jar of peanut butter and a loaf of bread. No, wait, two loaves of bread.",
+          "vi": "Marsha: Anna, tất cả sai rồi! Anna: Bạn nói sai là sao? Mình mua một lọ bơ đậu phộng và một ổ bánh mì. Không, khoan, hai ổ bánh mì."
+        },
+        {
+          "start": 194.94,
+          "end": 200.66,
+          "en": "Marsha: Anna, these are the wrong ingredients!",
+          "vi": "Marsha: Anna, đây không phải những nguyên liệu cần mua!"
+        },
+        {
+          "start": 200.66,
+          "end": 236.72,
+          "en": "Practice voice: Listen. Marsha: This is all wrong. Practice voice: Speak. [Pause; bell.] Practice voice: Listen. Anna: What do you mean wrong? Practice voice: Speak. [Pause; bells.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Marsha: Tất cả sai rồi. Giọng hướng dẫn: Hãy nói. [Khoảng dừng; chuông.] Giọng hướng dẫn: Hãy nghe. Anna: Bạn nói sai là sao? Giọng hướng dẫn: Hãy nói. [Khoảng dừng; tiếng chuông.]"
+        },
+        {
+          "start": 236.72,
+          "end": 254.78,
+          "en": "Anna: These ingredients are all on the list! I took this list from the counter. Marsha: Anna, this is the shopping list for breakfast.",
+          "vi": "Anna: Những nguyên liệu này đều có trong danh sách! Mình lấy danh sách từ quầy bếp. Marsha: Anna, đó là danh sách mua đồ cho bữa sáng."
+        },
+        {
+          "start": 254.78,
+          "end": 269.3,
+          "en": "Marsha: I said, take the shopping list on the refrigerator for dinner! Anna: Marsha, there was no shopping list on the refrigerator for dinner!",
+          "vi": "Marsha: Mình nói lấy danh sách trên tủ lạnh cho bữa tối! Anna: Marsha, không có danh sách bữa tối trên tủ lạnh!"
+        },
+        {
+          "start": 269.3,
+          "end": 289.1,
+          "en": "Marsha: Oh, no! It's on the floor! What are we going to do? Anna: When do our guests arrive? Marsha: They arrive in thirty minutes!",
+          "vi": "Marsha: Ôi không! Nó ở dưới sàn! Chúng ta sẽ làm gì? Anna: Khi nào khách đến? Marsha: Ba mươi phút nữa!"
+        },
+        {
+          "start": 289.1,
+          "end": 296.66,
+          "en": "Anna: I can fix this. Do you trust me? Marsha: Do I have to? Anna: Yes.",
+          "vi": "Anna: Mình khắc phục được. Bạn tin mình không? Marsha: Mình bắt buộc phải tin à? Anna: Có."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why are Anna's ingredients wrong for the planned meal?",
+          "answer": "She used the breakfast shopping list.",
+          "options": [
+            "She used the breakfast shopping list.",
+            "She bought nothing at all.",
+            "Marsha has cancelled every meal."
+          ],
+          "explanation": "Anna lấy danh sách bữa sáng trong khi hai người cần nguyên liệu bữa tối."
+        },
+        {
+          "prompt": "Where did Anna take her list from?",
+          "answer": "The counter.",
+          "options": [
+            "The counter.",
+            "Inside the oven.",
+            "A bus seat."
+          ],
+          "explanation": "Anna nói lấy danh sách từ quầy bếp."
+        },
+        {
+          "prompt": "Where was the intended dinner list supposed to be?",
+          "answer": "On the refrigerator.",
+          "options": [
+            "On the refrigerator.",
+            "Under a pillow.",
+            "At a restaurant."
+          ],
+          "explanation": "Marsha nói đã dặn lấy danh sách bữa tối trên tủ lạnh."
+        },
+        {
+          "prompt": "Where do they actually find that dinner list?",
+          "answer": "On the floor.",
+          "options": [
+            "On the floor.",
+            "In Anna's bag.",
+            "On the balcony."
+          ],
+          "explanation": "Marsha phát hiện danh sách đã rơi xuống sàn."
+        },
+        {
+          "prompt": "How soon will the guests arrive?",
+          "answer": "In thirty minutes.",
+          "options": [
+            "In thirty minutes.",
+            "In three days.",
+            "In two hours."
+          ],
+          "explanation": "Marsha nói khách đến trong ba mươi phút."
+        },
+        {
+          "prompt": "How many loaves of bread does Anna finally say she bought?",
+          "answer": "Two.",
+          "options": [
+            "Two.",
+            "One.",
+            "Four."
+          ],
+          "explanation": "Anna sửa lời từ một ổ thành hai ổ bánh mì."
+        }
+      ],
+      "coverTimestamp": 170,
+      "coverAlt": "Anna và Marsha kiểm tra những món đồ vừa mua trong bếp",
+      "coverReview": "Frame170s shows the VOA actors checking the shopping in their kitchen; actual retained dialogue and physical food props.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Original filmed kitchen dialogue and course practice graphics. Page copyright-credit fields have no third-party attribution; no AP, Reuters or AFP mark observed in reviewed frames. Continuous return-home conversation retained; outdoor shopping intro excluded."
+      },
+      "transcriptReview": "Official page dialogue compared with Whisper base.en and sampled burned-in captions. Quantities, wrong-list explanation and extra practice replays retained. Timing remains automatic estimates, not a claimed manual listening audit."
+    },
+    {
+      "id": "ef2-video-voa-36",
+      "title": "I Can Fix This — VOA comic dinner solution",
+      "level": "A2",
+      "topic": "Đồ ăn",
+      "scene": "cafe",
+      "description": "Kịch hài gốc VOA: Anna ứng biến bữa tối từ nguyên liệu bữa sáng, còn Marsha dọn nhà. Giữ trọn hội thoại trong bếp và các lượt nghe–nói. Câu hỏi yêu cầu hiểu hành động của nhân vật trong tình huống hài.",
+      "targetWordIds": [
+        "lib-word-home-kitchen",
+        "lib-word-home-breakfast",
+        "lib-word-home-dinner",
+        "lib-word-food-ingredient",
+        "ef2-food-banana",
+        "ef2-food-egg",
+        "ef2-home-door",
+        "ef2-home-sink"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-36-i-can-fix-this/3568962.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/6/6f/6f867a3f-a8f1-4a89-b18c-892f85e60d35_240p.mp4?cb=edc43ad5a",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-36.mp4",
+      "originalSha256": "2a0b3ce443c6c7b49840105a64dba21b43c0c43d225aaf4068fcdbd02151edb3",
+      "clipStart": 33.64,
+      "clipEnd": 290.12,
+      "segments": [
+        {
+          "start": 33.64,
+          "end": 48.08,
+          "en": "Anna: I just need a couple of ingredients. Marsha, please hand me the flour. Marsha: Anna, where is the flour? It's not in the cabinets. Anna: I put the flour inside the refrigerator.",
+          "vi": "Anna: Mình chỉ cần vài nguyên liệu. Marsha, đưa mình bột mì nhé. Marsha: Anna, bột ở đâu? Không có trong các tủ. Anna: Mình để bột trong tủ lạnh."
+        },
+        {
+          "start": 48.08,
+          "end": 69.68,
+          "en": "Marsha: Why? Anna: It's cold and dry in the refrigerator. See, it says, put in a cold, dry place. Okay, now, Marsha, please hand me the eggs.",
+          "vi": "Marsha: Vì sao? Anna: Trong tủ lạnh vừa lạnh vừa khô. Xem này, nhãn nói để chỗ lạnh, khô. Được, giờ Marsha đưa mình trứng nhé."
+        },
+        {
+          "start": 69.68,
+          "end": 92.04,
+          "en": "Marsha: Anna, where are the eggs? Anna: The eggs are inside the cabinet under the sink. Marsha: Anna, why are the eggs in here? Anna: On the farm, we always put the eggs there. How else can the chickens see them?",
+          "vi": "Marsha: Anna, trứng ở đâu? Anna: Trong tủ dưới bồn rửa. Marsha: Anna, sao trứng ở đây? Anna: Ở trang trại chúng mình luôn để đó. Không thì làm sao gà nhìn thấy?"
+        },
+        {
+          "start": 92.04,
+          "end": 106.94,
+          "en": "Anna: Okay. You clean the living room. I will make dinner. Marsha: What are you going to make with these ingredients? Anna: I have a plan.",
+          "vi": "Anna: Được. Bạn dọn phòng khách. Mình nấu bữa tối. Marsha: Bạn định làm gì với các nguyên liệu này? Anna: Mình có kế hoạch."
+        },
+        {
+          "start": 106.94,
+          "end": 149.54,
+          "en": "Practice voice: Listen. Marsha: Where are the eggs? Practice voice: Now you try it. [Pause.] Practice voice: Listen. Anna: The eggs are inside the cabinet under the sink. Practice voice: Now you try it. [Pause; brief music.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Marsha: Trứng ở đâu? Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng.] Giọng hướng dẫn: Hãy nghe. Anna: Trứng trong tủ dưới bồn rửa. Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng; nhạc ngắn.]"
+        },
+        {
+          "start": 149.54,
+          "end": 180.12,
+          "en": "Marsha: Okay, the apartment is clean. The kitchen is not. What are you cooking? Anna: I made my favorite recipe: peanut-butter-banana pancakes!",
+          "vi": "Marsha: Được, căn hộ sạch rồi. Nhưng bếp thì chưa. Bạn nấu gì? Anna: Mình làm món yêu thích: bánh kếp chuối với bơ đậu phộng!"
+        },
+        {
+          "start": 180.12,
+          "end": 207.6,
+          "en": "Marsha: You made breakfast. Anna: Yes! I call it let's-eat-breakfast-for-dinner dinner! Marsha: Anna! Mmm! Hey, this tastes good! Anna, you made it work!",
+          "vi": "Marsha: Bạn làm bữa sáng. Anna: Đúng! Mình gọi là bữa-tối-ăn-sáng-thay-bữa-tối! Marsha: Anna! Ừm! Này, ngon đấy! Anna, bạn làm được rồi!"
+        },
+        {
+          "start": 207.6,
+          "end": 214.52,
+          "en": "Anna: That's our guests! Marsha: I'll answer the door. Anna: I'll finish here.",
+          "vi": "Anna: Khách đến rồi! Marsha: Mình ra mở cửa. Anna: Mình làm nốt ở đây."
+        },
+        {
+          "start": 214.52,
+          "end": 237.7,
+          "en": "Practice voice: Listen. Marsha: What are you going to make with these ingredients? Practice voice: Now you try it. [Pause; bell.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Marsha: Bạn định làm gì với các nguyên liệu này? Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng; chuông.]"
+        },
+        {
+          "start": 237.7,
+          "end": 267.6,
+          "en": "Practice voice: Listen. Marsha: Hey, this tastes good! Practice voice: Now you try it. [Pause.] [Listening replay.] Marsha: You made it work! Practice voice: Now you try it. [Pause.]",
+          "vi": "Giọng hướng dẫn: Hãy nghe. Marsha: Này, ngon đấy! Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng.] [Phát lại để nghe.] Marsha: Bạn làm được rồi! Giọng hướng dẫn: Giờ bạn thử nói. [Khoảng dừng.]"
+        },
+        {
+          "start": 267.6,
+          "end": 290.12,
+          "en": "Anna: Like I said, sometimes Marsha worries too much. When something goes wrong with your plan, just change the plan. Until next time!",
+          "vi": "Anna: Như mình nói, đôi khi Marsha lo quá nhiều. Nếu có chuyện không ổn với kế hoạch, hãy đổi kế hoạch. Hẹn lần sau!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "In the comic scene, where has Anna put the flour?",
+          "answer": "Inside the refrigerator.",
+          "options": [
+            "Inside the refrigerator.",
+            "On the balcony.",
+            "Under her pillow."
+          ],
+          "explanation": "Anna nói đã để bột trong tủ lạnh."
+        },
+        {
+          "prompt": "Where does Anna say the eggs are?",
+          "answer": "In the cabinet under the sink.",
+          "options": [
+            "In the cabinet under the sink.",
+            "In the shopping bag outside.",
+            "On the living-room sofa."
+          ],
+          "explanation": "Anna chỉ trứng trong tủ dưới bồn rửa."
+        },
+        {
+          "prompt": "What does Anna ask Marsha to clean?",
+          "answer": "The living room.",
+          "options": [
+            "The living room.",
+            "The whole street.",
+            "The refrigerator's motor."
+          ],
+          "explanation": "Anna nhận nấu bữa tối và nhờ Marsha dọn phòng khách."
+        },
+        {
+          "prompt": "What does Anna make?",
+          "answer": "Peanut-butter-banana pancakes.",
+          "options": [
+            "Peanut-butter-banana pancakes.",
+            "Chicken soup.",
+            "Only a tomato salad."
+          ],
+          "explanation": "Anna gọi tên món bánh kếp chuối với bơ đậu phộng."
+        },
+        {
+          "prompt": "How does Marsha react after tasting the food?",
+          "answer": "She says it tastes good.",
+          "options": [
+            "She says it tastes good.",
+            "She says nobody should eat dinner.",
+            "She throws every plate away."
+          ],
+          "explanation": "Marsha khen món ăn ngon và Anna đã xử lý được tình huống."
+        },
+        {
+          "prompt": "Who goes to answer the door?",
+          "answer": "Marsha.",
+          "options": [
+            "Marsha.",
+            "Anna's doctor.",
+            "Pete."
+          ],
+          "explanation": "Marsha nói I'll answer the door, còn Anna làm nốt trong bếp."
+        }
+      ],
+      "coverTimestamp": 170,
+      "coverAlt": "Anna và Marsha trong bếp khi kiểm tra bữa ăn đã làm",
+      "coverReview": "Frame170s shows both VOA actors and actual food props in the retained kitchen scene; real filmed footage, not an illustrated cooking placeholder.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          44,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          245,
+          260,
+          290
+        ],
+        "note": "Original filmed kitchen comedy with course practice inserts. No third-party copyright attribution in the page fields and no AP, Reuters or AFP mark observed in reviewed frames. Recap excluded; continuous kitchen conversation and ending retained."
+      },
+      "transcriptReview": "Official dialogue compared with Whisper base.en and burned-in captions. Frame44 confirms cabinets; frame260 recovers the You made it work practice replay missed by ASR. Practice pauses and full closing retained. Timing remains automatic estimates, not a claimed human listening audit."
+    },
+    {
+      "id": "ef2-video-voa-46",
+      "title": "May I Borrow That? — VOA borrowing and birthday dialogue",
+      "level": "A2",
+      "topic": "Đời sống",
+      "scene": "office",
+      "description": "Phim hội thoại gốc VOA về xin mượn đồ, hứa trả và làm quà sinh nhật. Giữ toàn bộ chuỗi mượn đồ và tặng quà sau nhạc mở đầu. Bản dịch đầy đủ, gồm phần phát lại luyện nói và những câu lặp trong cảnh hồi tưởng.",
+      "targetWordIds": [
+        "borrow",
+        "lib-word-food-restaurant",
+        "lib-word-clothes-hat",
+        "ef2-school-pen",
+        "ef2-school-eraser",
+        "ef2-school-scissors",
+        "ef2-family-birthday"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-46-may-i-borrow-that/3723588.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/1/13/13db3058-03d4-44b8-910e-d344aa823b34_240p.mp4?cb=edc47aa9c",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-46.mp4",
+      "originalSha256": "9c44617e9884c079a462c05ed6abe6f7dbfb94307b186bf7acffdc505c8216d4",
+      "clipStart": 9,
+      "clipEnd": 297.28,
+      "segments": [
+        {
+          "start": 9,
+          "end": 17.6,
+          "en": "Anna: Have a nice day at work, Marsha! Marsha: You too, Anna. Oh, wait. Do you have pen and paper I can borrow? Anna: Of course.",
+          "vi": "Anna: Chúc đi làm vui, Marsha! Marsha: Bạn cũng vậy, Anna. Ồ, chờ đã. Có bút và giấy cho mình mượn không? Anna: Có chứ."
+        },
+        {
+          "start": 17.6,
+          "end": 25.52,
+          "en": "[Music while Marsha writes the restaurant information.]",
+          "vi": "[Nhạc trong lúc Marsha ghi thông tin nhà hàng.]"
+        },
+        {
+          "start": 25.52,
+          "end": 46.16,
+          "en": "Marsha: We are meeting at this restaurant tonight. Anna: What is happening tonight? Marsha: Today is my birthday. We are celebrating at seven p.m. tonight. Did you forget? Anna: Sorry, Marsha! I gotta go! See you later! Marsha: Don't forget! Tonight, seven p.m.!",
+          "vi": "Marsha: Tối nay gặp ở nhà hàng này. Anna: Tối nay có gì? Marsha: Hôm nay sinh nhật mình. Mừng lúc bảy giờ tối. Bạn quên à? Anna: Xin lỗi Marsha! Mình phải đi! Gặp sau! Marsha: Đừng quên! Tối nay bảy giờ!"
+        },
+        {
+          "start": 46.16,
+          "end": 67.84,
+          "en": "Anna: I forgot Marsha's birthday! And I don't get my paycheck until next week. I know. I'll make her a gift. I'll just have to borrow a couple of things. Amelia!",
+          "vi": "Anna: Mình quên sinh nhật Marsha! Tuần sau mới nhận lương. Biết rồi, mình tự làm quà. Chỉ cần mượn vài thứ. Amelia!"
+        },
+        {
+          "start": 67.84,
+          "end": 88.16,
+          "en": "Anna: May I borrow your stapler? Amelia: Sure. I can lend you my stapler, Anna. [Music.] But please return it. It's my favorite stapler.",
+          "vi": "Anna: Cho mình mượn dập ghim nhé? Amelia: Được. Mình cho bạn mượn dập ghim, Anna. [Nhạc.] Nhưng nhớ trả. Đó là chiếc mình thích nhất."
+        },
+        {
+          "start": 88.16,
+          "end": 111.48,
+          "en": "Anna: You can trust me. I understand. One time, I loaned my stapler to the wrong person. [Echo: person, person.] Thanks, Amelia. [Repeated line.] Thanks, Amelia. Amelia: Don't mention it. Bye, stapler!",
+          "vi": "Anna: Tin mình được. Mình hiểu. Có lần mình cho nhầm người mượn dập ghim. [Tiếng vọng: người, người.] Cảm ơn Amelia. [Câu lặp.] Cảm ơn Amelia. Amelia: Không có gì. Tạm biệt dập ghim!"
+        },
+        {
+          "start": 111.48,
+          "end": 125.2,
+          "en": "[Music.] Anna: Jonathan! Can I borrow your scissors? [Pause.]",
+          "vi": "[Nhạc.] Anna: Jonathan! Cho mình mượn kéo nhé? [Khoảng dừng.]"
+        },
+        {
+          "start": 125.2,
+          "end": 145.92,
+          "en": "Jonathan: Oh! Hi, Anna! What are you doing? Anna: Can I borrow your scissors? Sorry to bother you. Jonathan: Yes, I can lend them to you, but you must return them. These scissors, they are the sharpest scissors in the office.",
+          "vi": "Jonathan: Ồ! Chào Anna! Bạn làm gì? Anna: Mình mượn kéo được không? Xin lỗi làm phiền. Jonathan: Có, nhưng bạn phải trả. Đây là kéo sắc nhất văn phòng."
+        },
+        {
+          "start": 145.92,
+          "end": 164.92,
+          "en": "Jonathan: Watch. Anna: Wow, those are sharp. I will be very careful and I'll bring them back tomorrow. Thank you. Jonathan: You're welcome.",
+          "vi": "Jonathan: Xem này. Anna: Chà, sắc thật. Mình sẽ rất cẩn thận và mang trả ngày mai. Cảm ơn. Jonathan: Không có gì."
+        },
+        {
+          "start": 164.92,
+          "end": 210.6,
+          "en": "[Music and practice replay.] Anna: Can I borrow your scissors? [Speaking pause; sound.] Jonathan: Yes, I can lend them to you, but you must return them. [Speaking pause; sound.]",
+          "vi": "[Nhạc và phát lại luyện tập.] Anna: Cho mình mượn kéo được không? [Khoảng dừng luyện nói; âm thanh.] Jonathan: Được, nhưng bạn phải trả lại. [Khoảng dừng luyện nói; âm thanh.]"
+        },
+        {
+          "start": 210.6,
+          "end": 233.64,
+          "en": "Anna: Happy birthday, Marsha! Marsha: Thanks, Anna! I love birthday gifts! [Pause while she opens it.] Anna, it is interesting. What is it?",
+          "vi": "Anna: Chúc mừng sinh nhật Marsha! Marsha: Cảm ơn Anna! Mình thích quà sinh nhật! [Khoảng dừng mở quà.] Anna, thú vị đấy. Là gì vậy?"
+        },
+        {
+          "start": 233.64,
+          "end": 248.96,
+          "en": "Anna: Well, I know you love hats and you need office supplies. So this is your own office supply hat! [Music.]",
+          "vi": "Anna: Mình biết bạn thích mũ và cần văn phòng phẩm. Vì vậy đây là mũ văn phòng phẩm riêng của bạn! [Nhạc.]"
+        },
+        {
+          "start": 248.96,
+          "end": 275.36,
+          "en": "Marsha: Wow, that is a lot of office supplies! Anna: Many people loaned or shared their supplies with me. Some people really love their office supplies. It has paper, pens, tape, erasers, rubber bands, binder clips, paper clips and a light!",
+          "vi": "Marsha: Chà, nhiều văn phòng phẩm thật! Anna: Nhiều người cho mình mượn hoặc dùng chung đồ. Có người thật sự yêu văn phòng phẩm. Mũ có giấy, bút, băng dính, tẩy, dây chun, kẹp bướm, kẹp giấy và đèn!"
+        },
+        {
+          "start": 275.36,
+          "end": 289.2,
+          "en": "[Music.] Marsha: What is the balloon for? Anna: The balloon will help your friends find you. Let's try it! You get a seat in the restaurant. I will find you!",
+          "vi": "[Nhạc.] Marsha: Bóng bay để làm gì? Anna: Giúp bạn bè tìm thấy bạn. Thử nhé! Bạn ngồi trong nhà hàng, mình sẽ tìm!"
+        },
+        {
+          "start": 289.2,
+          "end": 297.28,
+          "en": "Anna: Sometimes all the money in the world can't buy the perfect gift. Until next time!",
+          "vi": "Anna: Đôi khi có tất cả tiền trên thế giới cũng không mua được quà hoàn hảo. Hẹn lần sau!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Whose birthday has Anna forgotten?",
+          "answer": "Marsha's.",
+          "options": [
+            "Marsha's.",
+            "Amelia's.",
+            "Jonathan's."
+          ],
+          "explanation": "Marsha nhắc hôm nay là sinh nhật mình."
+        },
+        {
+          "prompt": "Why does Anna decide to make a gift?",
+          "answer": "Her next paycheck is not until next week.",
+          "options": [
+            "Her next paycheck is not until next week.",
+            "Marsha has forbidden all bought gifts.",
+            "She already has a finished gift at home."
+          ],
+          "explanation": "Anna chưa nhận lương tới tuần sau nên tự làm quà."
+        },
+        {
+          "prompt": "Who lends Anna a stapler?",
+          "answer": "Amelia.",
+          "options": [
+            "Amelia.",
+            "Jonathan.",
+            "Ms. Weaver."
+          ],
+          "explanation": "Anna hỏi Amelia mượn dập ghim."
+        },
+        {
+          "prompt": "When does Anna promise to return Jonathan's scissors?",
+          "answer": "Tomorrow.",
+          "options": [
+            "Tomorrow.",
+            "Next month.",
+            "She says she will never return them."
+          ],
+          "explanation": "Anna hứa mang kéo trả ngày mai."
+        },
+        {
+          "prompt": "What gift does Anna make?",
+          "answer": "An office-supply hat.",
+          "options": [
+            "An office-supply hat.",
+            "A photo album.",
+            "A cookbook."
+          ],
+          "explanation": "Anna kết hợp mũ với văn phòng phẩm Marsha cần."
+        },
+        {
+          "prompt": "Why does the hat have a balloon?",
+          "answer": "To help friends find Marsha.",
+          "options": [
+            "To help friends find Marsha.",
+            "To hold all the pens together.",
+            "To replace the light on the hat."
+          ],
+          "explanation": "Anna nói bóng bay giúp bạn bè nhận ra Marsha."
+        }
+      ],
+      "coverTimestamp": 140,
+      "coverAlt": "Anna hỏi mượn kéo của Jonathan trong văn phòng",
+      "coverReview": "Frame140s shows the VOA cast borrowing the physical scissors in the retained office dialogue; original filmed scene, not a generic office-supply picture.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official original course page/player credit VOA - Voice of America English News.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          2,
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Original VOA street and office cast scenes, props and course practice. No third-party copyright attribution on the source page and no AP, Reuters or AFP mark observed in reviewed frames. Full spoken story retained after opening music."
+      },
+      "transcriptReview": "Official Conversation compared with Whisper base.en and sampled burned-in captions. Replayed borrowing exchange, brief echoes and actual closing restored; ASR So next time corrected using the primary text. Boundaries remain automatic estimates, not human listening certification."
+    },
+    {
+      "id": "ef2-video-voa-38",
+      "title": "She Is My Best Friend — VOA reunion dialogue",
+      "level": "A2",
+      "topic": "Hội thoại đời sống",
+      "scene": "office",
+      "description": "Trích đoạn liên tục từ phim hội thoại gốc VOA. Phụ đề Anh–Việt giữ lời nói và phần luyện tập trong trích đoạn. Mốc thời gian ước lượng bằng nhận dạng giọng nói.",
+      "targetWordIds": [
+        "lib-word-housing-rent",
+        "lib-word-shopping-expensive",
+        "lib-word-feelings-worry",
+        "lib-word-home-cook",
+        "lib-word-home-family",
+        "lib-word-home-dinner",
+        "lib-word-food-restaurant"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-38-shes-my-best-friend/3591967.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/1/1d/1d74e0d6-82c0-4782-bebd-e5bbd65a8057_240p.mp4?cb=edc43b190",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-38.mp4",
+      "originalSha256": "5976d43b7ac73263a5984cffb27a909f33ddf05f673e980776a1b32b83e9b01c",
+      "clipStart": 94.02,
+      "clipEnd": 273.44,
+      "segments": [
+        {
+          "start": 94.02,
+          "end": 127.64,
+          "en": "I love your apartment building, Anna. Is your rent expensive? Well, I have a roommate, so we split the rent. Oh, that's right. Is your roommate nice? Marsha is the nicest person I know in this city. Sometimes she worries too much, and she says, \"I'm the messiest cook she knows.\" But we are great roommates.",
+          "vi": "Penelope: Mình thích tòa nhà của bạn, Anna. Tiền thuê có đắt không? Anna: Mình có bạn cùng nhà nên chia tiền thuê. Penelope: À đúng rồi. Bạn ấy tốt không? Anna: Marsha là người tốt nhất mình biết trong thành phố. Đôi khi bạn ấy lo quá nhiều và nói mình là người nấu ăn bừa bộn nhất. Nhưng chúng mình ở cùng rất hợp."
+        },
+        {
+          "start": 127.64,
+          "end": 146.66,
+          "en": "Is your roommate nice? (bell dings) She is the nicest person I know in this city. (bell dings)",
+          "vi": "[Phát lại luyện nói và tiếng chuông.] Bạn cùng nhà của bạn tốt không? Cô ấy là người tốt nhất mình biết trong thành phố."
+        },
+        {
+          "start": 146.66,
+          "end": 176.3,
+          "en": "So Anna, is it hard to make friends in D.C.? At first, it was hard. But now, Marsha is a good friend, and there's Pete. Of all the people I know in D.C., Pete is the most serious, and also the silliest. He sounds interesting.",
+          "vi": "Penelope: Anna, kết bạn ở D.C. có khó không? Anna: Ban đầu khó. Giờ Marsha là bạn tốt, còn có Pete. Trong những người mình biết ở D.C., Pete nghiêm túc nhất và cũng ngốc nghếch nhất. Penelope: Anh ấy có vẻ thú vị."
+        },
+        {
+          "start": 176.3,
+          "end": 193.52,
+          "en": "Jonathan and Ashley are two other good friends of mine. In the city, they are the friendliest people I know. They always help me when I need it. Your friends sound great. So tell me about your job.",
+          "vi": "Anna: Jonathan và Ashley là hai bạn tốt khác. Họ thân thiện nhất thành phố và luôn giúp khi mình cần. Penelope: Bạn bè của bạn tuyệt thật. Kể về công việc đi."
+        },
+        {
+          "start": 193.52,
+          "end": 216.96,
+          "en": "I love my work. I make a children's show called the Time Traveling Treehouse. Anna, that is the best job for you. Do you remember when we were little? We played in that old treehouse behind my family's house for hours.",
+          "vi": "Anna: Mình yêu công việc. Mình làm chương trình thiếu nhi tên Ngôi nhà cây du hành thời gian. Penelope: Đó là việc hợp nhất với bạn. Nhớ hồi bé không? Anna: Chúng mình chơi hàng giờ trong ngôi nhà cây cũ sau nhà gia đình mình."
+        },
+        {
+          "start": 216.96,
+          "end": 243.08,
+          "en": "I forgot about that. We thought it really time traveled. It is really good to talk to you. New friends are good, but old friends are the best. I know. Our hometown isn't the same now. You are not there. No crying. No crying.",
+          "vi": "Penelope: Mình quên mất. Chúng mình tưởng nó thật sự du hành thời gian. Nói chuyện với bạn vui thật. Bạn mới tốt, nhưng bạn cũ là nhất. Anna: Mình biết. Quê mình giờ khác rồi. Penelope: Bạn không ở đó nữa. Anna: Đừng khóc, đừng khóc."
+        },
+        {
+          "start": 243.08,
+          "end": 265.96,
+          "en": "Penelope. Why don't you move here and live with me and Marsha? Anna, I can't leave our hometown. You forget, I love my job too. I didn't forget. You are the most famous turkey farmer I know. Thanks Anna.",
+          "vi": "Anna: Penelope, sao bạn không chuyển đến sống với mình và Marsha? Penelope: Mình không thể rời quê. Bạn quên là mình cũng yêu công việc à? Anna: Không quên. Bạn là người nuôi gà tây nổi tiếng nhất mình biết. Penelope: Cảm ơn Anna."
+        },
+        {
+          "start": 265.96,
+          "end": 273.44,
+          "en": "Come on, let's go eat dinner at one of DC's most famous restaurants. Awesome!",
+          "vi": "Anna: Nào, đi ăn tối ở một nhà hàng nổi tiếng nhất D.C. đi. Penelope: Tuyệt!"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Anna split the rent?",
+          "answer": "She has a roommate.",
+          "options": [
+            "She has a roommate.",
+            "She owns the building.",
+            "She is moving tomorrow."
+          ],
+          "explanation": "Anna nói chia tiền thuê với bạn cùng nhà."
+        },
+        {
+          "prompt": "Who is Anna’s roommate?",
+          "answer": "Marsha.",
+          "options": [
+            "Marsha.",
+            "Penelope.",
+            "Ashley."
+          ],
+          "explanation": "Anna gọi Marsha là bạn cùng nhà."
+        },
+        {
+          "prompt": "What does Marsha say about Anna’s cooking?",
+          "answer": "She is a messy cook.",
+          "options": [
+            "She is a messy cook.",
+            "She never cooks.",
+            "She only cooks outside."
+          ],
+          "explanation": "Marsha nói Anna là người nấu ăn bừa bộn nhất."
+        },
+        {
+          "prompt": "How does Anna describe Pete?",
+          "answer": "Serious and silly.",
+          "options": [
+            "Serious and silly.",
+            "Quiet and shy.",
+            "Angry and impatient."
+          ],
+          "explanation": "Anna dùng cả serious và silly để miêu tả Pete."
+        },
+        {
+          "prompt": "What show does Anna make?",
+          "answer": "The Time Traveling Treehouse.",
+          "options": [
+            "The Time Traveling Treehouse.",
+            "A cooking competition.",
+            "A weather report."
+          ],
+          "explanation": "Anna nói tên chương trình thiếu nhi của mình."
+        },
+        {
+          "prompt": "Why will Penelope stay in her hometown?",
+          "answer": "She loves her job there.",
+          "options": [
+            "She loves her job there.",
+            "She missed her train.",
+            "She dislikes Anna."
+          ],
+          "explanation": "Penelope không rời quê vì cũng yêu công việc."
+        }
+      ],
+      "coverTimestamp": 110,
+      "coverAlt": "Anna và Penelope trò chuyện về bạn cùng nhà tại bàn",
+      "coverReview": "Reviewed original frame at 110s: Anna và Penelope trò chuyện về bạn cùng nhà tại bàn. Actual filmed scene from this retained dialogue.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official VOA Learning English original course player.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          110,
+          140,
+          170,
+          200,
+          230,
+          260
+        ],
+        "note": "Reviewed contact sheet: original VOA cast and course practice scenes; no agency marks observed. Retained interval excludes opening montage and any later event/song material. Attribution and agency exclusion follow the VOA policy."
+      },
+      "transcriptReview": "Whisper base.en compared with official Conversation and sampled burned-in captions. Full retained speech including repetitions is represented. Segment boundaries are ASR estimates, not a manual timing audit."
+    },
+    {
+      "id": "ef2-video-voa-41",
+      "title": "Teamwork Works Best — VOA workplace dialogue",
+      "level": "A2",
+      "topic": "Hội thoại đời sống",
+      "scene": "office",
+      "description": "Trích đoạn liên tục từ phim hội thoại gốc VOA. Phụ đề Anh–Việt giữ lời nói và phần luyện tập trong trích đoạn. Mốc thời gian ước lượng bằng nhận dạng giọng nói.",
+      "targetWordIds": [
+        "lib-word-media-audience",
+        "lib-word-study-understand",
+        "lib-word-sport-team",
+        "ef2-animals-cat",
+        "lib-word-animals-pet",
+        "lib-word-hobbies-popular",
+        "lib-word-feelings-worry"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-41-teamwork/3635015.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/b/bb/bb252e9e-dc85-4281-9e24-133f65290c88_240p.mp4?cb=edc43bac9",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-41.mp4",
+      "originalSha256": "57171629634f7b585e592d39fa9f8ce41697405795a8c93d94cdac580ea3d494",
+      "clipStart": 132.16,
+      "clipEnd": 298.9,
+      "segments": [
+        {
+          "start": 132.16,
+          "end": 155.08,
+          "en": "I have something. Idea posters. You really ought to think seriously about them. I like this one. Read it, please. If at first you succeed, you will be a success. Well, it's a cute cat.",
+          "vi": "Ms. Weaver: Tôi có thứ này. Anna: Áp phích ý tưởng. Ms. Weaver: Cô nên suy nghĩ nghiêm túc về chúng. Anna: Tôi thích tấm này. Ms. Weaver: Đọc đi. Anna: Nếu ban đầu thành công, bạn sẽ là người thành công. Con mèo dễ thương thật."
+        },
+        {
+          "start": 155.08,
+          "end": 182.56,
+          "en": "Here's the other one. I like it. Working hard looks hard because it really is hard. I see it's another cute cat. This is my favorite. Oh, teamwork works best with a team. A team of cats, look at all those cats.",
+          "vi": "Anna: Đây là tấm kia. Tôi thích nó. Làm việc chăm chỉ trông khó vì thật sự khó. Lại một con mèo dễ thương. Ms. Weaver: Đây là tấm tôi thích nhất. Anna: Làm việc nhóm tốt nhất khi có một đội. Một đội mèo! Nhìn tất cả những con mèo này!"
+        },
+        {
+          "start": 182.56,
+          "end": 206.18,
+          "en": "So, Anna, do you understand what I want? Yes, Ms. Weaver, I understand. Working hard looks hard because it really is hard. (bell ringing)",
+          "vi": "Ms. Weaver: Anna, cô hiểu tôi muốn gì chưa? Anna: Vâng, tôi hiểu. [Phát lại luyện nói.] Làm việc chăm chỉ trông khó vì thật sự khó. [Tiếng chuông.]"
+        },
+        {
+          "start": 206.18,
+          "end": 237.64,
+          "en": "Okay, team, there's a problem in the Treehouse. Problem? What's the problem? Our audience is big. That's a good thing. No, it is not big enough. Please don't worry. I know what Ms. Weaver wants.",
+          "vi": "Anna: Cả đội, ngôi nhà cây có vấn đề. Đồng nghiệp: Vấn đề gì? Khán giả đông mà. Đó là điều tốt. Anna: Chưa đủ đông. Đồng nghiệp: Đừng lo. Anna: Tôi biết Ms. Weaver muốn gì."
+        },
+        {
+          "start": 237.64,
+          "end": 266.1,
+          "en": "Here's the plan. Is that what she wants? Are you sure? Yes. Let's get to work. (upbeat music) (upbeat music)",
+          "vi": "Anna: Đây là kế hoạch. Đồng nghiệp: Chị ấy muốn thế sao? Bạn chắc chứ? Anna: Chắc. Bắt tay vào việc thôi. [Nhạc chuyển cảnh.]"
+        },
+        {
+          "start": 266.1,
+          "end": 298.9,
+          "en": "Our team made exactly what Ms. Weaver wants. Welcome to the time traveling Treehouse. Today, you will learn about a very popular pet. Cat. Anna, did I give you enough cats? I don't know, Mindy, I think we need more cats. (cat meowing)",
+          "vi": "Anna: Đội chúng tôi đã làm đúng thứ Ms. Weaver muốn. Chào mừng đến với Ngôi nhà cây du hành thời gian. Hôm nay các bạn học về một thú cưng rất phổ biến: mèo. Mindy: Anna, đủ mèo chưa? Anna: Không biết nữa, Mindy. Tôi nghĩ cần thêm mèo. [Mèo kêu.]"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does Ms. Weaver give Anna?",
+          "answer": "Idea posters.",
+          "options": [
+            "Idea posters.",
+            "Train tickets.",
+            "New microphones."
+          ],
+          "explanation": "Ms. Weaver mang ra các áp phích ý tưởng."
+        },
+        {
+          "prompt": "Which animal appears on the posters?",
+          "answer": "Cats.",
+          "options": [
+            "Cats.",
+            "Dogs.",
+            "Horses."
+          ],
+          "explanation": "Anna nhiều lần nhắc mèo trên áp phích."
+        },
+        {
+          "prompt": "What does a poster say works best with a team?",
+          "answer": "Teamwork.",
+          "options": [
+            "Teamwork.",
+            "Cooking.",
+            "Sleeping."
+          ],
+          "explanation": "Áp phích ghi Teamwork works best with a team."
+        },
+        {
+          "prompt": "What is the audience problem?",
+          "answer": "It is not big enough.",
+          "options": [
+            "It is not big enough.",
+            "There is no show.",
+            "Everyone has left the office."
+          ],
+          "explanation": "Anna giải thích lượng khán giả chưa đủ lớn."
+        },
+        {
+          "prompt": "What is the team’s new show about?",
+          "answer": "A popular pet.",
+          "options": [
+            "A popular pet.",
+            "A new restaurant.",
+            "A university."
+          ],
+          "explanation": "Anna giới thiệu chương trình về thú cưng phổ biến."
+        },
+        {
+          "prompt": "What does Anna want at the end?",
+          "answer": "More cats.",
+          "options": [
+            "More cats.",
+            "Fewer posters.",
+            "A longer holiday."
+          ],
+          "explanation": "Anna nói cô nghĩ họ cần thêm mèo."
+        }
+      ],
+      "coverTimestamp": 230,
+      "coverAlt": "Anna và các đồng nghiệp thảo luận lượng khán giả",
+      "coverReview": "Reviewed original frame at 230s: Anna và các đồng nghiệp thảo luận lượng khán giả. Actual filmed scene from this retained dialogue.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official VOA Learning English original course player.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Reviewed contact sheet: original VOA cast and course practice scenes; no agency marks observed. Retained interval excludes opening montage and any later event/song material. Attribution and agency exclusion follow the VOA policy."
+      },
+      "transcriptReview": "Whisper base.en compared with official Conversation and sampled burned-in captions. Full retained speech including repetitions is represented. Segment boundaries are ASR estimates, not a manual timing audit."
+    },
+    {
+      "id": "ef2-video-voa-50",
+      "title": "Back to School — VOA classroom dialogue",
+      "level": "A2",
+      "topic": "Hội thoại đời sống",
+      "scene": "office",
+      "description": "Trích đoạn liên tục từ phim hội thoại gốc VOA. Phụ đề Anh–Việt giữ lời nói và phần luyện tập trong trích đoạn. Mốc thời gian ước lượng bằng nhận dạng giọng nói.",
+      "targetWordIds": [
+        "lib-word-work-report",
+        "lib-word-study-subject",
+        "borrow",
+        "lib-word-feelings-happy",
+        "lib-word-feelings-nervous",
+        "lib-word-relationships-advice",
+        "lib-word-study-understand"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-50-back-to-school/3771173.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/b/b7/b76551c9-f6b7-4a36-b8b8-013060087617_240p.mp4?cb=edc47b045",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-50.mp4",
+      "originalSha256": "262f1025033561f84d929fabefe120d67693c81659f477191e35228532b4b0de",
+      "clipStart": 36.24,
+      "clipEnd": 181.32,
+      "segments": [
+        {
+          "start": 36.24,
+          "end": 51.7,
+          "en": "Hey, are you finished with your report? Almost. I've been writing and rewriting since last night. The subject is really interesting to me. Me too, I've been studying this topic for a long time.",
+          "vi": "Sinh viên: Bạn xong báo cáo chưa? Sinh viên kia: Gần xong. Mình viết rồi sửa từ tối qua. Môn này thật sự thú vị. Sinh viên: Mình cũng vậy, mình nghiên cứu chủ đề này lâu rồi."
+        },
+        {
+          "start": 51.7,
+          "end": 66.76,
+          "en": "Am I late? You're a little late, but don't worry, the professor isn't here yet. How long has the class been waiting? We've only been waiting for about 10 minutes. Oh, good.",
+          "vi": "Anna: Tôi đến muộn à? Sinh viên: Hơi muộn, nhưng đừng lo, giáo sư chưa đến. Anna: Lớp đợi bao lâu rồi? Sinh viên: Mới khoảng mười phút."
+        },
+        {
+          "start": 66.76,
+          "end": 85.6,
+          "en": "Oh, no, I forgot my pencil sharpener. Excuse me, do you have a pencil sharpener I can borrow? No, sorry. Oh, wait, I found my extra one. Whew, that was close.",
+          "vi": "Anna: Ồ tốt. Ôi không, tôi quên đồ gọt bút chì. Xin lỗi, bạn có đồ gọt bút chì cho mượn không? Sinh viên: Không, xin lỗi. Anna: À, tìm thấy cái dự phòng rồi. Phù, suýt nữa."
+        },
+        {
+          "start": 85.6,
+          "end": 120.04,
+          "en": "How long has the class been waiting? We've only been waiting for about 10 minutes. So, how long have you been studying at Georgetown? I've been studying here since 2015. Awesome, you know, I've been wanting to go back to school for a long time. So, here I am. Well, you picked a great school. I've been really happy here. Awesome.",
+          "vi": "[Phát lại.] Lớp đợi bao lâu rồi? Mới khoảng mười phút. Anna: Bạn học ở Georgetown bao lâu? Sinh viên: Từ năm 2015. Anna: Tuyệt, tôi muốn quay lại trường từ lâu. Giờ tôi ở đây. Sinh viên: Bạn chọn trường rất tốt. Tôi rất vui khi học ở đây. Anna: Tuyệt."
+        },
+        {
+          "start": 120.04,
+          "end": 137.68,
+          "en": "See, I've been working for several years now. So, going back to school makes me a little nervous. Don't be nervous, just pay attention and do your best.",
+          "vi": "Anna: Tôi đi làm vài năm rồi nên quay lại học thấy hơi lo. Sinh viên: Đừng lo, cứ chú ý và cố hết sức."
+        },
+        {
+          "start": 137.68,
+          "end": 164.32,
+          "en": "How long have you been studying here? I have been studying here since 2016. That is great advice. You know, I have been paying attention. But sometimes, I still feel like I don't understand. Like last week.",
+          "vi": "[Phát lại luyện nói.] Bạn học ở đây bao lâu rồi? Tôi học ở đây từ năm 2016. Anna: Lời khuyên hay. Tôi có chú ý, nhưng đôi khi vẫn thấy không hiểu. Như tuần trước."
+        },
+        {
+          "start": 164.32,
+          "end": 181.32,
+          "en": "What's that? This is my draft. What draft? The professor told us to bring our drafts. Yes. I think she said giraffe. No, she didn't.",
+          "vi": "Anna: Cái gì vậy? Sinh viên: Bản nháp của tôi. Anna: Bản nháp gì? Sinh viên: Giáo sư bảo mang bản nháp. Anna: Vâng. Tôi tưởng cô ấy nói hươu cao cổ. Sinh viên: Không phải."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "When did the student begin writing the report?",
+          "answer": "Last night.",
+          "options": [
+            "Last night.",
+            "This morning only.",
+            "Next week."
+          ],
+          "explanation": "Sinh viên nói viết và sửa từ tối qua."
+        },
+        {
+          "prompt": "How long has the class been waiting?",
+          "answer": "About ten minutes.",
+          "options": [
+            "About ten minutes.",
+            "Two hours.",
+            "Three days."
+          ],
+          "explanation": "Câu trả lời là khoảng mười phút."
+        },
+        {
+          "prompt": "What does Anna ask to borrow?",
+          "answer": "A pencil sharpener.",
+          "options": [
+            "A pencil sharpener.",
+            "A laptop.",
+            "A violin."
+          ],
+          "explanation": "Anna hỏi mượn đồ gọt bút chì."
+        },
+        {
+          "prompt": "Where does Anna find a sharpener?",
+          "answer": "She finds her extra one.",
+          "options": [
+            "She finds her extra one.",
+            "In the library.",
+            "The professor lends it."
+          ],
+          "explanation": "Anna tìm được cái dự phòng của mình."
+        },
+        {
+          "prompt": "Why is Anna nervous?",
+          "answer": "She is returning after years of work.",
+          "options": [
+            "She is returning after years of work.",
+            "She has lost her report.",
+            "She is teaching the class."
+          ],
+          "explanation": "Anna đã đi làm vài năm và hơi lo khi học lại."
+        },
+        {
+          "prompt": "Which word does Anna confuse with draft?",
+          "answer": "Giraffe.",
+          "options": [
+            "Giraffe.",
+            "Graph.",
+            "Gift."
+          ],
+          "explanation": "Anna nghe nhầm drafts thành giraffe."
+        }
+      ],
+      "coverTimestamp": 50,
+      "coverAlt": "Hai sinh viên nói về báo cáo trước giờ học",
+      "coverReview": "Reviewed original frame at 50s: Hai sinh viên nói về báo cáo trước giờ học. Actual filmed scene from this retained dialogue.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official VOA Learning English original course player.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          50,
+          80,
+          110,
+          140,
+          170
+        ],
+        "note": "Reviewed contact sheet: original VOA cast and course practice scenes; no agency marks observed. Retained interval excludes opening montage and any later event/song material. Attribution and agency exclusion follow the VOA policy."
+      },
+      "transcriptReview": "Whisper base.en compared with official Conversation and sampled burned-in captions. Full retained speech including repetitions is represented. Segment boundaries are ASR estimates, not a manual timing audit."
+    },
+    {
+      "id": "ef2-video-voa-51",
+      "title": "A Good Habit — VOA marathon preparation",
+      "level": "A2",
+      "topic": "Hội thoại đời sống",
+      "scene": "office",
+      "description": "Trích đoạn liên tục từ phim hội thoại gốc VOA. Phụ đề Anh–Việt giữ lời nói và phần luyện tập trong trích đoạn. Mốc thời gian ước lượng bằng nhận dạng giọng nói.",
+      "targetWordIds": [
+        "habit",
+        "lib-word-sport-race",
+        "lib-word-sport-goal",
+        "lib-word-sport-win",
+        "lib-word-sport-train",
+        "ef2-sport-medal",
+        "lib-word-relationships-advice",
+        "lib-word-hobbies-popular"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-51-a-good-habit/3773577.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/8/89/89e2abe4-1e50-4a83-b771-b3623fffb590_240p.mp4?cb=edc47b17c",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-51.mp4",
+      "originalSha256": "b7f692397a93724414d01fc030df3e0a8c0bcf12ea9963f4fbe07a14c2de9ebe",
+      "clipStart": 19.96,
+      "clipEnd": 188.92,
+      "segments": [
+        {
+          "start": 19.96,
+          "end": 42.02,
+          "en": "D.C. is a popular city for marathons. A marathon is a long race. Many marathons raise money for charities. You know, good works. A marathon is a good fitness goal too. I want to challenge myself in a marathon and maybe win a medal.",
+          "vi": "Anna: D.C. là thành phố nổi tiếng về marathon. Marathon là cuộc đua dài. Nhiều cuộc đua quyên tiền từ thiện, làm việc tốt. Marathon cũng là mục tiêu rèn thể lực tốt. Tôi muốn thử thách mình và có thể giành huy chương."
+        },
+        {
+          "start": 42.02,
+          "end": 64.0,
+          "en": "Hey, there's Ashley. Ashley, wait for me. Anna! Ashley, Ashley, Ashley, Ashley. Are you okay, Anna? I just ran from over there. Whoo! Running is really, really hard.",
+          "vi": "Anna: Kìa Ashley. Ashley, đợi tôi! Ashley, Ashley, Ashley, Ashley! Ashley: Bạn ổn không, Anna? Anna: Tôi vừa chạy từ đằng kia. Phù! Chạy thật sự rất khó."
+        },
+        {
+          "start": 64.0,
+          "end": 81.84,
+          "en": "Do you want to sit down, Anna? Yeah. Do you want some water? (gasps) Mm. (gasps) No, thanks. You keep it. Thanks. (gasps)",
+          "vi": "Ashley: Bạn muốn ngồi không? Anna: Có. Ashley: Muốn uống nước không? [Thở hổn hển.] Anna: Không, cảm ơn, bạn giữ đi. Ashley: Cảm ơn. [Thở.]"
+        },
+        {
+          "start": 81.84,
+          "end": 104.4,
+          "en": "I didn't know you liked to run. I love running. In fact, this weekend I will run in my first marathon. Me too. Really? You are running in a marathon? Yeah. In a couple of days. Why do you ask? Like that?",
+          "vi": "Ashley: Tôi không biết bạn thích chạy. Anna: Tôi rất thích. Cuối tuần này tôi chạy marathon lần đầu. Ashley: Tôi cũng vậy. Thật sao, bạn chạy marathon à? Anna: Vâng, vài ngày nữa. Sao bạn hỏi như thế?"
+        },
+        {
+          "start": 104.4,
+          "end": 123,
+          "en": "What do you know about running in a marathon? I know that there's a lot of running and sometimes you can win a medal. (laughs) Whoo!",
+          "vi": "Ashley: Bạn biết gì về chạy marathon? Anna: Tôi biết phải chạy nhiều và đôi khi được huy chương. [Cười và thở.]"
+        },
+        {
+          "start": 123,
+          "end": 142.96,
+          "en": "What do you know about running in a marathon? (dramatic music)",
+          "vi": "[Phát lại luyện nói.] Bạn biết gì về chạy marathon? [Nhạc và khoảng dừng luyện nói.]"
+        },
+        {
+          "start": 142.96,
+          "end": 165.72,
+          "en": "And how long have you been training? I started today. I've been training for an hour, no, an hour and seven minutes. Anna, training a little every day is a good habit to get into. Not all at once.",
+          "vi": "Ashley: Bạn tập bao lâu rồi? Anna: Tôi bắt đầu hôm nay. Tập một giờ, không, một giờ bảy phút. Ashley: Tập mỗi ngày một ít là thói quen tốt. Đừng tập dồn một lần."
+        },
+        {
+          "start": 165.72,
+          "end": 188.92,
+          "en": "Thanks for the advice, Ashley. But I'm running in a special race. What race is it? I don't remember the name, but the website said everyone gets a medal. Okay, well, good luck, Anna. Thanks, Ashley. Good luck to you too. Thank you. Bye. Bye, Anna. See ya.",
+          "vi": "Anna: Cảm ơn lời khuyên, Ashley. Nhưng tôi chạy cuộc đua đặc biệt. Ashley: Cuộc đua nào? Anna: Tôi không nhớ tên, nhưng trang web nói ai cũng được huy chương. Ashley: Được, chúc may mắn. Anna: Cảm ơn, bạn cũng may mắn nhé. Ashley: Cảm ơn. Anna: Tạm biệt. Ashley: Tạm biệt Anna. Anna: Gặp lại nhé."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is a marathon?",
+          "answer": "A long race.",
+          "options": [
+            "A long race.",
+            "A short meeting.",
+            "A school exam."
+          ],
+          "explanation": "Anna định nghĩa marathon là cuộc đua dài."
+        },
+        {
+          "prompt": "What do many marathons raise money for?",
+          "answer": "Charities.",
+          "options": [
+            "Charities.",
+            "New cars.",
+            "Office furniture."
+          ],
+          "explanation": "Anna nói nhiều cuộc đua gây quỹ từ thiện."
+        },
+        {
+          "prompt": "What does Anna hope to win?",
+          "answer": "A medal.",
+          "options": [
+            "A medal.",
+            "A bicycle.",
+            "A train ticket."
+          ],
+          "explanation": "Anna mong giành huy chương."
+        },
+        {
+          "prompt": "When is Ashley running her first marathon?",
+          "answer": "This weekend.",
+          "options": [
+            "This weekend.",
+            "Next year.",
+            "Tomorrow morning only."
+          ],
+          "explanation": "Ashley nói sẽ chạy marathon đầu tiên cuối tuần này."
+        },
+        {
+          "prompt": "How long has Anna trained?",
+          "answer": "An hour and seven minutes.",
+          "options": [
+            "An hour and seven minutes.",
+            "Seven months.",
+            "A whole year."
+          ],
+          "explanation": "Anna sửa câu trả lời thành một giờ bảy phút."
+        },
+        {
+          "prompt": "What habit does Ashley recommend?",
+          "answer": "Training a little every day.",
+          "options": [
+            "Training a little every day.",
+            "Doing all training at once.",
+            "Never resting."
+          ],
+          "explanation": "Ashley khuyên tập mỗi ngày một ít."
+        }
+      ],
+      "coverTimestamp": 80,
+      "coverAlt": "Anna và Ashley trò chuyện khi nghỉ chạy bộ",
+      "coverReview": "Reviewed original frame at 80s: Anna và Ashley trò chuyện khi nghỉ chạy bộ. Actual filmed scene from this retained dialogue.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official VOA Learning English original course player.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          20,
+          50,
+          80,
+          110,
+          140,
+          170
+        ],
+        "note": "Reviewed contact sheet: original VOA cast and course practice scenes; no agency marks observed. Retained interval excludes opening montage and any later event/song material. Attribution and agency exclusion follow the VOA policy."
+      },
+      "transcriptReview": "Whisper base.en compared with official Conversation and sampled burned-in captions. Full retained speech including repetitions is represented. Segment boundaries are ASR estimates, not a manual timing audit."
+    },
+    {
+      "id": "ef2-video-voa-47",
+      "title": "How Can I Help? — VOA car repair dialogue",
+      "level": "A2",
+      "topic": "Hội thoại đời sống",
+      "scene": "office",
+      "description": "Trích đoạn liên tục từ phim hội thoại gốc VOA. Phụ đề Anh–Việt giữ lời nói và phần luyện tập trong trích đoạn. Mốc thời gian ước lượng bằng nhận dạng giọng nói.",
+      "targetWordIds": [
+        "lib-word-study-lesson",
+        "lib-word-feelings-relax",
+        "lib-word-home-clean",
+        "ef2-home-key",
+        "ef2-health-face"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-47-how-can-i-help/3737352.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/5/5c/5cb0595a-5299-4b58-bdcc-b8541b468cf3_240p.mp4?cb=edc47abcb",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-47.mp4",
+      "originalSha256": "9902e20a7faf0459b956dc0eeb274bab09aecfb35434df8de3043a4112e28329",
+      "clipStart": 0,
+      "clipEnd": 298,
+      "segments": [
+        {
+          "start": 0,
+          "end": 24,
+          "en": "Hi Pete. What are you doing? - Oh, hi Anna. Right now I am fixing my car. How's it going? - Going. Not so good.",
+          "vi": "Anna: Chào Pete, bạn làm gì? Pete: Chào Anna, tôi đang sửa ô tô. Anna: Thế nào rồi? Pete: Không tốt lắm."
+        },
+        {
+          "start": 24,
+          "end": 40,
+          "en": "How can I help? I was planning to visit some friends, but if you need help, I can help. I like helping. - Anna, I can fix it myself, but thanks.",
+          "vi": "Anna: Tôi giúp thế nào? Tôi định thăm bạn, nhưng nếu bạn cần thì tôi giúp. Tôi thích giúp người khác. Pete: Tôi tự sửa được, nhưng cảm ơn."
+        },
+        {
+          "start": 40,
+          "end": 62,
+          "en": "Pete, I think I found your problem. These are spark plugs. They start the engine. I know that Anna, but there were too many spark plugs in there, so I took out the extra ones. - There are no extras, Pete. You need all of them.",
+          "vi": "Anna: Tôi tìm ra vấn đề rồi. Đây là bugi, chúng khởi động động cơ. Pete: Tôi biết, nhưng có quá nhiều bugi nên tôi bỏ những cái thừa. Anna: Không có cái nào thừa. Bạn cần tất cả."
+        },
+        {
+          "start": 62,
+          "end": 84,
+          "en": "How can I help? Pete, can you fix a car yourself?",
+          "vi": "[Phát lại và luyện nói.] Tôi giúp thế nào? Pete, bạn tự sửa ô tô được không?"
+        },
+        {
+          "start": 84,
+          "end": 107,
+          "en": "Well, Anna, last night I was watching the online video course. You can fix a car yourself. Yes, you can fix your car yourself. And I watched the first ten lessons, so I think I know what I'm doing. How many lessons are there? - 450.",
+          "vi": "Pete: Tối qua tôi xem khóa học video trực tuyến Bạn có thể tự sửa ô tô. [Video: Vâng, bạn có thể tự sửa xe.] Tôi xem mười bài đầu nên nghĩ mình biết làm. Anna: Có bao nhiêu bài? Pete: 450."
+        },
+        {
+          "start": 107,
+          "end": 131,
+          "en": "450? That'll take too long. If I fix your car, I'll have it running in ten to fifteen minutes. Where are your tools? - I have this. And this. - Great. I'll get my tools. I'll be back in a flash.",
+          "vi": "Anna: 450? Lâu quá. Nếu tôi sửa, mười đến mười lăm phút là chạy được. Dụng cụ đâu? Pete: Tôi có cái này, và cái này. Anna: Tốt, tôi lấy dụng cụ của tôi. Quay lại ngay."
+        },
+        {
+          "start": 131,
+          "end": 157,
+          "en": "But, Anna, I don't need your help. Pete, when I was a teenager, I was fixing cars myself. I learned from a master. You can trust me. Okay.",
+          "vi": "Pete: Nhưng Anna, tôi không cần giúp. Anna: Khi còn thiếu niên, tôi tự sửa xe. Tôi học từ một bậc thầy. Tin tôi đi. Pete: Được."
+        },
+        {
+          "start": 157,
+          "end": 182,
+          "en": "When I was a teenager, I was fixing cars myself. Great. But we need teamwork. You sit in the car. When I say go, you start the engine.",
+          "vi": "[Phát lại.] Khi còn thiếu niên, tôi tự sửa xe. Anna: Tốt. Nhưng phải làm việc nhóm. Bạn ngồi trong xe. Khi tôi nói chạy, khởi động động cơ."
+        },
+        {
+          "start": 182,
+          "end": 216,
+          "en": "Okay. Go. Stop. Okay. Go. Huh. It's not starting. It's not starting. - What's wrong? This car is stupid. Stupid. Stupid. - Pete, kicking the tires will not help. Well, you did not help, Anna. You did not help. - Pete, Pete, pull yourself together, man.",
+          "vi": "Pete: Được. Anna: Chạy. Dừng. Được, chạy. Pete: Nó không khởi động. Anna: Sao thế? Pete: Xe ngu ngốc, ngu ngốc, ngu ngốc! Anna: Đá lốp không giúp được. Pete: Bạn cũng không giúp được! Anna: Pete, bình tĩnh lại!"
+        },
+        {
+          "start": 216,
+          "end": 242,
+          "en": "Give me the keys. I must feel the key in the ignition and turn it myself. You sit here, Anna. Turn the key, Anna.",
+          "vi": "Anna: Đưa chìa khóa. Tôi phải tự cảm nhận chìa khóa trong ổ và vặn. [Tự nhắc.] Ngồi đây Anna. Vặn chìa khóa, Anna."
+        },
+        {
+          "start": 242,
+          "end": 275,
+          "en": "What are you forgetting, Anna? Pete. Pete. What? You are out of gas. I can't be out of gas. I'm out of gas. Sorry, Anna. I'll go get some.",
+          "vi": "Anna: Mình quên gì nhỉ? Pete! Pete! Pete: Gì? Anna: Hết xăng rồi. Pete: Không thể hết xăng. Đúng là hết xăng. Xin lỗi Anna, tôi đi mua."
+        },
+        {
+          "start": 275,
+          "end": 298,
+          "en": "Pete, you relax. Clean your face. You can watch the rest of your online video course. It'll be faster if I go, in a flash. Until next time. Lesson 11. Always make sure you have a full tank of gas.",
+          "vi": "Anna: Bạn nghỉ đi, rửa mặt đi. Bạn có thể xem nốt khóa học video. Tôi đi sẽ nhanh hơn, trong nháy mắt. Hẹn lần sau. [Video bài 11:] Luôn đảm bảo bình xăng đầy."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is Pete trying to fix?",
+          "answer": "His car.",
+          "options": [
+            "His car.",
+            "His bicycle.",
+            "His computer."
+          ],
+          "explanation": "Pete nói đang sửa ô tô."
+        },
+        {
+          "prompt": "What has Pete removed?",
+          "answer": "Spark plugs.",
+          "options": [
+            "Spark plugs.",
+            "The steering wheel.",
+            "The seats."
+          ],
+          "explanation": "Pete tháo những bugi mà anh tưởng là thừa."
+        },
+        {
+          "prompt": "How many video lessons has Pete watched?",
+          "answer": "Ten.",
+          "options": [
+            "Ten.",
+            "Four hundred fifty.",
+            "One hundred."
+          ],
+          "explanation": "Pete chỉ xem mười bài đầu."
+        },
+        {
+          "prompt": "How many lessons are in the course?",
+          "answer": "450.",
+          "options": [
+            "450.",
+            "15.",
+            "45."
+          ],
+          "explanation": "Khóa học có 450 bài."
+        },
+        {
+          "prompt": "What is the final problem with the car?",
+          "answer": "It is out of gas.",
+          "options": [
+            "It is out of gas.",
+            "It has no tires.",
+            "It has no seats."
+          ],
+          "explanation": "Anna nhận ra xe đã hết xăng."
+        },
+        {
+          "prompt": "What does Anna tell Pete to clean?",
+          "answer": "His face.",
+          "options": [
+            "His face.",
+            "The office.",
+            "The windows."
+          ],
+          "explanation": "Anna bảo Pete nghỉ và rửa mặt."
+        }
+      ],
+      "coverTimestamp": 110,
+      "coverAlt": "Anna và Pete trao đổi về việc sửa ô tô",
+      "coverReview": "Reviewed original frame at 110s: Anna và Pete trao đổi về việc sửa ô tô. Actual filmed scene from this retained dialogue.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official VOA Learning English original course player.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          20,
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Reviewed contact sheet: original VOA cast car-repair dialogue and course practice scenes, including the original course opening montage. No agency marks observed. Source policy and attribution retained."
+      },
+      "transcriptReview": "Whisper base.en compared with official Conversation and sampled burned-in captions. Full retained speech including repetitions is represented. Segment boundaries are ASR estimates, not a manual timing audit."
+    },
+    {
+      "id": "ef2-video-voa-34",
+      "title": "What Will I Do? — VOA Halloween dialogue",
+      "level": "A2",
+      "topic": "Hội thoại đời sống",
+      "scene": "office",
+      "description": "Trích đoạn liên tục từ phim hội thoại gốc VOA. Phụ đề Anh–Việt giữ lời nói và phần luyện tập trong trích đoạn. Mốc thời gian ước lượng bằng nhận dạng giọng nói.",
+      "targetWordIds": [
+        "lib-word-feelings-worry",
+        "lib-word-feelings-happy",
+        "lib-word-hobbies-music",
+        "ef2-family-wedding",
+        "lib-word-clothes-hat"
+      ],
+      "sourcePage": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-34-what-will-i-do/3566043.html",
+      "sourceVideoUrl": "https://voa-video-ns.akamaized.net/pangeavideo/2016/10/5/58/58320812-fc3c-4304-9a00-f2a54f99bc1a_mobile.mp4?cb=edc40e3aa",
+      "localCandidate": ".artifacts/upgrade-20261204/video-research/voa-34.mp4",
+      "originalSha256": "88ffcf0f01aaf8a87683169b958e851f153f08ac11b29bdbde65bee5f8c12ab4",
+      "clipStart": 29.72,
+      "clipEnd": 295.64,
+      "segments": [
+        {
+          "start": 29.72,
+          "end": 51.2,
+          "en": "I need my friend, Genie. Genie! Hey, hi Anna. What do you need? Tonight, there is a Halloween party. I love Halloween. Are you going? I might go. I might not go. I don't have a costume. Can you help me?",
+          "vi": "Anna: Tôi cần bạn mình, Genie. Genie! Genie: Chào Anna. Bạn cần gì? Anna: Tối nay có tiệc Halloween. Genie: Tôi thích Halloween. Bạn đi không? Anna: Có thể đi, có thể không. Tôi không có trang phục. Giúp tôi được không?"
+        },
+        {
+          "start": 51.2,
+          "end": 76.52,
+          "en": "Dress as a Genie. Great idea. I can do a Genie trick. Like, read minds. Anna, be careful. Things might go wrong. What could go wrong? Okay. Hey, look. I'm a Genie. This is going to be fun.",
+          "vi": "Genie: Hóa trang thành thần đèn đi. Anna: Ý hay. Tôi làm trò thần đèn được, như đọc suy nghĩ. Genie: Anna, cẩn thận. Có thể xảy ra chuyện. Anna: Có gì xảy ra được? Được rồi. Nhìn này, tôi là thần đèn. Sẽ vui đây."
+        },
+        {
+          "start": 76.52,
+          "end": 98.56,
+          "en": "Remember, Anna. Be careful. Don't worry, Genie, I will. There's a Halloween party tonight. Are you going? I might go. I might not go.",
+          "vi": "Genie: Nhớ nhé Anna, cẩn thận. Anna: Đừng lo Genie, tôi sẽ cẩn thận. [Phát lại luyện nói.] Tối nay có tiệc Halloween. Bạn đi không? Có thể tôi đi, có thể không."
+        },
+        {
+          "start": 98.56,
+          "end": 120,
+          "en": "Excuse me? Are you really a mind reader? I might be. Okay. Tell me what I'm thinking. Sure. First, what do you do? I study. I'm a junior in college. What do you study? I study journalism.",
+          "vi": "Sinh viên: Xin lỗi, cô thật sự đọc được suy nghĩ? Anna: Có thể. Sinh viên: Nói tôi đang nghĩ gì. Anna: Được. Trước hết bạn làm gì? Sinh viên: Tôi học đại học năm ba. Anna: Học gì? Sinh viên: Báo chí."
+        },
+        {
+          "start": 120,
+          "end": 146.8,
+          "en": "Okay. Wait. You are thinking you will graduate from college in about one year. Well, yeah, that's the plan. I told you I'm a junior in college. Right. Wait, there's more. You are thinking you might get a job writing the news.",
+          "vi": "Anna: Được, chờ đã. Bạn đang nghĩ khoảng một năm nữa sẽ tốt nghiệp đại học. Sinh viên: Vâng, đó là kế hoạch. Tôi vừa nói mình học năm ba. Anna: Đúng, chờ đã, còn nữa. Bạn nghĩ có thể tìm được việc viết tin tức."
+        },
+        {
+          "start": 146.8,
+          "end": 170.48,
+          "en": "I might get a job writing the news. I might. That means I might not. And I'm studying really hard. No, no, no, no, you will. You will get a job writing the news. I will. You will. I will. I think. Bye. Happy to help.",
+          "vi": "Sinh viên: Tôi có thể tìm được việc viết tin tức. Có thể, nghĩa là cũng có thể không. Tôi đang học rất chăm. Anna: Không, bạn sẽ tìm được việc viết tin tức. Sinh viên: Tôi sẽ? Anna: Sẽ. Sinh viên: Tôi sẽ, tôi nghĩ vậy. Tạm biệt. Anna: Rất vui được giúp."
+        },
+        {
+          "start": 170.48,
+          "end": 196.76,
+          "en": "What do you study? I study English. Can you really read minds? I might. Well, today I will ask my girlfriend to marry me.",
+          "vi": "Anna: Bạn học gì? [Khoảng dừng.] Người đàn ông: Tôi học tiếng Anh. Cô thật sự đọc được suy nghĩ? Anna: Có thể. Người đàn ông: Hôm nay tôi sẽ cầu hôn bạn gái."
+        },
+        {
+          "start": 196.76,
+          "end": 235.4,
+          "en": "What am I thinking? Wait. Wait. You are thinking you might have a wedding very soon. Might. Might. She won't say no. Will she? No, no. She will say yes. I will have a wedding. Won't I? You will. You will. Thanks. I think. Good luck.",
+          "vi": "Người đàn ông: Tôi đang nghĩ gì? Anna: Chờ đã, chờ đã. Bạn nghĩ có thể sắp có đám cưới. Người đàn ông: Có thể? Có thể? Cô ấy sẽ không từ chối chứ? Anna: Không, cô ấy sẽ đồng ý. Người đàn ông: Tôi sẽ có đám cưới, phải không? Anna: Sẽ, sẽ. Người đàn ông: Cảm ơn, tôi nghĩ vậy. Anna: Chúc may mắn."
+        },
+        {
+          "start": 235.4,
+          "end": 262.08,
+          "en": "(sighs) This is hard. Genie. Genie. Anna, what's wrong? I don't want to be a Genie for Halloween. I might not go to the party. Of course you will go. I have another costume for you.",
+          "vi": "[Thở dài.] Anna: Khó quá. Genie! Genie! Genie: Anna, sao thế? Anna: Tôi không muốn làm thần đèn vào Halloween. Có thể tôi không đi tiệc. Genie: Tất nhiên bạn sẽ đi. Tôi có bộ khác cho bạn."
+        },
+        {
+          "start": 262.08,
+          "end": 295.64,
+          "en": "I'm a rock star. You read my mind. No. You told me you like rock music. Oh, right. Well, I love it. Have fun, Anna. Thanks, Genie. I am ready for the Halloween party. But I am not going to read minds. I might play some rock music. Or I might not. 'Til next time.",
+          "vi": "Anna: Tôi là ngôi sao nhạc rock! Bạn đọc được suy nghĩ của tôi. Genie: Không, bạn nói thích nhạc rock. Anna: À đúng, tôi rất thích. Genie: Chơi vui nhé. Anna: Cảm ơn Genie. Tôi sẵn sàng đi tiệc Halloween, nhưng sẽ không đọc suy nghĩ. Có thể chơi nhạc rock, hoặc không. Hẹn lần sau."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why might Anna miss the party?",
+          "answer": "She has no costume.",
+          "options": [
+            "She has no costume.",
+            "She has a train to catch.",
+            "She must take an exam."
+          ],
+          "explanation": "Ban đầu Anna nói không có trang phục."
+        },
+        {
+          "prompt": "What does Genie first suggest?",
+          "answer": "Dressing as a genie.",
+          "options": [
+            "Dressing as a genie.",
+            "Dressing as a doctor.",
+            "Dressing as a farmer."
+          ],
+          "explanation": "Genie gợi ý hóa trang thành thần đèn."
+        },
+        {
+          "prompt": "What does the college student study?",
+          "answer": "Journalism.",
+          "options": [
+            "Journalism.",
+            "Medicine.",
+            "Engineering."
+          ],
+          "explanation": "Sinh viên nói học báo chí."
+        },
+        {
+          "prompt": "When does the student expect to graduate?",
+          "answer": "In about one year.",
+          "options": [
+            "In about one year.",
+            "In ten years.",
+            "Tomorrow."
+          ],
+          "explanation": "Sinh viên năm ba dự kiến tốt nghiệp khoảng một năm nữa."
+        },
+        {
+          "prompt": "What will the man ask his girlfriend?",
+          "answer": "To marry him.",
+          "options": [
+            "To marry him.",
+            "To buy a car.",
+            "To write a report."
+          ],
+          "explanation": "Anh ấy nói sẽ cầu hôn bạn gái."
+        },
+        {
+          "prompt": "What is Anna’s final costume?",
+          "answer": "A rock star.",
+          "options": [
+            "A rock star.",
+            "A chef.",
+            "A teacher."
+          ],
+          "explanation": "Cuối cùng Anna mặc trang phục ngôi sao nhạc rock."
+        }
+      ],
+      "coverTimestamp": 110,
+      "coverAlt": "Anna tr? chuy?n v?i sinh vi?n trong vai ng??i ??c suy ngh?",
+      "coverReview": "Reviewed original frame at110s: Anna in costume speaks with the student; actual retained cast scene. Hat target refers to the visible student costume hat in this continuous dialogue.",
+      "rightsReview": {
+        "creator": "VOA Learning English",
+        "sourceCredit": "Official VOA Learning English original course player.",
+        "explicitThirdPartyCredits": [],
+        "reviewedFrames": [
+          50,
+          80,
+          110,
+          140,
+          170,
+          200,
+          230,
+          260,
+          290
+        ],
+        "note": "Reviewed contact sheet: original VOA cast and course practice scenes; no agency marks observed. Retained interval excludes opening montage and any later event/song material. Attribution and agency exclusion follow the VOA policy."
+      },
+      "transcriptReview": "Whisper base.en compared with official Conversation and sampled burned-in captions. Full retained speech including repetitions is represented. Segment boundaries are ASR estimates, not a manual timing audit."
+    }
+  ]
+}

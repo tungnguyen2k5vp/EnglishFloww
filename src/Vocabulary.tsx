@@ -1,8 +1,7 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
-  BookOpen,
   Download,
   FolderPlus,
   Layers,
@@ -12,9 +11,13 @@ import {
   Volume2,
 } from "lucide-react";
 import { Badge, Empty, SearchBox, allWords, speak } from "./components";
-import { event, newSaved, parseVocabulary, schedule } from "./domain";
+import { newSaved, parseVocabulary } from "./domain";
+import { addCatalogPack, mergeWords, removeMember, saveWord, toggleSuspend } from "./vocabulary-library";
+import { VocabularyStudy } from "./MobileVocabulary";
 import { download, useStore } from "./store";
 import type { Collection, Level } from "./model";
+import { PackCatalog } from "./PackCatalog";
+import { libraryPacks } from "./open-content-data";
 
 export function Vocabulary({
   onLookup,
@@ -34,14 +37,15 @@ export function Vocabulary({
   const [editing, setEditing] = useState<Collection | null>(null);
   const [showForm, setShowForm] = useState(false);
   const [formError, setFormError] = useState("");
-  const dictionary = allWords(state.customWords);
-  const collection = state.collections.find((c) => c.id === active);
+  const [catalogOpen,setCatalogOpen]=useState(false);
+  const dictionary = allWords(state);
+  const collection = state.collections.find((c) => c.id === active)??libraryPacks.find(c=>c.id===active);
+  const owned=!collection||state.collections.some(c=>c.id===collection.id);
   const matching = dictionary
     .filter(
       (w) =>
         (active
-          ? collection?.wordIds.includes(w.id) ||
-            state.saved[w.id]?.collectionId === active
+          ? collection?.wordIds.includes(w.id)
           : !!state.saved[w.id]) &&
         (filter === "all" || w.level === filter) &&
         (w.term + " " + w.meaning).toLowerCase().includes(query.toLowerCase()),
@@ -54,6 +58,8 @@ export function Vocabulary({
           : (state.saved[b.id]?.added ?? 0) - (state.saved[a.id]?.added ?? 0),
     );
   const shown = matching.slice((page - 1) * 8, page * 8);
+  if(catalogOpen)return <><button className="text-button back-button" onClick={()=>setCatalogOpen(false)}><ArrowLeft size={17}/>Thư viện của bạn</button><PackCatalog onOpen={id=>{setActive(id);setPage(1);setQuery("");setFilter("all");setCatalogOpen(false);}}/></>;
+  if(collection&&!owned)return <div className="pack-preview"><button className="text-button back-button" onClick={()=>setCatalogOpen(true)}><ArrowLeft size={17}/>Kho bộ từ</button><h1>{collection.name}</h1><p>{collection.wordIds.length} từ · {collection.level}</p><p>{collection.description}</p><button className="button" onClick={()=>{if(update(s=>addCatalogPack(s,collection)))notice("Đã thêm bộ từ vào thư viện.");}}>Thêm bộ từ vào thư viện</button>{matching.map(w=><article className="pack-word" key={w.id}><button className="text-button" onClick={()=>onLookup(w.id)}>{w.term}</button><p>{w.pos} · {w.ipa}</p><p>{w.meaning}</p><p>{w.example}</p><small>{w.exampleVi}</small></article>)}</div>;
   function importWords(file?: File) {
     if (!file) return;
     if (file.size > 5_000_000) {
@@ -66,12 +72,9 @@ export function Vocabulary({
         const imported = parseVocabulary(text);
         if (
           update((s) => {
-            const existing = new Set([...dictionary.map((w) => w.id)]);
-            const fresh = imported.filter((w) => !existing.has(w.id));
-            const saved = { ...s.saved };
-            for (const w of imported)
-              saved[w.id] ??= newSaved(w.id, active ?? s.collections[0].id);
-            return { ...s, customWords: [...s.customWords, ...fresh], saved };
+            const folder = s.collections.find(c => c.id === (active ?? s.collections[0].id));
+            if (!folder) throw Error("Bộ từ này không còn tồn tại.");
+            return mergeWords(s,imported,folder,true);
           })
         )
           notice(`Đã nhập ${imported.length} từ (ID đã có được giữ nguyên).`);
@@ -171,7 +174,7 @@ export function Vocabulary({
           <label className="field">
             Trình độ
             <select name="level" defaultValue={editing?.level ?? "B1"}>
-              <option>A2</option>
+              <option>A1</option><option>A2</option>
               <option>B1</option>
               <option>B2</option>
             </select>
@@ -196,6 +199,7 @@ export function Vocabulary({
         </form>
       )}
       <div className="collection-grid">
+        <button className="collection-card" onClick={()=>setCatalogOpen(true)}><Layers size={24}/><h3>TOEIC, IELTS và các chủ đề</h3><p>Xem bộ từ theo trình độ rồi thêm vào thư viện.</p><span>Khám phá kho từ <ArrowRight size={16}/></span></button>
         {state.collections.map((c, i) => (
           <button
             key={c.id}
@@ -215,12 +219,7 @@ export function Vocabulary({
             <p>{c.description}</p>
             <span className="small">
               {
-                new Set([
-                  ...c.wordIds,
-                  ...Object.values(state.saved)
-                    .filter((w) => w.collectionId === c.id)
-                    .map((w) => w.wordId),
-                ]).size
+                c.wordIds.length
               }{" "}
               từ <ArrowRight size={15} />
             </span>
@@ -275,7 +274,7 @@ export function Vocabulary({
           }}
         >
           <option value="all">Mọi trình độ</option>
-          <option>A2</option>
+          <option>A1</option><option>A2</option>
           <option>B1</option>
           <option>B2</option>
         </select>
@@ -340,7 +339,7 @@ export function Vocabulary({
       <div className="word-list">
         {shown.map((w) => (
           <div className="word-row" key={w.id}>
-            <button className="word-name" onClick={() => onLookup(w.term)}>
+            <button className="word-name" onClick={() => onLookup(w.id)}>
               <strong>{w.term}</strong>
               <span>{w.ipa}</span>
             </button>
@@ -360,45 +359,18 @@ export function Vocabulary({
               className={`button small ${state.saved[w.id] ? "secondary" : ""}`}
               onClick={() =>
                 update((s) => {
-                  const saved = { ...s.saved };
-                  if (saved[w.id]) delete saved[w.id];
-                  else
-                    saved[w.id] = newSaved(w.id, active ?? s.collections[0].id);
-                  return { ...s, saved };
+                  return s.saved[w.id] ? toggleSuspend(s,w.id) : saveWord(s,w,active ?? s.collections[0].id);
                 })
               }
             >
-              {state.saved[w.id] ? "Bỏ lưu" : "Lưu từ"}
+              {state.saved[w.id] ? state.saved[w.id].suspended ? "Tiếp tục ôn" : "Tạm ngừng ôn" : "Lưu từ"}
             </button>
             {collection?.wordIds.includes(w.id) && (
               <button
                 className="text-button small"
                 aria-label={`Bỏ ${w.term} khỏi bộ`}
                 onClick={() =>
-                  update((s) => ({
-                    ...s,
-                    collections: s.collections.map((c) =>
-                      c.id === collection.id
-                        ? {
-                            ...c,
-                            wordIds: c.wordIds.filter((id) => id !== w.id),
-                          }
-                        : c,
-                    ),
-                    saved:
-                      s.saved[w.id]?.collectionId === collection.id
-                        ? {
-                            ...s.saved,
-                            [w.id]: {
-                              ...s.saved[w.id],
-                              collectionId:
-                                s.collections.find(
-                                  (c) => c.id !== collection.id,
-                                )?.id ?? collection.id,
-                            },
-                          }
-                        : s.saved,
-                  }))
+                  update(s => removeMember(s,collection.id,w.id))
                 }
               >
                 Bỏ khỏi bộ
@@ -470,168 +442,6 @@ export function Vocabulary({
   );
 }
 
-export function Review({
-  onLookup,
-  onVocabulary,
-}: {
-  onLookup: (s: string) => void;
-  onVocabulary: () => void;
-}) {
-  const { state, update, notice } = useStore();
-  const [queue] = useState(() =>
-    Object.values(state.saved)
-      .filter((w) => w.due <= Date.now())
-      .sort((a, b) => a.due - b.due)
-      .map((w) => w.wordId),
-  );
-  const [index, setIndex] = useState(0);
-  const [revealed, setRevealed] = useState(false);
-  const [correct, setCorrect] = useState(0);
-  const [answers, setAnswers] = useState<{ term: string; quality: number }[]>(
-    [],
-  );
-  const dictionary = useMemo(
-    () => allWords(state.customWords),
-    [state.customWords],
-  );
-  const word = dictionary.find((w) => w.id === queue[index]);
-  function rate(quality: 1 | 3 | 4 | 5) {
-    if (!word) return;
-    if (!state.saved[word.id]) {
-      notice("Từ này đã bị bỏ lưu trong thẻ khác.");
-      setIndex(index + 1);
-      setRevealed(false);
-      return;
-    }
-    if (
-      update((s) => ({
-        ...s,
-        saved: { ...s.saved, [word.id]: schedule(s.saved[word.id], quality) },
-        events: [
-          ...s.events,
-          event("review", word.id, { correct: quality >= 3 }),
-        ],
-      }))
-    ) {
-      setCorrect(correct + (quality >= 3 ? 1 : 0));
-      setAnswers([...answers, { term: word.term, quality }]);
-      setIndex(index + 1);
-      setRevealed(false);
-    }
-  }
-  return (
-    <>
-      <div className="page-heading">
-        <div>
-          <span className="eyebrow">A LITTLE PRACTICE, A LASTING MEMORY</span>
-          <h1>
-            Ôn tập thông minh<span className="heading-dot">.</span>
-          </h1>
-          <p>Nhớ đúng lúc với phương pháp lặp lại ngắt quãng SM-2.</p>
-        </div>
-      </div>
-      {!queue.length ? (
-        <Empty title="Bạn đã sẵn sàng cho từ mới!">
-          Chưa có từ đến hạn.{" "}
-          <button className="text-button" onClick={onVocabulary}>
-            Khám phá bộ từ <ArrowRight size={16} />
-          </button>
-        </Empty>
-      ) : index >= queue.length ? (
-        <div className="panel review-summary">
-          <div className="success-mark">
-            <BookOpen size={32} />
-          </div>
-          <h2>Thêm một bước tiến!</h2>
-          <p>
-            Đã ôn {answers.length} từ · Nhớ được {correct}/{answers.length} từ
-          </p>
-          <p className="muted">
-            Lịch ôn tiếp theo đã lưu. Từ chưa nhớ sẽ trở lại sau 10 phút.
-          </p>
-          <div className="mistakes">
-            {answers.map((a) => (
-              <p key={a.term}>
-                <button
-                  className="text-button"
-                  onClick={() => onLookup(a.term)}
-                >
-                  {a.term}
-                </button>
-                <span>
-                  {a.quality < 3
-                    ? "10 phút"
-                    : state.saved[dictionary.find((w) => w.term === a.term)!.id]
-                        ?.interval + " ngày"}
-                </span>
-              </p>
-            ))}
-          </div>
-          <button className="button" onClick={onVocabulary}>
-            Về bộ từ vựng <ArrowRight size={17} />
-          </button>
-        </div>
-      ) : (
-        word && (
-          <div className="review-area">
-            <div className="row between">
-              <span className="eyebrow">FLASHCARDS · TỪ ĐẾN HẠN</span>
-              <span>
-                {index + 1} / {queue.length}
-              </span>
-            </div>
-            <progress value={index} max={queue.length} />
-            <div className="flashcard">
-              <span className="eyebrow">BẠN CÓ NHỚ TỪ NÀY?</span>
-              <h2>{word.term}</h2>
-              <div className="row centered muted">
-                {word.ipa}
-                <button
-                  className="icon-button"
-                  aria-label="Nghe phát âm"
-                  onClick={() => speak(word.term, notice)}
-                >
-                  <Volume2 size={20} />
-                </button>
-              </div>
-              {revealed ? (
-                <div className="flashcard-answer">
-                  <Badge>{word.pos}</Badge>
-                  <h3>{word.meaning}</h3>
-                  <p>“{word.example}”</p>
-                  {state.saved[word.id]?.note && (
-                    <p className="personal-note">{state.saved[word.id].note}</p>
-                  )}
-                </div>
-              ) : (
-                <button className="button" onClick={() => setRevealed(true)}>
-                  Hiện đáp án <ArrowRight size={17} />
-                </button>
-              )}
-            </div>
-            {revealed && (
-              <>
-                <p className="muted centered">Bạn nhớ từ này như thế nào?</p>
-                <div className="rating-buttons">
-                  {(
-                    [
-                      { q: 1, label: "Chưa nhớ", time: "10 phút" },
-                      { q: 3, label: "Hơi khó", time: "SM-2 · q3" },
-                      { q: 4, label: "Nhớ được", time: "SM-2 · q4" },
-                      { q: 5, label: "Rất dễ", time: "SM-2 · q5" },
-                    ] as const
-                  ).map((r) => (
-                    <button key={r.q} onClick={() => rate(r.q)}>
-                      <strong>{r.label}</strong>
-                      <span>{r.time}</span>
-                    </button>
-                  ))}
-                </div>
-              </>
-            )}
-          </div>
-        )
-      )}
-    </>
-  );
+export function Review({ onVocabulary }: { onLookup: (s: string) => void; onVocabulary: () => void }) {
+  return <section className="desktop-study"><h1>Ôn tập thông minh</h1><VocabularyStudy desktop kind="review" id={null} navigate={onVocabulary}/></section>;
 }

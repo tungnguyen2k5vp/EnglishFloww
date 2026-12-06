@@ -158,6 +158,6 @@ finally {
     if (airplane !== undefined) adb('shell', 'cmd', 'connectivity', 'airplane-mode', airplane === '1' ? 'enable' : 'disable');
     if (wifi === '1') adb('shell', 'svc', 'wifi', 'enable');
   }
-  await writeFile(output + '/results.json', JSON.stringify({ build: '1.7.0 (8)', serial: serial ?? 'Chrome', checks, measurements, errors, passed: !process.exitCode }, null, 2));
+  await writeFile(output + '/results.json', JSON.stringify({ build: '1.8.0 (9)', serial: serial ?? 'Chrome', checks, measurements, errors, passed: !process.exitCode }, null, 2));
   await browser?.close();
 }

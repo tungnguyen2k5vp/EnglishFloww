@@ -1,0 +1,76 @@
+.content-photo{margin:0;overflow:hidden;max-width:100%;background:var(--surface,#f2f5f8);border-radius:12px}
+.content-photo img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
+.content-photo figcaption,.content-photo details{font-size:.8rem;line-height:1.5;padding:8px 12px;color:var(--muted,#526174)}
+.content-photo details{overflow-wrap:anywhere}
+.content-photo a{text-underline-offset:3px}
+.photo-pending{min-height:90px;padding:18px;line-height:1.5;color:var(--text,#253348)}
+.word-photo-editor{margin:16px 0}.word-photo-editor .field{margin-top:12px}
+.saved-context{margin:20px 0;padding:16px;background:var(--surface,#f1f5fa);border:0;border-radius:12px;font-size:.95rem;line-height:1.65}
+.saved-context p{margin:8px 0}.word-collocations{line-height:1.8}
+.phrase-lookup{display:block;margin:8px 0}.lookup-text{overflow-wrap:anywhere}
+.lookup-text .word-link{text-decoration:none}.lookup-text .word-link.is-saved{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
+.lookup-text .word-link:focus-visible{outline:2px solid var(--green);outline-offset:2px}.lookup-text .word-link:hover{text-decoration:underline}
+.photo-picker{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--line,#ccd5df);border-radius:8px;font-size:.9rem;cursor:pointer;margin-top:12px}.photo-picker:focus-within{outline:2px solid var(--green);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.reader-hero>.content-photo,.card-art .content-photo,.exercise-cover>.content-photo{height:100%;border-radius:inherit}
+.reader-hero>.content-photo img,.card-art .content-photo img,.exercise-cover>.content-photo img{height:100%;object-fit:cover;max-height:none}
+.pack-card .content-photo{aspect-ratio:4/3}.pack-card .content-photo img{height:100%;object-fit:cover}
+.study-word .content-photo,.picker-card .content-photo{width:100%;margin:12px auto 16px;background:var(--surface,#fff)}
+.study-word .content-photo img,.picker-card .content-photo img{max-height:220px}
+.pack-word>.content-photo{float:left;width:76px;margin:0 12px 8px 0;border-radius:8px}.pack-word>.content-photo img{height:64px;object-fit:cover}
+.pack-word:after{content:"";display:block;clear:both}
+.media-catalog .content-photo{width:108px;min-width:108px;height:90px}.media-catalog .content-photo img{height:100%;object-fit:cover}
+.media-audio-cover .content-photo{width:100%;max-height:220px}.media-audio-cover .content-photo img{max-height:220px;object-fit:cover}
+.article-cover>.content-photo,.recommendations>button>.content-photo{height:100%}.article-cover>.content-photo img,.recommendations>button>.content-photo img{height:100%;object-fit:cover;max-height:none}
+.grammar-error{margin:20px 0;padding:16px;background:var(--surface,#f2f5f8);border-radius:12px;line-height:1.6}
+.media-packs progress{width:100%}.media-packs input[type=file]{max-width:100%}
+.phone-reader h1{text-wrap:balance}.reader-subtitle{text-wrap:pretty}.phone-reader .article-meta b{font-size:11px;color:#255f92}
+[data-theme=dark] .content-photo,[data-theme=dark] .saved-context{background:#202b3a;color:#ecf1f6}
+[data-theme=dark] .photo-pending,[data-theme=dark] .content-photo figcaption,[data-theme=dark] .content-photo details{color:#c0cbd9}
+@media(max-width:430px){.lookup-dialog{max-height:calc(100dvh - 24px);overflow-y:auto}.word-photo-editor .content-photo img{max-height:230px}.study-word .content-photo img{max-height:170px}}
+.media-repeat { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.media-repeat .text-button { min-height: 44px; padding: 6px 8px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.media-repeat [aria-pressed="true"] { color: var(--green); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.practice-intro .filterbar { align-items: end; flex-wrap: wrap; }
+.practice-intro .filterbar > .field { flex: 1 1 160px; min-width: 0; margin: 0; }
+.practice-intro .filterbar select { width: 100%; min-height: 44px; font-size: 14px; }
+.practice-intro .field, .practice-intro > p { font-size: 14px; }
+.practice-intro > p { line-height: 1.65; }
+.practice-intro .chips button { min-height: 44px; padding: 8px 12px; font-size: 14px; }
+.audio-cover > .content-photo { width: 100%; height: 240px; border-radius: 0; }
+.audio-cover > .content-photo img { height: 100%; max-height: none; object-fit: cover; }
+.audio-cover h2 { padding: 0 20px 18px; }
+.transcript-line small, .media-study-layout .hint { font-size: 14px; line-height: 1.7; }
+.transcript-follow { min-height: 44px; margin: 8px 0; font-size: 14px; line-height: 1.5; }
+.grammar-prerequisites { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.grammar-prerequisites button { min-height: 44px; text-align: left; }
+.grammar-mistakes { padding-left: 20px; line-height: 1.7; }
+.grammar-mistakes li { margin: 12px 0; }
+.grammar-mistakes del { color: var(--danger); }
+.pack-catalog > h2 { font-size: 24px; line-height: 1.4; margin: 8px 0; }
+.pack-catalog > p { font-size: 14px; color: var(--muted); line-height: 1.65; margin: 10px 0 18px; }
+.catalog-tracks { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+.catalog-tracks button { min-height: 44px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: 15px; }
+.catalog-tracks button[aria-pressed="true"] { color: var(--green); background: var(--green-soft); border-color: var(--green); font-weight: 650; }
+.catalog-filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 20px 0; }
+.catalog-filters > label { flex: 1 1 180px; min-width: 0; margin: 0; }
+.catalog-filters input, .catalog-filters select { min-height: 44px; width: 100%; font-size: 15px; }
+.catalog-filters .phone-search { display: flex; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.catalog-filters .phone-search input { border: 0; padding: 8px 0; background: transparent; color: var(--ink); }
+.catalog-level { margin: 30px 0; }
+.catalog-level > h3 { font-size: 19px; margin: 0 0 16px; }
+.catalog-pack-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(230px,1fr)); gap: 18px; }
+.catalog-pack-grid .pack-card { display: flex; flex-direction: column; align-items: stretch; min-width: 0; width: 100%; margin: 0; padding: 0; text-align: left; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); overflow: hidden; }
+.catalog-pack-grid .pack-card > strong { font-size: 16px; line-height: 1.6; padding: 12px 14px 4px; }
+.catalog-pack-grid .pack-card > span:not(.catalog-pack-cover) { font-size: 14px; padding: 4px 14px 12px; }
+.catalog-pack-grid .content-photo { width: 100%; height: 140px; border-radius: 0; }
+.catalog-pack-grid .content-photo img { height: 100%; object-fit: cover; }
+.catalog-pack-cover { display: flex; align-items: center; gap: 12px; min-height: 100px; padding: 20px 14px; color: var(--green); background: var(--green-soft); }
+.catalog-pack-cover > span { flex: 1; font-size: 16px; }
+.catalog-owned { display: flex; align-items: center; gap: 5px; color: var(--green); }
+.exam-shortcuts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 18px 0; }
+.exam-shortcuts button { min-height: 68px; padding: 12px; text-align: left; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; font-size: 16px; font-weight: 650; }
+.exam-shortcuts small { display: block; font-size: 13px; font-weight: 400; margin-top: 5px; color: var(--muted); }
+@media(max-width:480px){.catalog-pack-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.catalog-pack-grid .pack-card > strong{font-size:15px;padding:10px}.catalog-pack-cover{flex-wrap:wrap;gap:8px;padding:14px 10px}.catalog-pack-cover > span{font-size:15px;min-width:70px}.catalog-pack-grid .content-photo{height:110px}}
+.phone-app:is([data-page="catalog"],[data-page="practice"],[data-page="settings"]) .floating-dictionary { display: none; }
+.phone-transcript section { scroll-margin-top: 90px; scroll-margin-bottom: 235px; }

@@ -15,7 +15,7 @@ export function Dictionary() {
   const { state, update } = useStore();
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<string | null>(null);
-  const dictionary = allWords(state.customWords);
+  const dictionary = allWords(state);
   const results = query.trim()
     ? dictionaryService.search(dictionary, query)
     : dictionary.slice(0, 12);

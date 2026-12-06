@@ -1,6 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowLeft, ArrowRight, AudioLines, Bell, BookA, BookOpen, Check, ChevronRight, CirclePlay, Gamepad2, Headphones, House, Mic, Newspaper, Pause, Play, Plus, Search, Settings2, Square, UserRound, Volume2, GraduationCap, Languages, Globe, Gem, MessageCircle, Compass } from "lucide-react";
 import { articles, mediaLessons, words, grammarLessons } from "./data";
+import { ContentPhoto } from "./ContentPhoto";
+import appInfo from "../package.json";
 import { LookupDialog, Scene, speak } from "./components";
 import { Vocabulary } from "./Vocabulary";
 import { Reading } from "./Reading";
@@ -14,7 +16,7 @@ import { chainTurn, chainWords } from "./word-chain";
 import { Catalog, Exercises, Grammar, IeltsHub, PackDetail, PackShelf, PhoneProfile, PhoneReader, Sheet, WordStats } from "./MobileDetails";
 import { CollectionEditor, VocabularyFolders as Folders, VocabularyStudy, WordFlashcards } from "./MobileVocabulary";
 import { Books, BookShelf, PhoneDictionary, PhoneMedia } from "./MobileLibrary";
-import { newSaved } from "./domain";
+import { saveWord } from "./vocabulary-library";
 import { Sources } from "./ContentCredits";
 import { PronunciationFeedback } from "./LearningAssessment";
 import { LearningPlan, PlanCard, Sentences, Writing } from "./MobileLearning";
@@ -41,7 +43,7 @@ function route() {
 export default function MobileApp() {
   const { state, update } = useStore();
   const [current, setCurrent] = useState(route);
-  const [lookup, setLookup] = useState<string | null>(null);
+  const [lookup, setLookup] = useState<{term:string;context?:import("./model").WordContext} | null>(null);
   const [dictionaryPrompt, setDictionaryPrompt] = useState(false);
   const [dictionaryTerm, setDictionaryTerm] = useState("");
   const frames = useRef<{ hash: string; y: number }[]>([{ hash: location.hash, y: 0 }]);
@@ -58,8 +60,8 @@ export default function MobileApp() {
       setCurrent(route());
     } else location.hash = hash;
   };
-  const lookupWord = (term: string) => {
-    setLookup(term.slice(0, 100));
+  const lookupWord = (term: string, context?:import("./model").WordContext) => {
+    setLookup({term:term.slice(0,100),context});
     update(s => ({ ...s, searches: [term, ...s.searches.filter(w => w !== term)].slice(0, 8) }));
   };
   const primary = tabs.some(t => t.page === current.page) && !current.id && current.page !== "speaking";
@@ -130,7 +132,7 @@ export default function MobileApp() {
       {current.page === "sentences" && <Sentences onLookup={lookupWord} />}
       {current.page === "sources" && <Sources />}
       {current.page === "plan" && <LearningPlan navigate={navigate} />}
-      {current.page === "vocabulary" && (current.id === "sets" ? <Catalog navigate={navigate} /> : <WordBank navigate={navigate} onLookup={lookupWord} initialTab={current.id} />)}
+      {current.page === "vocabulary" && (current.id === "sets" ? <Catalog navigate={navigate} initialExam={current.id} /> : <WordBank navigate={navigate} onLookup={lookupWord} initialTab={current.id} />)}
       {current.page === "explore" && <Explore navigate={navigate} />}
       {current.page === "games" && <Games navigate={navigate} activeId={current.id} onLookup={lookupWord} />}
       {current.page === "speaking" && (["free", "scenario"].includes(current.id ?? "") ? <TutorScenario navigate={navigate} activeId={current.id} /> : current.id ? <Speaking onLookup={lookupWord} activeId={current.id} onOpen={id => navigate("speaking", id ?? "topics")} /> : <Tutor navigate={navigate} />)}
@@ -148,17 +150,17 @@ export default function MobileApp() {
       {current.page === "ielts" && <IeltsHub navigate={navigate} />}
       {current.page === "grammar" && <Grammar id={current.id} navigate={navigate} />}
       {current.page === "exercises" && <Exercises id={current.id} navigate={navigate} />}
-      {current.page === "catalog" && <Catalog navigate={navigate} />}
+      {current.page === "catalog" && <Catalog navigate={navigate} initialExam={current.id} />}
       {current.page === "profile" && <PhoneProfile navigate={navigate} />}
       {current.page === "books" && <Books id={current.id} navigate={navigate} onLookup={lookupWord} />}
       {current.page === "notifications" && <div className="phone-empty"><Bell size={45} /><h2>Chưa có thông báo mới</h2><p>{statistics(state).due} từ đang đến hạn ôn tập trên thiết bị.</p><button className="button" onClick={() => navigate("review")}>Ôn tập ngay</button></div>}
       {current.page === "pro" && <LearningPlan navigate={navigate} />}
-      {current.page === "about" && <div className="panel"><h2>EnglishFlow 1.7.0</h2><p>Học từ vựng, đọc, nghe, nói và viết ngoại tuyến. Nội dung mở có tác giả, nguồn và giấy phép trong từng bài.</p><p>{grammarLessons.length} bài ngữ pháp · {libraryPacks.length} bộ từ biên tập · {openContent.sentences.length} câu song ngữ · {writingPrompts.length} đề viết · {speakingScenarios.length} tình huống giao tiếp.</p><button className="button" onClick={() => navigate("sources")}>Nguồn và giấy phép</button><p>Dữ liệu học lưu trên thiết bị; xuất bản sao lưu trong Cài đặt để chuyển máy.</p></div>}
+      {current.page === "about" && <div className="panel"><h2>EnglishFlow {appInfo.version}</h2><p>Học từ vựng, đọc, nghe, nói và viết ngoại tuyến. Nội dung mở có tác giả, nguồn và giấy phép trong từng bài.</p><p>{grammarLessons.length} bài ngữ pháp · {libraryPacks.length} bộ từ biên tập · {openContent.sentences.length} câu song ngữ · {writingPrompts.length} đề viết · {speakingScenarios.length} tình huống giao tiếp.</p><button className="button" onClick={() => navigate("sources")}>Nguồn và giấy phép</button><p>Dữ liệu học lưu trên thiết bị; xuất bản sao lưu trong Cài đặt để chuyển máy.</p></div>}
     </main>
     {!["dictionary", "review", "learn", "flashcards", "exercises", "create-collection", "import-collection", "writing", "sentences"].includes(current.page) && <button className="floating-dictionary" aria-label="Mở từ điển" onClick={() => { setDictionaryTerm(""); setDictionaryPrompt(true); }}><BookA size={24} /></button>}
     {primary && current.page !== "speaking" && <button className="floating-tutor" aria-label="Mở gia sư" onClick={() => navigate("speaking")}><img src="/art/guide.svg" alt="" /><i /></button>}
     {primary && <nav className="phone-tabs" aria-label="Điều hướng chính">{tabs.map(({ page, label, Icon }) => <a key={page} href={"#" + page} aria-current={activeTab === page ? "page" : undefined} className={activeTab === page ? "active" : ""}><Icon size={26} /><span>{label}</span></a>)}</nav>}
-    {lookup && <LookupDialog term={lookup} onLookup={lookupWord} onClose={() => setLookup(null)} initialCollectionId={["dictionary", "collection"].includes(current.page) ? current.id ?? undefined : undefined} />}
+    {lookup && <LookupDialog term={lookup.term} context={lookup.context} onLookup={lookupWord} onClose={() => setLookup(null)} initialCollectionId={["dictionary", "collection"].includes(current.page) ? current.id ?? undefined : undefined} />}
     {dictionaryPrompt && <Sheet title="Từ điển" onClose={() => setDictionaryPrompt(false)}><form className="dictionary-prompt" onSubmit={e => { e.preventDefault(); if (dictionaryTerm.trim()) { setDictionaryPrompt(false); lookupWord(dictionaryTerm.trim()); } }}><label className="field"><span className="sr-only">Tra từ điển</span><input autoFocus aria-label="Tra từ điển" maxLength={100} placeholder="Tra từ điển" value={dictionaryTerm} onChange={e => setDictionaryTerm(e.target.value)} /></label><button className="button" disabled={!dictionaryTerm.trim()}>TRA TỪ</button></form></Sheet>}
   </div>;
 }
@@ -184,32 +186,31 @@ function Home({ navigate, onLookup }: { navigate: Navigate; onLookup: (term: str
     <Section title="Tính năng khác"><div className="feature-shortcuts">{[
       { title: "Ngữ pháp", Icon: BookOpen, page: "grammar" as Page }, { title: "Bài tập", Icon: GraduationCap, page: "exercises" as Page }, { title: "Song ngữ", Icon: Languages, page: "sentences" as Page }, { title: "Luyện viết", Icon: Newspaper, page: "writing" as Page }, { title: "Bài nghe", Icon: Headphones, page: "listening" as Page }, { title: "Đọc sách", Icon: BookA, page: "books" as Page },
     ].map(({ title, Icon, page }) => <button key={title} onClick={() => navigate(page)}><span><Icon size={28} /></span>{title}</button>)}</div></Section>
-    <Section title="Từ được lưu nhiều nhất"><div className="popular-words">{popular.map(w => <article className="popular-word" key={w.id}><span className="pos-pill">{w.pos}</span><button className="text-button" onClick={() => onLookup(w.term)}><strong>{w.term}</strong></button>{["US", "UK"].map(accent => <div className="row" key={accent}><small>{accent}</small><span>{w.ipa}</span><button className="icon-button" aria-label={"Phát âm " + w.term + " " + accent} onClick={() => speak(w.term, notice, accent === "UK" ? "en-GB" : "en-US")}><Volume2 size={20} /></button></div>)}<p>{w.meaning}</p><button className="button full" disabled={!!state.saved[w.id]} onClick={() => update(s => ({ ...s, saved: { ...s.saved, [w.id]: newSaved(w.id, s.collections[0].id) } }))}>{state.saved[w.id] ? <><Check size={16} />Đã lưu</> : "Lưu từ"}</button></article>)}</div></Section>
-    <Section title="Dành cho bạn"><div className="recommendations">{articles.slice(0, 1).map(a => <button key={a.id} onClick={() => navigate("reading", a.id)}><Scene kind={a.scene} /><span><small>Luyện đọc</small><strong>{a.title}</strong><p>{a.subtitle}</p></span></button>)}{mediaLessons.slice(0, 1).map(m => <button key={m.id} onClick={() => navigate("listening", m.id)}><Scene kind={m.scene} /><span><small>{m.type === "video" ? "Video" : "Bài nghe"}</small><strong>{m.title}</strong><p>{m.description}</p></span></button>)}<button onClick={() => navigate("speaking", "topics")}><span className="recommend-speaking"><Mic size={34} /></span><span><small>Nói</small><strong>Luyện nói tiếng Anh mỗi ngày</strong><p>Nghe, nhắc lại và ghi âm giọng nói</p></span></button>{state.collections.slice(0, 2).map((c, i) => <button key={c.id} onClick={() => navigate("collection", c.id)}><img src={"/art/" + (i ? "writing" : "vocabulary") + ".svg"} alt="" /><span><small>Từ vựng</small><strong>{c.name}</strong><p>{c.wordIds.length} từ · {c.topic}</p></span></button>)}</div></Section>
+    <Section title="Từ được lưu nhiều nhất"><div className="popular-words">{popular.map(w => <article className="popular-word" key={w.id}><span className="pos-pill">{w.pos}</span><button className="text-button" onClick={() => onLookup(w.term)}><strong>{w.term}</strong></button>{["US", "UK"].map(accent => <div className="row" key={accent}><small>{accent}</small><span>{w.ipa}</span><button className="icon-button" aria-label={"Phát âm " + w.term + " " + accent} onClick={() => speak(w.term, notice, accent === "UK" ? "en-GB" : "en-US")}><Volume2 size={20} /></button></div>)}<p>{w.meaning}</p><button className="button full" disabled={!!state.saved[w.id]} onClick={() => update(s => saveWord(s,w,s.collections[0].id))}>{state.saved[w.id] ? <><Check size={16} />Đã lưu</> : "Lưu từ"}</button></article>)}</div></Section>
+    <Section title="Dành cho bạn"><div className="recommendations">{articles.slice(0, 1).map(a => <button key={a.id} onClick={() => navigate("reading", a.id)}>{a.image?<ContentPhoto image={a.image}/>:<Scene kind={a.scene}/>}<span><small>Luyện đọc</small><strong>{a.title}</strong><p>{a.subtitle}</p></span></button>)}{mediaLessons.slice(0, 1).map(m => <button key={m.id} onClick={() => navigate("listening", m.id)}>{m.image?<ContentPhoto image={m.image}/>:<Scene kind={m.scene}/>}<span><small>{m.type === "video" ? "Video" : "Bài nghe"}</small><strong>{m.title}</strong><p>{m.description}</p></span></button>)}<button onClick={() => navigate("speaking", "topics")}><span className="recommend-speaking"><Mic size={34} /></span><span><small>Nói</small><strong>Luyện nói tiếng Anh mỗi ngày</strong><p>Nghe, nhắc lại và ghi âm giọng nói</p></span></button>{state.collections.slice(0, 2).map((c, i) => <button key={c.id} onClick={() => navigate("collection", c.id)}><img src={"/art/" + (i ? "writing" : "vocabulary") + ".svg"} alt="" /><span><small>Từ vựng</small><strong>{c.name}</strong><p>{c.wordIds.length} từ · {c.topic}</p></span></button>)}</div></Section>
   </>;
 }
 function WordBank({ navigate }: { navigate: Navigate; onLookup: (term: string) => void; initialTab: string | null }) {
-  const { state } = useStore();
-  const [chip, setChip] = useState("Trending");
+  const [chip, setChip] = useState("Chủ đề");
   return <>
     <div className="spaced-info"><div><strong>Spaced Repetition</strong><p>Học ít - Nhớ sâu từ vựng với phương pháp khoa học Spaced Repetition</p></div><BookOpen size={22} /></div>
-    <WordStats saved={Object.values(state.saved)} navigate={navigate} total={new Set([...state.collections.flatMap(c => c.wordIds), ...Object.keys(state.saved)]).size} />
+    <WordStats navigate={navigate} />
     <button className="pack-action" onClick={() => navigate("learn")}><Plus />Học thêm từ mới<ChevronRight /></button>
-    <Section title="Khám phá bộ từ vựng" onMore={() => navigate("catalog")}><p className="muted">Các bộ từ theo chủ đề được biên soạn</p><button className="catalog-more text-button" onClick={() => navigate("catalog")}>Xem tất cả <ChevronRight size={16} /></button><div className="phone-chips">{["Trending", "TOEIC"].map(t => <button key={t} className={chip === t ? "active" : ""} onClick={() => setChip(t)}>{t}</button>)}</div><PackShelf navigate={navigate} filter={chip === "TOEIC" ? "TOEIC" : ""} /></Section>
+    <div className="exam-shortcuts"><button onClick={()=>navigate("catalog","TOEIC")}>TOEIC<small>Nền tảng A2 · B1 · B2</small></button><button onClick={()=>navigate("catalog","IELTS")}>IELTS<small>Nền tảng A2 · B1 · B2</small></button></div><Section title="Khám phá bộ từ vựng" onMore={() => navigate("catalog")}><p className="muted">Các bộ từ theo chủ đề được biên soạn</p><button className="catalog-more text-button" onClick={() => navigate("catalog")}>Xem tất cả <ChevronRight size={16} /></button><div className="phone-chips">{["Chủ đề", "TOEIC", "IELTS"].map(t => <button key={t} className={chip === t ? "active" : ""} onClick={() => setChip(t)}>{t}</button>)}</div><PackShelf library limit={6} navigate={navigate} filter={chip === "Chủ đề" ? "" : chip} /></Section>
     <Folders navigate={navigate} />
     <button className="phone-row-link" onClick={() => navigate("saved")}><Settings2 size={21} /> Quản lý từ đã lưu, nhập và xuất dữ liệu <ChevronRight size={18} /></button>
   </>;
 }
 function ArticleCards({ navigate, items }: { navigate: Navigate; items: typeof articles }) {
-  return <div className="phone-card-grid">{items.map(a => <button className="phone-article" key={a.id} onClick={() => navigate("reading", a.id)}><div className="article-cover"><Scene kind={a.scene} /><span>{a.topic}</span></div><h3>{a.title}</h3><div className="article-meta"><b>{a.level}</b><span>{a.minutes} phút đọc</span><BookOpen size={14} /></div></button>)}</div>;
+  return <div className="phone-card-grid">{items.map(a => <button className="phone-article" key={a.id} onClick={() => navigate("reading", a.id)}><div className="article-cover">{a.image?<ContentPhoto image={a.image}/>:<Scene kind={a.scene}/>}<span>{a.topic}</span></div><h3>{a.title}</h3><div className="article-meta"><b>{a.level}</b><span>{a.minutes} phút đọc</span><BookOpen size={14} /></div></button>)}</div>;
 }
 function Explore({ navigate }: { navigate: Navigate }) {
   const [topic, setTopic] = useState("Dành cho bạn");
   const topics = ["Dành cho bạn", "Mới nhất", ...new Set(articles.map(a => a.topic))];
   return <>
     <Section title="Bài đọc" onMore={() => navigate("reading")}><div className="phone-chips">{topics.map(t => <button key={t} className={topic === t ? "active" : ""} onClick={() => setTopic(t)}>{t}</button>)}</div><ArticleCards navigate={navigate} items={(topic === "Mới nhất" ? [...articles].reverse() : articles).filter(a => ["Dành cho bạn", "Mới nhất"].includes(topic) || a.topic === topic)} /></Section>
-    <Section title="Shorts" onMore={() => navigate("shorts")}><div className="shorts-shelf">{mediaLessons.filter(m => m.type === "video").map(m => <button key={m.id} onClick={() => navigate("shorts", m.id)}><div><Scene kind={m.scene} /><CirclePlay size={35} /></div><strong>{m.title}</strong></button>)}</div></Section>
-    <Section title="Video" onMore={() => navigate("listening", "video")}><div className="phone-card-grid">{mediaLessons.filter(m => m.type === "video").map(m => <button className="phone-article" key={m.id} onClick={() => navigate("listening", m.id)}><div className="article-cover"><Scene kind={m.scene} /><CirclePlay className="play-cover" size={43} /></div><h3>{m.title}</h3><div className="article-meta"><b>{m.level}</b><span>{m.duration}</span></div></button>)}</div></Section>
+    <Section title="Shorts" onMore={() => navigate("shorts")}><div className="shorts-shelf">{mediaLessons.filter(m => m.type === "video").map(m => <button key={m.id} onClick={() => navigate("shorts", m.id)}><div>{m.image?<ContentPhoto image={m.image}/>:<Scene kind={m.scene}/>}<CirclePlay size={35} /></div><strong>{m.title}</strong></button>)}</div></Section>
+    <Section title="Video" onMore={() => navigate("listening", "video")}><div className="phone-card-grid">{mediaLessons.filter(m => m.type === "video").map(m => <button className="phone-article" key={m.id} onClick={() => navigate("listening", m.id)}><div className="article-cover">{m.image?<ContentPhoto image={m.image}/>:<Scene kind={m.scene}/>}<CirclePlay className="play-cover" size={43} /></div><h3>{m.title}</h3><div className="article-meta"><b>{m.level}</b><span>{m.duration}</span></div></button>)}</div></Section>
     <Section title="Bài nghe" onMore={() => navigate("listening")}><div className="phone-list">{mediaLessons.filter(m => m.type === "audio").map(m => <button key={m.id} onClick={() => navigate("listening", m.id)}><span className="podcast-cover"><Headphones size={26} /></span><span><strong>{m.title}</strong><small>{m.level} · {m.duration} · Có bản chép lời</small></span><Play size={18} /></button>)}</div></Section>
     <Section title="Đọc sách" onMore={() => navigate("books")}><BookShelf navigate={navigate} /></Section>
     <p className="phone-footnote">Nội dung gốc và nguồn mở được ghi giấy phép · Sẵn sàng ngoại tuyến</p>

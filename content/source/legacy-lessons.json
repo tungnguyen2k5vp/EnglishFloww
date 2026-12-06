@@ -1,0 +1,2488 @@
+{
+  "articles": [
+    {
+      "id": "open-solar-system",
+      "title": "Our place in the solar system",
+      "subtitle": "Khám phá ngôi nhà chung trong không gian",
+      "level": "A2",
+      "topic": "Science",
+      "kind": "Science",
+      "scene": "sky",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "Earth is one of eight planets in our solar system. The planets move around the Sun, a star that gives our world light and energy. The Sun is much larger than any planet.",
+          "vi": "Trái Đất là một trong tám hành tinh trong hệ Mặt Trời. Các hành tinh chuyển động quanh Mặt Trời, một ngôi sao mang lại ánh sáng và năng lượng cho thế giới của chúng ta. Mặt Trời lớn hơn rất nhiều so với bất kỳ hành tinh nào."
+        },
+        {
+          "en": "The four inner planets have rocky surfaces. Farther from the Sun, the giant planets are very different from Earth. Some have beautiful rings, and many have moons of their own.",
+          "vi": "Bốn hành tinh phía trong có bề mặt đá. Ở xa Mặt Trời hơn, các hành tinh khổng lồ rất khác với Trái Đất. Một số có những vành đai đẹp, và nhiều hành tinh có các mặt trăng riêng."
+        },
+        {
+          "en": "Scientists use telescopes and spacecraft to study these distant places. Every discovery helps us ask better questions. Learning about other worlds also helps us appreciate the home we share.",
+          "vi": "Các nhà khoa học dùng kính thiên văn và tàu vũ trụ để nghiên cứu những nơi xa xôi này. Mỗi khám phá giúp chúng ta đặt ra những câu hỏi tốt hơn. Tìm hiểu những thế giới khác cũng giúp chúng ta trân trọng ngôi nhà chung của mình."
+        },
+        {
+          "en": "For a simple observation, compare two planet pictures from a reliable science source. Write one detail that is different. Do not look directly at the Sun: use published photographs to study it safely.",
+          "vi": "Để thực hiện một quan sát đơn giản, hãy so sánh hai bức ảnh hành tinh từ nguồn khoa học đáng tin cậy. Ghi một chi tiết khác nhau. Không nhìn trực tiếp vào Mặt Trời; hãy dùng ảnh đã công bố để tìm hiểu một cách an toàn."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How many planets are in our solar system?",
+          "options": [
+            "Eight",
+            "Four",
+            "Ten",
+            "Twelve"
+          ],
+          "answer": "Eight",
+          "explanation": "Đoạn đầu nêu Trái Đất là một trong tám hành tinh."
+        },
+        {
+          "prompt": "What is the Sun?",
+          "options": [
+            "A star",
+            "A moon",
+            "A spacecraft",
+            "A rocky planet"
+          ],
+          "answer": "A star",
+          "explanation": "Mặt Trời là ngôi sao cung cấp ánh sáng và năng lượng."
+        },
+        {
+          "prompt": "How do scientists study distant worlds?",
+          "options": [
+            "With telescopes and spacecraft",
+            "Only by walking",
+            "With library cards",
+            "By counting trees"
+          ],
+          "answer": "With telescopes and spacecraft",
+          "explanation": "Bài đọc nêu các nhà khoa học dùng kính thiên văn và tàu vũ trụ để nghiên cứu những nơi xa xôi."
+        },
+        {
+          "prompt": "Which planets have rocky surfaces in this passage?",
+          "options": [
+            "Every planet beyond the Sun.",
+            "The four inner planets.",
+            "Only planets with rings."
+          ],
+          "answer": "The four inner planets.",
+          "explanation": "Bài viết nêu bốn hành tinh phía trong có bề mặt đá."
+        },
+        {
+          "prompt": "How should a learner study the Sun in the suggested activity?",
+          "options": [
+            "Use published photographs.",
+            "Look directly at it for several minutes.",
+            "Wait until it becomes a planet."
+          ],
+          "answer": "Use published photographs.",
+          "explanation": "Hoạt động yêu cầu dùng ảnh đã công bố và cảnh báo không nhìn trực tiếp vào Mặt Trời."
+        }
+      ],
+      "credits": [
+        "open-solar-system-source",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "ef2-lit-sun",
+        "lib-word-nature-energy",
+        "lib-word-academic-compare",
+        "lib-word-science-observation",
+        "lib-word-communication-detail"
+      ],
+      "image": {
+        "assetId": "photo-lit-sun",
+        "alt": "Mặt Trời hiện rõ phía trên đường chân trời.",
+        "kind": "context",
+        "caption": "Mặt Trời hiện rõ phía trên đường chân trời. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://science.nasa.gov/solar-system/planets/"
+      }
+    },
+    {
+      "id": "open-moon",
+      "title": "A changing Moon, a familiar neighbour",
+      "subtitle": "Vì sao hình dạng Mặt Trăng có vẻ thay đổi?",
+      "level": "B1",
+      "topic": "Science",
+      "kind": "Science",
+      "scene": "sky",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "The Moon is Earth's natural satellite. It does not make its own light. What we see is sunlight reflected from its surface. Although the Moon looks bright at night, its surface is mostly dark rock and dust.",
+          "vi": "Mặt Trăng là vệ tinh tự nhiên của Trái Đất. Nó không tự tạo ra ánh sáng. Ánh sáng chúng ta nhìn thấy là ánh Mặt Trời phản chiếu từ bề mặt của nó. Dù trông sáng vào ban đêm, bề mặt Mặt Trăng chủ yếu là đá và bụi tối màu."
+        },
+        {
+          "en": "As the Moon travels around Earth, we see different amounts of its sunlit half. These changes are called phases. A full moon and a thin crescent are different views of the same object, not changes in its actual shape.",
+          "vi": "Khi Mặt Trăng chuyển động quanh Trái Đất, chúng ta nhìn thấy những phần khác nhau của nửa được chiếu sáng. Những thay đổi này được gọi là các pha. Trăng tròn và trăng lưỡi liềm là những góc nhìn khác nhau của cùng một thiên thể, không phải sự thay đổi hình dạng thật của nó."
+        },
+        {
+          "en": "You can keep a simple Moon diary. Draw what you see at a similar time each evening and record the date. After several weeks, compare your drawings and look for a pattern.",
+          "vi": "Bạn có thể lập một cuốn nhật ký Mặt Trăng đơn giản. Hãy vẽ lại những gì nhìn thấy vào thời điểm tương tự mỗi tối và ghi ngày tháng. Sau vài tuần, so sánh các bức vẽ và tìm quy luật."
+        },
+        {
+          "en": "A useful diary includes what you could not observe. If a cloud covers the Moon, write that down rather than inventing a shape. A notebook with dates, rough drawings and short comments is enough; expensive equipment is unnecessary for this activity. Choose a safe viewing place and do not walk into a road while looking upward. If the Moon is not visible at the usual time, leave a gap and try again later. The gap tells the reader something about the observation conditions, not about a sudden disappearance of the Moon.",
+          "vi": "Một nhật ký hữu ích còn ghi cả những điều bạn không quan sát được. Nếu mây che Mặt Trăng, hãy ghi lại thay vì tự nghĩ ra hình dạng. Một cuốn sổ có ngày tháng, hình phác và nhận xét ngắn là đủ; hoạt động này không cần thiết bị đắt tiền. Chọn nơi quan sát an toàn, đừng vừa ngước nhìn vừa bước ra đường. Nếu không thấy trăng vào giờ thường lệ, hãy để trống rồi thử lại sau. Khoảng trống cho người đọc biết điều kiện quan sát, không có nghĩa Mặt Trăng đột nhiên biến mất."
+        },
+        {
+          "en": "After a month, compare the entries in order instead of selecting only your favourite drawing. Ask whether the visible bright area usually grows or becomes smaller across several evenings. Keep descriptions separate from explanations: a sketch records your view, while the explanation connects that view to reflected sunlight. Share the diary with a classmate and discuss any differences in your records. Different viewing times or cloudy weather may explain some differences without either observer being careless.",
+          "vi": "Sau một tháng, hãy so sánh các mục theo thứ tự thay vì chỉ chọn hình mình thích nhất. Xem phần sáng nhìn thấy thường lớn dần hay nhỏ dần qua nhiều tối. Phân biệt mô tả với giải thích: hình vẽ ghi lại góc nhìn của bạn, còn giải thích liên hệ góc nhìn ấy với ánh sáng Mặt Trời phản chiếu. Chia sẻ nhật ký với bạn học và trao đổi về khác biệt. Giờ quan sát khác nhau hoặc trời nhiều mây có thể giải thích một số khác biệt mà không có nghĩa ai đó thiếu cẩn thận."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where does moonlight come from?",
+          "options": [
+            "Reflected sunlight",
+            "Fire inside the Moon",
+            "Electric lamps",
+            "Light from Earth alone"
+          ],
+          "answer": "Reflected sunlight",
+          "explanation": "Mặt Trăng phản chiếu ánh Mặt Trời, không tự phát sáng."
+        },
+        {
+          "prompt": "What changes during the Moon's phases?",
+          "options": [
+            "Our view of its sunlit half",
+            "Its actual shape",
+            "The number of its rocks",
+            "Its identity"
+          ],
+          "answer": "Our view of its sunlit half",
+          "explanation": "Chúng ta nhìn thấy những phần khác nhau của nửa được chiếu sáng."
+        },
+        {
+          "prompt": "Why make a Moon diary?",
+          "options": [
+            "To notice a pattern over time",
+            "To change its orbit",
+            "To make sunlight",
+            "To measure a library"
+          ],
+          "answer": "To notice a pattern over time",
+          "explanation": "Việc so sánh các bản vẽ giúp người quan sát nhận ra quy luật."
+        },
+        {
+          "prompt": "What should you record when a cloud hides the Moon?",
+          "options": [
+            "That the cloud prevented the observation.",
+            "An invented shape that fills the gap.",
+            "That the Moon has stopped existing."
+          ],
+          "answer": "That the cloud prevented the observation.",
+          "explanation": "Ghi điều kiện không quan sát được giúp nhật ký trung thực; không tự bịa hình dạng."
+        },
+        {
+          "prompt": "Why might classmates’ diaries differ?",
+          "options": [
+            "The Moon always changes its physical shape for each person.",
+            "One person must always be careless.",
+            "They may observe at different times or in different weather."
+          ],
+          "answer": "They may observe at different times or in different weather.",
+          "explanation": "Bài bổ sung nêu thời gian quan sát và mây là các nguyên nhân có thể gây khác biệt."
+        }
+      ],
+      "credits": [
+        "open-moon-source",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-hobbies-draw",
+        "lib-word-academic-compare",
+        "ef2-school-notebook",
+        "lib-word-weather-cloud",
+        "lib-word-weather-weather"
+      ],
+      "image": {
+        "assetId": "photo-school-notebook",
+        "alt": "Một cuốn sổ có thể dùng để ghi nhật ký quan sát.",
+        "kind": "context",
+        "caption": "Một cuốn sổ có thể dùng để ghi nhật ký quan sát. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://science.nasa.gov/moon/facts/"
+      }
+    },
+    {
+      "id": "open-library",
+      "title": "More than a room full of books",
+      "subtitle": "Thư viện và việc học suốt đời",
+      "level": "B1",
+      "topic": "Culture",
+      "kind": "Culture",
+      "scene": "library",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A library gives a community access to books and information. Some materials can be borrowed, while others are kept for use inside the building. Modern collections may also include films, recordings and digital resources.",
+          "vi": "Thư viện giúp cộng đồng tiếp cận sách và thông tin. Một số tài liệu có thể được mượn về, trong khi những tài liệu khác chỉ được sử dụng tại chỗ. Bộ sưu tập hiện đại còn có thể gồm phim, bản ghi âm và tài nguyên số."
+        },
+        {
+          "en": "Librarians do more than put books on shelves. They help people search for reliable information and discover useful resources. Many libraries provide quiet study areas, computers and spaces for group activities.",
+          "vi": "Thủ thư không chỉ xếp sách lên giá. Họ giúp mọi người tìm thông tin đáng tin cậy và khám phá những tài nguyên hữu ích. Nhiều thư viện có khu học yên tĩnh, máy tính và không gian cho hoạt động nhóm."
+        },
+        {
+          "en": "Before your next visit, write down one question you want to explore. Ask a librarian where to begin. You may leave with a book, a new skill or an idea you had never considered.",
+          "vi": "Trước lần đến thư viện tiếp theo, hãy ghi lại một câu hỏi bạn muốn tìm hiểu. Hỏi thủ thư nên bắt đầu từ đâu. Khi ra về, bạn có thể mang theo một cuốn sách, một kỹ năng mới hoặc một ý tưởng chưa từng nghĩ tới."
+        },
+        {
+          "en": "Imagine that you want to learn about the history of your neighbourhood. Typing its name into a search box might produce thousands of results. A librarian can help you turn the broad topic into a smaller question, such as how one local street changed over time. You might then compare an old map, a newspaper article and a recent book. Each resource answers a different part of the question. Finding several items is only a beginning: you still need to consider who created them, when they were made and what they can actually show.",
+          "vi": "Hãy hình dung bạn muốn tìm hiểu lịch sử khu phố mình. Gõ tên khu phố vào ô tìm kiếm có thể cho hàng nghìn kết quả. Thủ thư có thể giúp thu hẹp chủ đề thành câu hỏi cụ thể, chẳng hạn một con đường địa phương thay đổi thế nào theo thời gian. Sau đó bạn có thể so sánh bản đồ cũ, bài báo và sách mới. Mỗi nguồn trả lời một phần khác nhau. Tìm được nhiều tài liệu mới chỉ là bước đầu; vẫn cần xem ai tạo ra chúng, vào lúc nào và chúng thực sự cho thấy điều gì."
+        },
+        {
+          "en": "Library rules also help people share limited space and materials. Returning a book on time allows the next reader to use it. Using headphones keeps a recording from disturbing someone who needs quiet. Before planning a group visit, check opening hours and whether a room must be reserved. Services differ between libraries, so ask rather than assume. The aim is not to collect every possible fact in one visit. It is to build knowledge gradually and become more confident about finding information when a new question appears.",
+          "vi": "Nội quy thư viện giúp mọi người dùng chung không gian và tài liệu có hạn. Trả sách đúng hẹn để người tiếp theo có thể đọc. Đeo tai nghe để bản ghi âm không làm phiền người cần yên tĩnh. Trước khi tổ chức nhóm tới thư viện, hãy xem giờ mở cửa và có cần đặt phòng không. Dịch vụ khác nhau giữa các thư viện nên hãy hỏi thay vì đoán. Mục tiêu không phải thu thập mọi dữ kiện trong một lần đến, mà là tích lũy kiến thức và tự tin tìm thông tin khi có câu hỏi mới."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which materials may modern libraries offer?",
+          "options": [
+            "Books and digital resources",
+            "Only old newspapers",
+            "Only furniture",
+            "Only handwritten letters"
+          ],
+          "answer": "Books and digital resources",
+          "explanation": "Bài đọc liệt kê sách, phim, bản ghi âm và tài nguyên số."
+        },
+        {
+          "prompt": "How can a librarian help?",
+          "options": [
+            "By guiding an information search",
+            "By choosing your career for you",
+            "By selling every book",
+            "By cancelling group activities"
+          ],
+          "answer": "By guiding an information search",
+          "explanation": "Thủ thư hướng dẫn tìm thông tin đáng tin cậy."
+        },
+        {
+          "prompt": "What does the writer suggest before a visit?",
+          "options": [
+            "Prepare a question",
+            "Buy a computer",
+            "Avoid asking for help",
+            "Read every book"
+          ],
+          "answer": "Prepare a question",
+          "explanation": "Đoạn cuối khuyên ghi lại một câu hỏi muốn khám phá."
+        },
+        {
+          "prompt": "Why narrow a broad research topic?",
+          "options": [
+            "A smaller question makes the search more focused.",
+            "It removes the need to read any sources.",
+            "Only street names are permitted in libraries."
+          ],
+          "answer": "A smaller question makes the search more focused.",
+          "explanation": "Ví dụ thu hẹp lịch sử cả khu phố thành sự thay đổi của một con đường để tìm tài liệu phù hợp hơn."
+        },
+        {
+          "prompt": "Why should a reader return a book on time?",
+          "options": [
+            "So its information becomes newer.",
+            "So the library never needs computers.",
+            "So another reader can use it."
+          ],
+          "answer": "So another reader can use it.",
+          "explanation": "Sách được dùng chung; trả đúng hạn giúp người tiếp theo tiếp cận."
+        }
+      ],
+      "credits": [
+        "open-library-source",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-study-library",
+        "lib-word-society-community",
+        "ef2-school-book",
+        "lib-word-study-knowledge",
+        "lib-word-study-skill",
+        "lib-word-academic-compare"
+      ],
+      "image": {
+        "assetId": "photo-school-library",
+        "alt": "Một thư viện minh họa không gian đọc và tìm thông tin.",
+        "kind": "context",
+        "caption": "Một thư viện minh họa không gian đọc và tìm thông tin. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1381080335"
+      }
+    },
+    {
+      "id": "open-bicycle",
+      "title": "Two wheels, many possibilities",
+      "subtitle": "Một phương tiện quen thuộc nhìn từ góc độ mới",
+      "level": "A2",
+      "topic": "Travel",
+      "kind": "Travel",
+      "scene": "travel",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "A bicycle usually has two wheels attached to a frame. A rider turns the pedals to move it forward and uses the handlebars to choose a direction. This simple design has become an important form of transport around the world.",
+          "vi": "Xe đạp thường có hai bánh gắn vào một khung xe. Người lái đạp bàn đạp để xe tiến về phía trước và dùng tay lái để chọn hướng. Thiết kế đơn giản này đã trở thành một phương tiện giao thông quan trọng trên khắp thế giới."
+        },
+        {
+          "en": "People cycle for different reasons. Some ride to school or work. Others enjoy racing, exploring new places or spending time outdoors. Different types of bicycles are built for different journeys.",
+          "vi": "Mọi người đi xe đạp vì nhiều lý do. Một số đạp xe đến trường hoặc nơi làm việc. Những người khác thích đua xe, khám phá địa điểm mới hoặc ở ngoài trời. Những loại xe đạp khác nhau được thiết kế cho những hành trình khác nhau."
+        },
+        {
+          "en": "When planning a journey, think about the route as well as the distance. A quiet street may be more comfortable than a busy road. Choosing a suitable route can make an ordinary trip more enjoyable.",
+          "vi": "Khi lên kế hoạch cho chuyến đi, hãy nghĩ đến tuyến đường bên cạnh quãng đường. Một con phố yên tĩnh có thể dễ chịu hơn đường đông đúc. Chọn tuyến đường phù hợp có thể khiến một chuyến đi bình thường trở nên thú vị hơn."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the rider use to choose a direction?",
+          "options": [
+            "The handlebars",
+            "The book shelf",
+            "The seat colour",
+            "The number plate"
+          ],
+          "answer": "The handlebars",
+          "explanation": "Tay lái được dùng để điều hướng."
+        },
+        {
+          "prompt": "Why do people cycle?",
+          "options": [
+            "For transport and enjoyment",
+            "Only to race",
+            "Only at school",
+            "Only indoors"
+          ],
+          "answer": "For transport and enjoyment",
+          "explanation": "Bài đọc nêu cả việc đi học/đi làm và sở thích ngoài trời."
+        },
+        {
+          "prompt": "What should a journey plan consider?",
+          "options": [
+            "The route and the distance",
+            "Only the weather yesterday",
+            "Only the bicycle colour",
+            "The library closing time"
+          ],
+          "answer": "The route and the distance",
+          "explanation": "Đoạn cuối nhắc cân nhắc tuyến đường cùng với khoảng cách."
+        },
+        {
+          "prompt": "Where do some people cycle as part of everyday travel?",
+          "options": [
+            "To school or work.",
+            "Only inside a library.",
+            "Only across the ocean."
+          ],
+          "answer": "To school or work.",
+          "explanation": "Đoạn hai nêu đi xe đạp tới trường hoặc nơi làm việc."
+        },
+        {
+          "prompt": "What does the passage say about bicycle types?",
+          "options": [
+            "Every bicycle is built for exactly the same use.",
+            "Only racing bicycles have wheels.",
+            "Different types suit different journeys."
+          ],
+          "answer": "Different types suit different journeys.",
+          "explanation": "Các loại xe khác nhau được chế tạo cho những hành trình khác nhau."
+        }
+      ],
+      "credits": [
+        "open-bicycle-source",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "ef2-travel-bicycle",
+        "lib-word-travel-journey",
+        "lib-word-tourism-route",
+        "lib-word-city-street",
+        "lib-word-clothes-comfortable"
+      ],
+      "image": {
+        "assetId": "photo-travel-bicycle",
+        "alt": "Một chiếc xe đạp thật minh họa phương tiện trong bài.",
+        "kind": "context",
+        "caption": "Một chiếc xe đạp thật minh họa phương tiện trong bài. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1375091239"
+      }
+    },
+    {
+      "id": "open-recycling",
+      "title": "Giving materials another life",
+      "subtitle": "Hiểu đúng về tái chế trong cuộc sống",
+      "level": "B1",
+      "topic": "Environment",
+      "kind": "Environment",
+      "scene": "garden",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Recycling turns waste materials into materials that can be used again. Paper, metal, glass and some plastics can enter recycling systems. However, the items accepted by one local programme may differ from those accepted by another.",
+          "vi": "Tái chế biến vật liệu thải thành vật liệu có thể được sử dụng lại. Giấy, kim loại, thủy tinh và một số loại nhựa có thể đi vào hệ thống tái chế. Tuy nhiên, những vật được một chương trình địa phương chấp nhận có thể khác với chương trình khác."
+        },
+        {
+          "en": "Collection is only the first step. Materials must be sorted and processed before they become useful inputs for new products. Putting the wrong items in a recycling bin can make this process harder.",
+          "vi": "Thu gom chỉ là bước đầu tiên. Vật liệu cần được phân loại và xử lý trước khi trở thành nguyên liệu hữu ích cho sản phẩm mới. Bỏ sai vật vào thùng tái chế có thể làm quá trình này khó khăn hơn."
+        },
+        {
+          "en": "A practical starting point is to check your local collection instructions. Reducing unnecessary purchases and reusing suitable items are useful habits too. Recycling is one part of thinking carefully about the materials we use.",
+          "vi": "Một điểm khởi đầu thiết thực là kiểm tra hướng dẫn thu gom tại địa phương. Giảm mua sắm không cần thiết và tái sử dụng vật dụng phù hợp cũng là những thói quen hữu ích. Tái chế là một phần của việc cân nhắc kỹ những vật liệu chúng ta sử dụng."
+        },
+        {
+          "en": "Consider a student sorting the packaging from lunch. A container has a recycling symbol, but that symbol alone does not tell the student whether the local collection accepts it. The student checks the programme’s instructions and finds the relevant material and item type. If the guidance is unclear, asking the service is better than putting an uncertain object into the bin and hoping. We recycle successfully when the material can actually enter an available process, not merely when it has been placed in a particular coloured container.",
+          "vi": "Hãy xét một học sinh phân loại bao bì sau bữa trưa. Hộp có ký hiệu tái chế nhưng chỉ riêng ký hiệu không cho biết hệ thống địa phương có nhận nó không. Em xem hướng dẫn của chương trình, tìm đúng loại vật liệu và đồ dùng. Nếu chưa rõ, hỏi đơn vị thu gom tốt hơn là bỏ vật không chắc chắn vào thùng rồi hy vọng. Việc tái chế có hiệu quả khi vật liệu thực sự đi vào quy trình sẵn có, không đơn giản vì đã được bỏ vào thùng có màu nhất định."
+        },
+        {
+          "en": "It also helps to look at the choices made before waste appears. A reusable lunch box may reduce the number of disposable containers a person needs, provided it is suitable and used repeatedly. Repairing a useful object can sometimes avoid another purchase. None of these choices removes every environmental impact. They are practical ways to think about a product’s use, its materials and what happens afterward. Protecting the environment involves many connected decisions; following one familiar rule does not replace checking the details of the next decision.",
+          "vi": "Cũng nên xem những lựa chọn trước khi rác xuất hiện. Hộp đựng bữa trưa dùng lại có thể giảm số hộp dùng một lần nếu phù hợp và được sử dụng nhiều lần. Sửa vật hữu ích đôi khi tránh được việc mua mới. Không lựa chọn nào xóa hết tác động môi trường. Đây là những cách thực tế để nghĩ về việc dùng sản phẩm, vật liệu và điều xảy ra sau đó. Bảo vệ môi trường gồm nhiều quyết định liên quan; làm theo một quy tắc quen thuộc không thay thế việc kiểm tra chi tiết của quyết định kế tiếp."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does recycling do?",
+          "options": [
+            "Makes waste materials useful again",
+            "Makes every material disappear",
+            "Replaces all collection rules",
+            "Prevents all purchases"
+          ],
+          "answer": "Makes waste materials useful again",
+          "explanation": "Tái chế tạo cơ hội sử dụng lại vật liệu."
+        },
+        {
+          "prompt": "Are all local collection rules identical?",
+          "options": [
+            "No, they can differ",
+            "Yes, everywhere",
+            "Only for glass",
+            "The article does not mention rules"
+          ],
+          "answer": "No, they can differ",
+          "explanation": "Đoạn đầu nêu sự khác nhau giữa các chương trình địa phương."
+        },
+        {
+          "prompt": "What other habits does the text suggest?",
+          "options": [
+            "Reducing purchases and reusing items",
+            "Buying more packaging",
+            "Mixing all waste",
+            "Ignoring local instructions"
+          ],
+          "answer": "Reducing purchases and reusing items",
+          "explanation": "Đoạn cuối gợi ý giảm mua không cần thiết và tái sử dụng."
+        },
+        {
+          "prompt": "Does a recycling symbol alone guarantee local acceptance?",
+          "options": [
+            "Only if the object is very expensive.",
+            "No, local collection instructions still matter.",
+            "Yes, every programme accepts every marked object."
+          ],
+          "answer": "No, local collection instructions still matter.",
+          "explanation": "Đoạn bổ sung phân biệt ký hiệu trên vật với khả năng tiếp nhận của hệ thống địa phương."
+        },
+        {
+          "prompt": "What should happen if the local guidance is unclear?",
+          "options": [
+            "Ask the collection service.",
+            "Guess and put everything in the bin.",
+            "Assume all coloured bins have identical rules."
+          ],
+          "answer": "Ask the collection service.",
+          "explanation": "Hỏi đơn vị thu gom là cách được khuyến nghị thay vì đoán."
+        }
+      ],
+      "credits": [
+        "open-recycling-source",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-nature-recycle",
+        "lib-word-nature-waste",
+        "lib-word-nature-reduce",
+        "lib-word-decisions-practical",
+        "lib-word-nature-environment"
+      ],
+      "image": {
+        "assetId": "photo-nature-recycle",
+        "alt": "Ảnh thật về việc phân loại vật liệu tái chế.",
+        "kind": "context",
+        "caption": "Ảnh thật về việc phân loại vật liệu tái chế. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1377663150"
+      }
+    },
+    {
+      "id": "open-volunteering",
+      "title": "A little time for a shared purpose",
+      "subtitle": "Học tiếng Anh qua câu chuyện đóng góp cho cộng đồng",
+      "level": "B2",
+      "topic": "Culture",
+      "kind": "Culture",
+      "scene": "garden",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Volunteering means giving time and effort to help others or support a cause without expecting payment for the work. Activities vary widely, from helping at a community event to sharing a specialist skill with an organisation.",
+          "vi": "Hoạt động tình nguyện là dành thời gian và công sức để giúp người khác hoặc hỗ trợ một mục tiêu mà không mong được trả công cho công việc đó. Hoạt động rất đa dạng, từ hỗ trợ một sự kiện cộng đồng đến chia sẻ kỹ năng chuyên môn với một tổ chức."
+        },
+        {
+          "en": "Useful volunteering begins with listening. A group may need reliable help with an ordinary task more than it needs a dramatic new idea. Clear expectations help both the organisation and the volunteer understand their responsibilities.",
+          "vi": "Hoạt động tình nguyện hữu ích bắt đầu từ việc lắng nghe. Một nhóm có thể cần sự hỗ trợ đáng tin cậy cho một công việc bình thường hơn là một ý tưởng mới gây chú ý. Kỳ vọng rõ ràng giúp cả tổ chức và tình nguyện viên hiểu trách nhiệm của mình."
+        },
+        {
+          "en": "Before agreeing to a role, ask about the time required, any necessary training and the support available. Choose a commitment you can keep. A small, regular contribution can be more useful than an ambitious promise that is quickly forgotten.",
+          "vi": "Trước khi nhận một vai trò, hãy hỏi về thời gian cần dành ra, việc đào tạo cần thiết và sự hỗ trợ sẵn có. Chọn một cam kết bạn có thể giữ được. Một đóng góp nhỏ nhưng đều đặn có thể hữu ích hơn một lời hứa lớn nhanh chóng bị lãng quên."
+        },
+        {
+          "en": "For example, a community group may help run a school event in a classroom. It needs someone to check names at the entrance. The task sounds simple, but it requires arriving on time, understanding the list and knowing whom to ask when a name is missing. A new volunteer who offers to redesign the entire event may create extra work if this basic responsibility remains uncovered. Asking what is already planned shows respect for the people who understand the organisation. It also helps the volunteer choose a useful role rather than a role that merely sounds impressive.",
+          "vi": "Chẳng hạn, một nhóm cộng đồng có thể giúp tổ chức sự kiện của trường trong phòng học. Nhóm cần người kiểm tra tên tại cửa vào. Công việc nghe đơn giản nhưng đòi hỏi đúng giờ, hiểu danh sách và biết hỏi ai khi thiếu tên. Tình nguyện viên mới đề nghị thiết kế lại cả sự kiện có thể làm tăng việc nếu nhiệm vụ cơ bản vẫn chưa ai đảm nhận. Hỏi kế hoạch sẵn có thể hiện sự tôn trọng người hiểu tổ chức, đồng thời giúp chọn vai trò hữu ích thay vì chỉ nghe có vẻ ấn tượng."
+        },
+        {
+          "en": "A responsible agreement should leave room for questions. Confirm how to report an absence, what information must stay private and which activities require supervision. Do not promise professional services you are not qualified to provide. If your circumstances change, tell the coordinator early so another arrangement can be made. Receiving no payment does not mean the work has no value or that expectations can remain vague. A clear, manageable commitment protects the time of both sides and makes it easier to evaluate whether the contribution is helping.",
+          "vi": "Thỏa thuận có trách nhiệm cần cho phép đặt câu hỏi. Hãy xác nhận cách báo vắng, thông tin nào cần giữ riêng và hoạt động nào phải có người giám sát. Đừng hứa cung cấp dịch vụ chuyên môn khi chưa đủ năng lực. Nếu hoàn cảnh thay đổi, báo sớm cho người điều phối để sắp xếp lại. Không được trả tiền không có nghĩa công việc vô giá trị hay yêu cầu có thể mơ hồ. Cam kết rõ ràng, vừa sức tôn trọng thời gian hai bên và giúp đánh giá đóng góp có ích hay không."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is central to the definition of volunteering here?",
+          "options": [
+            "Helping without expecting payment",
+            "Working only overseas",
+            "Avoiding all training",
+            "Making dramatic promises"
+          ],
+          "answer": "Helping without expecting payment",
+          "explanation": "Định nghĩa nhấn mạnh việc giúp đỡ mà không mong được trả công."
+        },
+        {
+          "prompt": "Why are clear expectations useful?",
+          "options": [
+            "They clarify responsibilities",
+            "They remove the need to listen",
+            "They guarantee payment",
+            "They shorten every activity"
+          ],
+          "answer": "They clarify responsibilities",
+          "explanation": "Kỳ vọng rõ ràng giúp hai phía hiểu trách nhiệm."
+        },
+        {
+          "prompt": "Which contribution does the author favour?",
+          "options": [
+            "One that is realistic and regular",
+            "One that is impressive but impossible",
+            "One without any discussion",
+            "One that is immediately forgotten"
+          ],
+          "answer": "One that is realistic and regular",
+          "explanation": "Tác giả đề cao cam kết nhỏ, thực tế và đều đặn."
+        },
+        {
+          "prompt": "Why can a simple entrance task still matter?",
+          "options": [
+            "It requires no responsibility.",
+            "It needs reliable timing and clear procedures.",
+            "It automatically replaces all event planning."
+          ],
+          "answer": "It needs reliable timing and clear procedures.",
+          "explanation": "Việc kiểm tên cần đúng giờ, hiểu danh sách và biết xử lý khi thiếu tên."
+        },
+        {
+          "prompt": "What should a volunteer do if circumstances change?",
+          "options": [
+            "Inform the coordinator early.",
+            "Disappear without explanation.",
+            "Promise services beyond their qualifications."
+          ],
+          "answer": "Inform the coordinator early.",
+          "explanation": "Báo sớm giúp tổ chức có phương án khác thay vì bất ngờ thiếu người."
+        }
+      ],
+      "credits": [
+        "open-volunteering-source",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-society-volunteer",
+        "lib-word-society-community",
+        "lib-word-wellbeing-effort",
+        "lib-word-work-reliable",
+        "lib-word-work-task",
+        "lib-word-money-payment"
+      ],
+      "image": {
+        "assetId": "photo-school-classroom",
+        "alt": "Một phòng học minh họa không gian tổ chức sự kiện cộng đồng ở trường.",
+        "kind": "context",
+        "caption": "Một phòng học minh họa không gian tổ chức sự kiện cộng đồng ở trường. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1380485084"
+      }
+    },
+    {
+      "id": "ef-reading-first-shift",
+      "title": "A first day at the bookshop",
+      "subtitle": "Truyện thực hành tự biên soạn: hỏi khi chưa rõ công việc",
+      "level": "A2",
+      "topic": "Công việc",
+      "kind": "Truyện học tập",
+      "scene": "library",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "On her first morning at a small bookshop, Mai arrives ten minutes early. Her manager shows her the shelves and the place where customers pay. Mai has a notebook, but she does not try to write down every word.",
+          "vi": "Trong buổi sáng đầu tiên tại một hiệu sách nhỏ, Mai đến sớm mười phút. Người quản lý chỉ cho cô các kệ sách và nơi khách thanh toán. Mai có một cuốn sổ nhưng không cố ghi lại từng từ."
+        },
+        {
+          "en": "A customer asks for a book about local birds. Mai knows the nature section, but she cannot find the title. She asks her manager for help instead of guessing. Together, they check the shop's list and find a copy on a lower shelf.",
+          "vi": "Một khách hàng hỏi mua sách về chim địa phương. Mai biết khu sách thiên nhiên nhưng không tìm thấy tựa sách. Cô nhờ người quản lý giúp thay vì đoán. Họ cùng kiểm tra danh sách của cửa hàng và tìm thấy một bản ở kệ thấp hơn."
+        },
+        {
+          "en": "At the end of the shift, Mai writes three useful notes. She records how to search for a title, who can answer difficult questions, and what to do when a book is unavailable. She still has much to learn, but she now knows how to ask.",
+          "vi": "Cuối ca làm, Mai ghi ba điều hữu ích. Cô ghi cách tìm tựa sách, người có thể trả lời câu hỏi khó và việc cần làm khi sách không có sẵn. Cô còn nhiều điều phải học nhưng giờ đã biết cách hỏi."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Mai ask her manager for help?",
+          "options": [
+            "She cannot find the requested title.",
+            "She wants to leave work early.",
+            "The customer has lost a notebook."
+          ],
+          "answer": "She cannot find the requested title.",
+          "explanation": "Mai knows the section but cannot locate the specific book."
+        },
+        {
+          "prompt": "What is the main lesson of the story?",
+          "options": [
+            "New staff should guess confidently.",
+            "Asking for help can be part of learning.",
+            "Every detail must be memorised immediately."
+          ],
+          "answer": "Asking for help can be part of learning.",
+          "explanation": "Mai checks rather than guessing, then records useful steps."
+        },
+        {
+          "prompt": "When does Mai arrive for her first morning?",
+          "options": [
+            "Ten minutes early.",
+            "An hour late.",
+            "After the shop closes."
+          ],
+          "answer": "Ten minutes early.",
+          "explanation": "Đoạn đầu nêu Mai đến sớm mười phút."
+        },
+        {
+          "prompt": "What kind of book does the customer want?",
+          "options": [
+            "A book about cooking rice.",
+            "A book about train tickets.",
+            "A book about local birds."
+          ],
+          "answer": "A book about local birds.",
+          "explanation": "Khách hỏi sách về các loài chim địa phương."
+        },
+        {
+          "prompt": "Where do Mai and her manager find the copy?",
+          "options": [
+            "In Mai’s notebook.",
+            "On a lower shelf.",
+            "Under the payment counter."
+          ],
+          "answer": "On a lower shelf.",
+          "explanation": "Họ kiểm tra danh sách của cửa hàng rồi tìm được sách ở giá thấp hơn."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "ef2-school-book",
+        "ef2-school-notebook",
+        "ef2-home-shelf",
+        "lib-word-shopping-customer",
+        "lib-word-animals-bird"
+      ],
+      "image": {
+        "assetId": "photo-school-book",
+        "alt": "Những cuốn sách minh họa bối cảnh cửa hàng sách.",
+        "kind": "context",
+        "caption": "Những cuốn sách minh họa bối cảnh cửa hàng sách. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-last-bus",
+      "title": "A different way home",
+      "subtitle": "Truyện thực hành tự biên soạn: thay đổi kế hoạch di chuyển",
+      "level": "A2",
+      "topic": "Du lịch",
+      "kind": "Truyện học tập",
+      "scene": "travel",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "After visiting a friend, Nam walks to the bus stop. He checks the timetable and sees that the last bus has already left. His phone battery is low, so he decides to use it only for a short call.",
+          "vi": "Sau khi thăm bạn, Nam đi bộ tới trạm xe buýt. Anh xem lịch và thấy chuyến cuối đã rời đi. Điện thoại gần hết pin nên anh quyết định chỉ dùng để gọi một cuộc ngắn."
+        },
+        {
+          "en": "Nam calls his friend and explains the problem. His friend knows that a train station is still open nearby. She gives him clear directions and asks him to send a message when he arrives. Nam writes the street names on a piece of paper.",
+          "vi": "Nam gọi bạn và giải thích tình huống. Bạn anh biết một ga tàu gần đó vẫn mở cửa. Cô hướng dẫn rõ đường đi và nhờ anh nhắn khi tới nơi. Nam ghi tên đường lên một mảnh giấy."
+        },
+        {
+          "en": "At the station, Nam checks the destination with a member of staff before buying a ticket. The journey costs a little more, but he gets home safely. Next time, he plans to check the return timetable before leaving home.",
+          "vi": "Tại ga, Nam kiểm tra điểm đến với nhân viên trước khi mua vé. Chuyến đi tốn hơn một chút nhưng anh về nhà an toàn. Lần sau, anh dự định xem lịch chuyến về trước khi rời nhà."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Nam limit his phone use?",
+          "options": [
+            "His battery is low.",
+            "He has lost the phone.",
+            "He is already on the train."
+          ],
+          "answer": "His battery is low.",
+          "explanation": "The first paragraph says the phone battery is low."
+        },
+        {
+          "prompt": "What does Nam plan to do differently?",
+          "options": [
+            "Never visit his friend again.",
+            "Check the return timetable earlier.",
+            "Buy a ticket before choosing a destination."
+          ],
+          "answer": "Check the return timetable earlier.",
+          "explanation": "He plans to check the return service before leaving home."
+        },
+        {
+          "prompt": "What alternative transport does Nam’s friend suggest?",
+          "options": [
+            "A train from a nearby station.",
+            "A plane from another city.",
+            "A bicycle hidden at the bus stop."
+          ],
+          "answer": "A train from a nearby station.",
+          "explanation": "Bạn của Nam biết có ga tàu gần đó vẫn mở cửa."
+        },
+        {
+          "prompt": "Why does Nam write the street names on paper?",
+          "options": [
+            "To sell tickets to other travellers.",
+            "To change the train’s destination.",
+            "To keep the directions available without using his phone."
+          ],
+          "answer": "To keep the directions available without using his phone.",
+          "explanation": "Anh cần chỉ dẫn nhưng pin điện thoại thấp; giấy giúp giữ thông tin đường đi."
+        },
+        {
+          "prompt": "What does Nam check with station staff?",
+          "options": [
+            "The title of his friend’s book.",
+            "The destination before buying a ticket.",
+            "The price of a new phone."
+          ],
+          "answer": "The destination before buying a ticket.",
+          "explanation": "Tại ga, anh hỏi nhân viên xác nhận điểm đến trước khi mua vé."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "ef2-travel-bus",
+        "ef2-travel-train",
+        "lib-word-travel-ticket",
+        "lib-word-travel-destination",
+        "lib-word-travel-journey",
+        "lib-word-communication-message"
+      ],
+      "image": {
+        "assetId": "photo-travel-train",
+        "alt": "Một chuyến tàu minh họa phương án về nhà thay thế.",
+        "kind": "context",
+        "caption": "Một chuyến tàu minh họa phương án về nhà thay thế. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-shared-meal",
+      "title": "One table, different dishes",
+      "subtitle": "Truyện thực hành tự biên soạn: tổ chức bữa ăn chung",
+      "level": "A2",
+      "topic": "Ẩm thực",
+      "kind": "Truyện học tập",
+      "scene": "morning",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "Four neighbours decide to share dinner on Saturday. Instead of asking one person to cook everything, they each choose a dish. An starts a small message group to discuss the menu and the time.",
+          "vi": "Bốn người hàng xóm quyết định ăn tối chung vào thứ Bảy. Thay vì nhờ một người nấu tất cả, mỗi người chọn một món. An lập một nhóm tin nhắn nhỏ để trao đổi thực đơn và giờ ăn."
+        },
+        {
+          "en": "Before shopping, they ask about food preferences and ingredients that anyone needs to avoid. Each person writes a simple list of ingredients for their own dish. They also agree to keep different serving spoons with the food.",
+          "vi": "Trước khi mua đồ, họ hỏi về sở thích ăn uống và những nguyên liệu có người cần tránh. Mỗi người ghi danh sách nguyên liệu đơn giản cho món của mình. Họ cũng thống nhất dùng thìa phục vụ riêng cho từng món."
+        },
+        {
+          "en": "The meal is informal. Someone brings an extra chair, and another neighbour helps clear the table. A dish takes longer than expected, so they begin with the food that is ready. Everyone has a task, and nobody has to manage the whole evening alone.",
+          "vi": "Bữa ăn diễn ra thân mật. Một người mang thêm ghế, người khác giúp dọn bàn. Một món cần lâu hơn dự kiến nên họ bắt đầu với đồ đã sẵn sàng. Ai cũng có việc và không ai phải quán xuyến cả buổi tối một mình."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why do the neighbours create a message group?",
+          "options": [
+            "To coordinate the food and time.",
+            "To open a restaurant.",
+            "To decide who must cook every dish."
+          ],
+          "answer": "To coordinate the food and time.",
+          "explanation": "An creates the group to discuss the menu and timing."
+        },
+        {
+          "prompt": "How do they respond to the late dish?",
+          "options": [
+            "They cancel dinner.",
+            "They start with the food that is ready.",
+            "They ask everyone to leave."
+          ],
+          "answer": "They start with the food that is ready.",
+          "explanation": "They adapt their plan rather than waiting for everything."
+        },
+        {
+          "prompt": "How do the neighbours divide the cooking?",
+          "options": [
+            "Each person chooses a dish.",
+            "One person must cook everything.",
+            "They cancel all dishes except one."
+          ],
+          "answer": "Each person chooses a dish.",
+          "explanation": "Mỗi người chọn một món thay vì giao hết cho một người."
+        },
+        {
+          "prompt": "What do they ask about before shopping?",
+          "options": [
+            "The number of trains at the station.",
+            "The names of all local birds.",
+            "Food preferences and ingredients to avoid."
+          ],
+          "answer": "Food preferences and ingredients to avoid.",
+          "explanation": "Họ hỏi sở thích ăn uống và thành phần cần tránh trước khi mua thực phẩm."
+        },
+        {
+          "prompt": "How do they keep serving utensils with the food?",
+          "options": [
+            "They do not allow anyone to serve food.",
+            "They use different serving spoons.",
+            "They share one spoon for every dish."
+          ],
+          "answer": "They use different serving spoons.",
+          "explanation": "Bài nêu họ thống nhất để thìa múc riêng với các món."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-food-menu",
+        "lib-word-food-ingredient",
+        "ef2-kitchen-spoon",
+        "ef2-home-chair",
+        "ef2-home-table",
+        "lib-word-work-task"
+      ],
+      "image": {
+        "assetId": "photo-home-table",
+        "alt": "Một chiếc bàn minh họa nơi dùng bữa chung.",
+        "kind": "context",
+        "caption": "Một chiếc bàn minh họa nơi dùng bữa chung. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-repair-table",
+      "title": "Before throwing it away",
+      "subtitle": "Tình huống hư cấu: cùng xem xét khả năng sửa đồ",
+      "level": "B1",
+      "topic": "Môi trường",
+      "kind": "Truyện học tập",
+      "scene": "garden",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A community centre holds a monthly repair morning. Visitors bring small items and describe what has stopped working. The volunteers do not promise that every object can be repaired. They first decide whether they have the right skills and whether it is safe to continue.",
+          "vi": "Một trung tâm cộng đồng tổ chức buổi sửa đồ mỗi tháng. Người đến mang vật dụng nhỏ và mô tả lỗi. Các tình nguyện viên không hứa sửa được mọi thứ. Trước tiên họ xem mình có đủ kỹ năng và việc tiếp tục có an toàn không."
+        },
+        {
+          "en": "When Lan brings a torn bag, a volunteer shows her how to strengthen the damaged seam. Lan does the sewing herself while the volunteer explains each step. Another visitor brings an electrical appliance, but the group refers that person to a qualified repair service because suitable expertise is unavailable.",
+          "vi": "Khi Lan mang một chiếc túi bị rách tới, một tình nguyện viên chỉ cô cách gia cố đường may. Lan tự khâu trong khi người hướng dẫn giải thích từng bước. Một người khác mang đồ điện nhưng nhóm giới thiệu họ tới dịch vụ có chuyên môn vì nhóm không có người phù hợp."
+        },
+        {
+          "en": "The organisers keep a record of what was repaired, what could not be fixed and why. These notes help them plan later sessions. Repairing an item can reduce the need for a replacement, but the group also considers material costs, safety and how long the repair is likely to last.",
+          "vi": "Ban tổ chức ghi lại những gì đã sửa, những gì không sửa được và lý do. Các ghi chép giúp họ chuẩn bị buổi sau. Sửa một đồ vật có thể giảm nhu cầu thay mới, nhưng nhóm cũng cân nhắc chi phí vật liệu, an toàn và độ bền dự kiến của việc sửa."
+        },
+        {
+          "en": "At the next session, Lan returns with the same bag to show how the repair has lasted. The seam is still holding, but she has noticed another weak area near the handle. She and the volunteer discuss whether strengthening that area would help or simply move the strain elsewhere. This task requires attention to the whole object, not just the most visible tear. They choose a method that Lan can repeat at home with ordinary sewing materials. The volunteer checks her understanding by asking her to explain the steps in her own words. Scissors and thread are available for simple fabric work.",
+          "vi": "Buổi sau, Lan mang chiếc túi trở lại để cho thấy chỗ sửa đã bền thế nào. Đường may vẫn chắc nhưng cô thấy vùng gần quai cũng yếu. Cô cùng tình nguyện viên trao đổi xem gia cố chỗ đó có giúp ích hay chỉ chuyển sức kéo sang nơi khác. Nhiệm vụ này đòi hỏi chú ý cả đồ vật chứ không chỉ vết rách dễ thấy. Họ chọn cách Lan có thể tự làm lại ở nhà bằng đồ may thông thường. Người hướng dẫn kiểm tra bằng cách nhờ cô tự giải thích các bước. Có kéo và chỉ cho những việc sửa đồ vải đơn giản."
+        },
+        {
+          "en": "The centre also makes the limits of the event visible. A notice explains that advice depends on the volunteers and tools available that morning. Visitors should not bring dangerous or leaking items into a shared room. Before touching someone else’s object, a volunteer asks permission and discusses what could change during the work. Keeping an item in use is valuable, but avoiding waste does not justify taking an uncontrolled risk. Sometimes the most useful outcome is a clearer description of the fault and a decision to seek suitable professional help.",
+          "vi": "Trung tâm cũng công khai giới hạn của hoạt động. Thông báo giải thích việc tư vấn phụ thuộc người và dụng cụ có mặt sáng hôm ấy. Khách không nên mang vật nguy hiểm hay rò rỉ vào phòng chung. Trước khi thao tác đồ của người khác, tình nguyện viên xin phép và trao đổi điều gì có thể thay đổi khi sửa. Dùng đồ lâu hơn là có giá trị, nhưng tránh lãng phí không phải lý do chấp nhận rủi ro mất kiểm soát. Đôi khi kết quả hữu ích nhất là mô tả lỗi rõ hơn rồi tìm trợ giúp chuyên môn phù hợp."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is one visitor referred to another service?",
+          "options": [
+            "The group lacks suitable expertise.",
+            "All electrical objects must be thrown away.",
+            "The visitor has arrived too early."
+          ],
+          "answer": "The group lacks suitable expertise.",
+          "explanation": "The group cannot provide the expertise needed for that item."
+        },
+        {
+          "prompt": "Which statement best matches the passage?",
+          "options": [
+            "Repair is always the cheapest option.",
+            "Repair decisions require several considerations.",
+            "Every volunteer can fix any item."
+          ],
+          "answer": "Repair decisions require several considerations.",
+          "explanation": "The story mentions safety, skills, costs and expected durability."
+        },
+        {
+          "prompt": "Who sews Lan’s torn bag during the first visit?",
+          "options": [
+            "A qualified electrician working alone.",
+            "The organiser’s young child.",
+            "Lan, with a volunteer explaining the steps."
+          ],
+          "answer": "Lan, with a volunteer explaining the steps.",
+          "explanation": "Lan tự khâu trong khi tình nguyện viên hướng dẫn; cô học kỹ năng thay vì chỉ nhận lại túi đã sửa."
+        },
+        {
+          "prompt": "Why does Lan return with the same bag?",
+          "options": [
+            "To prove that every object can always be repaired.",
+            "To show how the repair has lasted and discuss another weak area.",
+            "To demand a new electrical appliance."
+          ],
+          "answer": "To show how the repair has lasted and discuss another weak area.",
+          "explanation": "Lần sau cô kiểm tra độ bền và vùng gần quai đang yếu."
+        },
+        {
+          "prompt": "What should a volunteer do before working on someone’s object?",
+          "options": [
+            "Ask permission and discuss possible changes.",
+            "Promise that nothing can go wrong.",
+            "Hide the event’s limitations."
+          ],
+          "answer": "Ask permission and discuss possible changes.",
+          "explanation": "Bài bổ sung yêu cầu xin phép và trao đổi trước khi thao tác để chủ đồ hiểu việc sẽ làm."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-society-community",
+        "lib-word-study-skill",
+        "lib-word-home-repair",
+        "lib-word-nature-reduce",
+        "lib-word-work-task",
+        "lib-word-academic-method"
+      ],
+      "image": {
+        "assetId": "photo-school-scissors",
+        "alt": "Một chiếc kéo minh họa dụng cụ cắt vải dùng trong các việc sửa đồ dệt đơn giản.",
+        "kind": "context",
+        "caption": "Một chiếc kéo minh họa dụng cụ cắt vải dùng trong các việc sửa đồ dệt đơn giản. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-viewing-flat",
+      "title": "Questions before moving in",
+      "subtitle": "Tình huống hư cấu: tìm thông tin khi xem nhà thuê",
+      "level": "B1",
+      "topic": "Nhà ở",
+      "kind": "Truyện học tập",
+      "scene": "morning",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Hoa likes the photographs of a flat advertised online. It appears bright and is close to her workplace. Rather than deciding from the pictures alone, she arranges a viewing and makes a short list of questions. She wants to understand the total monthly cost, not just the rent in the advertisement.",
+          "vi": "Hoa thích ảnh của một căn hộ được đăng trên mạng. Căn hộ trông sáng và gần nơi làm việc. Thay vì quyết định chỉ từ ảnh, cô hẹn xem và chuẩn bị vài câu hỏi. Cô muốn biết tổng chi phí hằng tháng chứ không chỉ tiền thuê trên quảng cáo."
+        },
+        {
+          "en": "During the visit, Hoa asks which bills are included and how repair requests are handled. She checks the windows and looks at the furniture listed in the advertisement. The agent cannot answer one question about heating costs, so Hoa asks for written information instead of assuming the costs will be low.",
+          "vi": "Trong buổi xem, Hoa hỏi những hóa đơn nào đã được tính và yêu cầu sửa chữa được xử lý ra sao. Cô kiểm tra cửa sổ và đồ nội thất đã nêu. Người môi giới không trả lời được một câu về tiền sưởi nên cô xin thông tin bằng văn bản thay vì cho rằng chi phí thấp."
+        },
+        {
+          "en": "Hoa takes time to read the proposed agreement and notes anything she does not understand. She has not made a final choice, but she can now compare this flat with another one more fairly. In this fictional situation, the questions help her identify missing information; they are not a complete legal checklist.",
+          "vi": "Hoa dành thời gian đọc thỏa thuận dự kiến và ghi chỗ chưa hiểu. Cô chưa chọn cuối cùng nhưng giờ có thể so sánh căn hộ này với căn khác công bằng hơn. Trong tình huống hư cấu này, các câu hỏi giúp nhận ra thông tin còn thiếu; đây không phải danh sách kiểm tra pháp lý đầy đủ."
+        },
+        {
+          "en": "After the visit, Hoa organises her notes into facts, estimates and unanswered questions. The distance to work is a fact she can check with a journey at the time she normally travels. A likely electricity bill is an estimate that depends on use and season. The missing heating information remains a question until someone provides an answer. Writing these categories separately prevents an attractive photograph from quietly becoming evidence for something it cannot show. She also records the date of any information because the advertised offer may later change.",
+          "vi": "Sau buổi xem, Hoa chia ghi chép thành thông tin xác định, ước tính và câu hỏi chưa có đáp án. Khoảng cách tới nơi làm là điều cô có thể kiểm tra bằng chuyến đi vào giờ thường ngày. Tiền điện dự kiến là ước tính tùy mức dùng và mùa. Chi phí sưởi còn là câu hỏi cho đến khi có người trả lời. Tách các nhóm giúp tránh coi ảnh đẹp là bằng chứng cho điều ảnh không thể hiện. Cô cũng ghi ngày nhận thông tin vì lời chào thuê có thể thay đổi."
+        },
+        {
+          "en": "Hoa then compares both flats with the same list. A lower rent may come with higher travel costs or fewer included services. A larger room may matter less to her than a quiet place for evening study. She decides which needs are essential and which are preferences she could change. Before paying or signing, she would need to check the actual terms and the relevant local requirements. The story does not provide legal advice. It shows how a person can slow down a decision long enough to replace several assumptions with specific questions.",
+          "vi": "Hoa dùng cùng danh sách để so sánh hai căn. Giá thuê thấp có thể đi kèm tiền đi lại cao hoặc ít dịch vụ hơn. Với cô, phòng lớn có thể kém quan trọng hơn chỗ yên tĩnh để học buổi tối. Cô xác định nhu cầu bắt buộc và sở thích có thể thay đổi. Trước khi trả tiền hay ký, cô cần kiểm tra điều khoản thực tế và quy định địa phương. Truyện không tư vấn pháp lý; nó minh họa việc dành đủ thời gian để thay những suy đoán bằng câu hỏi cụ thể."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What information is initially missing?",
+          "options": [
+            "A clear answer about heating costs.",
+            "The location of Hoa's workplace.",
+            "The date of her last exam."
+          ],
+          "answer": "A clear answer about heating costs.",
+          "explanation": "The agent cannot answer that question at the viewing."
+        },
+        {
+          "prompt": "Why does Hoa ask for written information?",
+          "options": [
+            "To replace an uncertain assumption with a clearer answer.",
+            "Because the flat has already been sold.",
+            "To avoid comparing the two flats."
+          ],
+          "answer": "To replace an uncertain assumption with a clearer answer.",
+          "explanation": "She wants to clarify the missing cost information before deciding."
+        },
+        {
+          "prompt": "What total does Hoa want to understand?",
+          "options": [
+            "Only the price of the furniture.",
+            "Only the first train fare.",
+            "The total monthly cost, including more than rent alone."
+          ],
+          "answer": "The total monthly cost, including more than rent alone.",
+          "explanation": "Cô muốn biết chi phí hằng tháng đầy đủ chứ không chỉ con số tiền thuê quảng cáo."
+        },
+        {
+          "prompt": "How does Hoa organise information after the viewing?",
+          "options": [
+            "Into promises she assumes must be correct.",
+            "Into facts, estimates and unanswered questions.",
+            "Into attractive and unattractive photographs only."
+          ],
+          "answer": "Into facts, estimates and unanswered questions.",
+          "explanation": "Ba nhóm giúp phân biệt điều đã biết với điều chỉ ước tính hoặc còn thiếu."
+        },
+        {
+          "prompt": "Why does Hoa use the same list for both flats?",
+          "options": [
+            "To compare them on the same relevant points.",
+            "To guarantee that both landlords give the same answers.",
+            "To avoid reading either agreement."
+          ],
+          "answer": "To compare them on the same relevant points.",
+          "explanation": "Dùng cùng tiêu chí giúp so sánh công bằng, không bảo đảm câu trả lời hay điều khoản giống nhau."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-home-window",
+        "lib-word-housing-furniture",
+        "lib-word-money-bill",
+        "lib-word-home-repair",
+        "lib-word-housing-heating"
+      ],
+      "image": {
+        "assetId": "photo-home-window",
+        "alt": "Một cửa sổ minh họa chi tiết cần quan sát khi xem nhà.",
+        "kind": "context",
+        "caption": "Một cửa sổ minh họa chi tiết cần quan sát khi xem nhà. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-learning-log",
+      "title": "A small record of progress",
+      "subtitle": "Tình huống hư cấu: dùng ghi chép để điều chỉnh cách học",
+      "level": "B1",
+      "topic": "Học tập",
+      "kind": "Truyện học tập",
+      "scene": "library",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "For two weeks, Binh records what he actually does during his English study time. At first, he writes only the number of minutes. Later, he adds the task, a difficulty and one example of something he could do better than before. The log remains short enough to complete after each session.",
+          "vi": "Trong hai tuần, Bình ghi lại việc thực sự làm trong giờ học tiếng Anh. Ban đầu anh chỉ ghi số phút. Sau đó anh thêm nhiệm vụ, một khó khăn và một ví dụ về điều mình làm tốt hơn trước. Nhật ký vẫn đủ ngắn để hoàn thành sau mỗi buổi."
+        },
+        {
+          "en": "The notes reveal that he spends a long time choosing materials but rarely reviews old vocabulary. He also notices that short listening tasks fit his journey to work. He changes his plan: one familiar audio lesson during the journey and a brief review of saved words in the evening.",
+          "vi": "Ghi chép cho thấy anh dành nhiều thời gian chọn tài liệu nhưng hiếm khi ôn từ cũ. Anh cũng nhận ra bài nghe ngắn phù hợp quãng đường đi làm. Anh đổi kế hoạch: nghe một bài quen trên đường và ôn nhanh từ đã lưu vào buổi tối."
+        },
+        {
+          "en": "Binh does not treat the log as proof that one method works for everyone. His schedule and goals may change. He uses the notes to make a small decision, tries the new routine and reviews it again. Progress includes noticing what is not working, rather than simply collecting more study hours.",
+          "vi": "Bình không coi nhật ký là bằng chứng một phương pháp hiệu quả với tất cả. Lịch trình và mục tiêu có thể thay đổi. Anh dùng ghi chép để đưa ra quyết định nhỏ, thử nếp học mới rồi xem xét lại. Tiến bộ bao gồm nhận ra điều chưa hiệu quả, thay vì chỉ tích lũy thêm giờ học."
+        },
+        {
+          "en": "His first change is deliberately modest. He does not buy a new course or promise to study twice as long. Instead, he chooses a task he can complete during an existing journey. In the evening, he tests whether he remembers a few useful expressions without looking at the answers. If he cannot recall them, he returns to the example rather than treating the result as a personal failure. This gives the next study session a clear starting point. The log becomes a tool for deciding what to do next, not a list designed to impress someone else.",
+          "vi": "Thay đổi đầu tiên của Bình được giữ vừa phải. Anh không mua khóa mới hay hứa học gấp đôi thời gian, mà chọn nhiệm vụ làm được trong chuyến đi sẵn có. Buổi tối, anh kiểm tra vài cách diễn đạt hữu ích mà không nhìn đáp án. Nếu chưa nhớ, anh quay lại ví dụ thay vì coi đó là thất bại của bản thân. Nhờ vậy buổi học sau có điểm bắt đầu rõ ràng. Nhật ký trở thành công cụ chọn việc tiếp theo chứ không phải danh sách để gây ấn tượng."
+        },
+        {
+          "en": "After another week, Binh checks the plan again. On two crowded journeys, listening was impractical, so he recorded that difficulty and studied later at home. On other days, the familiar recording helped him notice words he had missed before. These observations do not prove that travel is the best time for everyone to learn. They suggest that one routine can work under some conditions and need adjustment under others. A useful learning plan is therefore specific enough to try and flexible enough to revise when the learner’s actual experience changes.",
+          "vi": "Thêm một tuần, Bình xem lại kế hoạch. Hai chuyến đi quá đông khiến nghe không thuận tiện, nên anh ghi khó khăn rồi học ở nhà sau đó. Những ngày khác, bản ghi quen giúp anh nhận ra từ từng bỏ sót. Quan sát này không chứng minh đi đường là thời gian học tốt nhất cho mọi người. Nó gợi ý một thói quen có thể hiệu quả ở điều kiện này nhưng cần sửa ở điều kiện khác. Vì thế kế hoạch nên đủ cụ thể để thử và đủ linh hoạt khi trải nghiệm thực tế thay đổi."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What problem does Binh notice?",
+          "options": [
+            "He rarely reviews vocabulary he has already saved.",
+            "He never spends time choosing materials.",
+            "He cannot travel to work."
+          ],
+          "answer": "He rarely reviews vocabulary he has already saved.",
+          "explanation": "The second paragraph identifies limited review despite much selection time."
+        },
+        {
+          "prompt": "How does Binh use his notes?",
+          "options": [
+            "As a basis for small changes to his own routine.",
+            "As proof of a universal learning method.",
+            "As a replacement for doing learning tasks."
+          ],
+          "answer": "As a basis for small changes to his own routine.",
+          "explanation": "He adapts, tries and reviews a personal plan."
+        },
+        {
+          "prompt": "What does Binh first record before adding more detail?",
+          "options": [
+            "Every word in a dictionary.",
+            "Other people’s examination scores.",
+            "Only the number of study minutes."
+          ],
+          "answer": "Only the number of study minutes.",
+          "explanation": "Ban đầu nhật ký chỉ ghi thời lượng, rồi mới thêm nhiệm vụ, khó khăn và ví dụ tiến bộ."
+        },
+        {
+          "prompt": "How does Binh respond when he cannot recall an expression?",
+          "options": [
+            "He erases every previous entry.",
+            "He returns to its example.",
+            "He concludes that he cannot learn English."
+          ],
+          "answer": "He returns to its example.",
+          "explanation": "Anh dùng kết quả để biết cần xem lại gì thay vì tự đánh giá là thất bại."
+        },
+        {
+          "prompt": "What happens on two crowded journeys?",
+          "options": [
+            "He records the difficulty and studies later at home.",
+            "He proves that nobody should learn while travelling.",
+            "He promises to ignore every future difficulty."
+          ],
+          "answer": "He records the difficulty and studies later at home.",
+          "explanation": "Nhật ký giúp điều chỉnh theo hoàn cảnh; kết quả của anh không được khái quát cho tất cả mọi người."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-work-task",
+        "lib-word-sport-goal",
+        "lib-word-study-progress",
+        "lib-word-study-lesson",
+        "lib-word-wellbeing-routine",
+        "lib-word-academic-method"
+      ],
+      "image": {
+        "assetId": "photo-school-notebook",
+        "alt": "Một cuốn sổ minh họa nhật ký học tập ngắn gọn.",
+        "kind": "context",
+        "caption": "Một cuốn sổ minh họa nhật ký học tập ngắn gọn. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-clear-meeting",
+      "title": "Ending a meeting with a plan",
+      "subtitle": "Tình huống hư cấu: ghi rõ người làm, việc làm và thời hạn",
+      "level": "B1",
+      "topic": "Công việc",
+      "kind": "Truyện học tập",
+      "scene": "morning",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A small team holds a meeting about a community exhibition. Everyone contributes ideas, but the discussion keeps moving between posters, room layout and invitations. When time is almost over, the team has many possibilities and very few clear decisions. One member suggests spending the final five minutes summarising the next steps.",
+          "vi": "Một nhóm nhỏ họp về triển lãm cộng đồng. Mọi người góp ý nhưng thảo luận liên tục chuyển giữa áp phích, bố trí phòng và lời mời. Gần hết giờ, nhóm có nhiều khả năng nhưng ít quyết định rõ. Một thành viên đề nghị dùng năm phút cuối tóm tắt bước tiếp theo."
+        },
+        {
+          "en": "They make three columns: the action, the person responsible and the date for checking progress. An agrees to ask about room availability. Minh will prepare a draft invitation after the room is confirmed. The team avoids setting an exact printing date until it knows when the design can be reviewed.",
+          "vi": "Họ tạo ba cột: hành động, người phụ trách và ngày kiểm tra tiến độ. An đồng ý hỏi phòng trống. Minh sẽ soạn lời mời sau khi xác nhận phòng. Nhóm tránh ấn định ngày in chính xác trước khi biết lúc nào có thể duyệt thiết kế."
+        },
+        {
+          "en": "After the meeting, a short message records both the decisions and the questions still open. A member who missed the discussion can see what has changed without reading a long conversation. The plan does not remove uncertainty, but it makes the remaining uncertainty visible and gives the team a way to follow up.",
+          "vi": "Sau cuộc họp, một tin ngắn ghi cả quyết định lẫn câu hỏi còn bỏ ngỏ. Người vắng có thể biết thay đổi mà không phải đọc cuộc trao đổi dài. Kế hoạch không xóa bất định nhưng làm rõ phần chưa chắc và giúp nhóm theo dõi tiếp."
+        },
+        {
+          "en": "They borrow a classroom for their next planning meeting. The following week, An discovers that the preferred room is unavailable on the original date. Because the room task had an owner and a checking date, the problem becomes visible before invitations are printed. The team can now choose another room or change the date, instead of asking guests to correct plans at the last moment. Minh keeps the invitation as a draft until the choice is confirmed. A draft allows the wording to be reviewed without pretending that every practical detail has already been settled.",
+          "vi": "Họ mượn một phòng học cho buổi họp lập kế hoạch tiếp theo. Tuần sau, An biết phòng mong muốn không còn trống vào ngày dự định. Vì việc hỏi phòng có người phụ trách và hạn kiểm tra, vấn đề lộ ra trước khi in giấy mời. Nhóm có thể đổi phòng hoặc đổi ngày thay vì yêu cầu khách sửa kế hoạch vào phút cuối. Minh giữ giấy mời ở dạng nháp đến khi lựa chọn được xác nhận. Bản nháp cho phép góp ý câu chữ mà không giả vờ mọi chi tiết tổ chức đã chốt."
+        },
+        {
+          "en": "Their message also distinguishes a decision from a suggestion. Saying that someone mentioned a larger poster is not the same as agreeing to order one. The record marks this idea as open and names the information needed before choosing. At the next meeting, members check the unfinished actions rather than repeat the entire earlier discussion. They may still disagree about the design, but they know which disagreement needs attention. A short written record supports memory and coordination; it does not replace asking for clarification when a responsibility is unclear.",
+          "vi": "Thông báo cũng phân biệt quyết định với đề xuất. Có người nhắc tới áp phích lớn hơn không có nghĩa cả nhóm đã đồng ý đặt in. Biên bản ghi ý tưởng này còn mở và nêu thông tin cần có trước khi chọn. Cuộc họp tiếp theo kiểm tra việc chưa xong thay vì lặp lại toàn bộ trao đổi cũ. Mọi người vẫn có thể bất đồng về thiết kế nhưng biết điểm nào cần xử lý. Ghi chép ngắn hỗ trợ trí nhớ và phối hợp, không thay cho việc hỏi rõ khi trách nhiệm chưa rõ ràng."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What information goes into the team's three columns?",
+          "options": [
+            "Action, responsible person and review date.",
+            "Price, colour and shape.",
+            "Only the names of everyone present."
+          ],
+          "answer": "Action, responsible person and review date.",
+          "explanation": "The second paragraph lists these three fields."
+        },
+        {
+          "prompt": "Why is the printing date left open?",
+          "options": [
+            "A design review depends on information not yet available.",
+            "Nobody wants an exhibition.",
+            "The invitation has already been printed."
+          ],
+          "answer": "A design review depends on information not yet available.",
+          "explanation": "The team does not yet know when the design can be reviewed."
+        },
+        {
+          "prompt": "What problem appears before invitations are printed?",
+          "options": [
+            "The team has lost all its posters.",
+            "The preferred room is unavailable on the original date.",
+            "Every guest has cancelled."
+          ],
+          "answer": "The preferred room is unavailable on the original date.",
+          "explanation": "An phát hiện lịch phòng không phù hợp trước bước in giấy mời, nhờ có việc và hạn kiểm tra rõ."
+        },
+        {
+          "prompt": "Why does Minh keep the invitation as a draft?",
+          "options": [
+            "The room or date still needs confirmation.",
+            "A draft can never be changed.",
+            "The team has decided to stop communicating."
+          ],
+          "answer": "The room or date still needs confirmation.",
+          "explanation": "Bản nháp cho phép sửa câu chữ trong khi chi tiết tổ chức chưa chốt."
+        },
+        {
+          "prompt": "How is a suggestion different from a decision in the record?",
+          "options": [
+            "Every mentioned idea automatically becomes an order.",
+            "Only decisions can ever be discussed.",
+            "A suggestion may remain open until needed information is available."
+          ],
+          "answer": "A suggestion may remain open until needed information is available.",
+          "explanation": "Bài phân biệt việc có người nêu ý tưởng với việc cả nhóm đã đồng ý thực hiện."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-work-meeting",
+        "lib-word-communication-message",
+        "lib-word-society-responsible",
+        "lib-word-study-progress",
+        "lib-word-work-task"
+      ],
+      "image": {
+        "assetId": "photo-school-classroom",
+        "alt": "Một phòng học minh họa nơi nhóm mượn để họp lập kế hoạch.",
+        "kind": "context",
+        "caption": "Một phòng học minh họa nơi nhóm mượn để họp lập kế hoạch. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-neighbour-market",
+      "title": "What a lower price leaves out",
+      "subtitle": "Tình huống hư cấu: so sánh chi phí và nhu cầu",
+      "level": "B1",
+      "topic": "Mua sắm",
+      "kind": "Truyện học tập",
+      "scene": "garden",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "At a weekend market, two stalls sell rice. One offers a lower price for a large bag, while the other sells smaller amounts. Linh first thinks the larger bag is clearly the better choice. Then she remembers that her kitchen has little storage space and that she usually cooks for one person.",
+          "vi": "Ở chợ cuối tuần, hai quầy bán gạo. Một quầy có giá thấp hơn khi mua túi lớn, quầy kia bán lượng nhỏ. Ban đầu Linh nghĩ túi lớn rõ ràng tốt hơn. Sau đó cô nhớ bếp mình ít chỗ chứa và thường chỉ nấu cho một người."
+        },
+        {
+          "en": "She compares the price for the same amount rather than the price of each package. The large bag is still cheaper per unit, but carrying it home would require a different journey. She also considers whether she can keep it dry and use it before its quality changes.",
+          "vi": "Cô so sánh giá trên cùng một lượng thay vì giá của từng gói. Túi lớn vẫn rẻ hơn tính theo đơn vị, nhưng mang về sẽ đòi hỏi cách di chuyển khác. Cô cũng cân nhắc có thể giữ khô và dùng hết trước khi chất lượng thay đổi không."
+        },
+        {
+          "en": "Linh chooses the smaller amount this time. Her neighbour, who cooks for a larger household, makes a different choice. Neither decision follows from price alone. The story illustrates why a comparison becomes more useful when the same units and the buyer's actual circumstances are both considered.",
+          "vi": "Lần này Linh chọn lượng nhỏ. Người hàng xóm nấu cho gia đình đông người lại chọn khác. Không quyết định nào chỉ dựa vào giá. Câu chuyện cho thấy so sánh hữu ích hơn khi cân nhắc cả đơn vị tương đương và hoàn cảnh thực tế của người mua."
+        },
+        {
+          "en": "At home, Linh writes down the amount she bought and how quickly she uses it. The note is not a rule for every future purchase. If a relative visits for a week, she may need more rice and a different shopping plan. If she buys a larger bag with someone else, she would need to agree how to divide it and share the cost. The useful habit is checking the current situation before repeating a previous decision, even when the shop displays the same attractive price.",
+          "vi": "Về nhà, Linh ghi lượng đã mua và mình dùng hết nhanh thế nào. Ghi chép không phải quy tắc cho mọi lần mua sau. Nếu họ hàng tới ở một tuần, cô có thể cần thêm gạo và kế hoạch mua khác. Nếu góp mua túi lớn với người khác, hai bên cần thống nhất cách chia gạo và chi phí. Thói quen hữu ích là kiểm tra hoàn cảnh hiện tại trước khi lặp lại quyết định cũ, dù cửa hàng vẫn niêm yết mức giá hấp dẫn ấy."
+        },
+        {
+          "en": "The same reasoning can apply to products beyond food. A large package may cost less for each item but require storage that a small home does not have. A cheap object may be less convenient to carry or harder to use than an alternative. This does not mean that discounts are misleading or that smaller packages are always better. It means that a fair comparison uses a shared unit and then considers the practical conditions around the purchase. A number can answer a price question without answering the whole buying question.",
+          "vi": "Cách suy xét này áp dụng cả ngoài thực phẩm. Gói lớn có thể rẻ hơn trên từng món nhưng cần chỗ cất mà nhà nhỏ không có. Vật rẻ có thể khó mang hoặc khó dùng hơn lựa chọn khác. Điều đó không có nghĩa giảm giá là gây hiểu lầm hay gói nhỏ luôn tốt hơn. So sánh công bằng cần cùng đơn vị rồi xét các điều kiện thực tế quanh việc mua. Một con số có thể trả lời câu hỏi về giá mà chưa giải đáp toàn bộ quyết định mua."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Linh compare equal amounts?",
+          "options": [
+            "Package sizes differ.",
+            "Both packages contain the same amount.",
+            "There are no prices on the stalls."
+          ],
+          "answer": "Package sizes differ.",
+          "explanation": "A price per equal unit makes the packages easier to compare."
+        },
+        {
+          "prompt": "What supports the neighbours making different choices?",
+          "options": [
+            "Their storage and household needs differ.",
+            "One price must be a printing error.",
+            "Only the larger package is usable."
+          ],
+          "answer": "Their storage and household needs differ.",
+          "explanation": "Linh cooks alone with limited storage; the neighbour has a larger household."
+        },
+        {
+          "prompt": "Why does the large bag create a difficulty for Linh?",
+          "options": [
+            "She is forbidden to buy rice at the market.",
+            "She has little storage space and usually cooks for one.",
+            "Its rice is described as poisonous."
+          ],
+          "answer": "She has little storage space and usually cooks for one.",
+          "explanation": "Khó khăn xuất phát từ không gian và nhu cầu thực tế, không phải bài khẳng định chất lượng túi gạo lớn kém."
+        },
+        {
+          "prompt": "When might Linh reasonably buy more rice?",
+          "options": [
+            "When a relative visits and her needs change.",
+            "Only when the printed price becomes impossible to read.",
+            "Never, because her first choice must remain permanent."
+          ],
+          "answer": "When a relative visits and her needs change.",
+          "explanation": "Đoạn bổ sung nói nhu cầu thay đổi khi có người thân đến ở."
+        },
+        {
+          "prompt": "Does a lower unit price answer every buying question?",
+          "options": [
+            "Yes, it proves the largest package is always best.",
+            "Yes, it removes all travel costs.",
+            "No, storage and other practical conditions still matter."
+          ],
+          "answer": "No, storage and other practical conditions still matter.",
+          "explanation": "Giá theo đơn vị là một phần so sánh; cần xem cả chỗ cất, vận chuyển và cách dùng."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "ef2-food-rice",
+        "lib-word-home-kitchen",
+        "lib-word-shopping-price",
+        "lib-word-academic-compare",
+        "lib-word-shopping-cheap"
+      ],
+      "image": {
+        "assetId": "photo-food-rice",
+        "alt": "Cơm nấu từ gạo minh họa nhu cầu nấu ăn; không phải ảnh túi gạo bán tại chợ.",
+        "kind": "context",
+        "caption": "Cơm nấu từ gạo minh họa nhu cầu nấu ăn; không phải ảnh túi gạo bán tại chợ. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-headline-context",
+      "title": "Reading beyond the headline",
+      "subtitle": "Tình huống hư cấu: phân biệt quan sát và kết luận",
+      "level": "B2",
+      "topic": "Truyền thông",
+      "kind": "Tư duy đọc hiểu",
+      "scene": "library",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A fictional school newsletter publishes the headline: Longer Library Hours Improve Results. The article describes one class whose average score increased during a term when the library stayed open later. The headline suggests a clear explanation, but the information in the article allows several possibilities.",
+          "vi": "Một bản tin trường học hư cấu đăng tiêu đề: Giờ mở thư viện dài hơn giúp kết quả tốt hơn. Bài viết mô tả một lớp có điểm trung bình tăng trong học kỳ thư viện mở muộn hơn. Tiêu đề gợi một cách giải thích rõ, nhưng thông tin trong bài cho phép nhiều khả năng."
+        },
+        {
+          "en": "During the same period, the class also received new teaching materials and spent more time preparing for the test. The article does not compare the class with a similar group or explain whether the tests were equally difficult. These omissions do not prove that the library hours had no effect. They limit what can reasonably be concluded.",
+          "vi": "Cùng thời gian đó, lớp cũng nhận tài liệu mới và dành nhiều thời gian ôn bài kiểm tra hơn. Bài viết không so lớp với nhóm tương tự hoặc giải thích các bài thi có khó ngang nhau không. Thiếu sót này không chứng minh giờ thư viện không có tác dụng. Chúng giới hạn kết luận hợp lý có thể đưa ra."
+        },
+        {
+          "en": "A more careful summary would separate the observation from its proposed explanation: scores rose while several conditions changed. Further information could help evaluate the contribution of each condition. Reading critically therefore involves more than rejecting a claim. It includes identifying the evidence, considering alternative explanations and stating how certain a conclusion is.",
+          "vi": "Một tóm tắt thận trọng hơn sẽ tách quan sát khỏi cách giải thích: điểm tăng trong lúc nhiều điều kiện thay đổi. Thông tin bổ sung có thể giúp đánh giá đóng góp của từng điều kiện. Đọc phản biện vì vậy không chỉ là bác bỏ một nhận định; còn là nhận diện bằng chứng, xét cách giải thích khác và nêu mức chắc chắn của kết luận."
+        },
+        {
+          "en": "A reader can practise this distinction by rewriting the headline before judging the school’s decision. Scores Rose During a Term with Longer Library Hours reports the connection without claiming that one change caused the other. The revised sentence is less dramatic, but its certainty better matches the information supplied. It leaves room for the possibility that the library helped and for the possibility that other changes mattered more. Responsible reading does not require pretending that all explanations are equally likely; it requires noticing which explanations the available evidence can distinguish.",
+          "vi": "Người đọc có thể luyện phân biệt bằng cách viết lại tiêu đề trước khi đánh giá quyết định của trường. “Điểm tăng trong học kỳ thư viện mở cửa lâu hơn” nêu mối liên hệ mà không khẳng định thay đổi này gây ra thay đổi kia. Câu mới bớt gây chú ý nhưng mức chắc chắn phù hợp dữ kiện hơn. Nó để ngỏ khả năng thư viện có ích và khả năng yếu tố khác quan trọng hơn. Đọc có trách nhiệm không đòi coi mọi giải thích có khả năng ngang nhau, mà đòi nhận ra bằng chứng đang có phân biệt được những giải thích nào."
+        },
+        {
+          "en": "Useful follow-up questions would ask how scores were measured, whether the class membership changed and what happened in comparable classes. The answers might strengthen or weaken the proposed explanation. They could also reveal that the original question was too broad. A reader should therefore keep the claim, the observation and the missing information visible at the same time. Sharing an uncertain conclusion as a proven result can make a short report sound clearer while making the reader’s understanding less accurate.",
+          "vi": "Câu hỏi tiếp theo hữu ích gồm cách đo điểm, thành viên lớp có thay đổi không và điều gì xảy ra ở lớp tương đương. Đáp án có thể củng cố hoặc làm yếu giải thích, cũng có thể cho thấy câu hỏi ban đầu quá rộng. Vì thế cần đồng thời nhìn rõ khẳng định, quan sát và thông tin còn thiếu. Chia sẻ kết luận chưa chắc như kết quả đã chứng minh có thể làm báo cáo nghe rõ ràng hơn nhưng khiến người đọc hiểu kém chính xác hơn."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What can the newsletter's information establish most directly?",
+          "options": [
+            "Scores rose while several conditions changed.",
+            "Longer opening hours were the only cause.",
+            "The new materials had no possible effect."
+          ],
+          "answer": "Scores rose while several conditions changed.",
+          "explanation": "The described observation does not isolate a single cause."
+        },
+        {
+          "prompt": "Why are alternative explanations considered?",
+          "options": [
+            "To assess how strongly the evidence supports the proposed cause.",
+            "To prove every headline false.",
+            "To avoid looking at the evidence."
+          ],
+          "answer": "To assess how strongly the evidence supports the proposed cause.",
+          "explanation": "The passage advocates evaluating evidence and uncertainty, rather than automatic rejection."
+        },
+        {
+          "prompt": "Which headline better matches the limited information?",
+          "options": [
+            "The Library Had No Effect on Any Student.",
+            "Scores Rose During a Term with Longer Library Hours.",
+            "Longer Hours Alone Caused Every Improvement."
+          ],
+          "answer": "Scores Rose During a Term with Longer Library Hours.",
+          "explanation": "Tiêu đề thứ nhất chỉ nêu hai điều xảy ra cùng thời gian, phù hợp dữ kiện hơn khẳng định nhân quả tuyệt đối."
+        },
+        {
+          "prompt": "Would asking about comparable classes be useful?",
+          "options": [
+            "Yes, it could help evaluate the proposed explanation.",
+            "No, comparison can never inform an explanation.",
+            "Only if their scores are kept secret."
+          ],
+          "answer": "Yes, it could help evaluate the proposed explanation.",
+          "explanation": "Lớp tương đương cung cấp thông tin để đánh giá vai trò của những điều kiện thay đổi."
+        },
+        {
+          "prompt": "Does the missing evidence prove the library had no effect?",
+          "options": [
+            "Yes, every uncertain claim is automatically false.",
+            "Yes, scores cannot change when libraries open.",
+            "No, it limits the strength of the conclusion."
+          ],
+          "answer": "No, it limits the strength of the conclusion.",
+          "explanation": "Bài phân biệt chưa đủ chứng minh có tác động với đã chứng minh không có tác động."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-media-headline",
+        "lib-word-study-library",
+        "lib-word-academic-evidence",
+        "lib-word-science-observation",
+        "lib-word-academic-evaluate",
+        "lib-word-decisions-alternative"
+      ],
+      "image": {
+        "assetId": "photo-school-library",
+        "alt": "Một thư viện minh họa bối cảnh bản tin giả định của trường.",
+        "kind": "context",
+        "caption": "Một thư viện minh họa bối cảnh bản tin giả định của trường. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-course-choice",
+      "title": "Choosing what a course can offer",
+      "subtitle": "Tình huống hư cấu: đối chiếu mục tiêu với bằng chứng",
+      "level": "B2",
+      "topic": "Giáo dục",
+      "kind": "Tư duy đọc hiểu",
+      "scene": "library",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Two fictional evening courses advertise better English for work. One promises rapid improvement without describing how progress is assessed. The other explains the weekly tasks, the feedback process and the skills it does not cover. A prospective learner must decide which information is useful for her particular goal: handling short conversations with customers.",
+          "vi": "Hai khóa buổi tối hư cấu quảng cáo tiếng Anh tốt hơn cho công việc. Một khóa hứa tiến bộ nhanh nhưng không mô tả cách đánh giá. Khóa kia giải thích nhiệm vụ hằng tuần, cách phản hồi và kỹ năng không dạy. Một người học cần quyết định thông tin nào hữu ích cho mục tiêu cụ thể: trao đổi ngắn với khách hàng."
+        },
+        {
+          "en": "She asks how much class time involves speaking, whether learners practise realistic requests and how individual feedback is provided. She also checks the schedule against her work shifts. A detailed description does not guarantee that a course will suit her, but it makes the offer easier to examine than a broad promise alone.",
+          "vi": "Cô hỏi thời lượng nói trên lớp, việc luyện yêu cầu thực tế và cách nhận phản hồi cá nhân. Cô cũng đối chiếu lịch với ca làm. Mô tả chi tiết không bảo đảm khóa học phù hợp, nhưng giúp xem xét lời chào mời dễ hơn so với chỉ một lời hứa rộng."
+        },
+        {
+          "en": "Rather than choosing only by price or by the strongest claim, she compares both courses using the same questions. She asks about a trial lesson and what happens if a shift change affects attendance. Her decision remains personal. The important step is turning an unclear aspiration into requirements that can be checked before she commits time and money.",
+          "vi": "Thay vì chỉ chọn theo giá hoặc lời quảng cáo mạnh nhất, cô dùng cùng câu hỏi để so sánh hai khóa. Cô hỏi về buổi thử và cách xử lý nếu đổi ca ảnh hưởng việc đi học. Quyết định vẫn thuộc về cô. Bước quan trọng là chuyển mong muốn mơ hồ thành yêu cầu có thể kiểm tra trước khi dành thời gian và tiền bạc."
+        },
+        {
+          "en": "The learner also asks to see an example of feedback rather than relying on the word alone. A useful comment might identify a request that was unclear, explain the problem and invite the learner to try again. A general score without an explanation may tell her less about what to practise next. She does not expect one course to teach every workplace skill. Instead, she wants to know whether its activities resemble the short customer conversations that matter in her own job.",
+          "vi": "Người học còn xin xem ví dụ phản hồi thay vì chỉ dựa vào tên gọi. Nhận xét hữu ích có thể chỉ ra lời yêu cầu chưa rõ, giải thích vấn đề rồi mời người học thử lại. Điểm số chung không có giải thích có thể ít giúp biết cần luyện gì tiếp. Cô không mong một khóa dạy mọi kỹ năng công việc; cô muốn biết hoạt động có giống những cuộc trò chuyện ngắn với khách mà công việc của mình cần không."
+        },
+        {
+          "en": "After collecting the answers, she separates essential requirements from attractive extras. A convenient schedule is essential because a course she cannot attend will not meet her goal, however strong its teaching may be. An optional certificate may matter less if her employer does not require it. She records uncertainty as uncertainty, rather than filling gaps with the most optimistic interpretation. If neither offer meets her needs, looking for another option remains possible. Comparing carefully is useful even when the result is to postpone a purchase instead of selecting a winner immediately.",
+          "vi": "Thu thập đáp án xong, cô tách yêu cầu thiết yếu khỏi phần bổ sung hấp dẫn. Lịch phù hợp là thiết yếu vì dù dạy tốt đến đâu, khóa không thể tham dự cũng không đáp ứng mục tiêu. Chứng chỉ tùy chọn có thể ít quan trọng nếu nơi làm không yêu cầu. Cô ghi nhận điều chưa chắc đúng là chưa chắc, không lấp chỗ thiếu bằng cách hiểu lạc quan nhất. Nếu cả hai khóa đều không phù hợp, cô vẫn có thể tìm nơi khác. So sánh kỹ vẫn hữu ích khi kết quả là hoãn mua thay vì lập tức chọn bên thắng."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What makes the second course easier to examine?",
+          "options": [
+            "It describes tasks, feedback and limits.",
+            "It guarantees success for every learner.",
+            "It avoids discussing the timetable."
+          ],
+          "answer": "It describes tasks, feedback and limits.",
+          "explanation": "The passage values concrete information while rejecting a guarantee of suitability."
+        },
+        {
+          "prompt": "What does using the same questions help her do?",
+          "options": [
+            "Compare offers against her own requirements.",
+            "Ensure all courses have identical prices.",
+            "Avoid discussing her actual goal."
+          ],
+          "answer": "Compare offers against her own requirements.",
+          "explanation": "Consistent questions connect the comparison to her speaking goal and schedule."
+        },
+        {
+          "prompt": "What is the learner’s specific goal?",
+          "options": [
+            "Collecting certificates without attending.",
+            "Handling short conversations with customers.",
+            "Learning every skill for every possible job."
+          ],
+          "answer": "Handling short conversations with customers.",
+          "explanation": "Mục tiêu được nêu ngay từ đầu là trao đổi ngắn với khách hàng."
+        },
+        {
+          "prompt": "Why ask for an example of feedback?",
+          "options": [
+            "To see whether comments explain what to improve and practise.",
+            "To guarantee that every learner gets the same score.",
+            "To replace all speaking practice with advertising."
+          ],
+          "answer": "To see whether comments explain what to improve and practise.",
+          "explanation": "Ví dụ cụ thể cho biết phản hồi có giúp người học sửa và luyện tiếp hay chỉ là lời hứa chung."
+        },
+        {
+          "prompt": "What can she do if neither course meets essential needs?",
+          "options": [
+            "Choose the more expensive course automatically.",
+            "Assume attendance never matters.",
+            "Look for another option or postpone buying."
+          ],
+          "answer": "Look for another option or postpone buying.",
+          "explanation": "Bài không buộc chọn một trong hai; hoãn và tìm phương án khác vẫn là kết quả hợp lý."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-education-feedback",
+        "lib-word-study-skill",
+        "lib-word-communication-request",
+        "lib-word-wellbeing-schedule",
+        "lib-word-sport-goal"
+      ],
+      "image": {
+        "assetId": "photo-school-classroom",
+        "alt": "Một lớp học minh họa môi trường của khóa học được cân nhắc.",
+        "kind": "context",
+        "caption": "Một lớp học minh họa môi trường của khóa học được cân nhắc. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-survey-limits",
+      "title": "Who answered the survey?",
+      "subtitle": "Số liệu hư cấu để luyện đọc: mẫu và phạm vi kết luận",
+      "level": "B2",
+      "topic": "Học thuật",
+      "kind": "Tư duy đọc hiểu",
+      "scene": "morning",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A fictional town asks residents whether they want more evening bus services. An online form receives one hundred responses, and seventy respondents support the proposal. A short report describes this as seventy per cent of the town supporting longer services. The calculation is correct for the respondents, but the description changes the group to which it applies.",
+          "vi": "Một thị trấn hư cấu hỏi cư dân có muốn tăng xe buýt buổi tối không. Biểu mẫu trực tuyến nhận một trăm phản hồi, trong đó bảy mươi người ủng hộ. Báo cáo ngắn gọi đây là bảy mươi phần trăm thị trấn ủng hộ. Phép tính đúng với người trả lời nhưng cách mô tả đã đổi nhóm được áp dụng."
+        },
+        {
+          "en": "People who already use the bus may be more likely to notice and complete the form. Others may have limited internet access or may not see the announcement. Without knowing how participants were selected, the report cannot assume that the answers represent all residents equally. A larger number of responses would not automatically remove this selection problem.",
+          "vi": "Người đang dùng xe buýt có thể dễ thấy và điền mẫu hơn. Người khác có thể ít truy cập internet hoặc không thấy thông báo. Khi chưa biết cách chọn người tham gia, báo cáo không thể mặc định câu trả lời đại diện ngang nhau cho toàn bộ cư dân. Nhiều phản hồi hơn không tự động loại bỏ vấn đề chọn mẫu này."
+        },
+        {
+          "en": "The responses can still provide useful information. They may reveal reasons people want later services and questions that deserve further investigation. A careful report would identify the respondents, explain how the data were gathered and distinguish these findings from a town-wide estimate. Recognising limitations improves the use of evidence rather than making the survey worthless.",
+          "vi": "Phản hồi vẫn có thể cung cấp thông tin hữu ích. Chúng có thể cho thấy lý do muốn thêm chuyến muộn và câu hỏi cần tìm hiểu. Báo cáo thận trọng sẽ nêu nhóm trả lời, giải thích cách thu thập và phân biệt phát hiện này với ước tính cho cả thị trấn. Nhận ra giới hạn giúp dùng bằng chứng tốt hơn chứ không làm khảo sát vô giá trị."
+        },
+        {
+          "en": "To make the statement accurate, the report could say that seventy of the hundred people who answered supported the proposal. That wording preserves the useful result without silently extending it to people who did not answer. The report could then describe where the form appeared and when responses were accepted. If the town wants an estimate about all residents, it needs a suitable way to reach and select people across that wider population, including people whose views may differ from those of frequent bus users. Each detail about recruitment helps readers judge whose views might be missing.",
+          "vi": "Để phát biểu chính xác, báo cáo có thể nói bảy mươi trong một trăm người trả lời ủng hộ đề xuất. Cách viết giữ kết quả hữu ích mà không âm thầm mở rộng sang người chưa trả lời. Báo cáo cũng có thể nêu biểu mẫu xuất hiện ở đâu và nhận câu trả lời trong thời gian nào. Nếu muốn ước tính cho toàn bộ cư dân, thị trấn cần cách tiếp cận và chọn người phù hợp trong nhóm rộng ấy, kể cả người có quan điểm khác hành khách xe buýt thường xuyên. Mỗi chi tiết về cách tuyển người trả lời giúp người đọc xem quan điểm của ai có thể đang thiếu."
+        },
+        {
+          "en": "The reasons given in the form also need careful treatment. A comment describing difficulty returning home after work may identify a real concern, but one vivid comment does not show how common that concern is. Numbers and personal accounts can serve different purposes. Keeping those purposes clear helps a reader use both without asking either to prove more than it can. The strongest report is not necessarily the one with the boldest percentage. It is the one that makes the route from collected answers to stated conclusions understandable.",
+          "vi": "Các lý do ghi trong biểu mẫu cũng cần được xử lý thận trọng. Lời kể khó về nhà sau giờ làm có thể chỉ ra vấn đề thực, nhưng một bình luận sinh động không cho biết vấn đề phổ biến thế nào. Con số và trải nghiệm cá nhân có vai trò khác nhau. Phân biệt các vai trò giúp dùng cả hai mà không yêu cầu chúng chứng minh quá khả năng. Báo cáo tốt nhất không nhất thiết có tỷ lệ phần trăm gây chú ý nhất, mà giúp người đọc hiểu từ câu trả lời thu thập được đã đi tới kết luận ra sao."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which group does the seventy per cent directly describe?",
+          "options": [
+            "The one hundred respondents.",
+            "Every resident in the town.",
+            "Only residents without internet access."
+          ],
+          "answer": "The one hundred respondents.",
+          "explanation": "The percentage is calculated from the returned forms."
+        },
+        {
+          "prompt": "Why might a larger response count still leave a problem?",
+          "options": [
+            "The way participants are selected may remain biased.",
+            "Percentages cannot be calculated for large groups.",
+            "More responses always reduce the bus service."
+          ],
+          "answer": "The way participants are selected may remain biased.",
+          "explanation": "More responses do not by themselves solve unequal chances of participation."
+        },
+        {
+          "prompt": "Which wording accurately describes the result?",
+          "options": [
+            "Every frequent bus user completed the form.",
+            "Seventy of the hundred respondents supported the proposal.",
+            "Seventy per cent of every resident in town supported it."
+          ],
+          "answer": "Seventy of the hundred respondents supported the proposal.",
+          "explanation": "Phát biểu đầu giữ đúng nhóm đã trả lời, không mở rộng sang toàn dân."
+        },
+        {
+          "prompt": "What can one vivid personal comment show most directly?",
+          "options": [
+            "A concern experienced by that respondent.",
+            "The exact percentage of the whole town with that concern.",
+            "That selection methods never matter."
+          ],
+          "answer": "A concern experienced by that respondent.",
+          "explanation": "Lời kể minh họa trải nghiệm hoặc mối quan tâm, không tự đo được độ phổ biến."
+        },
+        {
+          "prompt": "What information would help readers understand selection?",
+          "options": [
+            "Only the colour of the town’s buses.",
+            "A larger percentage printed in bold.",
+            "Where the form appeared and how people were reached."
+          ],
+          "answer": "Where the form appeared and how people were reached.",
+          "explanation": "Cách tiếp cận và tuyển người trả lời ảnh hưởng việc ai có cơ hội xuất hiện trong dữ liệu."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-tourism-resident",
+        "lib-word-communication-detail",
+        "lib-word-academic-evidence",
+        "lib-word-decisions-limitation",
+        "lib-word-science-accurate"
+      ],
+      "image": {
+        "assetId": "photo-travel-bus",
+        "alt": "Một chiếc xe buýt minh họa chủ đề khảo sát giả định.",
+        "kind": "context",
+        "caption": "Một chiếc xe buýt minh họa chủ đề khảo sát giả định. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "ef-reading-design-tradeoffs",
+      "title": "A bench with more than one user",
+      "subtitle": "Tình huống hư cấu: xem xét nhu cầu khác nhau khi thiết kế",
+      "level": "B2",
+      "topic": "Xã hội",
+      "kind": "Tư duy đọc hiểu",
+      "scene": "garden",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A fictional neighbourhood group plans to replace a bench beside a walking path. The first design is selected because it looks simple and costs less than the alternatives. During a discussion, residents point out that appearance and purchase price do not describe the whole experience of using the bench.",
+          "vi": "Một nhóm khu dân cư hư cấu dự định thay ghế bên lối đi. Thiết kế đầu được chọn vì trông đơn giản và giá thấp hơn các phương án khác. Khi thảo luận, cư dân chỉ ra rằng vẻ ngoài và giá mua không mô tả toàn bộ trải nghiệm sử dụng ghế."
+        },
+        {
+          "en": "Some people need support when sitting down or standing up. Others want a resting place near the path without blocking movement. Maintenance staff ask how easily damaged parts can be replaced. The group also considers shade and the space around the bench. These questions reveal different requirements rather than a single preference that all users share.",
+          "vi": "Một số người cần điểm tựa khi ngồi xuống hoặc đứng lên. Người khác muốn chỗ nghỉ gần đường mà không cản di chuyển. Nhân viên bảo trì hỏi khả năng thay bộ phận hỏng. Nhóm cũng cân nhắc bóng râm và không gian xung quanh. Các câu hỏi làm lộ những yêu cầu khác nhau, thay vì một sở thích chung cho mọi người."
+        },
+        {
+          "en": "The group revises its comparison and asks residents to comment on a small trial. It does not assume that one bench can meet every need perfectly. Instead, members record the trade-offs and explain why the chosen arrangement addresses the most important requirements. In this story, consultation improves the questions asked before money is spent.",
+          "vi": "Nhóm điều chỉnh so sánh và mời cư dân góp ý cho một thử nghiệm nhỏ. Họ không cho rằng một chiếc ghế có thể hoàn hảo cho mọi nhu cầu. Thay vào đó, họ ghi lại những đánh đổi và giải thích cách bố trí đã chọn đáp ứng yêu cầu quan trọng nhất. Trong truyện này, tham vấn giúp cải thiện câu hỏi trước khi chi tiền."
+        },
+        {
+          "en": "For the trial, residents compare the proposed bench with a chair that has a back and arms. The chair is not automatically the right solution for a public path; it simply helps people describe which kinds of support they use. One resident explains that a place to push against matters when standing up. Another points out that a narrow gap beside the seat could make the space less accessible for someone using a mobility aid. Specific observations turn a general request for comfort into questions the designers can examine.",
+          "vi": "Trong buổi thử, cư dân so sánh mẫu ghế băng với ghế tựa có lưng và tay vịn. Ghế tựa không tự nhiên trở thành giải pháp đúng cho lối đi công cộng; nó chỉ giúp mô tả kiểu hỗ trợ mọi người sử dụng. Một người giải thích cần chỗ tì tay khi đứng lên. Người khác chỉ ra khe hẹp bên ghế có thể làm người dùng dụng cụ hỗ trợ di chuyển khó tiếp cận. Quan sát cụ thể biến mong muốn thoải mái chung chung thành câu hỏi người thiết kế có thể xem xét."
+        },
+        {
+          "en": "The group records feedback from people who try the seat and from people who cannot easily reach it. Ignoring the second group would make the evidence look more positive while leaving an important barrier unseen. Members ask which changes are possible within the available space and budget, and explain what remains unresolved. They do not claim that a short trial proves universal satisfaction. It gives them better information for a local decision and a reason to check the result again after the bench has been used in everyday conditions.",
+          "vi": "Nhóm ghi phản hồi của cả người thử ghế và người không dễ tới được ghế. Bỏ qua nhóm thứ hai có thể làm bằng chứng trông tích cực hơn nhưng che mất rào cản quan trọng. Thành viên hỏi có thể đổi gì trong không gian và ngân sách sẵn có, đồng thời nói rõ điểm chưa giải quyết. Họ không coi thử nghiệm ngắn là bằng chứng mọi người đều hài lòng. Nó cung cấp thông tin tốt hơn cho quyết định địa phương và lý do kiểm tra lại sau khi ghế được sử dụng hằng ngày."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the initial comparison overlook?",
+          "options": [
+            "Several requirements of users and maintenance staff.",
+            "The fact that the bench has a purchase price.",
+            "The existence of more than one design."
+          ],
+          "answer": "Several requirements of users and maintenance staff.",
+          "explanation": "It initially considers appearance and price, but not the wider requirements."
+        },
+        {
+          "prompt": "What is the purpose of recording trade-offs?",
+          "options": [
+            "To explain the reasons and limits of the chosen arrangement.",
+            "To claim that every need is met perfectly.",
+            "To prevent residents from commenting."
+          ],
+          "answer": "To explain the reasons and limits of the chosen arrangement.",
+          "explanation": "The group recognises competing needs and explains its choice."
+        },
+        {
+          "prompt": "Why bring a chair with a back and arms to the trial?",
+          "options": [
+            "To avoid hearing any feedback.",
+            "To help residents describe the support they use.",
+            "To prove that every public bench should be removed."
+          ],
+          "answer": "To help residents describe the support they use.",
+          "explanation": "Ghế tựa là vật so sánh giúp nói cụ thể về hỗ trợ khi ngồi và đứng, không phải kết luận sẵn."
+        },
+        {
+          "prompt": "Whose feedback should the group include?",
+          "options": [
+            "People who try the seat and people who cannot easily reach it.",
+            "Only people who already like the first design.",
+            "Only the person who found the cheapest price."
+          ],
+          "answer": "People who try the seat and people who cannot easily reach it.",
+          "explanation": "Người khó tiếp cận cũng cung cấp thông tin quan trọng về rào cản."
+        },
+        {
+          "prompt": "What does the short trial provide?",
+          "options": [
+            "Proof of universal satisfaction forever.",
+            "A reason to stop checking the result.",
+            "Better information for a local decision."
+          ],
+          "answer": "Better information for a local decision.",
+          "explanation": "Bài nêu rõ thử nghiệm có giới hạn và cần theo dõi khi ghế được dùng thực tế."
+        }
+      ],
+      "credits": [
+        "englishflow-curriculum-1-7",
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "targetWordIds": [
+        "lib-word-academic-compare",
+        "lib-word-education-feedback",
+        "ef2-travel-accessible",
+        "lib-word-academic-evidence",
+        "ef2-home-chair"
+      ],
+      "image": {
+        "assetId": "photo-home-chair",
+        "alt": "Ghế tựa minh họa câu hỏi về hỗ trợ khi ngồi; không phải mẫu ghế băng công cộng trong truyện.",
+        "kind": "context",
+        "caption": "Ghế tựa minh họa câu hỏi về hỗ trợ khi ngồi; không phải mẫu ghế băng công cộng trong truyện. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "small-habits",
+      "title": "Small habits, meaningful changes",
+      "subtitle": "Một thay đổi nhỏ hôm nay. Một phiên bản tốt hơn ngày mai.",
+      "level": "A2",
+      "topic": "Lifestyle",
+      "kind": "Bài đọc",
+      "scene": "morning",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "A new habit does not need to be difficult. Every morning, Linh opens her window and takes a deep breath. Before she checks her phone, she reads one page of an English book. This quiet moment helps her focus on the day ahead.",
+          "vi": "Một thói quen mới không cần phải khó. Mỗi sáng, Linh mở cửa sổ và hít thở sâu. Trước khi kiểm tra điện thoại, cô đọc một trang sách tiếng Anh. Khoảnh khắc yên tĩnh này giúp cô tập trung vào ngày sắp tới."
+        },
+        {
+          "en": "At first, she wanted to study for an hour every day. Her schedule was busy, and she often felt tired. Then she decided to start with five minutes. A small goal was easier to achieve. Soon, reading became a natural part of her morning.",
+          "vi": "Ban đầu, cô muốn học một giờ mỗi ngày. Lịch trình bận rộn khiến cô thường thấy mệt. Sau đó, cô quyết định bắt đầu với năm phút. Mục tiêu nhỏ dễ đạt được hơn. Chẳng bao lâu, việc đọc trở thành một phần tự nhiên của buổi sáng."
+        },
+        {
+          "en": "Linh keeps a notebook next to her book. When she finds a curious word, she writes it down with an example. She does not try to remember everything. Instead, she reviews a few words each evening and uses them in a sentence about her own life.",
+          "vi": "Linh để một cuốn sổ bên cạnh sách. Khi gặp một từ thú vị, cô ghi lại cùng ví dụ. Cô không cố nhớ mọi thứ. Thay vào đó, cô ôn vài từ mỗi tối và dùng chúng trong một câu về cuộc sống của mình."
+        },
+        {
+          "en": "Some days are harder than others. When Linh misses a morning, she simply begins again the next day. She knows that mistakes are part of the journey. To improve, she needs patience, a little practice, and the courage to give it a try.",
+          "vi": "Có những ngày khó khăn hơn. Khi bỏ lỡ một buổi sáng, Linh chỉ cần bắt đầu lại vào hôm sau. Cô biết sai sót là một phần của hành trình. Để tiến bộ, cô cần kiên nhẫn, luyện tập một chút và can đảm thử làm."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why did Linh choose a five-minute goal?",
+          "options": [
+            "It was easier to fit into her day.",
+            "She finished all her books.",
+            "Her phone stopped working."
+          ],
+          "answer": "It was easier to fit into her day.",
+          "explanation": "Lịch trình bận rộn khiến mục tiêu một giờ khó duy trì; năm phút khả thi hơn."
+        },
+        {
+          "prompt": "What does Linh do after missing a morning?",
+          "options": [
+            "She stops reading.",
+            "She begins again the next day.",
+            "She buys another phone."
+          ],
+          "answer": "She begins again the next day.",
+          "explanation": "Đoạn cuối nói cô bắt đầu lại vào ngày tiếp theo."
+        },
+        {
+          "prompt": "What does Linh do before checking her phone?",
+          "options": [
+            "She goes to the train station.",
+            "She reads one page of an English book.",
+            "She studies every word in a dictionary."
+          ],
+          "answer": "She reads one page of an English book.",
+          "explanation": "Đoạn đầu nêu cô đọc một trang trước khi xem điện thoại."
+        },
+        {
+          "prompt": "What does Linh write beside a new word?",
+          "options": [
+            "An example.",
+            "The price of her phone.",
+            "A promise to study all night."
+          ],
+          "answer": "An example.",
+          "explanation": "Cô ghi từ cùng ví dụ để hỗ trợ việc dùng từ."
+        },
+        {
+          "prompt": "How does Linh use the words in the evening?",
+          "options": [
+            "She tries to memorise every word at once.",
+            "She stops using her notebook.",
+            "She reviews a few and makes a sentence about her life."
+          ],
+          "answer": "She reviews a few and makes a sentence about her life.",
+          "explanation": "Cô ôn một số từ rồi đặt câu liên quan cuộc sống mình; không cố nhớ tất cả."
+        }
+      ],
+      "targetWordIds": [
+        "lib-word-home-window",
+        "ef2-school-book",
+        "ef2-school-notebook",
+        "lib-word-health-tired",
+        "lib-word-study-improve"
+      ],
+      "image": {
+        "assetId": "photo-school-notebook",
+        "alt": "Một cuốn sổ minh họa cách ghi từ và ví dụ hằng ngày.",
+        "kind": "context",
+        "caption": "Một cuốn sổ minh họa cách ghi từ và ví dụ hằng ngày. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "credits": [
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "city-garden",
+      "title": "A little garden in the big city",
+      "subtitle": "Khi một khoảng xanh kết nối cả khu phố.",
+      "level": "B1",
+      "topic": "Environment",
+      "kind": "Câu chuyện",
+      "scene": "garden",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Between two tall buildings, a small community has created a garden. The land used to be an empty parking area. Now, people in the neighborhood grow vegetables, share tools, and discover how much they can achieve together.",
+          "vi": "Giữa hai tòa nhà cao tầng, một cộng đồng nhỏ đã tạo nên khu vườn. Mảnh đất trước đây là bãi đỗ xe bỏ trống. Giờ đây, người trong khu phố trồng rau, dùng chung dụng cụ và khám phá những điều họ có thể cùng nhau làm được."
+        },
+        {
+          "en": "Mai visits the garden after work. She used to commute by car, but now she prefers walking through the neighborhood. She says the garden gives her an opportunity to take a break from screens and meet people with a different perspective.",
+          "vi": "Mai đến vườn sau giờ làm. Cô từng lái ô tô đi làm, nhưng giờ thích đi bộ qua khu phố hơn. Cô nói khu vườn mang lại cơ hội nghỉ ngơi khỏi màn hình và gặp những người có góc nhìn khác."
+        },
+        {
+          "en": "The project is also a lesson in sustainable living. Neighbors collect rainwater and reduce waste by turning vegetable scraps into compost. Children ask curious questions about insects, and older gardeners share knowledge gained over many years.",
+          "vi": "Dự án cũng là bài học về lối sống bền vững. Hàng xóm hứng nước mưa và giảm rác bằng cách biến rau thừa thành phân hữu cơ. Trẻ em tò mò hỏi về côn trùng; người làm vườn lớn tuổi chia sẻ kiến thức tích lũy qua nhiều năm."
+        },
+        {
+          "en": "Not every plant survives, and not every idea works. The group listens to feedback and tries again. A resilient community, like a healthy garden, needs time and care. Their next goal is to collaborate with a school and welcome a new generation of gardeners.",
+          "vi": "Không phải cây nào cũng sống, không phải ý tưởng nào cũng hiệu quả. Nhóm lắng nghe phản hồi rồi thử lại. Cộng đồng kiên cường cũng như khu vườn khỏe mạnh cần thời gian và sự chăm sóc. Mục tiêu tiếp theo là hợp tác với trường học để đón thế hệ làm vườn mới."
+        },
+        {
+          "en": "At a weekend gathering, the neighbours make a simple plan for the warmer months. They list jobs such as watering young plants, cleaning shared tools and checking the compost area. New members can choose a small task and learn alongside someone with more experience. The group does not expect everyone to know how to grow vegetables immediately. Asking a question is treated as part of learning, not as proof that a person should stay away. This helps the garden remain a shared place rather than a project owned by only its most skilled members.",
+          "vi": "Trong buổi gặp cuối tuần, hàng xóm lập kế hoạch đơn giản cho những tháng nóng hơn. Họ liệt kê việc tưới cây non, làm sạch dụng cụ chung và kiểm tra chỗ ủ phân. Thành viên mới chọn việc nhỏ, học cùng người có kinh nghiệm hơn. Nhóm không đòi ai cũng biết trồng rau ngay. Đặt câu hỏi được coi là một phần việc học chứ không phải dấu hiệu nên tránh xa. Nhờ vậy khu vườn vẫn là nơi chung, không trở thành dự án chỉ thuộc những người giỏi nhất."
+        },
+        {
+          "en": "They also talk openly about difficulties. A week with little rain can change the watering plan, and a damaged tool may need repair before anyone uses it again. When neighbours disagree about a planting idea, they try a small area first and keep notes about the result. The point is not to make the garden look perfect in every photograph. It is to maintain a place where people can learn, share responsibility and enjoy growing something together. A useful community project has room for both practical work and honest conversation about what needs to improve.",
+          "vi": "Họ cũng thẳng thắn nói khó khăn. Một tuần ít mưa có thể khiến lịch tưới đổi, dụng cụ hỏng cần được sửa trước khi dùng lại. Khi bất đồng về ý tưởng trồng, họ thử trên khoảnh nhỏ rồi ghi kết quả. Mục tiêu không phải để mọi bức ảnh khu vườn đều hoàn hảo, mà duy trì nơi mọi người học, chia sẻ trách nhiệm và cùng vui khi trồng cây. Dự án cộng đồng hữu ích có chỗ cho cả công việc thực tế và trao đổi trung thực về điều cần cải thiện."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What was the land before the garden?",
+          "options": [
+            "A school",
+            "An empty parking area",
+            "A forest"
+          ],
+          "answer": "An empty parking area",
+          "explanation": "Đoạn đầu mô tả mảnh đất từng là bãi đỗ xe bỏ trống."
+        },
+        {
+          "prompt": "How do the neighbors reduce waste?",
+          "options": [
+            "They buy more tools.",
+            "They make compost from scraps.",
+            "They stop growing vegetables."
+          ],
+          "answer": "They make compost from scraps.",
+          "explanation": "Họ biến rau thừa thành phân hữu cơ (compost)."
+        },
+        {
+          "prompt": "How can a new member begin helping?",
+          "options": [
+            "Take control of every decision immediately.",
+            "Avoid asking any questions.",
+            "Choose a small task and learn beside someone experienced."
+          ],
+          "answer": "Choose a small task and learn beside someone experienced.",
+          "explanation": "Người mới được chọn việc nhỏ và học cùng người có kinh nghiệm."
+        },
+        {
+          "prompt": "What do neighbours do when a planting idea causes disagreement?",
+          "options": [
+            "Stop sharing all tools permanently.",
+            "Try it in a small area and keep notes.",
+            "Assume every new idea must fail."
+          ],
+          "answer": "Try it in a small area and keep notes.",
+          "explanation": "Thử nhỏ và ghi kết quả giúp thảo luận dựa trên trải nghiệm thay vì tranh cãi chung chung."
+        },
+        {
+          "prompt": "What is the project’s main aim in the final paragraph?",
+          "options": [
+            "Maintain a shared place for learning and responsibility.",
+            "Make every photograph look perfect.",
+            "Allow only expert gardeners to join."
+          ],
+          "answer": "Maintain a shared place for learning and responsibility.",
+          "explanation": "Đoạn cuối ưu tiên việc học, trách nhiệm và cùng làm hơn vẻ ngoài hoàn hảo."
+        }
+      ],
+      "targetWordIds": [
+        "lib-word-hobbies-garden",
+        "lib-word-society-community",
+        "lib-word-food-vegetable",
+        "lib-word-study-knowledge",
+        "lib-word-nature-reduce",
+        "lib-word-nature-waste"
+      ],
+      "image": {
+        "assetId": "photo-food-carrot",
+        "alt": "Cà rốt, một ví dụ về rau củ; không phải sản phẩm được chụp tại khu vườn hư cấu.",
+        "kind": "context",
+        "caption": "Cà rốt, một ví dụ về rau củ; không phải sản phẩm được chụp tại khu vườn hư cấu. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "credits": [
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "slow-travel",
+      "title": "The joy of taking the slow road",
+      "subtitle": "Đi chậm lại để thấy nhiều hơn.",
+      "level": "B1",
+      "topic": "Travel",
+      "kind": "Bài đọc",
+      "scene": "mountain",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "On a recent journey, Nam chose a train instead of a plane. His destination was a small town near the mountains. The ticket was affordable, and the train gave him time to watch the landscape change from crowded streets to green fields.",
+          "vi": "Trong hành trình gần đây, Nam chọn tàu hỏa thay vì máy bay. Điểm đến là thị trấn nhỏ gần núi. Vé có giá phải chăng và tàu cho anh thời gian ngắm phong cảnh chuyển từ phố đông sang cánh đồng xanh."
+        },
+        {
+          "en": "He made a reservation at a family guesthouse. The owner suggested a walking route through the village. There was no strict schedule. Nam could stop to borrow a map, talk to a shopkeeper, or enjoy a quiet cup of tea.",
+          "vi": "Anh đặt chỗ tại nhà nghỉ gia đình. Chủ nhà gợi ý tuyến đi bộ qua làng. Không có lịch trình khắt khe. Nam có thể dừng mượn bản đồ, trò chuyện với chủ tiệm hoặc thưởng thức tách trà yên tĩnh."
+        },
+        {
+          "en": "Slow travel is not about seeing every place. It is about being curious and paying attention. A reliable local bus, a friendly conversation, and a walk in a new neighborhood can change your perspective more than a long list of attractions.",
+          "vi": "Du lịch chậm không phải là xem mọi nơi, mà là tò mò và chú tâm. Chuyến xe buýt địa phương đáng tin cậy, cuộc trò chuyện thân thiện và buổi đi dạo trong khu phố mới có thể thay đổi góc nhìn hơn cả danh sách dài điểm tham quan."
+        },
+        {
+          "en": "Before leaving, Nam checks which services actually run on the day of his visit. A relaxed journey still needs preparation: the last local bus may leave earlier than he expects, and a guesthouse may ask guests to arrive before a certain time. He writes the address on paper and saves enough time to make a connection. Being flexible does not mean ignoring practical limits. It means leaving some room to change the plan after the essential parts of the journey are understood.",
+          "vi": "Trước khi đi, Nam kiểm tra dịch vụ nào thực sự chạy vào ngày mình tới. Chuyến đi thong thả vẫn cần chuẩn bị: xe buýt địa phương cuối ngày có thể rời sớm hơn dự tính và nhà nghỉ có thể yêu cầu khách đến trước giờ nhất định. Anh ghi địa chỉ ra giấy và dành đủ thời gian nối chuyến. Linh hoạt không có nghĩa bỏ qua giới hạn thực tế, mà để khoảng trống đổi kế hoạch sau khi đã hiểu những phần thiết yếu."
+        },
+        {
+          "en": "During a walk, he asks before photographing people and follows the signs around private land. An interesting place is also someone else’s home or workplace. The shopkeeper who gives directions may be busy, so Nam keeps his questions short and listens to the answer. He later remembers a conversation about an ordinary street more clearly than several famous sights. The story does not claim that one kind of transport always produces a better holiday. It suggests choosing a pace that allows attention, preparation and respect for the people who live at the destination.",
+          "vi": "Khi đi bộ, anh xin phép trước khi chụp người khác và theo biển báo quanh đất riêng. Nơi thú vị cũng là nhà hay nơi làm việc của ai đó. Người bán hàng chỉ đường có thể đang bận nên Nam hỏi ngắn gọn và lắng nghe. Sau này anh nhớ cuộc trò chuyện về con phố bình thường rõ hơn vài danh thắng. Truyện không khẳng định một loại phương tiện luôn tạo kỳ nghỉ tốt hơn; nó gợi ý chọn nhịp độ cho phép chú ý, chuẩn bị và tôn trọng người sống tại điểm đến."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why did Nam enjoy the train?",
+          "options": [
+            "He could watch the landscape.",
+            "It had no windows.",
+            "It was faster than a plane."
+          ],
+          "answer": "He could watch the landscape.",
+          "explanation": "Chuyến tàu cho Nam thời gian ngắm phong cảnh thay đổi."
+        },
+        {
+          "prompt": "Where does Nam stay?",
+          "options": [
+            "At a family guesthouse.",
+            "On an overnight plane.",
+            "In the train driver’s home."
+          ],
+          "answer": "At a family guesthouse.",
+          "explanation": "Đoạn hai nêu anh đặt chỗ tại nhà nghỉ gia đình."
+        },
+        {
+          "prompt": "Why does a relaxed journey still need preparation?",
+          "options": [
+            "Every local service operates all night.",
+            "A flexible plan has no practical limits.",
+            "Transport times and arrival requirements still apply."
+          ],
+          "answer": "Transport times and arrival requirements still apply.",
+          "explanation": "Anh vẫn phải kiểm tra chuyến xe cuối và giờ nhận khách của nơi nghỉ."
+        },
+        {
+          "prompt": "What does Nam do before photographing people?",
+          "options": [
+            "Hide all the signs about private land.",
+            "Ask permission.",
+            "Assume everyone wants a photograph."
+          ],
+          "answer": "Ask permission.",
+          "explanation": "Đoạn bổ sung nhấn mạnh xin phép và tôn trọng nơi ở, nơi làm của người khác."
+        },
+        {
+          "prompt": "What does the story suggest about travel pace?",
+          "options": [
+            "Choose a pace that allows attention and respect.",
+            "One transport type always guarantees a better holiday.",
+            "Famous sights must be avoided in every town."
+          ],
+          "answer": "Choose a pace that allows attention and respect.",
+          "explanation": "Kết luận khuyến khích nhịp phù hợp chứ không áp dụng một phương tiện hay lịch trình cho mọi người."
+        }
+      ],
+      "targetWordIds": [
+        "ef2-travel-train",
+        "lib-word-travel-ticket",
+        "lib-word-travel-journey",
+        "ef2-nature-mountain",
+        "lib-word-travel-destination",
+        "lib-word-travel-reservation",
+        "lib-word-travel-map",
+        "lib-word-tourism-route"
+      ],
+      "image": {
+        "assetId": "photo-travel-train",
+        "alt": "Một chuyến tàu minh họa lựa chọn đi lại của Nam.",
+        "kind": "context",
+        "caption": "Một chuyến tàu minh họa lựa chọn đi lại của Nam. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "credits": [
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "better-work",
+      "title": "Better work starts with better breaks",
+      "subtitle": "Nghỉ ngơi đúng lúc cũng là một kỹ năng.",
+      "level": "B2",
+      "topic": "Work & Study",
+      "kind": "Bài học",
+      "scene": "desk",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "When a deadline approaches, it is tempting to work without stopping. Yet a short pause can help you focus and notice mistakes. A sustainable schedule includes moments to step away, stretch, and return with a fresh perspective.",
+          "vi": "Khi hạn chót đến gần, ta dễ làm việc liên tục. Tuy nhiên, dừng ngắn có thể giúp tập trung và nhận ra lỗi. Lịch trình bền vững cần những lúc rời bàn, giãn cơ và trở lại với góc nhìn mới."
+        },
+        {
+          "en": "One team decided to take a break together each afternoon. They put their phones away and talked about something outside work. Over time, people felt more confident asking for feedback. They found it easier to collaborate on difficult tasks.",
+          "vi": "Một nhóm quyết định cùng nghỉ mỗi chiều. Họ cất điện thoại và trò chuyện ngoài công việc. Dần dần, mọi người tự tin xin phản hồi hơn. Họ thấy hợp tác trong nhiệm vụ khó trở nên dễ dàng hơn."
+        },
+        {
+          "en": "This story is an example, not scientific evidence. Different people need different routines. You can try a small change, keep notes, and discover what helps you make progress. The goal is a healthy balance between meaningful work and proper rest.",
+          "vi": "Đây là ví dụ minh họa, không phải bằng chứng khoa học. Mỗi người cần thói quen khác nhau. Bạn có thể thử thay đổi nhỏ, ghi chú và tìm điều giúp mình tiến bộ. Mục tiêu là cân bằng giữa công việc có ý nghĩa và nghỉ ngơi hợp lý."
+        },
+        {
+          "en": "In this fictional team, the first experiment lasts one working week. Members note what they were doing before a pause and whether returning to the task feels easier or harder afterward. They also record interruptions, urgent requests and other changes that might affect the day. A better afternoon cannot automatically be attributed to the break alone. Perhaps a difficult assignment ended or someone finally received the information needed to continue. Keeping these possibilities visible prevents a personal observation from being presented as strong scientific evidence.",
+          "vi": "Trong nhóm hư cấu này, lần thử đầu kéo dài một tuần làm việc. Thành viên ghi đang làm gì trước khi nghỉ và sau đó quay lại nhiệm vụ thấy dễ hay khó hơn. Họ còn ghi việc bị ngắt quãng, yêu cầu gấp và thay đổi khác ảnh hưởng ngày làm. Một buổi chiều tốt hơn không tự động là do nghỉ giải lao. Có thể bài việc khó vừa xong hoặc thông tin cần thiết cuối cùng đã tới. Giữ các khả năng này trong tầm nhìn tránh biến quan sát cá nhân thành bằng chứng khoa học mạnh."
+        },
+        {
+          "en": "The group discusses the notes without asking everyone to adopt an identical routine. A person working with customers may need a different arrangement from someone writing alone, and workplace safety requirements remain important. They agree to communicate clearly when stepping away so that shared responsibilities are covered. The experiment is useful if it helps them ask better questions about their working day. It does not establish a universal number or length of breaks. A sustainable plan needs to fit the task, the people involved and the conditions under which the work actually happens.",
+          "vi": "Nhóm trao đổi ghi chép mà không bắt mọi người có thói quen giống nhau. Người tiếp khách có thể cần cách sắp xếp khác người viết một mình, và yêu cầu an toàn công việc vẫn quan trọng. Họ thống nhất báo rõ khi rời vị trí để việc chung có người đảm nhận. Lần thử hữu ích nếu giúp đặt câu hỏi tốt hơn về ngày làm việc; nó không xác lập số lần hay thời lượng nghỉ cho tất cả. Kế hoạch bền vững phải phù hợp nhiệm vụ, con người và điều kiện làm việc thực tế."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the article recommend?",
+          "options": [
+            "Never stop working.",
+            "Try a routine and notice what helps.",
+            "Everyone must use the same schedule."
+          ],
+          "answer": "Try a routine and notice what helps.",
+          "explanation": "Tác giả khuyên thử thay đổi nhỏ và ghi nhận điều phù hợp với bản thân."
+        },
+        {
+          "prompt": "How long does the team’s first experiment last?",
+          "options": [
+            "One working week.",
+            "Exactly one year.",
+            "Only the last minute of every month."
+          ],
+          "answer": "One working week.",
+          "explanation": "Phần bổ sung nói lần thử đầu kéo dài một tuần làm việc."
+        },
+        {
+          "prompt": "Why record changes other than breaks?",
+          "options": [
+            "They prove that personal notes are always scientific experiments.",
+            "They remove every uncertainty automatically.",
+            "They may also explain how the working day feels."
+          ],
+          "answer": "They may also explain how the working day feels.",
+          "explanation": "Bài nêu bài việc kết thúc hoặc nhận thông tin mới cũng có thể khiến buổi chiều tốt hơn."
+        },
+        {
+          "prompt": "Must all team members follow an identical break routine?",
+          "options": [
+            "Yes, customer work and solitary writing are always identical.",
+            "No, tasks and working conditions can differ.",
+            "Yes, the story proves one schedule fits everyone."
+          ],
+          "answer": "No, tasks and working conditions can differ.",
+          "explanation": "Nhóm thừa nhận nhu cầu khác nhau giữa công việc tiếp khách và làm riêng."
+        },
+        {
+          "prompt": "What does the experiment fail to establish?",
+          "options": [
+            "A universal number or length of breaks.",
+            "That people can discuss their experience.",
+            "That shared responsibilities need coordination."
+          ],
+          "answer": "A universal number or length of breaks.",
+          "explanation": "Truyện chỉ minh họa cách thử và xem lại; không đưa kết luận khoa học về lịch nghỉ áp dụng toàn cầu."
+        }
+      ],
+      "targetWordIds": [
+        "lib-word-work-deadline",
+        "lib-word-wellbeing-focus",
+        "lib-word-wellbeing-schedule",
+        "lib-word-education-feedback",
+        "lib-word-academic-evidence",
+        "lib-word-wellbeing-routine"
+      ],
+      "image": {
+        "assetId": "photo-sport-stretch",
+        "alt": "Một động tác giãn người minh họa việc tạm đổi tư thế khi nghỉ.",
+        "kind": "context",
+        "caption": "Một động tác giãn người minh họa việc tạm đổi tư thế khi nghỉ. Ảnh ngữ cảnh, không phải ảnh các nhân vật hay sự kiện hư cấu trong bài."
+      },
+      "credits": [
+        "englishflow-legacy-adaptation-20261204"
+      ],
+      "editorial": {
+        "version": 2,
+        "author": "EnglishFlow (AI-assisted bilingual adaptation and comprehension exercises)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "review": "editorial",
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ],
+  "credits": [
+    {
+      "id": "open-solar-system-source",
+      "title": "NASA: Planets",
+      "provider": "NASA",
+      "url": "https://science.nasa.gov/solar-system/planets/",
+      "author": "NASA Science",
+      "license": "NASA factual reference; EnglishFlow adaptation CC BY 4.0",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "EnglishFlow bilingual teaching adaptation, simplified language and original comprehension questions. No source photos, logos or third-party media reused.",
+      "retrieved": "2026-10-25",
+      "sha256": "2df4bcd193108324683d38a7878991b63e9211009154cee9f2e211e7a0f06724"
+    },
+    {
+      "id": "open-moon-source",
+      "title": "NASA: Moon facts",
+      "provider": "NASA",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "author": "NASA Science",
+      "license": "NASA factual reference; EnglishFlow adaptation CC BY 4.0",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "EnglishFlow bilingual teaching adaptation, simplified language and original comprehension questions. No source photos, logos or third-party media reused.",
+      "retrieved": "2026-10-25",
+      "sha256": "7b9f06a1f11517d5828f0f915c1ac35dea26fe6ea3d4023d021537b1ded2401c"
+    },
+    {
+      "id": "open-library-source",
+      "title": "Library",
+      "provider": "Wikimedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381080335",
+      "author": "Wikipedia contributors",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "EnglishFlow bilingual teaching adaptation, simplified language and original comprehension questions. No source photos, logos or third-party media reused.",
+      "retrieved": "2026-10-25",
+      "sha256": "1e6041b995d95cc45ef8c3f30f9c0e3f7561113af596507a87074d1f6b814413"
+    },
+    {
+      "id": "open-bicycle-source",
+      "title": "Bicycle",
+      "provider": "Wikimedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1375091239",
+      "author": "Wikipedia contributors",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "EnglishFlow bilingual teaching adaptation, simplified language and original comprehension questions. No source photos, logos or third-party media reused.",
+      "retrieved": "2026-10-25",
+      "sha256": "7e096e16b40d2765ee88c11d395dc2ec1918d52702975e68b0d4080c94716cec"
+    },
+    {
+      "id": "open-recycling-source",
+      "title": "Recycling",
+      "provider": "Wikimedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1377663150",
+      "author": "Wikipedia contributors",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "EnglishFlow bilingual teaching adaptation, simplified language and original comprehension questions. No source photos, logos or third-party media reused.",
+      "retrieved": "2026-10-25",
+      "sha256": "e8d7e4fef95ec7a9c6706456645bb3daac3e5b04e488b38a3ac435ad7deb73fa"
+    },
+    {
+      "id": "open-volunteering-source",
+      "title": "Volunteering",
+      "provider": "Wikimedia",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380485084",
+      "author": "Wikipedia contributors",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "EnglishFlow bilingual teaching adaptation, simplified language and original comprehension questions. No source photos, logos or third-party media reused.",
+      "retrieved": "2026-10-25",
+      "sha256": "9dfc730c23b25adcd78ceab684d7ae6dc1034226e5a0ae618e942c2949114169"
+    },
+    {
+      "id": "englishflow-curriculum-1-7",
+      "title": "EnglishFlow: mở rộng thư viện A2–B2",
+      "provider": "EnglishFlow",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "EnglishFlow",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Original bilingual practice sentences, fictional readings, prompts, models, dialogues and grammar exercises; not news reports or official exam materials.",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "id": "englishflow-legacy-adaptation-20261204",
+      "title": "EnglishFlow: expanded bilingual reading lessons",
+      "provider": "EnglishFlow",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "EnglishFlow (AI-assisted bilingual authoring)",
+      "license": "Original additions CC BY 4.0; Wikipedia-based adaptations CC BY-SA 4.0 as separately attributed",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Existing lesson IDs and original attribution retained. Added English teaching prose, full Vietnamese translations, comprehension questions and contextual photograph references. Fictional scenarios remain fictional. No claim of teacher certification.",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

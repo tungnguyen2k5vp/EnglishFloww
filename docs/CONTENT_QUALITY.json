@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-05",
+  "photoPolicy": "Per user instruction on 5 December, photos are optional for new vocabulary; existing reviewed photos retained and users can add their own.",
+  "targets": {
+    "packs": 60,
+    "memberships": 3000,
+    "uniqueSenses": 2500,
+    "articles": 100,
+    "longListening": 60,
+    "humanRecordings": 20,
+    "videos": 20,
+    "grammar": 80,
+    "distinctQuestions": 1500
+  },
+  "actual": {
+    "packs": 60,
+    "memberships": 1860,
+    "uniqueSenses": 1589,
+    "photographedSenses": 498,
+    "fullyPhotographedPacks": 9,
+    "qualifiedPacksOfAtLeastFifty": 30,
+    "qualifiedMemberships": 1500,
+    "uniqueCuratedSenses": 1386,
+    "examPacks": {
+      "TOEIC": {
+        "A2": 3,
+        "B1": 3,
+        "B2": 3
+      },
+      "IELTS": {
+        "A2": 3,
+        "B1": 3,
+        "B2": 3
+      }
+    },
+    "articles": 100,
+    "longListening": 60,
+    "qualifiedArticles": 100,
+    "qualifiedLongListening": 60,
+    "verifiedNewSyntheticLessons": 40,
+    "verifiedNewHumanLessons": 20,
+    "shortSentenceRecordings": 35,
+    "videos": 21,
+    "qualifiedRealVideos": 20,
+    "grammar": 80,
+    "grammarWithTenQuestions": 80,
+    "distinctLessonQuestions": 1429,
+    "contextualVocabularyQuestions": 1386,
+    "distinctQuestions": 2815
+  },
+  "notes": [
+    "Old packs are counted separately from the new photographed batches; most legacy senses still lack photographs.",
+    "A1–B2 are EnglishFlow editorial estimates, not CEFR certification.",
+    "Synthetic audio uses measured PCM boundaries. Human recordings have verified provenance and editorial transcript comparison; paragraph timestamps remain ASR estimates, not a manual listening audit.",
+    "Identical reading/listening question stems with the same answer count once."
+  ]
+}

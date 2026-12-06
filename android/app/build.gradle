@@ -1,4 +1,10 @@
 plugins { id 'com.android.application' }
+tasks.register('syncWebAssets', Sync) {
+    from '../../dist'
+    into layout.buildDirectory.dir('web-assets')
+    exclude 'optional-media/**'
+}
+tasks.named('preBuild').configure { dependsOn 'syncWebAssets' }
 android {
     namespace 'com.englishflow.mobile'
     compileSdk 36
@@ -6,9 +12,9 @@ android {
         applicationId 'com.englishflow.mobile'
         minSdk 28
         targetSdk 36
-        versionCode 8
-        versionName '1.7.0'
+        versionCode 13
+        versionName '1.9.0-beta.4'
     }
-    sourceSets.main.assets.srcDirs = ['../../dist', 'src/main/assets']
+    sourceSets.main.assets.srcDirs = [layout.buildDirectory.dir('web-assets'), 'src/main/assets']
 }
 dependencies { implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.23.2' }

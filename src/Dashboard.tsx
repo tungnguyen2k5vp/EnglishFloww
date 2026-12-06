@@ -120,7 +120,7 @@ export function Dashboard({
                 {stats.learned}
                 <small> từ</small>
               </strong>
-              <span>Từ đã ôn thành công</span>
+              <span>Từ đã bắt đầu học</span>
             </div>
           </div>
           <div>
@@ -442,8 +442,8 @@ export function Progress({ navigate }: { navigate: Navigate }) {
             Icon: BookOpen,
           },
           {
-            label: "Chính xác khi ôn",
-            value: `${stats.accuracy}%`,
+            label: "Đúng lần đầu",
+            value: stats.firstRate === null ? "Chưa đánh giá" : `${stats.firstRate}%`,
             Icon: Target,
           },
           { label: "Ngày liên tiếp", value: stats.streak, Icon: Flame },

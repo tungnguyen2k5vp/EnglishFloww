@@ -3,6 +3,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { words } from '../src/data.ts';
+import { defaultVocabSettings } from "../src/vocabulary-library.ts";
 import { initialState } from '../src/domain.ts';
 
 const serial = process.env.ANDROID_TEST_SERIAL;
@@ -97,9 +98,9 @@ try {
   pass('UK/US playback uses explicit accents; unavailable Android voice is visible and playback stops on navigation');
 
   current = await data();
-  learningId = ids.find(id => !current.saved[id] || current.saved[id].repetitions === 0);
+  learningId = ids.find(id => !current.saved[id] || current.saved[id].phase === 'NEW');
   if (!learningId) throw Error('All five user words already learned; use a separate QA device for scheduling test');
-  const config = { fresh: { limit: 1, writing: 1, listening: 1, word: 1, meaning: 1 }, review: { limit: 1, writing: 1, listening: 1, word: 1, meaning: 1 }, firstWriting: true, autoAudio: false, random: false, context: true };
+  const config = { ...defaultVocabSettings(), fresh: { limit: 1, writing: 1, listening: 1, word: 1, meaning: 1 }, review: { limit: 1, writing: 1, listening: 1, word: 1, meaning: 1 }, firstWriting: true, autoAudio: false, random: false, context: true };
   current.vocabulary = { settings: config };
   await put(current); await page.reload(); await route('learn/' + createdId); await click('Bắt đầu học');
   while (await page.locator('.picker-card').count()) {
@@ -114,22 +115,23 @@ try {
     const word = [...words, ...s.customWords].find(w => w.id === task.wordId);
     modes.add(task.mode);
     if (!session.checked) {
-      if (['copy', 'writing', 'context'].includes(task.mode)) await page.getByRole('textbox', { name: 'Câu trả lời', exact: true }).fill(word.term.toUpperCase());
+      if (['copy','writing','context','dictation'].includes(task.mode)) await page.getByRole('textbox', { name: 'Câu trả lời', exact: true }).fill((task.solution ?? word.term).toUpperCase());
       else await page.getByRole('button', { name: task.mode === 'meaning' ? word.meaning : word.term, exact: true }).click();
-      await click('Kiểm tra'); await expect(page.locator('.study-feedback')).toContainText('Chính xác');
+      await click('Kiểm tra'); await expect(page.locator('.study-feedback')).toContainText(task.mode === 'copy' ? 'Đã xem và làm quen' : 'Chính xác');
       if (!restart) {
         if (physical) { await browser.close(); adb('shell', 'am', 'force-stop', 'com.englishflow.mobile'); await connect(); await route('learn/' + createdId); }
         else await page.reload();
-        await expect(page.locator('.study-feedback')).toContainText('Chính xác'); restart = true;
+        await expect(page.locator('.study-feedback')).toContainText(task.mode === 'copy' ? 'Đã xem và làm quen' : 'Chính xác'); restart = true;
       }
     }
     await click('Tiếp tục');
   }
   await expect(page.locator('.study-results')).toBeVisible();
-  expect([...modes]).toEqual(expect.arrayContaining(['copy', 'meaning', 'word', 'listening', 'writing']));
-  expect((await data()).saved[learningId].repetitions).toBe(1);
+  expect([...modes]).toEqual(expect.arrayContaining(['copy','meaning','writing']));
+  expect((await data()).saved[learningId].phase).toBe('LEARNING');
+  expect((await data()).saved[learningId].repetitions).toBe(0);
   await screenshot('learned-source-word');
-  pass('Source word completes writing/meaning/word/listening/context; checked answer survives cold restart and schedules once');
+  pass('Source word completes copy, recognition and active recall; checked answer survives cold restart and schedules once');
 
   current = await data(); current.saved[learningId].due = 0; delete current.vocabulary.session;
   await put(current); await page.reload(); await route('review/' + createdId); await click('Bắt đầu học');
@@ -141,9 +143,10 @@ try {
     await click('Kiểm tra'); await click('Tiếp tục');
   }
   await expect(page.locator('.study-results')).toBeVisible();
-  expect((await data()).saved[learningId].repetitions).toBe(2);
+  expect((await data()).saved[learningId].phase).toBe('REVIEW');
+  expect((await data()).saved[learningId].repetitions).toBe(1);
   expect((await data()).events.filter(e => e.kind === 'review' && e.target === learningId).length - baseline.events.filter(e => e.kind === 'review' && e.target === learningId).length).toBe(2);
-  pass('Due review of the imported word advances to level 2 with exactly one event per completed learning/review session');
+  pass('Due review of the imported word graduates from the learning step with exactly one event per completed learning/review session');
 
   await route('dictionary');
   await page.getByRole('textbox', { name: 'Tìm từ điển' }).fill('transition');

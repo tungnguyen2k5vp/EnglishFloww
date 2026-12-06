@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "starter-2026-12",
+      "version": 2,
+      "fingerprint": "35d828a017f2cfdadeec235db46ee165aab1bfda2f98f124b0aeeb1ba174c7e4",
+      "title": "EnglishFlow · Ảnh và audio khởi đầu",
+      "file": "EnglishFlow-Starter-v2.efpack",
+      "files": 103,
+      "bytes": 6315426
+    },
+    {
+      "id": "englishflow-next",
+      "version": 2,
+      "fingerprint": "04cbe5e06d12c0f04849513ef09a0e95cd4726eae7cd0e9a28ef69497671664c",
+      "title": "EnglishFlow · Gia đình, trang phục, động vật, thể thao và bếp",
+      "file": "EnglishFlow-next-v2.efpack",
+      "files": 100,
+      "bytes": 4286417
+    },
+    {
+      "id": "englishflow-z-expansion",
+      "version": 2,
+      "fingerprint": "f30c6cd1babb74fc84a1e4145e8332c202f07248655ca6301b1f67aec41c0bfc",
+      "title": "EnglishFlow · z-expansion",
+      "file": "EnglishFlow-z-expansion-v2.efpack",
+      "files": 240,
+      "bytes": 11492214
+    },
+    {
+      "id": "englishflow-zz-literary",
+      "version": 2,
+      "fingerprint": "1ab983340c1039b01204b9b2534e627b4284c3345164c59bfe3d90515ca7a175",
+      "title": "EnglishFlow · zz-literary",
+      "file": "EnglishFlow-zz-literary-v2.efpack",
+      "files": 9,
+      "bytes": 383402
+    },
+    {
+      "id": "englishflow-zzz-health-tech-money",
+      "version": 1,
+      "fingerprint": "668f023257df0be72083806f965dc8202f81d71d5efbbe96dc5f86cd49153109",
+      "title": "EnglishFlow · zzz-health-tech-money",
+      "file": "EnglishFlow-zzz-health-tech-money-v1.efpack",
+      "files": 50,
+      "bytes": 1625186
+    },
+    {
+      "id": "englishflow-video-1",
+      "version": 2,
+      "fingerprint": "65d06209bb412ec14e920e57cd3520af06766abf4574a4278fcacbb4d48ddbee",
+      "title": "EnglishFlow · video-1",
+      "file": "EnglishFlow-video-1-v2.efpack",
+      "files": 20,
+      "bytes": 60484704
+    },
+    {
+      "id": "englishflow-video-2",
+      "version": 2,
+      "fingerprint": "c847dae38775bb25a04bd19efbd0e6737a8f849dbbb53f84e7e9fb76967d2557",
+      "title": "EnglishFlow · video-2",
+      "file": "EnglishFlow-video-2-v2.efpack",
+      "files": 20,
+      "bytes": 65854819
+    },
+    {
+      "id": "englishflow-authored-1",
+      "version": 2,
+      "fingerprint": "b439b5595a7747ab6a69fbaee9e4685c62d86cffaba0ff97aab060c644fb381b",
+      "title": "EnglishFlow · authored-1",
+      "file": "EnglishFlow-authored-1-v2.efpack",
+      "files": 20,
+      "bytes": 16113529
+    },
+    {
+      "id": "englishflow-authored-2",
+      "version": 2,
+      "fingerprint": "303165c234fdbfc2f02209406b778e5ff3527cf6371dc154a0de4e268ce08d99",
+      "title": "EnglishFlow · authored-2",
+      "file": "EnglishFlow-authored-2-v2.efpack",
+      "files": 17,
+      "bytes": 14392500
+    },
+    {
+      "id": "englishflow-classic-stories-1",
+      "version": 2,
+      "fingerprint": "d331b440dc831aec60940fbc854ef9a5e5db87158194437e689dc5ba02ce4f8f",
+      "title": "EnglishFlow · classic-stories-1",
+      "file": "EnglishFlow-classic-stories-1-v2.efpack",
+      "files": 20,
+      "bytes": 22225640
+    }
+  ]
+}

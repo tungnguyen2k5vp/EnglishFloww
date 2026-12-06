@@ -35,13 +35,16 @@ try {
   await page.getByRole('button', { name: 'Lưu từ để ôn tập', exact: true }).click();
   await page.getByRole('button', { name: 'Đóng từ điển' }).click();
   await page.getByRole('link', { name: 'Từ vựng', exact: true }).click();
+  await expect(page.locator('.phone-due')).toContainText('0 từ');
+  await page.evaluate(() => {const key='englishflow.v1',s=JSON.parse(localStorage.getItem(key)); Object.assign(s.saved.habit,{phase:'REVIEW',due:0,repetitions:1,interval:1});localStorage.setItem(key,JSON.stringify(s));});
+  await page.reload();
   await expect(page.locator('.phone-due')).toContainText('1 từ');
   await page.getByRole('button', { name: 'Ôn tập ngay', exact: true }).click();
   await expect(page.locator('.study-start')).toContainText('1 từ đến hạn');
   await page.getByRole('button', { name: 'Bắt đầu học', exact: true }).click();
   await expect(page.locator('.phone-tabs')).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Kiểm tra', exact: true })).toBeDisabled();
-  await page.getByRole('button', { name: 'thói quen', exact: true }).click();
+  await page.getByRole('textbox', {name:'Câu trả lời'}).fill('habit');
   await page.getByRole('button', { name: 'Kiểm tra', exact: true }).click();
   await expect(page.locator('.study-feedback')).toContainText('Chính xác');
   await page.getByRole('button', { name: 'Thoát bài học', exact: true }).click();
@@ -191,7 +194,7 @@ try {
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await page.getByRole('checkbox', { name: 'Chế độ ban đêm' }).uncheck();
   await page.getByRole('button', { name: 'Thông tin ứng dụng', exact: true }).click();
-  await expect(page.getByRole('heading', { name: 'EnglishFlow 1.7.0' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'EnglishFlow 1.8.0' })).toBeVisible();
   await go('notifications');
   await expect(page.getByRole('heading', { name: 'Chưa có thông báo mới' })).toBeVisible();
   pass('Profile lower settings, persistent theme, app information and notification state');
@@ -219,7 +222,7 @@ try {
   }
   pass('40 route variants × 3 viewport widths, including loaded long grammar/books, without horizontal overflow');
   expect(errors).toEqual([]);
-  await writeFile('test-results/mobile/browser-results.json', JSON.stringify({ build: '1.7.0 (8)', checks, errors }, null, 2));
+  await writeFile('test-results/mobile/browser-results.json', JSON.stringify({ build: '1.8.0 (9)', checks, errors }, null, 2));
 } catch (error) { await page.screenshot({ path: 'test-results/mobile/failure.png', fullPage: true }); console.error(error.stack); process.exitCode = 1; }
 finally { await browser.close(); }
 

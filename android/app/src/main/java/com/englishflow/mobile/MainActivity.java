@@ -9,6 +9,7 @@ import android.media.MediaPlayer;
 import android.media.MediaRecorder;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.DocumentsContract;
 import android.speech.tts.TextToSpeech;
 import android.view.View;
 import android.view.WindowInsets;
@@ -28,6 +29,9 @@ public final class MainActivity extends Activity {
     private volatile boolean speechReady;
     private ValueCallback<Uri[]> fileCallback;
     private byte[] exportBytes;
+    private File exportFile;
+    private String exportFileName;
+    private boolean binaryFinishing;
     private MediaRecorder recorder;
     private MediaPlayer player;
     private AudioManager audioManager;
@@ -82,18 +86,32 @@ public final class MainActivity extends Activity {
                 if (path == null || path.contains("..") || path.contains("\\")) return blocked();
                 if (path.equals("/")) path = "/mobile.html";
                 try {
-                    byte[] bytes;
-                    try (InputStream input = getAssets().open(path.substring(1)); ByteArrayOutputStream buffer = new ByteArrayOutputStream()) {
-                        byte[] chunk = new byte[16384];
-                        int read;
-                        while ((read = input.read(chunk)) != -1) buffer.write(chunk, 0, read);
-                        bytes = buffer.toByteArray();
-                    }
+                    InputStream input = getAssets().open(path.substring(1));
+                    long size = input.available(), start = 0, end = size - 1;
+                    String range = request.getRequestHeaders().get("Range");
+                    if (range == null) range = request.getRequestHeaders().get("range");
                     Map<String,String> headers = new HashMap<>();
                     headers.put("Content-Security-Policy", "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'");
                     headers.put("X-Content-Type-Options", "nosniff");
-                    headers.put("Content-Length", String.valueOf(bytes.length));
-                    return new WebResourceResponse(mime(path), "UTF-8", 200, "OK", headers, new ByteArrayInputStream(bytes));
+                    headers.put("Accept-Ranges", "bytes");
+                    if (range != null) {
+                        java.util.regex.Matcher match = java.util.regex.Pattern.compile("bytes=([0-9]*)-([0-9]*)").matcher(range);
+                        try {
+                            if (!match.matches() || match.group(1).isEmpty() && match.group(2).isEmpty()) throw new NumberFormatException();
+                            start = match.group(1).isEmpty() ? Math.max(0,size-Long.parseLong(match.group(2))) : Long.parseLong(match.group(1));
+                            end = !match.group(1).isEmpty() && !match.group(2).isEmpty() ? Math.min(size-1,Long.parseLong(match.group(2))) : size-1;
+                            if (start < 0 || start >= size || end < start) throw new NumberFormatException();
+                        } catch (NumberFormatException e) {
+                            input.close();
+                            headers.put("Content-Range", "bytes */" + size);
+                            return new WebResourceResponse(mime(path), null, 416, "Range Not Satisfiable", headers, new ByteArrayInputStream(new byte[0]));
+                        }
+                    }
+                    long length = Math.max(0,end-start+1);
+                    headers.put("Content-Length", String.valueOf(length));
+                    if (range != null) headers.put("Content-Range", "bytes " + start + "-" + end + "/" + size);
+                    // Android WebView applies Range to this stream itself; pre-skipping would apply it twice.
+                    return new WebResourceResponse(mime(path), null, range == null ? 200 : 206, range == null ? "OK" : "Partial Content", headers, range == null ? input : untilEnd(input,end+1));
                 } catch (IOException e) { return blocked(); }
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
@@ -111,6 +129,12 @@ public final class MainActivity extends Activity {
                 if (fileCallback != null) fileCallback.onReceiveValue(null);
                 fileCallback = callback;
                 Intent pick = new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("*/*").addCategory(Intent.CATEGORY_OPENABLE);
+                for (String accept : params.getAcceptTypes()) {
+                    if (accept.contains(".efpack") || accept.contains("application/octet-stream")) {
+                        pick.putExtra(DocumentsContract.EXTRA_INITIAL_URI, Uri.parse("content://com.android.externalstorage.documents/document/primary%3ADownload"));
+                        break;
+                    }
+                }
                 try { startActivityForResult(pick, 10); }
                 catch (android.content.ActivityNotFoundException e) { fileCallback.onReceiveValue(null); fileCallback = null; toast("Không mở được trình chọn tệp."); }
                 return true;
@@ -133,6 +157,16 @@ public final class MainActivity extends Activity {
 
     private WebResourceResponse blocked() {
         return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found", Collections.emptyMap(), new ByteArrayInputStream(new byte[0]));
+    }
+    // WebView skips the range start; this stream enforces only its inclusive end.
+    private static InputStream untilEnd(InputStream input,long length) {
+        return new FilterInputStream(input) {
+            private long remaining=length;
+            @Override public int read() throws IOException {if(remaining<=0)return -1;int n=in.read();if(n!=-1)remaining--;return n;}
+            @Override public int read(byte[] data,int offset,int count) throws IOException {if(remaining<=0)return -1;int n=in.read(data,offset,(int)Math.min(count,remaining));if(n>0)remaining-=n;return n;}
+            @Override public long skip(long count) throws IOException {long n=in.skip(Math.min(count,remaining));remaining-=n;return n;}
+            @Override public int available() throws IOException {return (int)Math.min(in.available(),remaining);}
+        };
     }
     private static String mime(String path) {
         if (path.endsWith(".html")) return "text/html";
@@ -218,12 +252,23 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public String readState() {
             return getSharedPreferences("englishflow", MODE_PRIVATE).getString("studyState", "");
         }
+        @JavascriptInterface public String readDraft() {
+            return getSharedPreferences("vocabularyDraft", MODE_PRIVATE).getString("answer", "");
+        }
+        @JavascriptInterface public boolean saveDraft(String json) {
+            if (json == null || json.length() > 4000) return false;
+            return getSharedPreferences("vocabularyDraft", MODE_PRIVATE).edit().putString("answer", json).commit();
+        }
         @JavascriptInterface public boolean saveState(String json) {
             if (json == null || json.length() > 8_000_000) return false;
             try {
                 if (new org.json.JSONObject(json).optInt("version") != 1) return false;
                 // commit() finishes the private disk write before JavaScript publishes the new state.
-                return getSharedPreferences("englishflow", MODE_PRIVATE).edit().putString("studyState", json).commit();
+                android.content.SharedPreferences prefs=getSharedPreferences("englishflow",MODE_PRIVATE);
+                android.content.SharedPreferences.Editor edit=prefs.edit();
+                String prior=prefs.getString("studyState","");
+                if(!prior.isEmpty()&&!prefs.contains("beforeLearningV1")&&!new org.json.JSONObject(prior).has("learningVersion"))edit.putString("beforeLearningV1",prior);
+                return edit.putString("studyState",json).commit();
             } catch (org.json.JSONException | RuntimeException e) { return false; }
         }
         @JavascriptInterface public boolean speak(String text) {
@@ -273,10 +318,23 @@ public final class MainActivity extends Activity {
                 } catch (IOException | RuntimeException e) { MainActivity.this.stopAudio(); audioEvent("error", "Không phát được bản ghi. Hãy ghi lại."); }
             });
         }
+        @JavascriptInterface public synchronized boolean beginBinary(String name) {
+            if(name==null||!name.matches("[a-zA-Z0-9._-]{1,100}\\.efpack")||exportFile!=null||exportBytes!=null)return false;
+            try{exportFile=File.createTempFile("ef-export-",".efpack",getCacheDir());exportFileName=name;binaryFinishing=false;return true;}catch(IOException e){return false;}
+        }
+        @JavascriptInterface public synchronized boolean writeBinary(String encoded) {
+            if(exportFile==null||binaryFinishing||encoded==null||encoded.length()>50000)return false;
+            try{byte[] chunk=android.util.Base64.decode(encoded,android.util.Base64.NO_WRAP);if(exportFile.length()+chunk.length>202_000_000)return false;try(FileOutputStream out=new FileOutputStream(exportFile,true)){out.write(chunk);}return true;}catch(IOException|IllegalArgumentException e){return false;}
+        }
+        @JavascriptInterface public synchronized boolean finishBinary() {
+            if(exportFile==null||binaryFinishing)return false;binaryFinishing=true;
+            runOnUiThread(()->{try{startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).setType("application/octet-stream").addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_TITLE,exportFileName),11);}catch(android.content.ActivityNotFoundException e){if(exportFile!=null)exportFile.delete();exportFile=null;binaryFinishing=false;toast("Không mở được trình lưu tệp.");}});return true;
+        }
+        @JavascriptInterface public synchronized void cancelBinary() {if(!binaryFinishing&&exportFile!=null){exportFile.delete();exportFile=null;}}
         @JavascriptInterface public boolean download(String name, String text) {
             if (name == null || text == null || !name.matches("[a-zA-Z0-9._-]{1,100}") || text.length() > 8_000_000) return false;
             runOnUiThread(() -> {
-                if (exportBytes != null) { toast("Hãy lưu hoặc hủy tệp đang xuất trước."); return; }
+                if (exportBytes != null || exportFile != null) { toast("Hãy lưu hoặc hủy tệp đang xuất trước."); return; }
                 exportBytes = text.getBytes(StandardCharsets.UTF_8);
                 String mime = name.endsWith(".csv") ? "text/csv" : name.endsWith(".txt") ? "text/plain" : "application/json";
                 Intent save = new Intent(Intent.ACTION_CREATE_DOCUMENT).setType(mime).addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_TITLE, name);
@@ -312,14 +370,18 @@ public final class MainActivity extends Activity {
         }
         if (request == 11) {
             byte[] bytes = exportBytes;
+            File file = exportFile;
             exportBytes = null;
-            if (result == RESULT_OK && data != null && data.getData() != null && bytes != null) {
+            exportFile = null;
+            binaryFinishing = false;
+            if (result == RESULT_OK && data != null && data.getData() != null && (bytes != null || file != null)) {
                 try (OutputStream output = getContentResolver().openOutputStream(data.getData(), "wt")) {
                     if (output == null) throw new IOException("No output stream");
-                    output.write(bytes);
+                    if(file!=null){try(InputStream input=new FileInputStream(file)){byte[] chunk=new byte[32768];int n;while((n=input.read(chunk))!=-1)output.write(chunk,0,n);}}else output.write(bytes);
                     toast("Đã lưu tệp.");
                 } catch (IOException e) { toast("Không lưu được tệp. Dữ liệu trong ứng dụng vẫn được giữ."); }
             }
+            if(file!=null)file.delete();
         }
     }
     @Override public void onBackPressed() {

@@ -1,0 +1,55 @@
+{
+  "lit-king": {
+    "article": "Charles III",
+    "approved": true,
+    "note": "Viewed the downloaded portrait: a real photograph of King Charles III, identified by Commons file metadata. Context image illustrates a person holding the title king; not a portrait of any literary king.",
+    "sha256": "1371e5e518502270e3f26d8c65a4070196ed2609ec34b537b907776271df75b7"
+  },
+  "lit-army": {
+    "article": "Army",
+    "approved": true,
+    "note": "Viewed the downloaded photograph: a formation of uniformed United States Army soldiers marching. Commons documents the 250th Army Birthday Parade, 14 June 2025; literal army sense.",
+    "sha256": "0d5415cf26adaf0bbcfb99cb73458381a51be6288a011072a5c8ce951d08552a"
+  },
+  "lit-soldier": {
+    "article": "Soldier",
+    "approved": true,
+    "note": "Viewed the downloaded photograph: real uniformed soldiers with military equipment during reconnaissance in Baghdad, documented in Commons metadata. Literal military-service person sense, not a toy or illustration.",
+    "sha256": "5b1dd1da52fc49b21f46db8036efbda93141484460d24ccd537f748f0dce8acd"
+  },
+  "lit-water": {
+    "article": "Drinking water",
+    "approved": true,
+    "note": "Viewed the downloaded photograph: a clear stream of liquid water visibly flowing from a tap. Literal water sense; Commons documents village water supply in West Lombok.",
+    "sha256": "bc7a96ca13fe662aac034e95fbd93e48cb64e94d709d5d6684f630e2e8aa2c77"
+  },
+  "lit-letter": {
+    "replaceQuery": "handwritten letter correspondence paper -painting -art -illustration -drawing",
+    "searchLimit": 20,
+    "approved": true,
+    "note": "Viewed the downloaded document photograph: a real handwritten letter with date, salutation Dear Mr. Schober and a signature. Commons identifies Donald DeLue correspondence, 21 April 1972. Literal written-message sense, not an alphabet letter; rejected the earlier painting.",
+    "sha256": "e21cb3221d4a1ce975951501cc01d2cf16a2a74614f54c34ccda883411c15f95"
+  },
+  "lit-hatchet": {
+    "replaceQuery": "hatchet tool wooden handle -catalog -illustration -drawing",
+    "searchLimit": 20,
+    "approved": true,
+    "note": "Viewed the downloaded object photograph: a small iron axe head on a short wooden handle, isolated on a blue background. Commons documents a traditional Samarkand wood-chopping tool; literal short-handled axe sense. Rejected the earlier illustrated tool catalog.",
+    "sha256": "05d40a1a84adc45bcc1edae71f46c73aa1073b48647a04619a84b5a41ea732cf"
+  },
+  "lit-ground": {
+    "approved": true,
+    "note": "Viewed the downloaded photograph: cracked dry earth visibly forms the ground beneath young crops. Literal earth-surface sense, not electrical ground or coffee grounds.",
+    "sha256": "d126ca0f851289e1c3168d18669e7495fe48bf7607b4f00f997d23c54a1d69c3"
+  },
+  "lit-sun": {
+    "approved": true,
+    "note": "Viewed the downloaded photograph: the bright solar disk is visible just above the desert horizon. Literal sun sense; Commons identifies a real sunset photograph in Namibia.",
+    "sha256": "fa45ef67971b491f20607ec19d439e6dd60cf89cadff47168e5af025a4b2dd3c"
+  },
+  "lit-ear": {
+    "approved": true,
+    "note": "Viewed the downloaded photograph: a real Asian elephant with its ears visible beside the head and raised trunk. Literal animal hearing-organ sense used in the elephant story; not ear of grain.",
+    "sha256": "95ba4d4eb72c6e23508e5d25fd7906fa2e74016007ec5f73713d0c2d34cb079b"
+  }
+}

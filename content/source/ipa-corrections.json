@@ -1,0 +1,140 @@
+{
+  "delayed": {
+    "ipa": "/dəˈleɪd/",
+    "source": "https://en.wiktionary.org/w/index.php?title=delayed&oldid=93524571",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English pronunciation section, adjective and past participle. Replaces generated upstream IPA /dɪˈleɪəd/."
+  },
+  "concentrate": {
+    "ipa": "/ˈkɒn.sən.tɹeɪt/",
+    "source": "https://en.wiktionary.org/wiki/concentrate#English",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English verb, UK IPA. Upstream rows were incorrectly tagged adjective."
+  },
+  "twins": {
+    "ipa": "/twɪnz/",
+    "source": "https://en.wiktionary.org/w/index.php?title=twins&oldid=81954021",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun plural; upstream only retained verb sense."
+  },
+  "socks": {
+    "ipa": "/sɒks/",
+    "source": "https://en.wiktionary.org/w/index.php?title=socks&oldid=79840639",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun plural, RP; upstream only retained verb sense."
+  },
+  "photo": {
+    "ipa": "/ˈfəʊ̯.təʊ̯/",
+    "source": "https://en.wiktionary.org/w/index.php?title=photo&oldid=95705097",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun; upstream incorrectly tagged its sole row verb."
+  },
+  "blender": {
+    "ipa": "/ˈblɛn.də/",
+    "pronunciations": [
+      {
+        "ipa": "/ˈblɛn.də/",
+        "region": "BrE"
+      },
+      {
+        "ipa": "/ˈblɛn.dɚ/",
+        "region": "AmE"
+      }
+    ],
+    "source": "https://en.wiktionary.org/w/index.php?title=blender&oldid=95529953",
+    "retrievedOn": "2026-12-04",
+    "license": "CC BY-SA 4.0",
+    "note": "English noun, kitchen appliance; absent upstream."
+  },
+  "watermelon": {
+    "ipa": "/ˈwɔːtəˌmɛlən/",
+    "source": "https://en.wiktionary.org/w/index.php?oldid=95800345&title=watermelon",
+    "pronunciations": [
+      {
+        "region": "UK",
+        "ipa": "/ˈwɔːtəˌmɛlən/"
+      },
+      {
+        "region": "US",
+        "ipa": "/ˈwɑtəɹˌmɛlən/"
+      }
+    ]
+  },
+  "bathtub": {
+    "ipa": "/ˈbɑːθtʌb/",
+    "source": "https://en.wiktionary.org/w/index.php?oldid=91551747&title=bathtub"
+  },
+  "shoelace": {
+    "ipa": "/ˈʃuːˌleɪs/",
+    "source": "https://en.wiktionary.org/w/index.php?oldid=91672746&title=shoelace"
+  },
+  "sunglasses": {
+    "ipa": "/ˈsʌŋˌɡlɑːsɪz/",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/sunglasses",
+    "sourceName": "Cambridge pronunciation verification",
+    "note": "Pronunciation fact checked against Cambridge entry. EnglishFlow definitions and examples are original; no dictionary definitions copied."
+  },
+  "stove": {
+    "ipa": "/stəʊv/",
+    "source": "https://en.wiktionary.org/w/index.php?title=stove&oldid=93725129",
+    "sourceName": "Wiktionary (entry checked)",
+    "note": "Pronunciation fact verified only. EnglishFlow definition and bilingual examples are original, not copied from the verification source."
+  },
+  "chopping board": {
+    "ipa": "/ˈtʃɒpɪŋ ˌbɔːd/",
+    "source": "https://assets.cambridge.org/97813166/31744/index/9781316631744_index.pdf",
+    "sourceName": "Cambridge pronunciation verification",
+    "note": "Pronunciation fact verified only. EnglishFlow definition and bilingual examples are original, not copied from the verification source."
+  },
+  "rolling pin": {
+    "ipa": "/ˈrəʊlɪŋ ˌpɪn/",
+    "source": "https://www.elearning.rtb.gov.rw/pluginfile.php/8837/mod_folder/content/0/FBOEF301-%20Applied%20English%20for%20Food%20and%20Beverage.pdf?forcedownload=1",
+    "sourceName": "Rwanda TVET Board pronunciation verification",
+    "note": "Pronunciation fact verified only. EnglishFlow definition and bilingual examples are original, not copied from the verification source."
+  },
+  "baking tin": {
+    "ipa": "/ˈbeɪkɪŋ tɪn/",
+    "source": "https://www.spanishdict.com/pronunciation/baking%20tin",
+    "sourceName": "SpanishDictionary pronunciation verification",
+    "note": "Pronunciation fact verified only. EnglishFlow definition and bilingual examples are original, not copied from the verification source."
+  },
+  "placemat": {
+    "ipa": "/ˈpleɪsˌmæt/",
+    "source": "https://dictionary.cambridge.org/dictionary/english/place-mat",
+    "sourceName": "Cambridge pronunciation verification",
+    "note": "Pronunciation fact verified only. EnglishFlow definition and bilingual examples are original, not copied from the verification source."
+  },
+  "dumbbell": {
+    "ipa": "/ˈdʌm.bɛl/",
+    "source": "https://en.wiktionary.org/w/index.php?title=dumbbell&oldid=94553660"
+  },
+  "whiteboard": {
+    "ipa": "/ˈwaɪtbɔːd/",
+    "source": "https://en.wiktionary.org/w/index.php?title=whiteboard&oldid=95738069"
+  },
+  "motorcycle": {
+    "ipa": "/ˈməʊtəˌsaɪkəl/",
+    "source": "https://en.wiktionary.org/w/index.php?title=motorcycle&oldid=94563190"
+  },
+  "teddy": {
+    "ipa": "/ˈtɛdi/",
+    "source": "https://en.wiktionary.org/w/index.php?title=teddy&oldid=88990034"
+  },
+  "scoreboard": {
+    "ipa": "/ˈskɔː.bɔːd/",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/scoreboard",
+    "sourceName": "Cambridge pronunciation verification",
+    "note": "Isolated pronunciation fact verified. EnglishFlow definition and examples are original, not copied."
+  },
+  "playpen": {
+    "ipa": "/ˈpleɪ.pen/",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/playpen",
+    "sourceName": "Cambridge pronunciation verification",
+    "note": "Isolated pronunciation fact verified. EnglishFlow definition and examples are original, not copied."
+  }
+}

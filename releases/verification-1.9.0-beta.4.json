@@ -1,0 +1,70 @@
+{
+  "version": "1.9.0-beta.4",
+  "date": "2026-12-05",
+  "apk": {
+    "file": "EnglishFlow-Android-1.9.0-beta.4.apk",
+    "bytes": 317019590,
+    "sha256": "8645c6e8018060c3d320142429ef6012486a3937eb7508beafb885a387933ff9"
+  },
+  "installedOnPhysicalDevice": true,
+  "physicalDevice": {
+    "model": "realme RMX3085",
+    "android": 13
+  },
+  "nativeTests": [
+    {
+      "suite": "physical-content",
+      "checks": 5,
+      "passed": true
+    },
+    {
+      "suite": "physical-exam-catalog",
+      "checks": 3,
+      "passed": true
+    },
+    {
+      "suite": "physical-media-packs",
+      "checks": 14,
+      "passed": true
+    }
+  ],
+  "counts": {
+    "packs": 60,
+    "memberships": 1860,
+    "uniqueSenses": 1589,
+    "photographedSenses": 498,
+    "fullyPhotographedPacks": 9,
+    "qualifiedPacksOfAtLeastFifty": 30,
+    "qualifiedMemberships": 1500,
+    "uniqueCuratedSenses": 1386,
+    "examPacks": {
+      "TOEIC": {
+        "A2": 3,
+        "B1": 3,
+        "B2": 3
+      },
+      "IELTS": {
+        "A2": 3,
+        "B1": 3,
+        "B2": 3
+      }
+    },
+    "articles": 100,
+    "longListening": 60,
+    "qualifiedArticles": 100,
+    "qualifiedLongListening": 60,
+    "verifiedNewSyntheticLessons": 40,
+    "verifiedNewHumanLessons": 20,
+    "shortSentenceRecordings": 35,
+    "videos": 21,
+    "qualifiedRealVideos": 20,
+    "grammar": 80,
+    "grammarWithTenQuestions": 80,
+    "distinctLessonQuestions": 1429,
+    "contextualVocabularyQuestions": 1386,
+    "distinctQuestions": 2815
+  },
+  "optionalMediaInstalled": true,
+  "finalScreenChangeVerified": false,
+  "finalScreenNote": "ADB became unauthorized after all installation and native tests had completed; opening the TOEIC catalog as a final convenience was not completed."
+}

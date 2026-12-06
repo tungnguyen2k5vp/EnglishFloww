@@ -53,14 +53,16 @@ try {
   drafts = await page.evaluate(() => Object.fromEntries(Object.entries(localStorage).filter(([k]) => k.startsWith('englishflow.collection-draft.'))));
   await page.evaluate(() => Object.keys(localStorage).filter(k => k.startsWith('englishflow.collection-draft.')).forEach(k => localStorage.removeItem(k)));
   await put(initialState()); await page.reload(); await route('vocabulary');
-  const pristine = await state();
+  // Foreground time may advance during a slow Android run. Every non-time event and learner field must stay identical.
+  const learnerState = async () => {const s=await state(); return {...s,events:s.events.filter(e=>e.kind !== 'time')};};
+  const pristine = await learnerState();
   await click('Thêm mới'); await click('Tạo bộ từ cá nhân');
   await page.getByRole('textbox', { name: 'Tên bộ từ', exact: true }).fill('Từ vựng mỗi ngày');
   const input = page.getByRole('textbox', { name: 'Danh sách từ', exact: true });
   await input.fill('HIGH   SCHOOL\nDog\nTransition\nRow\nBaby\nhabit\nzzqvunknown\nHigh school');
   await expect(page.getByRole('button', { name: 'Thêm từ', exact: true })).toBeDisabled();
   await click('Tra nghĩa tự động'); await expect(page.locator('.resolved-word')).toHaveCount(7);
-  expect(await state()).toEqual(pristine);
+  expect(await learnerState()).toEqual(pristine);
   await click('Xóa zzqvunknown');
   await click('Sửa High school');
   await page.getByRole('textbox', { name: 'Nghĩa tiếng Việt', exact: true }).fill('Bản sửa chưa lưu');
@@ -94,11 +96,11 @@ try {
   await click('Sửa habit');
   await page.getByRole('textbox', { name: 'Nghĩa tiếng Việt', exact: true }).fill('thói quen luyện tập mỗi ngày');
   await click('Lưu chỉnh sửa');
-  expect(await state()).toEqual(pristine);
+  expect(await learnerState()).toEqual(pristine);
   await page.reload(); await expect(page.locator('.resolved-word')).toHaveCount(5);
   await expect(page.locator('.resolved-word').first()).toContainText('Trường trung học phổ thông');
   await expect(page.getByRole('button', { name: 'Khôi phục Baby', exact: true })).toBeVisible();
-  expect(await state()).toEqual(pristine);
+  expect(await learnerState()).toEqual(pristine);
   pass('Lookup/edit/cancel/delete/restore/reload modify drafts only; duplicate term validation and existing seed isolation');
 
   for (const term of ['High school', 'Dog', 'Transition', 'Row', 'habit']) await click('Xóa ' + term);

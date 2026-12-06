@@ -1,0 +1,1990 @@
+{
+  "articles": [
+    {
+      "id": "ef2-reading-lv18",
+      "title": "George Washington and His Hatchet",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Giai thoại cây anh đào được trình bày như truyện, không phải sự kiện lịch sử đã xác minh.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 2,
+      "image": {
+        "assetId": "photo-nature-tree",
+        "alt": "Một cây xanh",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-family-father",
+        "ef2-nature-tree",
+        "lib-word-nature-forest",
+        "lib-word-hobbies-garden",
+        "ef2-lit-hatchet"
+      ],
+      "credits": [
+        "ef2-listening-lv18"
+      ],
+      "paragraphs": [
+        {
+          "en": "When George Washington was quite a little boy, his father gave him a hatchet. It was bright and new, and George took great delight in going about and chopping things with it. He ran into the garden, and there he saw a tree which seemed to say to him, \"Come and cut me down!\"",
+          "vi": "Khi George Washington còn rất nhỏ, cha cho cậu một chiếc rìu con. Rìu mới tinh, sáng bóng, khiến George rất thích thú đi khắp nơi chặt các thứ. Cậu chạy vào vườn và thấy một cái cây như đang nói: “Đến chặt ta đi!”"
+        },
+        {
+          "en": "George had often seen his father's men chop down the great trees in the forest, and he thought that it would be fine sport to see this tree fall with a crash to the ground. So he set to work with his little hatchet, and, as the tree was a very small one, it did not take long to lay it low.",
+          "vi": "George thường thấy những người làm của cha đốn các cây lớn trong rừng. Cậu nghĩ sẽ rất vui nếu thấy cái cây này đổ ầm xuống đất. Cậu liền bắt tay vào việc với chiếc rìu nhỏ; vì cây rất bé nên chẳng mấy chốc cậu đã hạ được nó."
+        },
+        {
+          "en": "Soon after that, his father came home. \"Who has been cutting my fine young cherry tree?\" he cried. \"It was the only tree of its kind in this country, and it cost me a great deal of money.\" He was very angry when he came into the house. \"If I only knew who killed that cherry tree,\" he cried, \"I would--yes, I would\"--",
+          "vi": "Chẳng bao lâu sau, cha cậu về nhà. Ông kêu lên: “Ai đã chặt cây anh đào non đẹp đẽ của ta? Đây là cây duy nhất thuộc giống này trong vùng, và ta đã tốn rất nhiều tiền mua nó.” Khi bước vào nhà, ông vô cùng tức giận. Ông nói: “Giá mà ta biết ai đã giết cây anh đào ấy, ta sẽ… đúng, ta sẽ…”"
+        },
+        {
+          "en": "\"Father!\" cried little George. \"I will tell you the truth about it. I chopped the tree down with my hatchet.\"",
+          "vi": "George nhỏ tuổi kêu lên: “Cha ơi! Con sẽ nói sự thật. Chính con đã dùng rìu chặt cây ấy.”"
+        },
+        {
+          "en": "His father forgot his anger. \"George,\" he said, and he took the little fellow in his arms, \"George, I am glad that you told me about it. I would rather lose a dozen cherry trees than that you should tell one falsehood.\"",
+          "vi": "Cha cậu quên hết giận dữ. Ông ôm cậu bé vào lòng và nói: “George, cha mừng vì con đã nói cho cha biết. Cha thà mất cả tá cây anh đào còn hơn để con nói một lời dối trá.”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What gift does George receive?",
+          "options": [
+            "A small hatchet.",
+            "A horse.",
+            "A book."
+          ],
+          "answer": "A small hatchet.",
+          "explanation": "Cha cho George một chiếc rìu con, được gọi là hatchet."
+        },
+        {
+          "prompt": "Where does George find the young tree?",
+          "options": [
+            "Beside a mountain.",
+            "Inside the house.",
+            "In the garden."
+          ],
+          "answer": "In the garden.",
+          "explanation": "Cậu chạy vào vườn rồi thấy cái cây."
+        },
+        {
+          "prompt": "Why can George cut the tree down quickly?",
+          "options": [
+            "A storm has weakened it.",
+            "The tree is very small.",
+            "His father helps him."
+          ],
+          "answer": "The tree is very small.",
+          "explanation": "Bản văn nêu cây rất nhỏ nên việc chặt không mất nhiều thời gian."
+        },
+        {
+          "prompt": "How does George respond to his father’s anger?",
+          "options": [
+            "He admits that he cut the tree.",
+            "He blames a worker.",
+            "He hides the hatchet and leaves."
+          ],
+          "answer": "He admits that he cut the tree.",
+          "explanation": "George nói rõ I chopped the tree down with my hatchet."
+        },
+        {
+          "prompt": "What does the father value most in his final reply?",
+          "options": [
+            "Owning a rare tree.",
+            "Keeping the new hatchet bright.",
+            "His son telling the truth."
+          ],
+          "answer": "His son telling the truth.",
+          "explanation": "Ông thà mất nhiều cây hơn là để con nói dối; đây là bài học đạo đức của truyện."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv23",
+      "title": "How Napoleon Crossed the Alps",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Mốc “một trăm năm trước” thuộc lời kể năm 1896, không phải tính từ hiện tại.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 2,
+      "image": {
+        "assetId": "photo-nature-mountain",
+        "alt": "Phong cảnh núi cao",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-nature-mountain",
+        "lib-word-weather-snow",
+        "ef2-animals-horse",
+        "lib-word-sport-win",
+        "lib-word-city-cross"
+      ],
+      "credits": [
+        "ef2-listening-lv23"
+      ],
+      "paragraphs": [
+        {
+          "en": "About a hundred years ago there lived a great general whose name was Napo'leon Bo'naparte. He was the leader of the French army; and France was at war with nearly all the countries around. He wanted very much to take his soldiers into Italy; but between France and Italy there are high mountains called the Alps, the tops of which are covered with snow.",
+          "vi": "Khoảng một trăm năm trước thời tác giả viết, có một vị tướng nổi tiếng tên Napoleon Bonaparte. Ông chỉ huy quân đội Pháp, khi Pháp đang giao chiến với gần như mọi nước xung quanh. Ông rất muốn đưa binh lính vào Italy, nhưng giữa Pháp và Italy là dãy Alps cao, đỉnh phủ đầy tuyết."
+        },
+        {
+          "en": "\"Is it possible to cross the Alps?\" said Napoleon. The men who had been sent to look at the passes over the mountains shook their heads. Then one of them said, \"It may be possible, but\"-- \"Let me hear no more,\" said Napoleon. \"Forward to Italy!\"",
+          "vi": "Napoleon hỏi: “Có thể vượt dãy Alps không?” Những người được cử đi xem các đường đèo lắc đầu. Rồi một người nói: “Có lẽ có thể, nhưng…” Napoleon ngắt lời: “Ta không muốn nghe thêm. Tiến về Italy!”"
+        },
+        {
+          "en": "People laughed at the thought of an army of sixty thousand men crossing the Alps where there was no road. But Napoleon waited only to see that everything was in good order, and then he gave the order to march.",
+          "vi": "Người ta cười trước ý nghĩ sáu vạn quân vượt Alps nơi không có đường. Nhưng Napoleon chỉ đợi kiểm tra mọi thứ đã sẵn sàng rồi ra lệnh hành quân."
+        },
+        {
+          "en": "The long line of soldiers and horses and cannon stretched for twenty miles. When they came to a steep place where there seemed to be no way to go farther, the trumpets sounded \"Charge!\" Then every man did his best, and the whole army moved right onward.",
+          "vi": "Hàng dài binh lính, ngựa và đại bác trải suốt hai mươi dặm. Khi gặp chỗ dốc tưởng như không thể tiến thêm, tiếng kèn vang lên: “Xung phong!” Ai cũng cố hết sức, và cả đoàn quân tiếp tục tiến lên."
+        },
+        {
+          "en": "Soon they were safe over the Alps. In four days they were marching on the plains of Italy. \"The man who has made up his mind to win,\" said Napoleon, \"will never say 'Impossible.'\"",
+          "vi": "Chẳng bao lâu họ đã an toàn vượt qua Alps. Trong bốn ngày, họ đã hành quân trên đồng bằng Italy. Napoleon nói: “Người đã quyết tâm chiến thắng sẽ không bao giờ nói ‘Không thể’.”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which country does Napoleon want to enter?",
+          "options": [
+            "Sweden.",
+            "Italy.",
+            "Greece."
+          ],
+          "answer": "Italy.",
+          "explanation": "Đích đến được nhắc nhiều lần là Italy."
+        },
+        {
+          "prompt": "What natural barrier lies in his way?",
+          "options": [
+            "The Alps.",
+            "A desert.",
+            "An ocean."
+          ],
+          "answer": "The Alps.",
+          "explanation": "Dãy Alps nằm giữa Pháp và Italy trong truyện."
+        },
+        {
+          "prompt": "What covers the mountain tops?",
+          "options": [
+            "Sand.",
+            "Flowers.",
+            "Snow."
+          ],
+          "answer": "Snow.",
+          "explanation": "Đoạn đầu nói các đỉnh núi phủ tuyết."
+        },
+        {
+          "prompt": "How does the story describe the army’s length?",
+          "options": [
+            "It stretches for two miles.",
+            "It stretches for twenty miles.",
+            "It fits in one village."
+          ],
+          "answer": "It stretches for twenty miles.",
+          "explanation": "Hàng binh lính, ngựa và đại bác dài twenty miles."
+        },
+        {
+          "prompt": "What attitude does the final quotation praise?",
+          "options": [
+            "Determination to succeed.",
+            "Refusal to prepare.",
+            "Fear of all mountains."
+          ],
+          "answer": "Determination to succeed.",
+          "explanation": "Lời kết ca ngợi sự quyết tâm; đoạn trước vẫn nói ông kiểm tra việc chuẩn bị."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv32",
+      "title": "A Laconic Answer",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Laconic nghĩa là ngắn gọn, súc tích; tên riêng bỏ dấu nhấn phát âm của bản in.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 2,
+      "image": {
+        "assetId": "photo-school-pen",
+        "alt": "Một chiếc bút dùng để viết",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "habit",
+        "ef2-lit-king",
+        "ef2-lit-army",
+        "ef2-lit-ground",
+        "ef2-lit-letter"
+      ],
+      "credits": [
+        "ef2-listening-lv32"
+      ],
+      "paragraphs": [
+        {
+          "en": "Many miles beyond Rome there was a famous country which we call Greece. The people of Greece were not united like the Romans; but instead there were several states, each of which had its own rulers.",
+          "vi": "Cách Rome nhiều dặm có một xứ sở nổi tiếng gọi là Hy Lạp. Người Hy Lạp không thống nhất như người La Mã; thay vào đó có nhiều thành bang, mỗi nơi có người cai trị riêng."
+        },
+        {
+          "en": "Some of the people in the southern part of the country were called Spartans, and they were noted for their simple habits and their bravery. The name of their land was Laconia, and so they were sometimes called Lacons.",
+          "vi": "Một bộ phận cư dân ở miền nam được gọi là người Sparta, nổi tiếng với nếp sống giản dị và lòng dũng cảm. Vùng đất của họ tên Laconia, nên đôi khi họ được gọi là người Lacon."
+        },
+        {
+          "en": "One of the strange rules which the Spartans had, was that they should speak briefly, and never use more words than were needed. And so a short answer is often spoken of as being laconic; that is, as being such an answer as a Lacon would be likely to give.",
+          "vi": "Một quy tắc khác thường của người Sparta là nói ngắn gọn, không dùng quá số từ cần thiết. Vì vậy, câu trả lời ngắn gọn thường được gọi là laconic, tức kiểu trả lời một người Lacon có thể đưa ra."
+        },
+        {
+          "en": "There was in the northern part of Greece a land called Macedon; and this land was at one time ruled over by a warlike king named Philip. Philip of Macedon wanted to become the master of all Greece. So he raised a great army, and made war upon the other states, until nearly all of them were forced to call him their king. Then he sent a letter to the Spartans in Laconia, and said, \"If I go down into your country, I will level your great city to the ground.\"",
+          "vi": "Ở miền bắc Hy Lạp có vùng Macedon, từng do một vị vua hiếu chiến tên Philip cai trị. Philip muốn làm chủ toàn Hy Lạp. Ông tập hợp một đội quân lớn và đánh các thành bang khác, cho đến khi gần như tất cả phải công nhận ông là vua. Rồi ông gửi thư tới người Sparta ở Laconia: “Nếu ta tiến xuống nước các ngươi, ta sẽ san phẳng thành phố lớn của các ngươi.”"
+        },
+        {
+          "en": "In a few days, an answer was brought back to him. When he opened the letter, he found only one word written there. That word was \"IF.\" It was as much as to say, \"We are not afraid of you so long as the little word 'if' stands in your way.\"",
+          "vi": "Vài ngày sau, thư trả lời được mang tới. Khi mở thư, ông chỉ thấy đúng một từ: “NẾU.” Ý của họ là: “Chúng ta không sợ ông chừng nào chữ ‘nếu’ nhỏ bé ấy vẫn còn cản đường ông.”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is unusual about Sparta’s rule for speech?",
+          "options": [
+            "People must never write letters.",
+            "People should use only the words they need.",
+            "People must answer in long poems."
+          ],
+          "answer": "People should use only the words they need.",
+          "explanation": "Quy tắc là nói ngắn gọn, không dùng thừa từ."
+        },
+        {
+          "prompt": "Where is Macedon in the story?",
+          "options": [
+            "In northern Greece.",
+            "South of Italy.",
+            "Across the Alps."
+          ],
+          "answer": "In northern Greece.",
+          "explanation": "Đoạn văn xác định Macedon ở miền bắc Hy Lạp."
+        },
+        {
+          "prompt": "What does Philip want?",
+          "options": [
+            "To buy the city of Rome.",
+            "To stop all letter writing.",
+            "To become master of all Greece."
+          ],
+          "answer": "To become master of all Greece.",
+          "explanation": "Philip muốn thống trị toàn Hy Lạp."
+        },
+        {
+          "prompt": "How many words are in the Spartans’ reply?",
+          "options": [
+            "Ten.",
+            "One.",
+            "Two."
+          ],
+          "answer": "One.",
+          "explanation": "Thư chỉ có từ IF."
+        },
+        {
+          "prompt": "What does the word IF challenge?",
+          "options": [
+            "The assumption that Philip can enter and conquer them.",
+            "The spelling of Philip’s name.",
+            "The number of days needed to send a letter."
+          ],
+          "answer": "The assumption that Philip can enter and conquer them.",
+          "explanation": "Người Sparta nhấn mạnh điều kiện trong lời đe dọa chưa chắc thực hiện được."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv13",
+      "title": "Sir Philip Sidney",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có miêu tả chiến trường, thương tích và cái chết; thy là từ cổ của your.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 2,
+      "image": {
+        "assetId": "photo-kitchen-cup",
+        "alt": "Một chiếc cốc",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-kitchen-cup",
+        "lib-word-health-pain",
+        "ef2-lit-soldier",
+        "ef2-lit-water",
+        "ef2-lit-ground"
+      ],
+      "credits": [
+        "ef2-listening-lv13"
+      ],
+      "paragraphs": [
+        {
+          "en": "A cruel battle was being fought. The ground was covered with dead and dying men. The air was hot and stifling. The sun shone down without pity on the wounded soldiers lying in the blood and dust.",
+          "vi": "Một trận chiến tàn khốc đang diễn ra. Mặt đất đầy người chết và hấp hối. Không khí nóng bức, ngột ngạt. Mặt trời chiếu xuống không chút xót thương những binh sĩ bị thương nằm giữa máu và bụi."
+        },
+        {
+          "en": "One of these soldiers was a nobleman, whom everybody loved for his gentleness and kindness. Yet now he was no better off than the poorest man in the field. He had been wounded, and would die; and he was suffering much with pain and thirst.",
+          "vi": "Một người lính là nhà quý tộc được mọi người yêu mến vì tính dịu dàng và lòng tốt. Giờ đây ông cũng không khá hơn người nghèo nhất trên chiến trường. Ông bị thương và sẽ chết, chịu nhiều đau đớn và khát nước."
+        },
+        {
+          "en": "When the battle was over, his friends hurried to his aid. A soldier came running with a cup in his hand. \"Here, Sir Philip,\" he said, \"I have brought you some clear, cool water from the brook. I will raise your head so that you can drink.\"",
+          "vi": "Khi trận chiến kết thúc, bạn bè vội tới giúp ông. Một người lính chạy đến, tay cầm chiếc cốc. Anh nói: “Thưa ngài Philip, tôi mang nước trong mát từ suối tới. Tôi sẽ nâng đầu ngài lên để ngài uống.”"
+        },
+        {
+          "en": "The cup was placed to Sir Philip's lips. How thankfully he looked at the man who had brought it! Then his eyes met those of a dying soldier who was lying on the ground close by. The wistful look in the poor man's face spoke plainer than words.",
+          "vi": "Chiếc cốc được đặt sát môi Sir Philip. Ông biết ơn nhìn người đã mang nước đến. Rồi ông bắt gặp ánh mắt một người lính hấp hối nằm gần đó. Vẻ khao khát trên gương mặt đáng thương nói rõ hơn mọi lời."
+        },
+        {
+          "en": "\"Give the water to that man,\" said Sir Philip quickly; and then, pushing the cup toward him, he said, \"Here, my comrade, take this. Thy need is greater than mine.\"",
+          "vi": "Sir Philip nói nhanh: “Hãy đưa nước cho người ấy.” Ông đẩy chiếc cốc về phía anh và nói: “Đồng đội của tôi, hãy nhận lấy. Anh cần nó hơn tôi.”"
+        },
+        {
+          "en": "What a brave, noble man he was! The name of Sir Philip Sidney will never be forgotten; for it was the name of a Christian gentleman who always had the good of others in his mind. Was it any wonder that everybody wept when it was heard that he was dead? It is said, that, on the day when he was carried to the grave, every eye in the land was filled with tears. Rich and poor, high and low, all felt that they had lost a friend; all mourned the death of the kindest, gentlest man that they had ever known.",
+          "vi": "Ông thật dũng cảm và cao quý! Tên Sir Philip Sidney sẽ không bị quên lãng, vì đó là tên một quý ông Kitô hữu luôn nghĩ đến lợi ích của người khác. Có gì lạ khi mọi người khóc lúc nghe tin ông mất? Người ta kể rằng ngày ông được đưa đi chôn cất, khắp xứ ai cũng rơi lệ. Giàu nghèo, sang hèn, tất cả đều cảm thấy mất đi một người bạn và thương tiếc người hiền lành, nhân hậu nhất mà họ từng biết."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why do people love the nobleman?",
+          "options": [
+            "For his enormous army.",
+            "For his expensive weapons.",
+            "For his gentleness and kindness."
+          ],
+          "answer": "For his gentleness and kindness.",
+          "explanation": "Đoạn hai nêu gentleness and kindness, không phải địa vị hay vũ khí."
+        },
+        {
+          "prompt": "What does the soldier bring Sir Philip?",
+          "options": [
+            "A basket of bread.",
+            "Cool water in a cup.",
+            "A new sword."
+          ],
+          "answer": "Cool water in a cup.",
+          "explanation": "Người lính mang cốc nước mát từ suối."
+        },
+        {
+          "prompt": "Who catches Sir Philip’s attention?",
+          "options": [
+            "A dying soldier lying nearby.",
+            "A king riding past.",
+            "A child at a window."
+          ],
+          "answer": "A dying soldier lying nearby.",
+          "explanation": "Ông nhìn thấy người lính hấp hối nằm gần mình."
+        },
+        {
+          "prompt": "What does Sir Philip do with the water?",
+          "options": [
+            "He pours it on the ground.",
+            "He asks for money before sharing it.",
+            "He gives it to the other wounded man."
+          ],
+          "answer": "He gives it to the other wounded man.",
+          "explanation": "Ông đẩy cốc về phía người kia và yêu cầu đưa nước cho anh ấy."
+        },
+        {
+          "prompt": "What does Thy need is greater than mine mean?",
+          "options": [
+            "You must fetch water for me.",
+            "You need it more than I do.",
+            "You brought more water than I did."
+          ],
+          "answer": "You need it more than I do.",
+          "explanation": "Thy là cách nói cổ của your; ông đặt nhu cầu người kia lên trước mình."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv14",
+      "title": "The Ungrateful Soldier",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có súng, bạo lực và thương tích trong một truyện đạo đức cổ.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 2,
+      "image": {
+        "assetId": "photo-kitchen-cup",
+        "alt": "Một chiếc cốc minh họa việc chia sẻ nước",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "lib-word-clothes-pocket",
+        "ef2-lit-soldier",
+        "ef2-lit-water",
+        "ef2-lit-ground",
+        "ef2-lit-king"
+      ],
+      "credits": [
+        "ef2-listening-lv14"
+      ],
+      "paragraphs": [
+        {
+          "en": "Here is another story of the battlefield, and it is much like the one which I have just told you. Not quite a hundred years after the time of Sir Philip Sidney there was a war between the Swedes and the Danes. One day a great battle was fought, and the Swedes were beaten, and driven from the field. A soldier of the Danes who had been slightly wounded was sitting on the ground. He was about to take a drink from a flask. All at once he heard some one say,-- \"O sir! give me a drink, for I am dying.\"",
+          "vi": "Đây là một câu chuyện khác về chiến trường, khá giống câu chuyện tác giả vừa kể. Chưa đầy một trăm năm sau thời Sir Philip Sidney, người Thụy Điển và người Đan Mạch giao chiến. Một hôm, quân Thụy Điển thua trận và bị đẩy khỏi chiến trường. Một lính Đan Mạch bị thương nhẹ ngồi dưới đất, định uống nước từ bình. Bỗng anh nghe tiếng: “Thưa ông, cho tôi uống với, tôi sắp chết.”"
+        },
+        {
+          "en": "It was a wounded Swede who spoke. He was lying on the ground only a little way off. The Dane went to him at once. He knelt down by the side of his fallen foe, and pressed the flask to his lips. \"Drink,\" said he, \"for thy need is greater than mine.\"",
+          "vi": "Người nói là một lính Thụy Điển bị thương nằm cách đó không xa. Người Đan Mạch lập tức tới bên anh ta, quỳ xuống cạnh kẻ địch đã ngã và đưa bình sát môi anh ta. Anh nói: “Uống đi, anh cần nó hơn tôi.”"
+        },
+        {
+          "en": "Hardly had he spoken these words, when the Swede raised himself on his elbow. He pulled a pistol from his pocket, and shot at the man who would have befriended him. The bullet grazed the Dane's shoulder, but did not do him much harm.",
+          "vi": "Anh vừa nói xong thì người Thụy Điển chống khuỷu tay ngồi dậy, rút súng ngắn từ túi và bắn người đang muốn giúp mình. Viên đạn sượt qua vai người Đan Mạch nhưng không làm anh bị thương nặng."
+        },
+        {
+          "en": "\"Ah, you rascal!\" he cried. \"I was going to befriend you, and you repay me by trying to kill me. Now I will punish you. I would have given you all the water, but now you shall have only half.\" And with that he drank the half of it, and then gave the rest to the Swede.",
+          "vi": "Anh kêu lên: “Đồ tồi! Tôi định giúp anh, anh lại trả ơn bằng cách giết tôi. Giờ tôi sẽ phạt anh. Tôi đã định cho anh hết nước, nhưng bây giờ anh chỉ được một nửa.” Nói rồi anh uống nửa bình và đưa phần còn lại cho người Thụy Điển."
+        },
+        {
+          "en": "When the King of the Danes heard about this, he sent for the soldier and had him tell the story just as it was. \"Why did you spare the life of the Swede after he had tried to kill you?\" asked the king. \"Because, sir,\" said the soldier, \"I could never kill a wounded enemy.\" \"Then you deserve to be a nobleman,\" said the king. And he rewarded him by making him a knight, and giving him a noble title.",
+          "vi": "Khi vua Đan Mạch biết chuyện, ngài triệu người lính tới và bảo anh kể lại đúng sự việc. Vua hỏi: “Vì sao anh tha mạng cho người Thụy Điển sau khi hắn định giết anh?” Anh đáp: “Thưa ngài, vì tôi không bao giờ có thể giết một kẻ thù bị thương.” Vua nói: “Vậy anh xứng đáng làm quý tộc.” Ngài phong anh làm hiệp sĩ và ban tước vị quý tộc."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which side does the man offering water belong to?",
+          "options": [
+            "The Romans.",
+            "The Danes.",
+            "The Swedes."
+          ],
+          "answer": "The Danes.",
+          "explanation": "Người mang nước là lính Đan Mạch; người xin nước là lính Thụy Điển."
+        },
+        {
+          "prompt": "What does the wounded Swede do after being offered water?",
+          "options": [
+            "He shoots at the Dane.",
+            "He gives the Dane a medal.",
+            "He runs to fetch more water."
+          ],
+          "answer": "He shoots at the Dane.",
+          "explanation": "Anh ta rút súng ngắn bắn người đang giúp mình."
+        },
+        {
+          "prompt": "How badly is the Dane hurt by the shot?",
+          "options": [
+            "He loses an arm.",
+            "The story says he dies immediately.",
+            "The bullet grazes his shoulder."
+          ],
+          "answer": "The bullet grazes his shoulder.",
+          "explanation": "Viên đạn chỉ sượt vai và không gây tổn hại lớn."
+        },
+        {
+          "prompt": "What is the Dane’s unusual punishment?",
+          "options": [
+            "He destroys the flask.",
+            "He gives the Swede only half the water.",
+            "He takes away all the water."
+          ],
+          "answer": "He gives the Swede only half the water.",
+          "explanation": "Anh uống một nửa rồi cho người kia nửa còn lại."
+        },
+        {
+          "prompt": "Why does the king reward the Dane?",
+          "options": [
+            "He refuses to kill a wounded enemy.",
+            "He captures the Swedish king.",
+            "He owns a valuable flask."
+          ],
+          "answer": "He refuses to kill a wounded enemy.",
+          "explanation": "Câu trả lời về việc không giết kẻ thù bị thương khiến vua phong anh làm hiệp sĩ."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv8",
+      "title": "Bruce and the Spider",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có bối cảnh chiến tranh; đây là giai thoại về lòng kiên trì.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-nature-mountain",
+        "alt": "Phong cảnh miền núi",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-nature-mountain",
+        "lib-word-health-tired",
+        "lib-word-study-lesson",
+        "lib-word-communication-message",
+        "ef2-lit-king"
+      ],
+      "credits": [
+        "ef2-listening-lv8"
+      ],
+      "paragraphs": [
+        {
+          "en": "There was once a king of Scotland whose name was Robert Bruce. He had need to be both brave and wise, for the times in which he lived were wild and rude. The King of England was at war with him, and had led a great army into Scotland to drive him out of the land.",
+          "vi": "Ngày xưa có một vị vua Scotland tên Robert Bruce. Ông cần vừa dũng cảm vừa khôn ngoan, bởi thời đại ấy hỗn loạn và khắc nghiệt. Vua Anh giao chiến với ông và đưa một đội quân lớn vào Scotland để đánh đuổi ông."
+        },
+        {
+          "en": "Battle after battle had been fought. Six times had Bruce led his brave little army against his foes; and six times had his men been beaten, and driven into flight. At last his army was scattered, and he was forced to hide himself in the woods and in lonely places among the mountains.",
+          "vi": "Hết trận này đến trận khác diễn ra. Sáu lần Bruce dẫn đội quân nhỏ dũng cảm chống kẻ địch; cả sáu lần quân ông đều thua và phải bỏ chạy. Cuối cùng quân đội tan tác, ông buộc phải trốn trong rừng và những chỗ hoang vắng giữa núi."
+        },
+        {
+          "en": "One rainy day, Bruce lay on the ground under a rude shed, listening to the patter of the drops on the roof above him. He was tired and sick at heart, and ready to give up all hope. It seemed to him that there was no use for him to try to do anything more.",
+          "vi": "Một ngày mưa, Bruce nằm dưới mái lều thô sơ, nghe giọt mưa rơi lộp độp trên mái. Ông mệt mỏi, chán nản và gần như mất hết hy vọng. Ông cảm thấy cố làm thêm điều gì cũng vô ích."
+        },
+        {
+          "en": "As he lay thinking, he saw a spider over his head, making ready to weave her web. He watched her as she toiled slowly and with great care. Six times she tried to throw her frail thread from one beam to another, and six times it fell short. \"Poor thing!\" said Bruce: \"you, too, know what it is to fail.\"",
+          "vi": "Đang suy nghĩ, ông thấy một con nhện phía trên đầu chuẩn bị giăng tơ. Ông nhìn nó chậm rãi làm việc rất cẩn thận. Sáu lần nó cố phóng sợi tơ mảnh từ xà này sang xà kia, nhưng cả sáu lần đều không tới. Bruce nói: “Tội nghiệp! Mi cũng biết thất bại là thế nào.”"
+        },
+        {
+          "en": "But the spider did not lose hope with the sixth failure. With still more care, she made ready to try for the seventh time. Bruce almost forgot his own troubles as he watched her swing herself out upon the slender line. Would she fail again? No! The thread was carried safely to the beam, and fastened there. \"I, too, will try a seventh time!\" cried Bruce.",
+          "vi": "Nhưng con nhện không tuyệt vọng sau thất bại thứ sáu. Nó càng cẩn thận hơn khi chuẩn bị thử lần thứ bảy. Bruce gần quên những lo lắng của mình khi nhìn nó đu trên sợi tơ mảnh. Nó có thất bại nữa không? Không! Sợi tơ đã tới xà bên kia và được buộc chắc ở đó. Bruce kêu: “Ta cũng sẽ thử lần thứ bảy!”"
+        },
+        {
+          "en": "He arose and called his men together. He told them of his plans, and sent them out with messages of cheer to his disheartened people. Soon there was an army of brave Scotchmen around him. Another battle was fought, and the King of England was glad to go back into his own country.",
+          "vi": "Ông đứng dậy, gọi quân lính tập hợp, kể kế hoạch và cử họ mang lời động viên tới những người dân đang nản lòng. Chẳng bao lâu một đội quân Scotland dũng cảm đã vây quanh ông. Một trận chiến khác diễn ra, và vua Anh mừng vì được trở về nước mình."
+        },
+        {
+          "en": "I have heard it said, that, after that day, no one by the name of Bruce would ever hurt a spider. The lesson which the little creature had taught the king was never forgotten.",
+          "vi": "Tác giả từng nghe kể rằng sau ngày ấy không ai mang họ Bruce làm hại nhện nữa. Bài học sinh vật bé nhỏ dạy nhà vua không bao giờ bị quên lãng."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How many times has Bruce’s army been defeated before he hides?",
+          "options": [
+            "Seven.",
+            "Six.",
+            "Three."
+          ],
+          "answer": "Six.",
+          "explanation": "Quân của Bruce thất bại sáu lần trước khi ông lẩn trốn."
+        },
+        {
+          "prompt": "What is the weather when Bruce watches the spider?",
+          "options": [
+            "Rainy.",
+            "Snowy.",
+            "Dry and sunny."
+          ],
+          "answer": "Rainy.",
+          "explanation": "Ông nằm dưới lều vào một ngày mưa, nghe giọt mưa trên mái."
+        },
+        {
+          "prompt": "What is the spider trying to do?",
+          "options": [
+            "Catch a bird.",
+            "Climb into Bruce’s pocket.",
+            "Fasten a thread from one beam to another."
+          ],
+          "answer": "Fasten a thread from one beam to another.",
+          "explanation": "Nhện cố đưa sợi tơ từ xà này sang xà kia."
+        },
+        {
+          "prompt": "When does the spider succeed?",
+          "options": [
+            "After Bruce carries it.",
+            "On its seventh attempt.",
+            "On its first attempt."
+          ],
+          "answer": "On its seventh attempt.",
+          "explanation": "Sau sáu thất bại, nhện thành công ở lần thứ bảy."
+        },
+        {
+          "prompt": "What does Bruce do after watching the spider?",
+          "options": [
+            "He gathers his men and tries again.",
+            "He gives up his plans.",
+            "He destroys the web."
+          ],
+          "answer": "He gathers his men and tries again.",
+          "explanation": "Ông quyết thử lần thứ bảy rồi tập hợp binh lính; con nhện khơi lại hy vọng."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv29",
+      "title": "Julius Caesar",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Giai thoại có lời tự tin cường điệu của Caesar; không phải hướng dẫn an toàn trên biển.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-nature-beach",
+        "alt": "Một vùng bờ biển",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "lib-word-feelings-proud",
+        "lib-word-feelings-happy",
+        "ef2-family-laugh",
+        "lib-word-weather-storm",
+        "lib-word-weather-wind"
+      ],
+      "credits": [
+        "ef2-listening-lv29"
+      ],
+      "paragraphs": [
+        {
+          "en": "Nearly two thousand years ago there lived in Rome a man whose name was Julius Caesar. He was the greatest of all the Romans. Why was he so great? He was a brave warrior, and had conquered many countries for Rome. He was wise in planning and in doing. He knew how to make men both love and fear him. At last he made himself the ruler of Rome. Some said that he wished to become its king. But the Romans at that time did not believe in kings.",
+          "vi": "Gần hai nghìn năm trước thời tác giả, tại Rome có một người tên Julius Caesar. Tác giả gọi ông là người vĩ đại nhất trong những người La Mã. Vì sao ông lớn lao đến vậy? Ông là chiến binh dũng cảm, chinh phục nhiều xứ sở cho Rome; ông giỏi lập kế hoạch và hành động, biết khiến người khác vừa yêu vừa sợ mình. Cuối cùng ông trở thành người cai trị Rome. Có người nói ông muốn làm vua, nhưng lúc ấy người La Mã không chấp nhận chế độ vua."
+        },
+        {
+          "en": "Once when Caesar was passing through a little country village, all the men, women, and children of the place came out to see him. There were not more than fifty of them, all together, and they were led by their mayor, who told each one what to do. These simple people stood by the roadside and watched Caesar pass. The mayor looked very proud and happy; for was he not the ruler of this village? He felt that he was almost as great a man as Caesar himself.",
+          "vi": "Một lần Caesar đi qua một làng nhỏ ở nông thôn. Tất cả đàn ông, phụ nữ và trẻ em ra xem ông, tổng cộng không quá năm mươi người. Thị trưởng dẫn họ và chỉ bảo từng người phải làm gì. Họ đứng ven đường nhìn Caesar đi qua. Thị trưởng trông rất tự hào, vui sướng: chẳng phải ông đang cai quản ngôi làng này sao? Ông cảm thấy mình gần như vĩ đại bằng Caesar."
+        },
+        {
+          "en": "Some of the fine officers who were with Caesar laughed. They said, \"See how that fellow struts at the head of his little flock!\" \"Laugh as you will,\" said Caesar, \"he has reason to be proud. I would rather be the head man of a village than the second man in Rome!\"",
+          "vi": "Mấy sĩ quan ăn mặc sang trọng đi cùng Caesar bật cười: “Xem anh chàng ấy vênh váo dẫn đàn người nhỏ bé của mình kìa!” Caesar nói: “Các anh cứ cười đi, ông ấy có lý do để tự hào. Ta thà làm người đứng đầu một ngôi làng hơn là người đứng thứ hai ở Rome!”"
+        },
+        {
+          "en": "At another time, Caesar was crossing a narrow sea in a boat. Before he was halfway to the farther shore, a storm overtook him. The wind blew hard; the waves dashed high; the lightning flashed; the thunder rolled. It seemed every minute as though the boat would sink. The captain was in great fright. He had crossed the sea many times, but never in such a storm as this. He trembled with fear; he could not guide the boat; he fell down upon his knees; he moaned, \"All is lost! all is lost!\"",
+          "vi": "Lần khác, Caesar đi thuyền qua một vùng biển hẹp. Chưa tới nửa đường sang bờ bên kia thì gặp bão. Gió thổi mạnh, sóng dâng cao, chớp lóe và sấm rền. Thuyền tưởng như có thể chìm bất cứ lúc nào. Thuyền trưởng vô cùng sợ hãi. Ông từng vượt biển nhiều lần nhưng chưa bao giờ gặp bão như thế. Ông run rẩy, không thể lái thuyền, quỵ xuống và rên rỉ: “Mất hết rồi! Mất hết rồi!”"
+        },
+        {
+          "en": "But Caesar was not afraid. He bade the man get up and take his oars again. \"Why should you be afraid?\" he said. \"The boat will not be lost; for you have Caesar on board.\"",
+          "vi": "Nhưng Caesar không sợ. Ông bảo thuyền trưởng đứng dậy, cầm mái chèo trở lại rồi nói: “Sao phải sợ? Thuyền sẽ không chìm, vì trên thuyền có Caesar.”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What makes the village mayor proud?",
+          "options": [
+            "He has defeated Rome.",
+            "He is the head of his village.",
+            "He owns Caesar’s boat."
+          ],
+          "answer": "He is the head of his village.",
+          "explanation": "Ông tự hào vì mình là người đứng đầu làng."
+        },
+        {
+          "prompt": "How does Caesar respond to the officers’ laughter?",
+          "options": [
+            "He says the mayor has reason to be proud.",
+            "He orders the village destroyed.",
+            "He agrees that leadership never matters."
+          ],
+          "answer": "He says the mayor has reason to be proud.",
+          "explanation": "Caesar bảo thị trưởng có lý do tự hào rồi nêu quan điểm về vai trò đứng đầu."
+        },
+        {
+          "prompt": "Which position does Caesar say he prefers?",
+          "options": [
+            "Second in Rome rather than first in a village.",
+            "Captain of every boat in Rome.",
+            "First in a village rather than second in Rome."
+          ],
+          "answer": "First in a village rather than second in Rome.",
+          "explanation": "Câu nói so sánh trực tiếp head man of a village với second man in Rome."
+        },
+        {
+          "prompt": "Why does the captain become frightened?",
+          "options": [
+            "The village is empty.",
+            "A powerful storm threatens the boat.",
+            "Caesar steals the oars."
+          ],
+          "answer": "A powerful storm threatens the boat.",
+          "explanation": "Gió mạnh, sóng cao và nguy cơ chìm thuyền làm thuyền trưởng hoảng sợ."
+        },
+        {
+          "prompt": "What does Caesar tell the captain to do?",
+          "options": [
+            "Get up and take his oars again.",
+            "Jump into the sea.",
+            "Abandon the boat immediately."
+          ],
+          "answer": "Get up and take his oars again.",
+          "explanation": "Caesar yêu cầu ông đứng dậy và cầm mái chèo trở lại; lời kể thể hiện sự tự tin của nhân vật."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv35",
+      "title": "Diogenes the Wise Man",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Tên Diogenes được bỏ dấu nhấn phát âm của bản in.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-home-lamp",
+        "alt": "Một chiếc đèn minh họa việc tìm kiếm ánh sáng",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "lib-word-city-street",
+        "lib-word-relationships-honest",
+        "lib-word-communication-opinion",
+        "lib-word-feelings-enjoy",
+        "ef2-lit-sun"
+      ],
+      "credits": [
+        "ef2-listening-lv35"
+      ],
+      "paragraphs": [
+        {
+          "en": "At Corinth, in Greece, there lived a very wise man whose name was Diogenes. Men came from all parts of the land to see him and hear him talk. But wise as he was, he had some very queer ways. He did not believe that any man ought to have more things than he really needed; and he said that no man needed much. And so he did not live in a house, but slept in a tub or barrel, which he rolled about from place to place. He spent his days sitting in the sun, and saying wise things to those who were around him.",
+          "vi": "Ở Corinth, Hy Lạp, có một nhà hiền triết tên Diogenes. Người từ khắp nơi tới gặp và nghe ông nói. Dù thông thái, ông có vài cách sống kỳ lạ. Ông cho rằng không ai nên sở hữu nhiều hơn nhu cầu thật sự, mà con người cần rất ít. Vì thế ông không ở nhà mà ngủ trong một chiếc thùng được lăn từ nơi này sang nơi khác. Ban ngày ông ngồi dưới nắng, nói những điều khôn ngoan với mọi người xung quanh."
+        },
+        {
+          "en": "At noon one day, Diogenes was seen walking through the streets with a lighted lantern, and looking all around as if in search of something. \"Why do you carry a lantern when the sun is shining?\" some one said. \"I am looking for an honest man,\" answered Diogenes.",
+          "vi": "Một buổi trưa, người ta thấy Diogenes đi trên phố với chiếc đèn lồng đang thắp sáng, nhìn quanh như tìm thứ gì. Có người hỏi: “Sao ông mang đèn khi mặt trời đang sáng?” Ông đáp: “Tôi đang tìm một người trung thực.”"
+        },
+        {
+          "en": "When Alexander the Great went to Corinth, all the foremost men in the city came out to see him and to praise him. But Diogenes did not come; and he was the only man for whose opinions Alexander cared. And so, since the wise man would not come to see the king, the king went to see the wise man. He found Diogenes in an out-of-the-way place, lying on the ground by his tub. He was enjoying the heat and the light of the sun.",
+          "vi": "Khi Alexander Đại đế tới Corinth, những người có vai vế trong thành phố đều ra đón và ca ngợi ngài. Nhưng Diogenes không tới, mà ông lại là người duy nhất có ý kiến được Alexander quan tâm. Vì nhà hiền triết không tới gặp vua, vua tự đi gặp ông. Ngài thấy Diogenes nằm bên chiếc thùng ở một chỗ hẻo lánh, tận hưởng hơi ấm và ánh nắng."
+        },
+        {
+          "en": "When he saw the king and a great many people coming, he sat up and looked at Alexander. Alexander greeted him and said,-- \"Diogenes, I have heard a great deal about your wisdom. Is there anything that I can do for you?\" \"Yes,\" said Diogenes. \"You can stand a little on one side, so as not to keep the sunshine from me.\"",
+          "vi": "Thấy vua cùng nhiều người tới, ông ngồi dậy nhìn Alexander. Nhà vua chào và hỏi: “Diogenes, ta đã nghe nhiều về sự thông thái của ông. Ta có thể làm gì cho ông không?” Diogenes đáp: “Có. Ngài có thể đứng sang một bên một chút, để đừng che nắng của tôi.”"
+        },
+        {
+          "en": "This answer was so different from what he expected, that the king was much surprised. But it did not make him angry; it only made him admire the strange man all the more. When he turned to ride back, he said to his officers,-- \"Say what you will; if I were not Alexander, I would like to be Diogenes.\"",
+          "vi": "Câu trả lời khác hẳn điều mong đợi khiến vua rất ngạc nhiên. Nhưng ngài không giận mà càng khâm phục con người kỳ lạ này. Khi quay ngựa trở về, ngài nói với các sĩ quan: “Các anh nói sao cũng được, nếu ta không phải Alexander thì ta muốn làm Diogenes.”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Diogenes own very little?",
+          "options": [
+            "He is saving for a palace.",
+            "He believes people need few things.",
+            "The king has taken everything."
+          ],
+          "answer": "He believes people need few things.",
+          "explanation": "Ông cho rằng con người không nên có nhiều hơn nhu cầu thực sự."
+        },
+        {
+          "prompt": "When does he carry the lighted lantern?",
+          "options": [
+            "At noon.",
+            "At midnight.",
+            "Before sunrise."
+          ],
+          "answer": "At noon.",
+          "explanation": "Đoạn văn ghi At noon one day, dù mặt trời đang sáng."
+        },
+        {
+          "prompt": "What does he say he is looking for?",
+          "options": [
+            "A lost horse.",
+            "A golden crown.",
+            "An honest man."
+          ],
+          "answer": "An honest man.",
+          "explanation": "Lời đáp là I am looking for an honest man."
+        },
+        {
+          "prompt": "Why does Alexander go to see Diogenes?",
+          "options": [
+            "Diogenes wants to lead an army.",
+            "Diogenes has not come to see him.",
+            "Diogenes has invited him to a feast."
+          ],
+          "answer": "Diogenes has not come to see him.",
+          "explanation": "Nhà hiền triết không tới gặp vua nên vua tự tới gặp ông."
+        },
+        {
+          "prompt": "What favor does Diogenes ask of Alexander?",
+          "options": [
+            "Move aside so the sunlight can reach him.",
+            "Give him a bigger house.",
+            "Appoint him mayor of Corinth."
+          ],
+          "answer": "Move aside so the sunlight can reach him.",
+          "explanation": "Ông chỉ yêu cầu vua đừng che ánh nắng, thể hiện sự độc lập với của cải và quyền lực."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv12",
+      "title": "The Miller of the Dee",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Miller là thợ xay; mill là cối xay, không phải meal là bột ngũ cốc.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-nature-bank-river",
+        "alt": "Một bờ sông",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-nature-bank-river",
+        "lib-word-nature-river",
+        "lib-word-feelings-happy",
+        "lib-word-hobbies-sing",
+        "ef2-family-smile",
+        "ef2-clothes-cap",
+        "lib-word-feelings-sad"
+      ],
+      "credits": [
+        "ef2-listening-lv12"
+      ],
+      "paragraphs": [
+        {
+          "en": "Once upon a time there lived on the banks of the River Dee a miller, who was the happiest man in England. He was always busy from morning till night, and he was always singing as merrily as any lark. He was so cheerful that he made everybody else cheerful; and people all over the land liked to talk about his pleasant ways. At last the king heard about him. \"I will go down and talk with this wonderful miller,\" he said. \"Perhaps he can tell me how to be happy.\"",
+          "vi": "Ngày xưa, bên bờ sông Dee có một người thợ xay được xem là người hạnh phúc nhất nước Anh. Ông bận rộn từ sáng đến tối và luôn hát vui như chim sơn ca. Sự vui vẻ của ông lan sang mọi người; khắp nơi người ta thích nhắc đến tính tình dễ mến ấy. Cuối cùng vua nghe chuyện và nói: “Ta sẽ tới trò chuyện với người thợ xay tuyệt vời này. Có lẽ ông ấy chỉ cho ta cách hạnh phúc.”"
+        },
+        {
+          "en": "As soon as he stepped inside of the mill, he heard the miller singing:-- \"I envy nobody--no, not I!-- For I am as happy as I can be; And nobody envies me.\" \"You're wrong, my friend,\" said the king. \"You're wrong as wrong can be. I envy you; and I would gladly change places with you, if I could only be as light-hearted as you are.\"",
+          "vi": "Vừa bước vào cối xay, vua nghe ông hát: “Tôi chẳng ghen tị với ai, không hề! Vì tôi hạnh phúc hết mức có thể; cũng chẳng ai ghen tị với tôi.” Vua nói: “Bạn nhầm rồi, nhầm hoàn toàn. Ta ghen tị với bạn, và sẵn lòng đổi chỗ nếu có thể nhẹ lòng như bạn.”"
+        },
+        {
+          "en": "The miller smiled, and bowed to the king. \"I am sure I could not think of changing places with you, sir,\" he said. \"Now tell me,\" said the king, \"what makes you so cheerful and glad here in your dusty mill, while I, who am king, am sad and in trouble every day.\"",
+          "vi": "Người thợ xay mỉm cười cúi chào: “Thưa ngài, chắc chắn tôi không nghĩ tới việc đổi chỗ với ngài.” Vua hỏi: “Hãy cho ta biết điều gì khiến bạn vui vẻ ở cối xay bụi bặm, trong khi ta là vua lại buồn phiền mỗi ngày?”"
+        },
+        {
+          "en": "The miller smiled again, and said, \"I do not know why you are sad, but I can easily tell why I am glad. I earn my own bread; I love my wife and my children; I love my friends, and they love me; and I owe not a penny to any man. Why should I not be happy? For here is the River Dee, and every day it turns my mill; and the mill grinds the corn that feeds my wife, my babes, and me.\"",
+          "vi": "Ông lại cười và nói: “Tôi không biết vì sao ngài buồn, nhưng tôi dễ dàng nói được vì sao mình vui. Tôi tự kiếm miếng ăn; tôi yêu vợ con, yêu bạn bè và họ cũng yêu tôi; tôi chẳng nợ ai một xu. Vì sao tôi không hạnh phúc? Sông Dee ở đây mỗi ngày làm quay cối xay, cối nghiền ngũ cốc nuôi vợ, các con nhỏ và tôi.”"
+        },
+        {
+          "en": "\"Say no more,\" said the king. \"Stay where you are, and be happy still. But I envy you. Your dusty cap is worth more than my golden crown. Your mill does more for you than my kingdom can do for me. If there were more such men as you, what a good place this world would be! Goodby, my friend!\" The king turned about, and walked sadly away; and the miller went back to his work singing:-- \"Oh, I'm as happy as happy can be, For I live by the side of the River Dee!\"",
+          "vi": "Vua nói: “Không cần nói thêm. Hãy ở lại đây và tiếp tục hạnh phúc. Ta ghen tị với bạn. Chiếc mũ bụi bặm của bạn đáng giá hơn vương miện vàng của ta. Cối xay mang lại cho bạn nhiều hơn vương quốc mang lại cho ta. Nếu có nhiều người như bạn, thế giới sẽ tốt đẹp biết bao! Tạm biệt, bạn của ta!” Vua buồn bã quay đi, còn người thợ xay trở lại công việc và hát: “Ôi, tôi hạnh phúc biết bao, vì tôi sống bên sông Dee!”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What is the miller often doing while he works?",
+          "options": [
+            "Singing cheerfully.",
+            "Complaining about everyone.",
+            "Writing to the king."
+          ],
+          "answer": "Singing cheerfully.",
+          "explanation": "Ông luôn hát vui vẻ khi làm việc từ sáng tới tối."
+        },
+        {
+          "prompt": "Why does the king visit the miller?",
+          "options": [
+            "To purchase a horse.",
+            "To close the mill.",
+            "To learn how to be happy."
+          ],
+          "answer": "To learn how to be happy.",
+          "explanation": "Nhà vua hy vọng người thợ xay có thể chỉ cho mình cách hạnh phúc."
+        },
+        {
+          "prompt": "Does the miller want to exchange places with the king?",
+          "options": [
+            "Only if he can keep the crown.",
+            "No, he does not.",
+            "Yes, immediately."
+          ],
+          "answer": "No, he does not.",
+          "explanation": "Ông nói không thể nghĩ tới việc đổi chỗ với vua."
+        },
+        {
+          "prompt": "What powers the mill?",
+          "options": [
+            "The River Dee.",
+            "The king’s horses.",
+            "A fire under the floor."
+          ],
+          "answer": "The River Dee.",
+          "explanation": "Ông nói con sông mỗi ngày làm quay cối xay."
+        },
+        {
+          "prompt": "Which is one reason the miller gives for his happiness?",
+          "options": [
+            "He owns the king’s palace.",
+            "He never has to work.",
+            "He loves his family and owes nobody money."
+          ],
+          "answer": "He loves his family and owes nobody money.",
+          "explanation": "Ông tự kiếm sống, yêu vợ con bạn bè và không nợ ai; ông vẫn làm việc chăm chỉ."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv3",
+      "title": "King Canute on the Seashore",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Truyện có ngôn ngữ tôn giáo Kitô giáo ở lời kết; không trình bày như tin lịch sử đã xác minh.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-nature-beach",
+        "alt": "Một bãi biển",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-home-chair",
+        "ef2-nature-beach",
+        "lib-word-study-lesson",
+        "habit",
+        "lib-word-clothes-wear"
+      ],
+      "credits": [
+        "ef2-listening-lv3"
+      ],
+      "paragraphs": [
+        {
+          "en": "A hundred years or more after the time of Alfred the Great there was a king of England named Canute. King Canute was a Dane; but the Danes were not so fierce and cruel then as they had been when they were at war with King Alfred. The great men and officers who were around King Canute were always praising him. \"You are the greatest man that ever lived,\" one would say. Then another would say, \"O king! there can never be another man so mighty as you.\" And another would say, \"Great Canute, there is nothing in the world that dares to disobey you.\" The king was a man of sense, and he grew very tired of hearing such foolish speeches.",
+          "vi": "Hơn một trăm năm sau thời Alfred Đại đế, nước Anh có vị vua tên Canute. Ông là người Đan Mạch, nhưng người Đan Mạch khi ấy không còn dữ dội và tàn nhẫn như thời giao chiến với Alfred. Những đại thần và sĩ quan quanh vua luôn ca ngợi ông: “Ngài là người vĩ đại nhất từng sống”; “Không ai có thể quyền uy như ngài”; “Không thứ gì trên đời dám trái lệnh ngài.” Vua là người biết suy xét nên rất mệt mỏi vì những lời ngu ngốc ấy."
+        },
+        {
+          "en": "One day he was by the seashore, and his officers were with him. They were praising him, as they were in the habit of doing. He thought that now he would teach them a lesson, and so he bade them set his chair on the beach close by the edge of the water.",
+          "vi": "Một hôm vua ở bờ biển cùng các sĩ quan. Họ lại ca tụng theo thói quen. Muốn dạy họ một bài học, ông bảo đặt ghế của mình trên bãi biển, sát mép nước."
+        },
+        {
+          "en": "\"Am I the greatest man in the world?\" he asked. \"O king!\" they cried, \"there is no one so mighty as you.\" \"Do all things obey me?\" he asked. \"There is nothing that dares to disobey you, O king!\" they said. \"The world bows before you, and gives you honor.\" \"Will the sea obey me?\" he asked; and he looked down at the little waves which were lapping the sand at his feet. The foolish officers were puzzled, but they did not dare to say \"No.\" \"Command it, O king! and it will obey,\" said one.",
+          "vi": "Ông hỏi: “Ta có phải người vĩ đại nhất thế giới không?” Họ kêu: “Không ai quyền uy bằng ngài!” Ông hỏi: “Mọi thứ có tuân lệnh ta không?” Họ đáp: “Không có gì dám trái lệnh ngài; thế gian cúi chào và tôn kính ngài.” Ông nhìn những con sóng nhỏ liếm bãi cát dưới chân rồi hỏi: “Biển có tuân lệnh ta không?” Các sĩ quan bối rối nhưng không dám nói không. Một người đáp: “Xin ngài ra lệnh, biển sẽ nghe theo.”"
+        },
+        {
+          "en": "\"Sea,\" cried Canute, \"I command you to come no farther! Waves, stop your rolling, and do not dare to touch my feet!\" But the tide came in, just as it always did. The water rose higher and higher. It came up around the king's chair, and wet not only his feet, but also his robe. His officers stood about him, alarmed, and wondering whether he was not mad.",
+          "vi": "Canute kêu: “Biển kia, ta ra lệnh không được tiến thêm! Sóng hãy ngừng cuộn và đừng chạm chân ta!” Nhưng thủy triều cứ lên như mọi khi. Nước dâng cao, quanh chiếc ghế, làm ướt cả chân lẫn áo choàng vua. Các sĩ quan đứng quanh lo lắng, tự hỏi vua có mất trí không."
+        },
+        {
+          "en": "Then Canute took off his crown, and threw it down upon the sand. \"I shall never wear it again,\" he said. \"And do you, my men, learn a lesson from what you have seen. There is only one King who is all-powerful; and it is he who rules the sea, and holds the ocean in the hollow of his hand. It is he whom you ought to praise and serve above all others.\"",
+          "vi": "Canute tháo vương miện ném xuống cát rồi nói: “Ta sẽ không bao giờ đội nó nữa. Các người hãy rút bài học từ điều vừa thấy. Chỉ có một vị Vua toàn năng, Đấng cai quản biển và giữ đại dương trong lòng bàn tay. Đó mới là Đấng các người phải ca ngợi và phụng sự trên hết.”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is Canute tired of his officers?",
+          "options": [
+            "They keep giving him foolish praise.",
+            "They refuse to visit the sea.",
+            "They have lost his chair."
+          ],
+          "answer": "They keep giving him foolish praise.",
+          "explanation": "Những lời ca tụng quá mức khiến vua chán ngán."
+        },
+        {
+          "prompt": "Where does Canute ask them to place his chair?",
+          "options": [
+            "On top of a mountain.",
+            "Inside a boat.",
+            "On the beach near the water."
+          ],
+          "answer": "On the beach near the water.",
+          "explanation": "Ghế được đặt trên bãi biển sát mép nước để minh họa bài học."
+        },
+        {
+          "prompt": "What does Canute command the sea to do?",
+          "options": [
+            "Carry the officers away.",
+            "Come no farther.",
+            "Bring him a crown."
+          ],
+          "answer": "Come no farther.",
+          "explanation": "Ông ra lệnh cho biển ngừng tiến tới và sóng không chạm chân mình."
+        },
+        {
+          "prompt": "What actually happens?",
+          "options": [
+            "The rising tide wets him.",
+            "The water obeys and stops.",
+            "The entire beach becomes dry."
+          ],
+          "answer": "The rising tide wets him.",
+          "explanation": "Thủy triều lên như thường lệ và làm ướt chân cùng áo choàng vua."
+        },
+        {
+          "prompt": "What is the lesson of the demonstration?",
+          "options": [
+            "Flattery controls the ocean.",
+            "A crown protects its wearer from water.",
+            "A human king cannot control everything."
+          ],
+          "answer": "A human king cannot control everything.",
+          "explanation": "Hành động và lời kết bác bỏ lời nịnh rằng vua có quyền lực trên mọi thứ; bản văn diễn đạt bằng niềm tin tôn giáo."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv34",
+      "title": "Alexander and Bucephalus",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có cách đối xử với động vật và bối cảnh chiến tranh trong truyện cổ.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-animals-horse",
+        "alt": "Một con ngựa",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-animals-horse",
+        "lib-word-animals-animal",
+        "lib-word-shopping-price",
+        "lib-word-animals-wild",
+        "lib-word-work-manage",
+        "lib-word-health-tired",
+        "ef2-family-father",
+        "ef2-family-laugh"
+      ],
+      "credits": [
+        "ef2-listening-lv34"
+      ],
+      "paragraphs": [
+        {
+          "en": "One day King Philip bought a fine horse called Bucephalus. He was a noble animal, and the king paid a very high price for him. But he was wild and savage, and no man could mount him, or do anything at all with him. They tried to whip him, but that only made him worse. At last the king bade his servants take him away.",
+          "vi": "Một hôm vua Philip mua con ngựa đẹp tên Bucephalus với giá rất cao. Đó là con vật quý nhưng hung dữ, không ai có thể cưỡi hay điều khiển. Người ta thử đánh roi nhưng chỉ khiến nó tệ hơn. Cuối cùng vua bảo người hầu đưa nó đi."
+        },
+        {
+          "en": "\"It is a pity to ruin so fine a horse as that,\" said Alexander, the king's young son. \"Those men do not know how to treat him.\" \"Perhaps you can do better than they,\" said his father scornfully. \"I know,\" said Alexander, \"that, if you would only give me leave to try, I could manage this horse better than any one else.\" \"And if you fail to do so, what then?\" asked Philip. \"I will pay you the price of the horse,\" said the lad.",
+          "vi": "Alexander, con trai trẻ của vua, nói: “Để hỏng một con ngựa đẹp như thế thật đáng tiếc. Những người ấy không biết cách đối xử với nó.” Cha cậu mỉa mai: “Có lẽ con làm tốt hơn họ.” Alexander nói: “Nếu cha cho con thử, con biết mình có thể điều khiển nó giỏi hơn bất cứ ai.” Philip hỏi: “Nếu thất bại thì sao?” Cậu đáp: “Con sẽ trả cha giá của con ngựa.”"
+        },
+        {
+          "en": "While everybody was laughing, Alexander ran up to Bucephalus, and turned his head toward the sun. He had noticed that the horse was afraid of his own shadow. He then spoke gently to the horse, and patted him with his hand. When he had quieted him a little, he made a quick spring, and leaped upon the horse's back.",
+          "vi": "Trong lúc mọi người cười, Alexander chạy tới Bucephalus và quay đầu nó về phía mặt trời. Cậu nhận thấy ngựa sợ chính cái bóng của mình. Rồi cậu nói dịu dàng, vỗ nhẹ nó. Khi nó bình tĩnh hơn, cậu nhanh chóng nhảy lên lưng."
+        },
+        {
+          "en": "Everybody expected to see the boy killed outright. But he kept his place, and let the horse run as fast as he would. By and by, when Bucephalus had become tired, Alexander reined him in, and rode back to the place where his father was standing. All the men who were there shouted when they saw that the boy had proved himself to be the master of the horse. He leaped to the ground, and his father ran and kissed him.",
+          "vi": "Ai cũng nghĩ cậu bé sẽ chết ngay. Nhưng cậu vẫn ngồi vững, để ngựa chạy nhanh tùy ý. Một lúc sau khi Bucephalus mệt, cậu ghìm cương và cưỡi trở lại chỗ cha đang đứng. Mọi người reo lên khi thấy cậu đã làm chủ được con ngựa. Cậu nhảy xuống đất, cha chạy tới hôn cậu."
+        },
+        {
+          "en": "\"My son,\" said the king, \"Macedon is too small a place for you. You must seek a larger kingdom that will be worthy of you.\" After that, Alexander and Bucephalus were the best of friends. They were said to be always together, for when one of them was seen, the other was sure to be not far away. But the horse would never allow any one to mount him but his master.",
+          "vi": "Vua nói: “Con trai, Macedon quá nhỏ với con. Con phải tìm một vương quốc lớn hơn, xứng đáng với con.” Từ đó Alexander và Bucephalus là đôi bạn thân. Người ta nói họ luôn bên nhau, thấy người này thì người kia chắc không xa. Nhưng ngựa không cho ai cưỡi ngoài chủ mình."
+        },
+        {
+          "en": "Alexander became the most famous king and warrior that was ever known; and for that reason he is always called Alexander the Great. Bucephalus carried him through many countries and in many fierce battles, and more than once did he save his master's life.",
+          "vi": "Alexander trở thành vị vua và chiến binh nổi tiếng bậc nhất, nên luôn được gọi là Alexander Đại đế. Bucephalus chở ngài qua nhiều xứ sở và nhiều trận chiến dữ dội, hơn một lần cứu mạng chủ."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What makes Bucephalus difficult to ride at first?",
+          "options": [
+            "He is too small to carry anyone.",
+            "He cannot walk.",
+            "He is wild and frightened."
+          ],
+          "answer": "He is wild and frightened.",
+          "explanation": "Ngựa hung dữ; Alexander nhận ra nguyên nhân sợ hãi là cái bóng."
+        },
+        {
+          "prompt": "What frightens the horse according to Alexander’s observation?",
+          "options": [
+            "A nearby river.",
+            "Its own shadow.",
+            "The king’s crown."
+          ],
+          "answer": "Its own shadow.",
+          "explanation": "Cậu nhận thấy con ngựa sợ chính bóng mình."
+        },
+        {
+          "prompt": "Why does Alexander turn the horse toward the sun?",
+          "options": [
+            "To keep its shadow from frightening it.",
+            "To make it drink water.",
+            "To show the king its teeth."
+          ],
+          "answer": "To keep its shadow from frightening it.",
+          "explanation": "Cậu xoay ngựa sau khi nhận ra nỗi sợ cái bóng; hành động giúp nó bình tĩnh."
+        },
+        {
+          "prompt": "How does Alexander treat the horse before mounting?",
+          "options": [
+            "He beats it harder.",
+            "He shouts until it falls.",
+            "He speaks gently and pats it."
+          ],
+          "answer": "He speaks gently and pats it.",
+          "explanation": "Cậu nói nhẹ nhàng và vỗ ngựa, khác với việc đánh roi trước đó."
+        },
+        {
+          "prompt": "What does the horse later do for Alexander?",
+          "options": [
+            "It becomes the king of Macedon.",
+            "It carries him through battles and saves his life.",
+            "It refuses ever to carry him again."
+          ],
+          "answer": "It carries him through battles and saves his life.",
+          "explanation": "Đoạn kết nói Bucephalus cùng chủ đi nhiều nơi và hơn một lần cứu mạng chủ."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv1",
+      "title": "King Alfred and the Cakes",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có chiến tranh và ngôn ngữ đánh giá dân tộc của văn học thế kỷ 19; không xem đó là nhận định hiện đại.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 4,
+      "image": {
+        "assetId": "photo-food-bake",
+        "alt": "Bánh đang được đưa vào lò nướng",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "lib-word-health-tired",
+        "lib-word-health-sleep",
+        "ef2-food-bake",
+        "ef2-animals-cow",
+        "ef2-home-bed",
+        "ef2-family-laugh"
+      ],
+      "credits": [
+        "ef2-listening-lv1"
+      ],
+      "paragraphs": [
+        {
+          "en": "Many years ago there lived in England a wise and good king whose name was Alfred. No other man ever did so much for his country as he; and people now, all over the world, speak of him as Alfred the Great. In those days a king did not have a very easy life. There was war almost all the time, and no one else could lead his army into battle so well as he. And so, between ruling and fighting, he had a busy time of it indeed.",
+          "vi": "Nhiều năm trước ở Anh có một vị vua khôn ngoan, tốt bụng tên Alfred. Theo lời tác giả, không ai làm được nhiều cho đất nước như ông; mọi người khắp thế giới gọi ông là Alfred Đại đế. Thời ấy làm vua không dễ. Chiến tranh gần như liên miên và không ai dẫn quân ra trận giỏi bằng ông. Vì vừa trị nước vừa chiến đấu, ông thực sự rất bận rộn."
+        },
+        {
+          "en": "A fierce, rude people, called the Danes, had come from over the sea, and were fighting the English. There were so many of them, and they were so bold and strong, that for a long time they gained every battle. If they kept on, they would soon be the masters of the whole country. At last, after a great battle, the English army was broken up and scattered. Every man had to save himself in the best way he could. King Alfred fled alone, in great haste, through the woods and swamps.",
+          "vi": "Người Đan Mạch, được bản văn cổ miêu tả là dữ dội và thô bạo, từ bên kia biển tới đánh người Anh. Họ đông, gan dạ và mạnh mẽ nên suốt thời gian dài trận nào cũng thắng. Nếu tiếp tục, họ sẽ sớm làm chủ cả nước. Cuối cùng sau một trận lớn, quân Anh tan tác. Ai cũng phải tự tìm cách thoát thân. Alfred một mình vội vã chạy qua rừng và đầm lầy."
+        },
+        {
+          "en": "Late in the day the king came to the hut of a woodcutter. He was very tired and hungry, and he begged the woodcutter's wife to give him something to eat and a place to sleep in her hut. The woman was baking some cakes upon the hearth, and she looked with pity upon the poor, ragged fellow who seemed so hungry. She had no thought that he was the king. \"Yes,\" she said, \"I will give you some supper if you will watch these cakes. I want to go out and milk the cow; and you must see that they do not burn while I am gone.\"",
+          "vi": "Cuối ngày vua tới lều một người đốn củi. Rất mệt và đói, ông xin vợ người đốn củi cho ăn và ngủ nhờ. Người phụ nữ đang nướng bánh trên bếp, thương kẻ rách rưới đói khát mà không biết đó là vua. Bà nói: “Được, tôi sẽ cho anh ăn tối nếu anh trông bánh giúp. Tôi phải ra ngoài vắt sữa bò; anh nhớ đừng để bánh cháy khi tôi đi.”"
+        },
+        {
+          "en": "King Alfred was very willing to watch the cakes, but he had far greater things to think about. How was he going to get his army together again? And how was he going to drive the fierce Danes out of the land? He forgot his hunger; he forgot the cakes; he forgot that he was in the woodcutter's hut. His mind was busy making plans for tomorrow.",
+          "vi": "Alfred sẵn lòng trông bánh, nhưng còn nhiều việc lớn hơn phải nghĩ: làm sao tập hợp lại quân đội, làm sao đuổi người Đan Mạch khỏi xứ sở? Ông quên đói, quên bánh, quên cả mình đang trong lều người đốn củi. Tâm trí ông bận lên kế hoạch cho ngày mai."
+        },
+        {
+          "en": "In a little while the woman came back. The cakes were smoking on the hearth. They were burned to a crisp. Ah, how angry she was! \"You lazy fellow!\" she cried. \"See what you have done! You want something to eat, but you do not want to work!\" I have been told that she even struck the king with a stick; but I can hardly believe that she was so ill-natured.",
+          "vi": "Lát sau người phụ nữ trở về. Bánh bốc khói trên bếp và cháy đen giòn. Bà giận lắm: “Đồ lười! Xem anh làm gì này! Muốn ăn mà chẳng muốn làm!” Tác giả nghe kể bà còn lấy gậy đánh vua, nhưng khó tin bà lại cáu kỉnh đến vậy."
+        },
+        {
+          "en": "The king must have laughed to himself at the thought of being scolded in this way; and he was so hungry that he did not mind the woman's angry words half so much as the loss of the cakes. I do not know whether he had anything to eat that night, or whether he had to go to bed without his supper. But it was not many days until he had gathered his men together again, and had beaten the Danes in a great battle.",
+          "vi": "Chắc vua cũng tự cười khi nghĩ mình bị mắng như thế. Ông đói tới mức không buồn vì lời giận dữ bằng chuyện mất bánh. Tác giả không biết tối ấy vua có gì ăn hay phải đi ngủ bụng đói. Nhưng chỉ ít ngày sau, ông đã tập hợp lại quân và đánh thắng người Đan Mạch trong một trận lớn."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Alfred flee through the woods?",
+          "options": [
+            "He wants to sell cakes.",
+            "He is looking for a new crown.",
+            "His army has been defeated and scattered."
+          ],
+          "answer": "His army has been defeated and scattered.",
+          "explanation": "Sau trận thua, quân Anh tan tác và vua phải chạy trốn."
+        },
+        {
+          "prompt": "Does the woman know that her guest is the king?",
+          "options": [
+            "She is the queen.",
+            "No, she does not.",
+            "Yes, she immediately bows."
+          ],
+          "answer": "No, she does not.",
+          "explanation": "Bà chỉ thấy một người rách rưới đang đói; không biết ông là vua."
+        },
+        {
+          "prompt": "What task does she give Alfred?",
+          "options": [
+            "Watch the cakes so they do not burn.",
+            "Milk the cow for her.",
+            "Build a new hut."
+          ],
+          "answer": "Watch the cakes so they do not burn.",
+          "explanation": "Bà tự đi vắt sữa bò và nhờ ông trông bánh."
+        },
+        {
+          "prompt": "Why does Alfred forget the cakes?",
+          "options": [
+            "He falls asleep at once.",
+            "He wants to punish the woman.",
+            "He is thinking about rebuilding his army."
+          ],
+          "answer": "He is thinking about rebuilding his army.",
+          "explanation": "Ông mải nghĩ kế hoạch tập hợp quân và đuổi kẻ địch."
+        },
+        {
+          "prompt": "What happens to the cakes?",
+          "options": [
+            "They fall into a river.",
+            "They burn.",
+            "They are stolen by soldiers."
+          ],
+          "answer": "They burn.",
+          "explanation": "Khi bà trở lại, bánh bốc khói và cháy đen; đó là lý do bà nổi giận."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv2",
+      "title": "King Alfred and the Beggar",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Truyện có giấc mơ và niềm tin tôn giáo; không khẳng định phép màu là sự kiện đã kiểm chứng.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 4,
+      "image": {
+        "assetId": "photo-food-bread",
+        "alt": "Một ổ bánh mì",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "lib-word-nature-river",
+        "ef2-home-door",
+        "ef2-school-book",
+        "lib-word-sport-strong",
+        "lib-word-city-cross"
+      ],
+      "credits": [
+        "ef2-listening-lv2"
+      ],
+      "paragraphs": [
+        {
+          "en": "At one time the Danes drove King Alfred from his kingdom, and he had to lie hidden for a long time on a little island in a river. One day, all who were on the island, except the king and queen and one servant, went out to fish. It was a very lonely place, and no one could get to it except by a boat. About noon a ragged beggar came to the king's door, and asked for food.",
+          "vi": "Có lần người Đan Mạch đẩy vua Alfred khỏi vương quốc, khiến ông phải ẩn náu lâu ngày trên một hòn đảo nhỏ giữa sông. Một hôm, mọi người trên đảo ra đánh cá, chỉ còn vua, hoàng hậu và một người hầu. Nơi ấy vắng vẻ, chỉ có thể tới bằng thuyền. Khoảng trưa, một người ăn xin rách rưới tới cửa vua xin thức ăn."
+        },
+        {
+          "en": "The king called the servant, and asked, \"How much food have we in the house?\" \"My lord,\" said the servant, \"we have only one loaf and a little wine.\" Then the king gave thanks to God, and said, \"Give half of the loaf and half of the wine to this poor man.\" The servant did as he was bidden. The beggar thanked the king for his kindness, and went on his way.",
+          "vi": "Vua gọi người hầu hỏi trong nhà còn bao nhiêu đồ ăn. Người hầu đáp: “Thưa ngài, chỉ có một ổ bánh và chút rượu.” Vua tạ ơn Chúa rồi nói: “Hãy cho người nghèo này nửa ổ bánh và nửa chỗ rượu.” Người hầu làm theo. Người ăn xin cảm tạ lòng tốt của vua rồi đi."
+        },
+        {
+          "en": "In the afternoon the men who had gone out to fish came back. They had three boats full of fish, and they said, \"We have caught more fish today than in all the other days that we have been on this island.\" The king was glad, and he and his people were more hopeful than they had ever been before.",
+          "vi": "Chiều đến, những người đánh cá trở về với ba thuyền đầy cá. Họ nói: “Hôm nay chúng tôi bắt được nhiều cá hơn tất cả những ngày trước ở trên đảo.” Vua vui mừng, và ông cùng mọi người hy vọng hơn bao giờ hết."
+        },
+        {
+          "en": "When night came, the king lay awake for a long time, and thought about the things that had happened that day. At last he fancied that he saw a great light like the sun; and in the midst of the light there stood an old man with black hair, holding an open book in his hand. It may all have been a dream, and yet to the king it seemed very real indeed. He looked and wondered, but was not afraid. \"Who are you?\" he asked of the old man.",
+          "vi": "Đêm xuống, vua nằm thức lâu, nghĩ về những việc trong ngày. Cuối cùng ông tưởng như thấy luồng sáng rực như mặt trời; giữa ánh sáng là một ông già tóc đen, cầm cuốn sách mở. Có lẽ tất cả chỉ là giấc mơ, nhưng với vua nó rất thật. Ông ngạc nhiên mà không sợ, hỏi người ấy là ai."
+        },
+        {
+          "en": "\"Alfred, my son, be brave,\" said the man; \"for I am the one to whom you gave this day the half of all the food that you had. Be strong and joyful of heart, and listen to what I say. Rise up early in the morning and blow your horn three times, so loudly that the Danes may hear it. By nine o'clock, five hundred men will be around you ready to be led into battle. Go forth bravely, and within seven days your enemies shall be beaten, and you shall go back to your kingdom to reign in peace.\" Then the light went out, and the man was seen no more.",
+          "vi": "Người ấy nói: “Alfred, con hãy dũng cảm. Ta là người hôm nay con đã cho nửa số thức ăn mình có. Hãy mạnh mẽ, vui lòng và nghe ta. Sáng sớm hãy dậy, thổi tù và ba lần thật to để người Đan Mạch nghe thấy. Đến chín giờ, năm trăm người sẽ tập hợp quanh con, sẵn sàng ra trận. Hãy dũng cảm tiến lên; trong bảy ngày kẻ thù sẽ bị đánh bại, con sẽ trở về trị vì trong hòa bình.” Rồi ánh sáng tắt, người ấy biến mất."
+        },
+        {
+          "en": "In the morning the king arose early, and crossed over to the mainland. Then he blew his horn three times very loudly; and when his friends heard it they were glad, but the Danes were filled with fear. At nine o'clock, five hundred of his bravest soldiers stood around him ready for battle. He spoke, and told them what he had seen and heard in his dream; and when he had finished, they all cheered loudly, and said that they would follow him and fight for him so long as they had strength. So they went out bravely to battle; and they beat the Danes, and drove them back into their own place. And King Alfred ruled wisely and well over all his people for the rest of his days.",
+          "vi": "Sáng sớm vua dậy, sang đất liền và thổi tù và ba lần thật to. Bạn bè nghe thì vui mừng, còn người Đan Mạch sợ hãi. Đến chín giờ, năm trăm binh sĩ dũng cảm nhất đứng quanh ông sẵn sàng chiến đấu. Vua kể điều mình thấy và nghe trong mơ. Nghe xong, họ reo hò, hứa sẽ theo và chiến đấu cho ông chừng nào còn sức. Họ dũng cảm ra trận, đánh bại và đẩy người Đan Mạch về nơi của họ. Alfred trị vì khôn ngoan, tốt đẹp suốt những ngày còn lại."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where does Alfred hide at the beginning?",
+          "options": [
+            "Inside a mill.",
+            "On a small island in a river.",
+            "In a mountain palace."
+          ],
+          "answer": "On a small island in a river.",
+          "explanation": "Ông ẩn náu trên hòn đảo nhỏ giữa sông."
+        },
+        {
+          "prompt": "How much of his remaining food does he give the beggar?",
+          "options": [
+            "Half the loaf and half the wine.",
+            "All three boats of fish.",
+            "Only a few crumbs from an empty table."
+          ],
+          "answer": "Half the loaf and half the wine.",
+          "explanation": "Vua ra lệnh chia nửa ổ bánh và nửa chỗ rượu còn lại."
+        },
+        {
+          "prompt": "What do the fishermen bring back?",
+          "options": [
+            "Five hundred books.",
+            "A new horn for the queen.",
+            "Three boats full of fish."
+          ],
+          "answer": "Three boats full of fish.",
+          "explanation": "Những người đi đánh cá trở về với ba thuyền đầy cá."
+        },
+        {
+          "prompt": "What does the dream tell Alfred to do in the morning?",
+          "options": [
+            "Burn his remaining food.",
+            "Blow his horn three times.",
+            "Leave the island forever without calling anyone."
+          ],
+          "answer": "Blow his horn three times.",
+          "explanation": "Người trong mơ bảo vua thổi tù và ba lần thật to."
+        },
+        {
+          "prompt": "How many men gather around Alfred at nine o’clock?",
+          "options": [
+            "Five hundred.",
+            "Fifty.",
+            "Three thousand."
+          ],
+          "answer": "Five hundred.",
+          "explanation": "Con số five hundred được nêu cả trong giấc mơ lẫn đoạn kể sáng hôm sau."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv20",
+      "title": "The Story of William Tell",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có nguy hiểm với trẻ em, đe dọa và bạo lực; đây là truyền thuyết văn học, không phải hướng dẫn thực hành.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-food-apple",
+        "alt": "Một quả táo đỏ",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "lib-word-city-square",
+        "ef2-clothes-cap",
+        "ef2-family-laugh",
+        "ef2-nature-mountain",
+        "lib-word-study-skill",
+        "ef2-food-apple",
+        "ef2-family-father",
+        "ef2-clothes-coat"
+      ],
+      "credits": [
+        "ef2-listening-lv20"
+      ],
+      "paragraphs": [
+        {
+          "en": "The people of Switzerland were not always free and happy as they are today. Many years ago a proud tyrant, whose name was Gessler, ruled over them, and made their lot a bitter one indeed. One day this tyrant set up a tall pole in the public square, and put his own cap on the top of it; and then he gave orders that every man who came into the town should bow down before it. But there was one man, named William Tell, who would not do this. He stood up straight with folded arms, and laughed at the swinging cap. He would not bow down to Gessler himself.",
+          "vi": "Theo lời kể cổ, người Thụy Sĩ không phải lúc nào cũng tự do, hạnh phúc như thời tác giả. Nhiều năm trước, bạo chúa kiêu ngạo tên Gessler cai trị, khiến đời họ khốn khổ. Một hôm hắn dựng cột cao ở quảng trường, đặt mũ mình trên đỉnh và ra lệnh ai vào thị trấn cũng phải cúi chào. Nhưng William Tell không làm vậy. Anh đứng thẳng khoanh tay, cười chiếc mũ đung đưa, thậm chí không chịu cúi chào chính Gessler."
+        },
+        {
+          "en": "When Gessler heard of this, he was very angry. He was afraid that other men would disobey, and that soon the whole country would rebel against him. So he made up his mind to punish the bold man. William Tell's home was among the mountains, and he was a famous hunter. No one in all the land could shoot with bow and arrow so well as he. Gessler knew this, and so he thought of a cruel plan to make the hunter's own skill bring him to grief. He ordered that Tell's little boy should be made to stand up in the public square with an apple on his head; and then he bade Tell shoot the apple with one of his arrows.",
+          "vi": "Gessler nghe chuyện thì giận dữ, sợ người khác cũng bất tuân và cả nước nổi dậy, nên quyết trừng phạt người gan dạ ấy. Tell sống giữa núi và là thợ săn nổi tiếng, không ai bắn cung tên giỏi bằng anh. Biết vậy, Gessler nghĩ ra kế tàn nhẫn dùng chính tài nghệ ấy gây đau khổ: hắn bắt con trai nhỏ của Tell đứng ở quảng trường với quả táo trên đầu rồi ra lệnh cho Tell bắn quả táo."
+        },
+        {
+          "en": "Tell begged the tyrant not to have him make this test of his skill. What if the boy should move? What if the bowman's hand should tremble? What if the arrow should not carry true? \"Will you make me kill my boy?\" he said. \"Say no more,\" said Gessler. \"You must hit the apple with your one arrow. If you fail, my soldiers shall kill the boy before your eyes.\"",
+          "vi": "Tell van xin đừng bắt mình thử tài theo cách ấy. Nếu đứa bé cử động, tay người bắn run hoặc mũi tên bay lệch thì sao? Anh hỏi: “Ngài định bắt tôi giết con mình sao?” Gessler đáp: “Không nói nữa. Anh phải bắn trúng táo bằng một mũi tên. Nếu trượt, lính của ta sẽ giết đứa bé trước mắt anh.”"
+        },
+        {
+          "en": "Then, without another word, Tell fitted the arrow to his bow. He took aim, and let it fly. The boy stood firm and still. He was not afraid, for he had all faith in his father's skill. The arrow whistled through the air. It struck the apple fairly in the center, and carried it away. The people who saw it shouted with joy.",
+          "vi": "Không nói thêm, Tell lắp tên vào cung, ngắm và bắn. Cậu bé đứng vững, không nhúc nhích, không sợ vì hoàn toàn tin tài của cha. Mũi tên rít qua không khí, trúng đúng giữa quả táo và cuốn nó đi. Dân chúng chứng kiến reo mừng."
+        },
+        {
+          "en": "As Tell was turning away from the place, an arrow which he had hidden under his coat dropped to the ground. \"Fellow!\" cried Gessler, \"what mean you with this second arrow?\" \"Tyrant!\" was Tell's proud answer, \"this arrow was for your heart if I had hurt my child.\" And there is an old story, that, not long after this, Tell did shoot the tyrant with one of his arrows; and thus he set his country free.",
+          "vi": "Khi Tell quay đi, một mũi tên giấu dưới áo khoác rơi xuống đất. Gessler hỏi mũi tên thứ hai nghĩa là gì. Tell kiêu hãnh đáp: “Bạo chúa! Mũi tên này dành cho tim ông nếu tôi làm con mình bị thương.” Còn có truyện cổ kể rằng không lâu sau, Tell thực sự dùng tên bắn bạo chúa và giải phóng đất nước."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does Gessler put on top of the pole?",
+          "options": [
+            "A soldier’s sword.",
+            "His cap.",
+            "A golden apple."
+          ],
+          "answer": "His cap.",
+          "explanation": "Hắn đặt mũ của mình lên cột và ép người dân cúi chào."
+        },
+        {
+          "prompt": "Why does Gessler fear Tell’s refusal?",
+          "options": [
+            "Other people might also disobey him.",
+            "Tell might buy the cap.",
+            "The pole might fall in the sea."
+          ],
+          "answer": "Other people might also disobey him.",
+          "explanation": "Hắn sợ sự bất tuân lan rộng thành nổi dậy."
+        },
+        {
+          "prompt": "What is Tell known for?",
+          "options": [
+            "His skill at building boats.",
+            "His singing voice.",
+            "His skill with a bow and arrow."
+          ],
+          "answer": "His skill with a bow and arrow.",
+          "explanation": "Tell là thợ săn nổi tiếng, bắn cung tên giỏi nhất xứ theo truyện."
+        },
+        {
+          "prompt": "What happens when Tell shoots?",
+          "options": [
+            "The boy runs away before the shot.",
+            "The arrow hits the apple and the boy is unharmed.",
+            "The arrow misses the square."
+          ],
+          "answer": "The arrow hits the apple and the boy is unharmed.",
+          "explanation": "Tên trúng giữa táo; cậu bé đứng yên và không bị thương trong lời kể."
+        },
+        {
+          "prompt": "Why has Tell kept a second arrow?",
+          "options": [
+            "To use against Gessler if his son is hurt.",
+            "To win a second apple as a prize.",
+            "To repair the tall pole."
+          ],
+          "answer": "To use against Gessler if his son is hurt.",
+          "explanation": "Tell nói mũi tên thứ hai dành cho Gessler nếu anh làm hại con."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv30",
+      "title": "The Sword of Damocles",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có đe dọa bằng gươm; hình ảnh thanh gươm minh họa nỗi bất an của quyền lực.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 4,
+      "image": {
+        "assetId": "photo-home-table",
+        "alt": "Một chiếc bàn trang trí cầu kỳ",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "lib-word-feelings-happy",
+        "ef2-home-table",
+        "ef2-nature-flower",
+        "lib-word-hobbies-music",
+        "ef2-family-smile",
+        "ef2-nature-mountain"
+      ],
+      "credits": [
+        "ef2-listening-lv30"
+      ],
+      "paragraphs": [
+        {
+          "en": "There was once a king whose name was Dionysius. He was so unjust and cruel that he won for himself the name of tyrant. He knew that almost everybody hated him, and so he was always in dread lest some one should take his life. But he was very rich, and he lived in a fine palace where there were many beautiful and costly things, and he was waited upon by a host of servants who were always ready to do his bidding. One day a friend of his, whose name was Damocles, said to him,--",
+          "vi": "Ngày xưa có vị vua tên Dionysius. Ông bất công và tàn nhẫn đến mức mang tiếng bạo chúa. Biết gần như ai cũng ghét mình, ông luôn sợ bị giết. Nhưng ông rất giàu, ở cung điện đẹp với nhiều đồ quý và vô số người hầu sẵn sàng tuân lệnh."
+        },
+        {
+          "en": "\"How happy you must be! You have here everything that any man could wish.\" \"Perhaps you would like to change places with me,\" said the tyrant. \"No, not that, O king!\" said Damocles; \"but I think, that, if I could only have your riches and your pleasures for one day, I should not want any greater happiness.\" \"Very well,\" said the tyrant. \"You shall have them.\"",
+          "vi": "Một hôm bạn ông là Damocles nói: “Ngài hẳn hạnh phúc lắm, có mọi thứ ai cũng mong muốn!” Bạo chúa hỏi: “Có lẽ anh muốn đổi chỗ với ta?” Damocles đáp: “Không hẳn, thưa vua; nhưng nếu được hưởng giàu sang và thú vui của ngài chỉ một ngày, tôi chẳng mong hạnh phúc nào hơn.” Vua nói: “Được, anh sẽ có.”"
+        },
+        {
+          "en": "And so, the next day, Damocles was led into the palace, and all the servants were bidden to treat him as their master. He sat down at a table in the banquet hall, and rich foods were placed before him. Nothing was wanting that could give him pleasure. There were costly wines, and beautiful flowers, and rare perfumes, and delightful music. He rested himself among soft cushions, and felt that he was the happiest man in all the world.",
+          "vi": "Hôm sau, Damocles được đưa vào cung và mọi người hầu phải đối đãi như chủ. Ông ngồi ở bàn tiệc với đồ ăn thịnh soạn, không thiếu thứ gì làm mình vui: rượu quý, hoa đẹp, hương thơm hiếm và âm nhạc thú vị. Ông tựa vào đệm mềm, cảm thấy mình hạnh phúc nhất thế giới."
+        },
+        {
+          "en": "Then he chanced to raise his eyes toward the ceiling. What was it that was dangling above him, with its point almost touching his head? It was a sharp sword, and it was hung by only a single horsehair. What if the hair should break? There was danger every moment that it would do so. The smile faded from the lips of Damocles. His face became ashy pale. His hands trembled. He wanted no more food; he could drink no more wine; he took no more delight in the music. He longed to be out of the palace, and away, he cared not where.",
+          "vi": "Rồi tình cờ ông ngước lên trần nhà. Vật gì đang đung đưa, mũi gần chạm đầu mình? Một thanh gươm sắc chỉ treo bằng đúng một sợi lông đuôi ngựa. Nếu sợi lông đứt thì sao? Nguy cơ ấy có thể xảy ra bất cứ lúc nào. Nụ cười tắt trên môi, mặt ông tái nhợt, tay run. Ông không muốn ăn, uống hay nghe nhạc nữa, chỉ mong thoát khỏi cung điện, đi đâu cũng được."
+        },
+        {
+          "en": "\"What is the matter?\" said the tyrant. \"That sword! that sword!\" cried Damocles. He was so badly frightened that he dared not move. \"Yes,\" said Dionysius, \"I know there is a sword above your head, and that it may fall at any moment. But why should that trouble you? I have a sword over my head all the time. I am every moment in dread lest something may cause me to lose my life.\"",
+          "vi": "Vua hỏi có chuyện gì. Damocles kêu: “Thanh gươm! Thanh gươm!” Ông sợ tới mức không dám nhúc nhích. Dionysius nói: “Ta biết có gươm trên đầu anh và nó có thể rơi bất cứ lúc nào. Nhưng sao điều ấy làm anh khổ? Ta lúc nào cũng có gươm trên đầu mình. Mỗi giây ta đều sợ có điều gì khiến mình mất mạng.”"
+        },
+        {
+          "en": "\"Let me go,\" said Damocles. \"I now see that I was mistaken, and that the rich and powerful are not so happy as they seem. Let me go back to my old home in the poor little cottage among the mountains.\" And so long as he lived, he never again wanted to be rich, or to change places, even for a moment, with the king.",
+          "vi": "Damocles nói: “Cho tôi đi. Giờ tôi thấy mình lầm; người giàu và quyền lực không hạnh phúc như vẻ ngoài. Hãy để tôi về căn nhà nhỏ nghèo giữa núi.” Suốt đời về sau, ông không còn muốn giàu hay đổi chỗ với vua dù chỉ trong chốc lát."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Dionysius live in fear?",
+          "options": [
+            "He knows many people hate him.",
+            "He cannot find his crown.",
+            "He has no servants."
+          ],
+          "answer": "He knows many people hate him.",
+          "explanation": "Sự tàn nhẫn khiến ông bị ghét và sợ có người lấy mạng mình."
+        },
+        {
+          "prompt": "What does Damocles want to experience?",
+          "options": [
+            "A month in prison.",
+            "A journey across the Alps.",
+            "The king’s riches and pleasures for one day."
+          ],
+          "answer": "The king’s riches and pleasures for one day.",
+          "explanation": "Damocles nói được hưởng giàu sang một ngày đã đủ hạnh phúc."
+        },
+        {
+          "prompt": "What hangs above Damocles?",
+          "options": [
+            "A crown held by a rope.",
+            "A sharp sword held by one horsehair.",
+            "A large lamp held by a chain."
+          ],
+          "answer": "A sharp sword held by one horsehair.",
+          "explanation": "Thanh gươm chỉ được treo bằng một sợi lông ngựa, nên nguy hiểm luôn hiện hữu."
+        },
+        {
+          "prompt": "How does seeing the sword change Damocles?",
+          "options": [
+            "He can no longer enjoy the feast.",
+            "He asks for a larger meal.",
+            "He falls asleep happily."
+          ],
+          "answer": "He can no longer enjoy the feast.",
+          "explanation": "Ông tái mặt, run tay, không muốn ăn uống hay nghe nhạc nữa."
+        },
+        {
+          "prompt": "What lesson does Damocles learn?",
+          "options": [
+            "Every palace has no dangers.",
+            "Poor people must envy all kings.",
+            "Wealth and power may come with constant fear."
+          ],
+          "answer": "Wealth and power may come with constant fear.",
+          "explanation": "Damocles nhận ra vẻ sung sướng bên ngoài không phản ánh nỗi bất an của người cai trị."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv31",
+      "title": "Damon and Pythias",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Có tù giam và đe dọa xử tử trong truyện về lòng tin.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-home-door",
+        "alt": "Một cánh cửa minh họa sự trở về",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-family-father",
+        "ef2-family-mother",
+        "ef2-family-laugh",
+        "lib-word-relationships-trust",
+        "lib-word-weather-storm",
+        "ef2-home-door",
+        "lib-word-feelings-happy"
+      ],
+      "credits": [
+        "ef2-listening-lv31"
+      ],
+      "paragraphs": [
+        {
+          "en": "A young man whose name was Pythias had done something which the tyrant Dionysius did not like. For this offense he was dragged to prison, and a day was set when he should be put to death. His home was far away, and he wanted very much to see his father and mother and friends before he died. \"Only give me leave to go home and say goodby to those whom I love,\" he said, \"and then I will come back and give up my life.\" The tyrant laughed at him. \"How can I know that you will keep your promise?\" he said. \"You only want to cheat me, and save yourself.\"",
+          "vi": "Một thanh niên tên Pythias làm điều bạo chúa Dionysius không thích nên bị bắt vào tù, định ngày xử tử. Nhà ở xa, anh rất muốn gặp cha mẹ và bạn bè trước khi chết. Anh xin: “Hãy cho tôi về từ biệt những người mình yêu, rồi tôi sẽ trở lại chịu chết.” Bạo chúa cười: “Làm sao ta biết anh giữ lời? Anh chỉ muốn lừa ta để thoát thân.”"
+        },
+        {
+          "en": "Then a young man whose name was Damon spoke and said,-- \"O king! put me in prison in place of my friend Pythias, and let him go to his own country to put his affairs in order, and to bid his friends farewell. I know that he will come back as he promised, for he is a man who has never broken his word. But if he is not here on the day which you have set, then I will die in his stead.\" The tyrant was surprised that anybody should make such an offer. He at last agreed to let Pythias go, and gave orders that the young man Damon should be shut up in prison.",
+          "vi": "Một thanh niên tên Damon lên tiếng: “Thưa vua, xin giam tôi thay Pythias, để bạn tôi về nước thu xếp công việc và từ biệt bạn bè. Tôi biết anh ấy sẽ trở lại như hứa vì chưa bao giờ thất tín. Nếu đến ngày đã định anh ấy không có mặt, tôi sẽ chết thay.” Bạo chúa ngạc nhiên trước đề nghị ấy nhưng cuối cùng đồng ý, thả Pythias đi và giam Damon."
+        },
+        {
+          "en": "Time passed, and by and by the day drew near which had been set for Pythias to die; and he had not come back. The tyrant ordered the jailer to keep close watch upon Damon, and not let him escape. But Damon did not try to escape. He still had faith in the truth and honor of his friend. He said, \"If Pythias does not come back in time, it will not be his fault. It will be because he is hindered against his will.\"",
+          "vi": "Thời gian trôi, ngày xử tử gần kề mà Pythias chưa trở lại. Bạo chúa bảo cai ngục canh chặt Damon, không cho trốn. Nhưng Damon không tìm cách trốn, vẫn tin vào sự chân thật và danh dự của bạn. Anh nói: “Nếu Pythias không kịp về thì chẳng phải lỗi anh ấy. Chắc chắn có điều trái ý muốn cản trở.”"
+        },
+        {
+          "en": "At last the day came, and then the very hour. Damon was ready to die. His trust in his friend was as firm as ever; and he said that he did not grieve at having to suffer for one whom he loved so much. Then the jailer came to lead him to his death; but at the same moment Pythias stood in the door. He had been delayed by storms and shipwreck, and he had feared that he was too late. He greeted Damon kindly, and then gave himself into the hands of the jailer. He was happy because he thought that he had come in time, even though it was at the last moment.",
+          "vi": "Cuối cùng ngày ấy, rồi giờ ấy đã đến. Damon sẵn sàng chết, lòng tin vẫn vững vàng. Anh nói mình không buồn vì phải chịu khổ cho người bạn thân yêu. Cai ngục đến dẫn anh đi thì đúng lúc Pythias xuất hiện ở cửa. Anh bị chậm vì bão và đắm tàu, lo mình đã quá muộn. Anh ân cần chào Damon rồi nộp mình cho cai ngục, vui vì nghĩ mình đã kịp về dù là giây phút cuối."
+        },
+        {
+          "en": "The tyrant was not so bad but that he could see good in others. He felt that men who loved and trusted each other, as did Damon and Pythias, ought not to suffer unjustly. And so he set them both free. \"I would give all my wealth to have one such friend,\" he said.",
+          "vi": "Bạo chúa chưa xấu đến mức không nhận ra điều tốt ở người khác. Ông thấy những người yêu và tin nhau như Damon và Pythias không đáng chịu bất công, nên thả cả hai. Ông nói: “Ta sẵn lòng đổi cả gia sản để có một người bạn như vậy.”"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Pythias ask to go home?",
+          "options": [
+            "To collect a reward from the king.",
+            "To buy a new sword.",
+            "To say goodbye to his loved ones."
+          ],
+          "answer": "To say goodbye to his loved ones.",
+          "explanation": "Anh muốn từ biệt cha mẹ và bạn bè trước khi chịu án."
+        },
+        {
+          "prompt": "What does Damon offer to do?",
+          "options": [
+            "Become the new king immediately.",
+            "Stay in prison and die if Pythias does not return.",
+            "Help Pythias steal a boat."
+          ],
+          "answer": "Stay in prison and die if Pythias does not return.",
+          "explanation": "Damon tự nguyện làm người thế chỗ, chấp nhận cái chết nếu bạn không về."
+        },
+        {
+          "prompt": "Does Damon try to escape while waiting?",
+          "options": [
+            "No, he keeps trusting his friend.",
+            "Yes, he breaks the prison wall.",
+            "Yes, he bribes the jailer."
+          ],
+          "answer": "No, he keeps trusting his friend.",
+          "explanation": "Bản văn nói rõ Damon không trốn và vẫn tin danh dự của Pythias."
+        },
+        {
+          "prompt": "Why is Pythias delayed?",
+          "options": [
+            "A long feast in the palace.",
+            "He has forgotten the date.",
+            "Storms and a shipwreck."
+          ],
+          "answer": "Storms and a shipwreck.",
+          "explanation": "Anh bị chậm vì storms and shipwreck, không phải cố tình thất hứa."
+        },
+        {
+          "prompt": "What does Dionysius do at the end?",
+          "options": [
+            "He sends Damon across the Alps.",
+            "He frees both friends.",
+            "He imprisons both for life."
+          ],
+          "answer": "He frees both friends.",
+          "explanation": "Bạo chúa xúc động trước tình bạn và lòng tin nên thả cả hai."
+        }
+      ]
+    },
+    {
+      "id": "ef2-reading-lv43",
+      "title": "The Blind Men and the Elephant",
+      "subtitle": "Truyện văn học cổ; bản dịch và câu hỏi có AI hỗ trợ. Truyện cổ dùng cách diễn đạt về khuyết tật không còn phù hợp hiện đại; bài học nói về góc nhìn hạn chế, không đánh giá năng lực người khiếm thị.",
+      "level": "B1",
+      "topic": "Truyện cổ",
+      "kind": "Văn học",
+      "scene": "garden",
+      "minutes": 3,
+      "image": {
+        "assetId": "photo-animals-elephant",
+        "alt": "Một con voi",
+        "kind": "context",
+        "caption": "Ảnh minh họa ngữ cảnh; không phải ảnh nhân vật, sự kiện hay địa điểm trong truyện."
+      },
+      "targetWordIds": [
+        "ef2-animals-elephant",
+        "lib-word-animals-animal",
+        "ef2-nature-tree",
+        "lib-word-animals-tail",
+        "ef2-lit-ear"
+      ],
+      "credits": [
+        "ef2-listening-lv43"
+      ],
+      "paragraphs": [
+        {
+          "en": "There were once six blind men who stood by the roadside every day, and begged from the people who passed. They had often heard of elephants, but they had never seen one; for, being blind, how could they? It so happened one morning that an elephant was driven down the road where they stood. When they were told that the great beast was before them, they asked the driver to let him stop so that they might see him. Of course they could not see him with their eyes; but they thought that by touching him they could learn just what kind of animal he was.",
+          "vi": "Ngày xưa có sáu người mù đứng ven đường hằng ngày xin người qua lại. Họ thường nghe nói về voi nhưng chưa từng nhìn thấy, vì mắt họ không nhìn được. Một buổi sáng có người dắt voi qua đường. Biết con vật lớn đang trước mặt, họ xin người quản voi dừng lại để tìm hiểu. Họ không thể nhìn bằng mắt nhưng nghĩ rằng sờ vào sẽ biết nó là con vật thế nào."
+        },
+        {
+          "en": "The first one happened to put his hand on the elephant's side. \"Well, well!\" he said, \"now I know all about this beast. He is exactly like a wall.\" The second felt only of the elephant's tusk. \"My brother,\" he said, \"you are mistaken. He is not at all like a wall. He is round and smooth and sharp. He is more like a spear than anything else.\"",
+          "vi": "Người thứ nhất chạm tay vào thân voi, nói: “Giờ tôi biết hết rồi. Nó giống hệt một bức tường.” Người thứ hai chỉ sờ ngà, phản đối: “Anh nhầm rồi. Nó không giống tường. Nó tròn, nhẵn và nhọn, giống cây giáo hơn mọi thứ khác.”"
+        },
+        {
+          "en": "The third happened to take hold of the elephant's trunk. \"Both of you are wrong,\" he said. \"Anybody who knows anything can see that this elephant is like a snake.\" The fourth reached out his arms, and grasped one of the elephant's legs. \"Oh, how blind you are!\" he said. \"It is very plain to me that he is round and tall like a tree.\"",
+          "vi": "Người thứ ba nắm vòi voi: “Cả hai đều sai. Ai có hiểu biết cũng thấy voi giống con rắn.” Người thứ tư vươn tay ôm một chân voi: “Ôi, các anh mù quáng quá! Rõ ràng nó tròn và cao như cái cây.”"
+        },
+        {
+          "en": "The fifth was a very tall man, and he chanced to take hold of the elephant's ear. \"The blindest man ought to know that this beast is not like any of the things that you name,\" he said. \"He is exactly like a huge fan.\" The sixth was very blind indeed, and it was some time before he could find the elephant at all. At last he seized the animal's tail. \"O foolish fellows!\" he cried. \"You surely have lost your senses. This elephant is not like a wall, or a spear, or a snake, or a tree; neither is he like a fan. But any man with a particle of sense can see that he is exactly like a rope.\"",
+          "vi": "Người thứ năm rất cao, tình cờ nắm tai voi: “Ngay người mù nhất cũng phải biết nó không giống những thứ các anh nói. Nó giống hệt chiếc quạt khổng lồ.” Người thứ sáu rất khó tìm thấy voi. Cuối cùng ông túm được đuôi, kêu: “Đồ ngốc! Các anh mất hết lý trí rồi. Voi không giống tường, giáo, rắn, cây hay quạt. Ai có chút đầu óc cũng biết nó giống hệt sợi dây thừng.”"
+        },
+        {
+          "en": "Then the elephant moved on, and the six blind men sat by the roadside all day, and quarreled about him. Each believed that he knew just how the animal looked; and each called the others hard names because they did not agree with him. People who have eyes sometimes act as foolishly.",
+          "vi": "Rồi voi đi tiếp, còn sáu người ngồi ven đường cả ngày cãi nhau. Ai cũng tin mình biết chính xác hình dáng con vật, mắng người khác vì không đồng ý. Tác giả kết rằng người có mắt đôi khi cũng hành động thiếu suy xét như thế."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How do the six men try to learn about the elephant?",
+          "options": [
+            "By reading a map.",
+            "By watching it from a tower.",
+            "By touching different parts of it."
+          ],
+          "answer": "By touching different parts of it.",
+          "explanation": "Họ sờ vào các bộ phận khác nhau để tìm hiểu con voi."
+        },
+        {
+          "prompt": "Which part makes the first man think of a wall?",
+          "options": [
+            "Its tusk.",
+            "The elephant’s side.",
+            "Its tail."
+          ],
+          "answer": "The elephant’s side.",
+          "explanation": "Người thứ nhất sờ phần thân bên hông, rộng như bức tường."
+        },
+        {
+          "prompt": "What does the man touching the trunk compare it to?",
+          "options": [
+            "A snake.",
+            "A tree.",
+            "A fan."
+          ],
+          "answer": "A snake.",
+          "explanation": "Vòi dài và uốn khiến người thứ ba so sánh với rắn."
+        },
+        {
+          "prompt": "Which part is compared to a rope?",
+          "options": [
+            "The ear.",
+            "The leg.",
+            "The tail."
+          ],
+          "answer": "The tail.",
+          "explanation": "Người thứ sáu cầm đuôi và quả quyết voi giống dây thừng."
+        },
+        {
+          "prompt": "What causes their disagreement?",
+          "options": [
+            "The driver gives each man a different name.",
+            "Each treats one limited experience as the whole truth.",
+            "They are touching six different elephants."
+          ],
+          "answer": "Each treats one limited experience as the whole truth.",
+          "explanation": "Mỗi người chỉ sờ một phần nhưng cho rằng mình biết toàn bộ; lời kết áp dụng bài học ấy cho mọi người."
+        }
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "articleId": "ef2-reading-lv18",
+      "section": 18,
+      "boundaries": [
+        11.6,
+        32.48,
+        46.72,
+        74.4,
+        83.32,
+        99.24
+      ],
+      "reviewNote": "Full cached ASR compared with the complete Baldwin chapter; punctuation and obvious recognition errors restored from pinned text. Paragraph boundaries are ASR estimates, not manual listening certification. Giai thoại cây anh đào được trình bày như truyện, không phải sự kiện lịch sử đã xác minh.",
+      "prefix": "George Washington and His Hatchet. ",
+      "prefixVi": "George Washington và chiếc rìu con. "
+    },
+    {
+      "articleId": "ef2-reading-lv23",
+      "section": 23,
+      "boundaries": [
+        14.12,
+        34.2,
+        56.08,
+        65.84,
+        84.48,
+        98.32
+      ],
+      "reviewNote": "Full cached ASR compared with the complete Baldwin chapter; punctuation and obvious recognition errors restored from pinned text. Paragraph boundaries are ASR estimates, not manual listening certification. Mốc “một trăm năm trước” thuộc lời kể năm 1896, không phải tính từ hiện tại."
+    },
+    {
+      "articleId": "ef2-reading-lv32",
+      "section": 32,
+      "boundaries": [
+        14.4,
+        26.84,
+        40.32,
+        57.76,
+        89.08,
+        108.6
+      ],
+      "reviewNote": "Full cached ASR compared with the complete Baldwin chapter; punctuation and obvious recognition errors restored from pinned text. Paragraph boundaries are ASR estimates, not manual listening certification. Laconic nghĩa là ngắn gọn, súc tích; tên riêng bỏ dấu nhấn phát âm của bản in."
+    },
+    {
+      "articleId": "ef2-reading-lv13",
+      "section": 13,
+      "boundaries": [
+        10.54,
+        26.86,
+        42.88,
+        57.84,
+        73.82,
+        86.7,
+        127.38
+      ],
+      "reviewNote": "Full cached ASR compared with the complete Baldwin chapter; punctuation and obvious recognition errors restored from pinned text. Paragraph boundaries are ASR estimates, not manual listening certification. Có miêu tả chiến trường, thương tích và cái chết; thy là từ cổ của your.",
+      "prefix": "Sir Philip Sidney. ",
+      "prefixVi": "Ngài Philip Sidney. "
+    },
+    {
+      "articleId": "ef2-reading-lv14",
+      "section": 14,
+      "boundaries": [
+        13.64,
+        46.4,
+        64.08,
+        78.88,
+        99.38,
+        131.56
+      ],
+      "reviewNote": "Full cached ASR compared with the complete Baldwin chapter; punctuation and obvious recognition errors restored from pinned text. Paragraph boundaries are ASR estimates, not manual listening certification. Có súng, bạo lực và thương tích trong một truyện đạo đức cổ."
+    },
+    {
+      "articleId": "ef2-reading-lv8",
+      "section": 8,
+      "boundaries": [
+        10.26,
+        32.68,
+        49.34,
+        66.12,
+        86,
+        112.8,
+        131,
+        151.08
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Có bối cảnh chiến tranh; đây là giai thoại về lòng kiên trì.",
+      "prefix": "Bruce and the Spider. ",
+      "prefixVi": "Bruce và con nhện. "
+    },
+    {
+      "articleId": "ef2-reading-lv29",
+      "section": 29,
+      "boundaries": [
+        14.16,
+        45.2,
+        73.92,
+        92.72,
+        129.04,
+        141.88
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Giai thoại có lời tự tin cường điệu của Caesar; không phải hướng dẫn an toàn trên biển."
+    },
+    {
+      "articleId": "ef2-reading-lv35",
+      "section": 35,
+      "boundaries": [
+        11.36,
+        47.32,
+        65.36,
+        93.04,
+        114.16,
+        133.68
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Tên Diogenes được bỏ dấu nhấn phát âm của bản in.",
+      "prefix": "Diogenes the Wise Man. ",
+      "prefixVi": "Nhà hiền triết Diogenes. "
+    },
+    {
+      "articleId": "ef2-reading-lv12",
+      "section": 12,
+      "boundaries": [
+        10.88,
+        43.12,
+        68.52,
+        87.68,
+        114.8,
+        147.08
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Miller là thợ xay; mill là cối xay, không phải meal là bột ngũ cốc.",
+      "prefix": "The Miller of the Dee. ",
+      "prefixVi": "Người thợ xay bên sông Dee. "
+    },
+    {
+      "articleId": "ef2-reading-lv3",
+      "section": 3,
+      "boundaries": [
+        25.4,
+        73.52,
+        84.84,
+        123.96,
+        154.24,
+        184.52
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Truyện có ngôn ngữ tôn giáo Kitô giáo ở lời kết; không trình bày như tin lịch sử đã xác minh."
+    },
+    {
+      "articleId": "ef2-reading-lv34",
+      "section": 34,
+      "boundaries": [
+        11,
+        35.36,
+        66.8,
+        88.88,
+        113.12,
+        138.96,
+        161.36
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Có cách đối xử với động vật và bối cảnh chiến tranh trong truyện cổ.",
+      "prefix": "Alexander and Bucephalus. ",
+      "prefixVi": "Alexander và Bucephalus. "
+    },
+    {
+      "articleId": "ef2-reading-lv1",
+      "section": 1,
+      "boundaries": [
+        27.64,
+        58.52,
+        91.4,
+        125.04,
+        150.28,
+        180.32,
+        209.44
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Có chiến tranh và ngôn ngữ đánh giá dân tộc của văn học thế kỷ 19; không xem đó là nhận định hiện đại."
+    },
+    {
+      "articleId": "ef2-reading-lv2",
+      "section": 2,
+      "boundaries": [
+        27.4,
+        53.56,
+        78.2,
+        98.08,
+        130.36,
+        173,
+        222.4
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Truyện có giấc mơ và niềm tin tôn giáo; không khẳng định phép màu là sự kiện đã kiểm chứng."
+    },
+    {
+      "articleId": "ef2-reading-lv20",
+      "section": 20,
+      "boundaries": [
+        14.28,
+        51.44,
+        91.32,
+        117.72,
+        142.8,
+        172.52
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Có nguy hiểm với trẻ em, đe dọa và bạo lực; đây là truyền thuyết văn học, không phải hướng dẫn thực hành."
+    },
+    {
+      "articleId": "ef2-reading-lv30",
+      "section": 30,
+      "boundaries": [
+        10.4,
+        39.72,
+        69.72,
+        97.48,
+        137.32,
+        165.96,
+        191.32
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Có đe dọa bằng gươm; hình ảnh thanh gươm minh họa nỗi bất an của quyền lực.",
+      "prefix": "The Sword of Damocles. ",
+      "prefixVi": "Thanh gươm của Damocles. "
+    },
+    {
+      "articleId": "ef2-reading-lv31",
+      "section": 31,
+      "boundaries": [
+        11.44,
+        50.68,
+        87.36,
+        116.52,
+        154.08,
+        180.52
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Có tù giam và đe dọa xử tử trong truyện về lòng tin.",
+      "prefix": "Damon and Pythias. ",
+      "prefixVi": "Damon và Pythias. "
+    },
+    {
+      "articleId": "ef2-reading-lv43",
+      "section": 43,
+      "boundaries": [
+        13.4,
+        45.88,
+        69.8,
+        91,
+        130.84,
+        150.88
+      ],
+      "reviewNote": "Full cached ASR compared with complete pinned Baldwin chapter; punctuation, names and obvious recognition errors restored. Timings are ASR paragraph estimates, not manual listening certification. Truyện cổ dùng cách diễn đạt về khuyết tật không còn phù hợp hiện đại; bài học nói về góc nhìn hạn chế, không đánh giá năng lực người khiếm thị."
+    }
+  ]
+}

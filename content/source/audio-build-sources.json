@@ -1,0 +1,16 @@
+{
+  "runtime": "https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_windows_amd64.zip",
+  "runtimeVersion": "2023.11.14-2",
+  "voiceRevision": "b145f2ac26522d6a2ccde0164b7b0e48b1e3199c",
+  "voiceSource": "https://huggingface.co/rhasspy/piper-voices/resolve/b145f2ac26522d6a2ccde0164b7b0e48b1e3199c/en/en_US/ljspeech/medium/",
+  "dataset": "https://keithito.com/LJ-Speech-Dataset/",
+  "datasetLicense": "Public domain",
+  "voiceRepositoryLicense": "MIT",
+  "usage": "Build-time speech synthesis only. Audio is labelled synthetic. Runtime and weights are not shipped in the app.",
+  "files": {
+    "en_US-ljspeech-medium.onnx": "6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22",
+    "MODEL_CARD": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "PIPER-LICENSE.md": "4cd71dece7037f1d6d93cce7570c57ab75ea9ac566fd4990be2f3ab08d15b47f",
+    "piper.zip": "f3c58906402b24f3a96d92145f58acba6d86c9b5db896d207f78dc80811efcea"
+  }
+}

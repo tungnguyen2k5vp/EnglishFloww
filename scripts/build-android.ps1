@@ -1,4 +1,4 @@
-param([string]$JavaHome = $env:JAVA_HOME, [string]$AndroidHome = $env:ANDROID_HOME)
+param([string]$JavaHome = $env:JAVA_HOME, [string]$AndroidHome = $env:ANDROID_HOME, [switch]$Clean)
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path $PSScriptRoot -Parent
 if (-not $JavaHome -and (Test-Path 'C:/Program Files/Java/jdk-19/bin/java.exe')) { $JavaHome = 'C:/Program Files/Java/jdk-19' }
@@ -21,8 +21,15 @@ try {
     $env:ANDROID_HOME = $AndroidHome
     & npm.cmd run build
     if ($LASTEXITCODE -ne 0) { throw 'Web assets build failed.' }
+    if ($Clean) { & ./android/gradlew.bat -p android clean --console=plain; if ($LASTEXITCODE -ne 0) { throw 'Android clean failed.' } }
     & ./android/gradlew.bat -p android assembleDebug --console=plain
     if ($LASTEXITCODE -ne 0) { throw 'Android build failed.' }
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $apkCheck = [IO.Compression.ZipFile]::OpenRead((Join-Path $projectRoot 'android/app/build/outputs/apk/debug/app-debug.apk'))
+    try {
+        if (@($apkCheck.Entries | Where-Object { $_.FullName.StartsWith('assets/optional-media/') }).Count) { throw 'Optional media was bundled into the starter APK.' }
+        if (-not ($apkCheck.Entries | Where-Object { $_.FullName -eq 'assets/content/starter-files.json' })) { throw 'Starter manifest is missing from the APK.' }
+    } finally { $apkCheck.Dispose() }
     New-Item -ItemType Directory -Force releases | Out-Null
     $appVersion = (Get-Content -Raw -Encoding UTF8 package.json | ConvertFrom-Json).version
     $apkDestination = "releases/EnglishFlow-Android-$appVersion.apk"

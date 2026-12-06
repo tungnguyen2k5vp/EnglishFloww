@@ -1,0 +1,2885 @@
+{
+  "food-apple": {
+    "approved": true,
+    "note": "Sheet 1: isolated red apple; the fruit sense is clear.",
+    "sha256": "57be86bfd44a613c10a9486018a5cbc8a9b9e55300b59c5ec8af1fe665c9cbb1"
+  },
+  "food-banana": {
+    "approved": true,
+    "note": "Sheet 1: real bunches of yellow bananas at a stall.",
+    "sha256": "e5b1e8c57a6333efd2ebf4ed23b459f7c81a5ef7668336aad105ebcac5a615c5"
+  },
+  "food-bread": {
+    "approved": true,
+    "note": "Sheet 1: sliced loaf, clearly bread.",
+    "sha256": "67c493f3ba56d3cb3acdc65d9bd820df866097fd5fde045ce5b91695ec9e5203"
+  },
+  "food-rice": {
+    "approved": true,
+    "note": "Sheet 1: bowl of cooked white rice.",
+    "sha256": "5baca6d4e922b46554451f68b873e42eef96b6e65830f58bdb1b822eea16ece9"
+  },
+  "food-egg": {
+    "approved": true,
+    "note": "Sheet 1: whole peeled chicken egg; food sense.",
+    "sha256": "1546f7a035c67f6a841fef2dd9cf4c854b224da06dfcd236f2d9226c76292c1b"
+  },
+  "food-milk": {
+    "approved": true,
+    "note": "Sheet 1: glass of milk.",
+    "sha256": "117483d944c237286ead6eb6c93ce4d707f40533683bcefc50e1ab5d13a8ab1c"
+  },
+  "food-cheese": {
+    "approved": true,
+    "note": "Sheet 1: cheese wedge with crackers.",
+    "sha256": "9eca125359eb50974029c9c09a57294501d7148466f8420bf14b6491a3bc3376"
+  },
+  "food-carrot": {
+    "approved": true,
+    "note": "Sheet 1: orange carrots on a chopping board.",
+    "sha256": "8b2bab4407c285a18a28d1430b4b1dca7c857c37d3a219d358a64d425c1e525c"
+  },
+  "food-tomato": {
+    "approved": true,
+    "note": "Sheet 1: red tomatoes visible on a tomato plant.",
+    "sha256": "0d391a5c8cbece889e55da848e6c844c23ad71ce12b215e89ed299604450b583"
+  },
+  "food-potato": {
+    "replaceQuery": "selected potato photograph",
+    "file": "File:Patates.jpg",
+    "approved": true,
+    "note": "Fourth pass: USDA photograph of several whole potato varieties; not sweet potatoes.",
+    "sha256": "77db027208cebb5689e67fa6c44d16142b5f00b4fd6a849cefaf498bff03f273"
+  },
+  "food-chicken": {
+    "approved": true,
+    "note": "Sheet 1: roast chicken leg, distinct from a live bird.",
+    "sha256": "d1163797bc6e1ac693b2041facac76eaa97cc369de8297fd535a625383336a26"
+  },
+  "food-soup": {
+    "approved": true,
+    "note": "Sheet 1: bowl of vegetable soup with a spoon.",
+    "sha256": "1f398fdcc58bd074f3be3ef759c0c20a067afee2ef25b107032bee9f642a2984"
+  },
+  "food-salad": {
+    "approved": true,
+    "note": "Sheet 2: chopped mixed vegetables in a salad bowl.",
+    "sha256": "24e48108fc4c00ef1c49db7c9bfb4b1bfeee541f7385e2fa9ba82277d477ca57"
+  },
+  "food-strawberry": {
+    "approved": true,
+    "note": "Sheet 2: real strawberries with seeds visible.",
+    "sha256": "79bb7d94bf7908466ca64f2235acba8187dbb99249d635834d0fe59d290123eb"
+  },
+  "food-lemon": {
+    "approved": true,
+    "note": "Sheet 2: yellow lemon, whole and cut.",
+    "sha256": "c98162ef377d13c30597e7721440f55b6fdc0f270a59a00748db0fdbde70d82e"
+  },
+  "food-mushroom": {
+    "approved": true,
+    "note": "Sheet 2: edible button mushrooms.",
+    "sha256": "b8a0ea8d170026f65f5c3b1c971012fabd3d24a38bae31032006b7be0e899e29"
+  },
+  "food-bake": {
+    "approved": true,
+    "note": "Sheet 2: baker visibly placing bread into an oven.",
+    "sha256": "a41f8880a5c9af8eef424aa0814150b57867f77e1d7ef42b502bef0acf51810e"
+  },
+  "food-peel": {
+    "replaceQuery": "intitle:peeling orange",
+    "candidate": 2,
+    "approved": true,
+    "note": "Fourth pass: hands removing rind from citrus fruit with a knife, clearly the peeling action.",
+    "sha256": "2cff28b239df23e2d23f3c95078eae98ce3409e5fb17e20c082eeb41bfe8d05b"
+  },
+  "food-stir": {
+    "replaceQuery": "intitle:stirring cooking",
+    "approved": true,
+    "note": "Second pass: child visibly stirring a pot over a fire with a long utensil.",
+    "sha256": "35e4f3bf95a13a7d57bf7bb4b82bbd7ffc6cc52c76f12619ec990580efb1190d"
+  },
+  "food-ripe": {
+    "approved": true,
+    "note": "Sheet 2: yellow ripe bananas at a market; contextual image for the state, not a new object meaning.",
+    "sha256": "c7995aefd1cb4db08b14c7321c9136f26d30528740e72d5a24a1c21b4ad1b3a7"
+  },
+  "home-chair": {
+    "approved": true,
+    "note": "Sheet 2: wooden chair with backrest.",
+    "sha256": "04b69e6c023df75d207917ce3e7e0d93ff86edb08d88e5deb103b6cfd090b58b"
+  },
+  "home-table": {
+    "replaceQuery": "Wikipedia lead photo of furniture table",
+    "article": "Table (furniture)",
+    "approved": true,
+    "note": "Fourth pass: photographed real gilt table in a museum; flat top and supporting legs show the furniture sense, not a rendered illustration.",
+    "sha256": "77d387c492015ea8b03cfe162be2a875a725a9f41701b8db2699d347f47dea95"
+  },
+  "home-bed": {
+    "replaceQuery": "intitle:\"double bed\" -museum -painting",
+    "candidate": 1,
+    "approved": true,
+    "note": "Fourth pass: double bed with pillows and bedding in a hotel room.",
+    "sha256": "27bb10868085b4e16bb9c7fb7b6f969f93774700f3f1f91d1b846c55d5590bda"
+  },
+  "home-door": {
+    "approved": true,
+    "note": "Sheet 2: actual photographed front door with painted decoration; door frame and handle remain visible.",
+    "sha256": "bc567fb28282da0a4ce2e556d476ac7a524a6eaf8a098c724dab83fdf4c09007"
+  },
+  "home-window": {
+    "approved": true,
+    "note": "Sheet 3: glass window in a wooden wall.",
+    "sha256": "ca1840356a5916bbf3f16ee2a9cbf0ed3d529cffa24bbf9c1de06b98be72d92b"
+  },
+  "home-lamp": {
+    "approved": true,
+    "note": "Sheet 3: photographed table lamp, base and shade visible.",
+    "sha256": "818591db81fd3e6a8b636abe6a1d793592ac4e6a96b3380124d6b6a39e5e4c10"
+  },
+  "home-mirror": {
+    "replaceQuery": "intitle:bathroom mirror -selfie",
+    "approved": true,
+    "note": "Second pass: bathroom mirror and basin clearly visible; contextual surroundings do not change mirror sense.",
+    "sha256": "ea490c0040ba08bd70b106b4cafcd69782ef219867bccc1be2ad1f8fb8fb88f0"
+  },
+  "home-pillow": {
+    "approved": true,
+    "note": "Sheet 3: white pillows at the head of a bed.",
+    "sha256": "284d57f382578bc7f4c66a1fc4e5b23236336314bca168525072d70079ac9629"
+  },
+  "home-blanket": {
+    "replaceQuery": "intitle:\"wool blanket\"",
+    "approved": true,
+    "note": "Third pass: real folded wool blanket with stitched edge; textile and layered warm cover visible.",
+    "sha256": "5a75bae777886956b1a97f564c906b28296985b7faabf38fd1fd2e1a83767f0d"
+  },
+  "home-shelf": {
+    "approved": true,
+    "note": "Sheet 3: horizontal bookshelves clearly visible.",
+    "sha256": "8fec379e1588c0ccff813d5553ed5de64b8bff18ace586b808c6458cfaab9c6c"
+  },
+  "home-fridge": {
+    "candidate": 1,
+    "approved": true,
+    "note": "Second pass: open full-height refrigerator with visible cold-storage shelves.",
+    "sha256": "e0f4a27c36bc55b82723d733dff2ec72a961fd0db09707eab3f41eb40049b11a"
+  },
+  "home-kettle": {
+    "approved": true,
+    "note": "Sheet 3: isolated electric kettle.",
+    "sha256": "16c6250e4da0075496dcf4b5e708a6b21bb242cabc33dc8f389c2910f7d09cea"
+  },
+  "home-sink": {
+    "approved": true,
+    "note": "Sheet 3: kitchen sink with tap and dishes.",
+    "sha256": "85ef404cdbd5369f78475a02cc0c79acf4a3e5fbb3486bc63fba2b02275d9a6d"
+  },
+  "home-sofa": {
+    "approved": true,
+    "note": "Sheet 3: black leather sofa with back and seat cushions.",
+    "sha256": "f6c295f529af1747dbb5f2477ce4740b10ecf12fdd519237f5ea450db0c22b76"
+  },
+  "home-stairs": {
+    "approved": true,
+    "note": "Sheet 3: indoor staircase with railing and steps.",
+    "sha256": "5ee2fe286edf972df741e4415a5c6f674fbd0eac980230fda59c5897dceae699"
+  },
+  "home-balcony": {
+    "approved": true,
+    "note": "Sheet 3: apartment balconies projecting outside rooms.",
+    "sha256": "b1decddbd9a85d4b16fc2b2d8b79bf9005c71d4e21eba6c875f991d2aebbc3db"
+  },
+  "home-sweep": {
+    "approved": true,
+    "note": "Sheet 4: person using a broom on a kitchen floor.",
+    "sha256": "a53ad788b3f608a978f4c5a63062a1411cc1f1ebe141c259e7c04805622dfffa"
+  },
+  "home-fold": {
+    "replaceQuery": "selected real folding action",
+    "file": "File:A man folding shirt.JPG",
+    "approved": true,
+    "note": "Visual pass: man folding a shirt after ironing; hands and shirt on the table clearly show the action.",
+    "sha256": "23dd56f653fb062f22cd6c25e22c4a321762cecb50f2d7f3bf5b96925c90560d"
+  },
+  "home-leak": {
+    "approved": true,
+    "note": "Sheet 4: exposed leaking water pipe and pooled water; contextual illustration of a water leak.",
+    "sha256": "d96415b66881c8fc064cd8b3ab8b04f171768ad4ecaf26a88fa1067a20aff04f"
+  },
+  "home-renovation": {
+    "approved": true,
+    "note": "Sheet 4: stripped interior with building work underway; renovation context.",
+    "sha256": "a89a37ab097d32b3c1eeb2d12a7ab555cb85a85da0e084b8a99ecc7e5697edcf"
+  },
+  "travel-airport": {
+    "candidate": 4,
+    "approved": true,
+    "note": "Third pass: terminal, aircraft and apron visible together, clearly an airport.",
+    "sha256": "9a5257960d309476bd7f332ba38f01cdeae4c125c84e2dff05dbcedc6e71e70f"
+  },
+  "travel-passport": {
+    "replaceQuery": "intitle:passport cover -refugee -stamp",
+    "approved": true,
+    "note": "Second pass: real Ghana diplomatic passport cover; accurate passport category.",
+    "sha256": "666f9ffcfd9d5ff79eb4cb5290a86c82933800598e1d1db3f7a0dc469737af41"
+  },
+  "travel-suitcase": {
+    "candidate": 1,
+    "approved": true,
+    "note": "Second pass: isolated suitcase with handle and rigid case.",
+    "sha256": "f80d660f20386ccda5ffa83b4383a9189b4e68a84daaabc60c3a1fa7b8d46808"
+  },
+  "travel-ticket": {
+    "approved": true,
+    "note": "Sheet 4: paper train tickets, correct journey ticket sense.",
+    "sha256": "1611fc5e750174af8adb0fb08f9743e4ad6b55c8315a380971d2918c241ae5b2"
+  },
+  "travel-map": {
+    "replaceQuery": "selected real map reading photograph",
+    "file": "File:Girl reading map at the louvre museum.jpg",
+    "approved": true,
+    "note": "Visual inspection: two visitors examining an unfolded paper map; geographic map details and folds visible.",
+    "sha256": "52dd93cf8f1fa4491611002a61278df9c56587a80e2e9ffdebf9a4b66013e328"
+  },
+  "travel-bridge": {
+    "approved": true,
+    "note": "Sheet 4: stone bridge visibly crossing a river.",
+    "sha256": "13ad0222ff5536455139626fe8cb0de7ba1caa1de345597270c259223762f715"
+  },
+  "travel-bus": {
+    "approved": true,
+    "note": "Sheet 4: city passenger bus, photographed on the street.",
+    "sha256": "b13f1f4300ad36b9834d0a9e0aad6342ac66c9d43ff4b2cf146d79ce724c73c6"
+  },
+  "travel-train": {
+    "approved": true,
+    "note": "Sheet 4: passenger train with locomotive and carriages.",
+    "sha256": "c4e14e0e4b0db89c619ae85979b9ffa45962ec36a5248d7909d0b9753d5983f3"
+  },
+  "travel-bicycle": {
+    "approved": true,
+    "note": "Sheet 5: complete pedal bicycle in side view; historical but mechanically clear.",
+    "sha256": "795c800397d01e7eaae2308c9d6c85b2a4518307d40c689dae6d6a75000c7f2c"
+  },
+  "travel-hotel": {
+    "approved": true,
+    "note": "Sheet 5: hotel building exterior with rooms and entrance.",
+    "sha256": "7bd617bfd8b5991d48932da1cab5660c83e0fcf934462027bcd141dfb768a024"
+  },
+  "travel-tent": {
+    "approved": true,
+    "note": "Sheet 5: fabric camping tent with open entrance.",
+    "sha256": "a65770c15c2787b8872d55462699ba9751fa3dec54482063b56e6c77490f4b35"
+  },
+  "travel-backpack": {
+    "replaceQuery": "intitle:backpack -photographers -gear -contents",
+    "approved": true,
+    "note": "Second pass: complete backpack with zip and carry straps.",
+    "sha256": "f024dfde6776731103dfafd585b2f1ab97d5c72a6aac636edac2c0d1c97b4456"
+  },
+  "travel-platform": {
+    "approved": true,
+    "note": "Sheet 5: raised railway platform beside passenger carriages.",
+    "sha256": "189a62a7733625468bee65de3ec5a083d7f960a1a2151dd757d5724dabc0ad1f"
+  },
+  "travel-harbour": {
+    "approved": true,
+    "note": "Sheet 5: sheltered harbour with moored fishing boats.",
+    "sha256": "b2add2d7f694ff54001caf2a5f76931baa9091ba79ce948be1d3aebd7b7d8443"
+  },
+  "travel-lighthouse": {
+    "approved": true,
+    "note": "Sheet 5: lighthouse tower beside coastal water.",
+    "sha256": "7d7f0362d04bee7acf602558819bb6df422603e3e97b98c64ef8847b408ecf62"
+  },
+  "travel-bank-money": {
+    "approved": true,
+    "note": "Sheet 5: National Bank building; financial institution, distinct from river-bank photo.",
+    "sha256": "5a68ca40755043d0d55fde22cc51e1e437ad71cb7d6c024d65589011ed2acc9d"
+  },
+  "travel-book-room": {
+    "replaceQuery": "intitle:hotel reception",
+    "candidate": 0,
+    "approved": true,
+    "note": "Fourth pass: actual hotel reception lounge; explicitly labelled contextual image of the accommodation/reservation setting, not a literal depiction of a book.",
+    "sha256": "adeac1149ab313874ce2c37ab30f1756e037c1365afe7e8b4064f7e245b30985"
+  },
+  "travel-queue": {
+    "approved": true,
+    "note": "Sheet 5: people standing in a waiting line.",
+    "sha256": "6bb40b79f5cf3b4ee3a472386dc001fa0b81f71974901b944880e16fe8fde7e0"
+  },
+  "travel-delayed": {
+    "replaceQuery": "intitle:delayed airport",
+    "approved": true,
+    "note": "Second pass: passengers waiting during recorded airport departure delays; contextual state identified by original photo description.",
+    "sha256": "6dcc0b4f7cfebfd8f2ba79462059203c0405c6f4084746041afed6a9cd9fcf2b"
+  },
+  "travel-accessible": {
+    "approved": true,
+    "note": "Sheet 5: ramp beside stairs at a station entrance; accessible entrance context.",
+    "sha256": "3dd5295eaaa68594682a96b168ed556581912d54c12ea062b52d024d99391104"
+  },
+  "school-book": {
+    "approved": true,
+    "note": "Sheet 5: open printed book held in a hand, distinct from the reservation verb.",
+    "sha256": "681509f8b960172ed34ec9b659ff07a383c71d5327fbf4075496f4c2f1e6bc80"
+  },
+  "school-pen": {
+    "approved": true,
+    "note": "Sheet 6: isolated ballpoint pen.",
+    "sha256": "562f546bc166586d89cd6a7d592517882f714e32e071caf6a65f3d95794a215c"
+  },
+  "school-pencil": {
+    "replaceQuery": "Wikipedia lead photograph of graphite pencils",
+    "article": "Pencil",
+    "approved": true,
+    "note": "Fourth pass: graphite pencil and sharpened writing tip in close-up.",
+    "sha256": "718a7f48fc9484fa8b185bba0719cd5e2534edb1258b029b09d6b69546dd6bba"
+  },
+  "school-eraser": {
+    "approved": true,
+    "note": "Sheet 6: rubber eraser with paper sleeve.",
+    "sha256": "3112f3790b78ebfbfefd34e05baa5c70e76946a0feec9a4cc733f92bc1d02f93"
+  },
+  "school-ruler": {
+    "replaceQuery": "intitle:ruler centimetres",
+    "approved": true,
+    "note": "Second pass: physical ruler with visible inch and centimetre markings.",
+    "sha256": "6a75d31e6ec50da8ebb193016f51e2eefca3664ba5bb811a5430f8bb87131e21"
+  },
+  "school-notebook": {
+    "candidate": 2,
+    "approved": true,
+    "note": "Second pass: open exercise notebook with handwritten practice, not a computer.",
+    "sha256": "8939b07a713c99a7add90a5d1b79ac30255273cd9313553667aa22e0f792e70e"
+  },
+  "school-scissors": {
+    "candidate": 2,
+    "approved": true,
+    "note": "Second pass: isolated pair of office scissors.",
+    "sha256": "4c14298e5227dd90c3dd6dc3a1304801127e84ed9264e5791f717b5c5465e6dc"
+  },
+  "school-globe": {
+    "approved": true,
+    "note": "Sheet 6: terrestrial globe on a classroom desk.",
+    "sha256": "28a90ffcb5acf50d245d4ebb4abd2c3f52b79cde861ff95cd50970ce8e87126b"
+  },
+  "school-microscope": {
+    "approved": true,
+    "note": "Sheet 6: laboratory optical microscope.",
+    "sha256": "b3356923edbf4fb2141dd22d67cda9bd8ae9f68caf7be47c10fa585b8fc209b2"
+  },
+  "school-calculator": {
+    "approved": true,
+    "note": "Sheet 6: pocket calculator with keypad and display.",
+    "sha256": "b77ed1fd35613d127284cf1804975e396f771e46ec90c9357fca0e265e8fcf07"
+  },
+  "school-library": {
+    "approved": true,
+    "note": "Sheet 6: library shelves filled with books.",
+    "sha256": "9defb9fd9b126f529646ec40319a480f7bffae45ac895d51774002ac7b9cff67"
+  },
+  "school-classroom": {
+    "approved": true,
+    "note": "Sheet 6: classroom desks, boards and educational material.",
+    "sha256": "61c98c16099e650874df5799fb142f8a56af4aa927b1d6e8d29ca0e2f301b619"
+  },
+  "school-uniform": {
+    "approved": true,
+    "note": "Sheet 6: school uniform jacket; blue fabric visible.",
+    "sha256": "ce4c16933da32ff4f575a806f5f8b717cd190b258b6ef0d82506cf085c31b593"
+  },
+  "school-bat-sport": {
+    "replaceQuery": "intitle:baseball bat -map -field",
+    "approved": true,
+    "note": "Second pass: wooden baseball bat beside glove and ball, distinct from animal bat.",
+    "sha256": "638bbefd0727261eb9190c98d4bb4790d5117dc04797d9b89e3fb9dd7c707c98"
+  },
+  "school-draw": {
+    "replaceQuery": "incategory:\"Children drawing\"",
+    "approved": true,
+    "note": "Fourth pass: children visibly drawing on paper at a table.",
+    "sha256": "af8003ddb3dcd53484f4b5410db750200a21d70d0af7bfcc228d0b2aa1d463bb"
+  },
+  "school-measure": {
+    "replaceQuery": "selected physical measurement photograph",
+    "file": "File:Dried sorana bean on a ruler showing inches and centimeters.jpg",
+    "approved": true,
+    "note": "Third pass: bean deliberately placed against centimetre/inch ruler, showing an actual length measurement.",
+    "sha256": "6a75d31e6ec50da8ebb193016f51e2eefca3664ba5bb811a5430f8bb87131e21"
+  },
+  "school-experiment": {
+    "approved": true,
+    "note": "Sheet 7: students carrying out work in a science laboratory; experiment context.",
+    "sha256": "f1d174d7f0ed41b4b134b8b847b758aacfde2bc6dd30f253116b3f8f6a45a1c7"
+  },
+  "school-collaborate": {
+    "replaceQuery": "intitle:students teamwork",
+    "approved": true,
+    "note": "Second pass: students jointly carrying long wooden benches; visible cooperation, used as a contextual image.",
+    "sha256": "3b45ed8bef5a657aec8024afcecbbaefef919e79001f81917aae2bc8ec113c2e"
+  },
+  "school-evidence": {
+    "approved": true,
+    "note": "Sheet 7: researchers inspecting material samples; explicitly contextual photograph of evidence collection.",
+    "sha256": "25b6cbdb2c79d1ceb14f2b58fad9e061ee2050f6e4604f1910b3c422c415dd90"
+  },
+  "school-concentrate": {
+    "replaceQuery": "\"student reading\" -painting -sculpture",
+    "candidate": 1,
+    "approved": true,
+    "note": "Fourth pass: student focused on reading a book in a library; context of sustained attention.",
+    "sha256": "b5558380923ef27c6f467513eeee5da9587a75b59ef58d50a5ef98ee323c45ad"
+  },
+  "nature-tree": {
+    "replaceQuery": "intitle:oak tree -moon -painting",
+    "approved": true,
+    "note": "Second pass: whole mature oak with trunk, branches and canopy.",
+    "sha256": "e53c133ef2998758016f6a656e46f263dd6d9c05a7d7b033f73834a1eab6819e"
+  },
+  "nature-flower": {
+    "approved": true,
+    "note": "Sheet 7: real flower bloom in close view.",
+    "sha256": "8f44a3cdc0f7ed39eba4cefc0e6836327b762df323f03ab20719b8cfbf968e14"
+  },
+  "nature-leaf": {
+    "approved": true,
+    "note": "Sheet 7: green leaf with visible veins and raindrops.",
+    "sha256": "9f65126e0ff9c88edd99a6528f2e83f9013f9b2e884ba5e09c33e43c27fefa9c"
+  },
+  "nature-river": {
+    "candidate": 2,
+    "approved": true,
+    "note": "Second pass: flowing river between wooded banks; real photograph, not an artwork.",
+    "sha256": "4675a59c5eececebb3e2e853c699274322da3b497d313f19dad03c8e4e0f67a1"
+  },
+  "nature-lake": {
+    "approved": true,
+    "note": "Sheet 7: broad freshwater lake with surrounding land.",
+    "sha256": "7d8a4119e55954a2eee5ea9744880fb5fcd183e72d7430abbd10092d216aa5ec"
+  },
+  "nature-mountain": {
+    "approved": true,
+    "note": "Sheet 7: snow-covered mountain peaks.",
+    "sha256": "94294b6054011a919e85a88bdee481c553a66edd4ae6a8cbebe1f66c73b4997a"
+  },
+  "nature-beach": {
+    "approved": true,
+    "note": "Sheet 7: sandy shore beside the sea.",
+    "sha256": "39921e937f6a9049e8bd5c7ef76ce328dbad0f83bd84995929ca90bb08c670e7"
+  },
+  "nature-cloud": {
+    "approved": true,
+    "note": "Sheet 7: white cirrus clouds visible in the sky.",
+    "sha256": "c53246427517ce1e02194e8aa4c26ff73bf522e72fc9d8eab69083093478a300"
+  },
+  "nature-rainbow": {
+    "approved": true,
+    "note": "Sheet 7: coloured rainbow arc after rain.",
+    "sha256": "9cb9bbf812947ce3f87e9d32ac306a63394543582e3ad10c7bd41303b0dfafda"
+  },
+  "nature-waterfall": {
+    "approved": true,
+    "note": "Sheet 8: flowing water drops over a rocky ledge.",
+    "sha256": "cd276545d27a956b150e0f8c0997bb1e7fc57d05091d3b3c216af3cb61aec24e"
+  },
+  "nature-forest": {
+    "replaceQuery": "intitle:forest trees -quiver -painting",
+    "approved": true,
+    "note": "Second pass: many trees forming woodland with a shaded path.",
+    "sha256": "4f1feded31534dbe7e1a70548fe75487e685ce7cb3f46c79ec79c5b714d3db41"
+  },
+  "nature-desert": {
+    "approved": true,
+    "note": "Sheet 8: large sandy desert dunes.",
+    "sha256": "a05852611eb6848c5520b9499e24a37cf22b1f01768fc999d4d59ea849a39320"
+  },
+  "nature-butterfly": {
+    "approved": true,
+    "note": "Sheet 8: butterfly with open wings on a flower.",
+    "sha256": "c3ba3710928feb055eba57d1e5df739dac6b1ac6cfb804e40c81d6b39ca80e30"
+  },
+  "nature-bat-animal": {
+    "approved": true,
+    "note": "Sheet 8: flying fox bats hanging from branches; real flying mammals, distinct from baseball bat.",
+    "sha256": "94d811a2b92d6c203733a5e33abfa3d4fe23082461bed6d5f12f5c1ff9b6486e"
+  },
+  "nature-bank-river": {
+    "candidate": 2,
+    "approved": true,
+    "note": "Second pass: grassy sloped bank directly beside flowing water; distinct from financial bank.",
+    "sha256": "5256d99a1d2a59f20601684c53b139a372861eb19cca89158314f1fd7a728f6e"
+  },
+  "nature-seed": {
+    "approved": true,
+    "note": "Sheet 8: sunflower seeds in close view.",
+    "sha256": "c828e56d15c07dde00a49bd57c81f52d568d13f6930448196767c65c1a0bd45d"
+  },
+  "nature-drought": {
+    "approved": true,
+    "note": "Sheet 8: dry cracked soil; drought context.",
+    "sha256": "262440ffb0402b91601e5f53571541497e99eb8d0a547804efc2c823226d47f6"
+  },
+  "nature-recycle": {
+    "approved": true,
+    "note": "Sheet 8: recycling collection bins; explicitly contextual rather than a literal object definition.",
+    "sha256": "3d4da28246877de9beffa2a94e8a8ef31765985b3772f133d90a58d47fdff35e"
+  },
+  "nature-erode": {
+    "approved": true,
+    "note": "Sheet 8: eroded coastal cliff with exposed worn-away shoreline.",
+    "sha256": "264283abfde12ce30e8eda0dae6db02b02f757346d06c1665751221e8f55bb08"
+  },
+  "nature-biodiversity": {
+    "replaceQuery": "intitle:coral reef fish -puffer",
+    "approved": true,
+    "note": "Second pass: many fish and corals in a living reef; context shows variety of organisms.",
+    "sha256": "026b7e6e708ddebb098ab4076c2ed3d3fd0a310e2a258d1325ea357e40613af6"
+  },
+  "family-baby": {
+    "approved": true,
+    "article": "Infant",
+    "replaceQuery": "lead-photo-v2 Infant",
+    "note": "Human newborn held in arms, with small limbs and baby clothing clearly visible; rejected earlier bat photo.",
+    "sha256": "cf1d88f0f460f1faaea4e9d8487dbe29b0fafa69be0fe7c96978ae733d180c99"
+  },
+  "family-grandfather": {
+    "approved": true,
+    "file": "File:The grandfather with his grandchildren.jpg",
+    "replaceQuery": "selected-photograph-v3 The grandfather with his grandchildren.jpg",
+    "note": "Grandfather seated with grandchildren; relationship documented in Commons source. Replaces painting and mailbox candidates.",
+    "sha256": "7277cfc1c72b87a86d38c4d38cc564b146dcfe23a27d05aaae9e46a713ceae18"
+  },
+  "clothes-shirt": {
+    "approved": true,
+    "article": "Dress shirt",
+    "replaceQuery": "lead-photo-v2 Dress shirt",
+    "note": "Isolated folded collared shirt with buttons and cuffs visible; replaces singer portrait.",
+    "sha256": "6b6942a73296165f3f8d6ab9dfe71e1fcf9f810ca0f2f5487720ae6bd2b396fc"
+  },
+  "clothes-skirt": {
+    "approved": true,
+    "article": "Skirt",
+    "replaceQuery": "lead-photo-v2 Skirt",
+    "note": "White skirt worn from waist to above knees with separate legs below; full skirt silhouette visible.",
+    "sha256": "9892d1cf2c8e4f5944a1329184c3824651a351b211d616cd8821290e06125cda"
+  },
+  "clothes-sweater": {
+    "approved": true,
+    "article": "Sweater",
+    "replaceQuery": "lead-photo-v2 Sweater",
+    "note": "Real knitted patterned upper garment worn on body; knit and long sleeves visible, not a drawing.",
+    "sha256": "a157bc8ea7f58126b8650e98492f2d734ee5a014ac79f1853c9e6ca72d8c88ab"
+  },
+  "clothes-jeans": {
+    "approved": true,
+    "article": "Jeans",
+    "replaceQuery": "lead-photo-v2 Jeans",
+    "note": "Pair of blue denim trousers laid flat; denim material and both trouser legs visible.",
+    "sha256": "86aec623443cab1a9c8667322d9a0a06818804f45b62bbd731b89574cedf5451"
+  },
+  "clothes-shorts": {
+    "approved": true,
+    "file": "File:Sports shorts.jpg",
+    "replaceQuery": "selected-v5 Sports shorts.jpg",
+    "note": "Real sports shorts worn on a man, shown from waist to upper legs; short leg hems visible. Replaces line drawing and fabric-only crop.",
+    "sha256": "9233cc6a34b1192c3cb08afe36dfabd82a06f060ff4eb6cc052b2933fd702b0c"
+  },
+  "clothes-socks": {
+    "approved": true,
+    "article": "Sock",
+    "replaceQuery": "lead-photo-v2 Sock",
+    "note": "Knitted sock worn on foot, covering toes, heel and ankle; clothing rather than bare foot.",
+    "sha256": "6affd68c6241f27ccfb160abb13f669562e51e0f42cb2378c2d073df4a4dbba0"
+  },
+  "clothes-shoe": {
+    "approved": true,
+    "file": "File:Brown leather shoes.jpg",
+    "replaceQuery": "selected-v5 Brown leather shoes.jpg",
+    "note": "Real brown leather lace-up footwear in a high-cut style, covers foot; generic shoe sense includes this style. Not the previous sole-only image.",
+    "sha256": "b03749b057fcbaab4bb4ab798d3dd5f25e9caee8e5e6469013095ec5622aeb48"
+  },
+  "clothes-glove": {
+    "approved": true,
+    "article": "Glove",
+    "replaceQuery": "lead-photo-v2 Glove",
+    "note": "Physical collection of gloves, each with separate fingers; real textile museum photograph.",
+    "sha256": "1aa9bb7432ff793a70f5dd09e534fdfef8a9eb34e2c756d1315f141bbee146e7"
+  },
+  "clothes-button": {
+    "approved": true,
+    "article": "Button",
+    "replaceQuery": "lead-photo-v2 Button",
+    "note": "Physical metal garment buttons with attachment loops on reverse; distinct from UI button.",
+    "sha256": "a69807d5589e122b471215cda3dc37048cc0db8d92ec7a30425a821c3f973e63"
+  },
+  "clothes-zip": {
+    "approved": true,
+    "article": "Zipper",
+    "replaceQuery": "lead-photo-v2 Zipper",
+    "note": "Three physical zipper fasteners with teeth and sliders visible; replaces hidden closed fly.",
+    "sha256": "5d15cf5deba480ac56a71f4fc748ec80b1abb749f9a609762b976d9f399c9a18"
+  },
+  "animals-horse": {
+    "approved": true,
+    "article": "Horse",
+    "replaceQuery": "lead-photo-v2 Horse",
+    "note": "Two real horses standing in grass, recognisable heads and bodies; replaces figurines.",
+    "sha256": "09679af9523ad1f599648f35b8cc20f5b74f44d3de6ea387d21a499df0799028"
+  },
+  "animals-cow": {
+    "approved": true,
+    "article": "Cattle",
+    "replaceQuery": "lead-photo-v2 Cattle",
+    "note": "Real dairy cow resting in field, source identifies cattle breed and sex; replaces architectural carving.",
+    "sha256": "2a7b48b0d3a74db9c11f902ebefbec7eca8d65fa6bebca88873f5e9c3368d470"
+  },
+  "animals-sheep": {
+    "approved": true,
+    "article": "Sheep",
+    "replaceQuery": "lead-photo-v2 Sheep",
+    "note": "Flock of real sheep close to camera, fleece and faces visible; not tiny distant landscape animals.",
+    "sha256": "436cc924370c7e615654e6b13d46283d1be97c2aabab7c277d46dffd05abb525"
+  },
+  "animals-rabbit": {
+    "approved": true,
+    "article": "Rabbit",
+    "replaceQuery": "lead-photo-v2 Rabbit",
+    "note": "Real rabbit on ground with long ears, fur and rabbit body; replaces paper model.",
+    "sha256": "d0216174a3e32129d2076bfce8f25c5e39e7186e9f09a450dba3a98cfcefc49c"
+  },
+  "animals-elephant": {
+    "approved": true,
+    "file": "File:African bush elephant (Loxodonta africana), Masai Mara.jpg",
+    "replaceQuery": "selected-photograph-v3 African bush elephant (Loxodonta africana), Masai Mara.jpg",
+    "note": "Real African elephant in grass, trunk, tusks and ears visible; replaces nebula image.",
+    "sha256": "09d419b35e220ca95feb7d25e088e759c18b94b1b7d63d4cc8ac802854bf22a9"
+  },
+  "animals-zebra": {
+    "approved": true,
+    "file": "File:Zebra walking.jpg",
+    "replaceQuery": "selected-photograph-v3 Zebra walking.jpg",
+    "note": "Real zebra walking in side view, striped full body visible; replaces zebra finches.",
+    "sha256": "287735dc7768f6eefa3bdb822292314b5884967837d2a718636164ee4f881c6c"
+  },
+  "animals-cat": {
+    "approved": true,
+    "article": "Cat",
+    "replaceQuery": "lead-photo-v2 Cat",
+    "note": "Clear seated Siamese cat portrait; whole body, ears and tail visible. Replaces predation scene.",
+    "sha256": "1a05239b292db95718b5171bf82beb04ca5c432985eb421918f0625033d6e3f7"
+  },
+  "sport-tennis": {
+    "approved": true,
+    "article": "Tennis",
+    "replaceQuery": "lead-photo-v2 Tennis",
+    "note": "Real singles tennis court, net and serving player with racket visible; replaces padel.",
+    "sha256": "d6cd3e801248d83eda483156044800aad0aab121e41584135bb27eeab433acf4"
+  },
+  "sport-racket": {
+    "approved": true,
+    "file": "File:Tennis racket.jpg",
+    "replaceQuery": "selected-photograph-v3 Tennis racket.jpg",
+    "note": "Photograph of physical tennis racket with strings and handle plus ball, isolated clearly; replaces table-tennis paddle.",
+    "sha256": "5ef2b2f51ed79692fb0f5baec3287a0fac924884488478d8d91508e379559d4c"
+  },
+  "sport-medal": {
+    "approved": true,
+    "file": "File:1996 Summer Olympics medals, Atlanta History Center.jpg",
+    "replaceQuery": "selected-photograph-v3 1996 Summer Olympics medals, Atlanta History Center.jpg",
+    "note": "Gold, silver and bronze Atlanta Olympic medals with ribbons; actual sports awards, not commemorative portrait medallion.",
+    "sha256": "4477af30e226b6d639ec8cb9fd1fe43618d2f7d1b48c760153dae81a0f069d0b"
+  },
+  "sport-coach": {
+    "approved": true,
+    "article": "Coach (sport)",
+    "replaceQuery": "lead-photo-v2 Coach (sport)",
+    "note": "Real baseball coaches seated in team area; source explicitly identifies Torre and coaches, not an inferred player role.",
+    "sha256": "351243322fb355e6c0120e7f7d452f34aa345688842857ea9aedd47f5e7b098e"
+  },
+  "kitchen-glass": {
+    "approved": true,
+    "file": "File:Glass-of-water.jpg",
+    "replaceQuery": "selected-photograph-v3 Glass-of-water.jpg",
+    "note": "Full upright transparent glass of water, rim and base visible; replaces confusing view through bottom.",
+    "sha256": "f5e7fd3f9c210977317c1d6f2d6db3511839ea33b3789caa7cee5dfb011f0241"
+  },
+  "kitchen-bowl": {
+    "approved": true,
+    "file": "File:Simple-ceramic-bowl.jpg",
+    "replaceQuery": "selected-photograph-v3 Simple-ceramic-bowl.jpg",
+    "note": "Physical complete ceramic bowl with deep rounded interior; replaces broken ancient relief fragment.",
+    "sha256": "3f962f6354843bed70bcac33eec369f53045f29814d571c302a66979b444d2d0"
+  },
+  "kitchen-saucepan": {
+    "approved": true,
+    "file": "File:Saucepan.jpg",
+    "replaceQuery": "selected-photograph-v3 Saucepan.jpg",
+    "note": "Physical deep cooking pan with one long handle and lid; distinguishes saucepan from two-handle stockpot.",
+    "sha256": "67b4cc9ce83b655c6d136ee99c2824720fd314e83d9494441ecb0e939ebe6f2a"
+  },
+  "kitchen-oven": {
+    "approved": true,
+    "file": "File:Oven.jpg",
+    "replaceQuery": "selected-photograph-v3 Oven.jpg",
+    "note": "Real domestic cooker with enclosed glass-front oven cavity and oven door; replaces ceramics kiln.",
+    "sha256": "274d6d25242244b27009e0d9b6b3b0354330e20526ec9b03354d484aa402d195"
+  },
+  "kitchen-toaster": {
+    "approved": true,
+    "file": "File:Bread in Toaster (51920214512).jpg",
+    "replaceQuery": "selected-photograph-v3 Bread in Toaster (51920214512).jpg",
+    "note": "Real slot toaster with sliced bread protruding; distinguishes toaster from countertop oven.",
+    "sha256": "1f68842be702b56eafe9288ff5287b939ad10959fc85f9173d2e1b1eb45227e5"
+  },
+  "kitchen-peeler": {
+    "approved": true,
+    "article": "Peeler",
+    "replaceQuery": "lead-photo-v2 Peeler",
+    "note": "Physical vegetable peelers with transverse peeling blades and handles; replaces paring knife.",
+    "sha256": "ebee5d9a34c2f31eb501e13d9a984480088b8884fb6b4a928d75a32ac01294ae"
+  },
+  "kitchen-tray": {
+    "approved": true,
+    "article": "Tray",
+    "replaceQuery": "lead-photo-v2 Tray",
+    "note": "Physical shallow round brass serving tray with raised rim; entire tray visible, replaces restaurant exterior.",
+    "sha256": "e80bfbda9b74d33e8f51c9c28ae08f637381388203c9490e6a571147f196e947"
+  },
+  "family-mother": {
+    "approved": true,
+    "file": "File:Mother and child.jpg",
+    "replaceQuery": "selected-photograph-v3 Mother and child.jpg",
+    "note": "Real mother and child seated together at a restaurant; relationship verified in Commons description. Context photo, not a generic woman portrait.",
+    "sha256": "6846a0436d264f15b373cfb10d539632dc3751415c6602848d3264209c3fad71"
+  },
+  "family-grandmother": {
+    "approved": true,
+    "file": "File:Grandmother with Grandchild.JPG",
+    "replaceQuery": "selected-photograph-v3 Grandmother with Grandchild.JPG",
+    "note": "Grandmother holding newborn granddaughter; source explicitly documents the relationship. Real colour photograph.",
+    "sha256": "c326b651769510bc0b903293335ce0d11b180d4b56b54b6007dac2050246e30a"
+  },
+  "family-cry": {
+    "approved": true,
+    "replaceQuery": "child crying photograph -drawing -painting",
+    "note": "Child with tearful eyes, distressed expression and open mouth; source explicitly says crying child.",
+    "sha256": "0cc6e97c65d260f8693877ff4e55ab854829daead6b814018e5cb778af9a5647"
+  },
+  "family-celebrate": {
+    "approved": true,
+    "replaceQuery": "birthday children party celebration photograph -cake",
+    "note": "Children and adults together by birthday cake and balloons; birthday celebration is visible as an event.",
+    "sha256": "d7f9fb1304c5dddef7de7da66d317ac803b372c6d2dc5c78cf6f9f626ee553d6"
+  },
+  "family-photo": {
+    "approved": true,
+    "replaceQuery": "printed photograph hands holding photograph",
+    "note": "Actual historical photographic portrait, not a painting or generated image. Example revised to describe a historical portrait, not a beach family.",
+    "sha256": "7637a5d1131064df693214a07583b3a3a97c26659900163db21dfa796e109943"
+  },
+  "sport-throw": {
+    "approved": true,
+    "replaceQuery": "baseball pitcher throwing ball photograph",
+    "note": "Historical real baseball pitcher throwing ball, arm extended; replaces hammer throw for ball example.",
+    "sha256": "b14e6b09c4960e6a67db8641717db22686b86e23079991c28d052613a22cb94b"
+  },
+  "family-father": {
+    "approved": true,
+    "note": "Real father with child on a bicycle; relationship and activity identified in source title. Context supports father sense.",
+    "sha256": "7671a95bf6f6151c7118967eb6e4cc22c4dfb485ff6341b9daf51b6e9d66f5ca"
+  },
+  "family-twins": {
+    "approved": true,
+    "note": "Two children identified as twins by the source; faces side by side. Relationship is contextual, not inferred from appearance alone.",
+    "sha256": "0c7fbe7478826a80cdd02aa65c18aa8ff5cc5bee24c8d3449af186c27e71e7d3"
+  },
+  "family-wedding": {
+    "approved": true,
+    "note": "Real couple under a decorated wedding arch; ceremony setting supports wedding event.",
+    "sha256": "b1bb8638cff5a718d8b0921cbfb01da3e38a2e8bf2b29700ecda65b5ed53513e"
+  },
+  "family-bride": {
+    "approved": true,
+    "note": "Bride in wedding dress, bouquet and wedding setting visible; source identifies wedding couple.",
+    "sha256": "2af6aca972914c2e021554fd8b482ea77bd2ba93e61a0e584087b354e4c88e2c"
+  },
+  "family-groom": {
+    "approved": true,
+    "note": "Historical real wedding photograph; man in formal wedding clothing beside bride. Source identifies groom.",
+    "sha256": "f0283bf77829f930b05081ffa63c9e9b3072a2c11ab8240ce7a339da215e3daa"
+  },
+  "family-hug": {
+    "approved": true,
+    "note": "Father and daughter embracing, both arms visibly around the other person. Exact hug action, not just proximity.",
+    "sha256": "554641081baf81ae82f1f3263ba9bc90af5e4c1a6bb403c15cc72e1e847d0688"
+  },
+  "family-smile": {
+    "approved": true,
+    "note": "Child with raised cheeks and clearly smiling mouth; real photograph supports smile action.",
+    "sha256": "4a13c7a828eaae427a9b3aeaa9228ab66e3640dcd922672d157935a7b2421020"
+  },
+  "family-laugh": {
+    "approved": true,
+    "note": "People visibly laughing together with open smiling mouths; source identifies shared laughter.",
+    "sha256": "2870d95ecd8571da4313f5b9dd4b704fd6d33939d7c85a1baf502d08c6c4440a"
+  },
+  "family-birthday": {
+    "approved": true,
+    "note": "Real birthday cake with candles and birthday decoration. Context photo; example revised to avoid claiming six candles.",
+    "sha256": "88420fbb13d77d5e0476ad5fd3100965387d49161f848b71df1172d4744b2fac"
+  },
+  "family-present": {
+    "approved": true,
+    "note": "Large vehicle wrapped with paper and bow, documented as a gift. Unusual size but literal wrapped present, not generic transport.",
+    "sha256": "075d876251bb092e9d4da92fdf954f5fa9fac5b0d494e1a03f3141439d48dea5"
+  },
+  "family-album": {
+    "approved": true,
+    "note": "Physical album open with multiple mounted photographic portraits; album object and pages clearly visible.",
+    "sha256": "e261c20daf3ddc0c3c465dc2a475f58f760ab6c3d834a256be63384e8ab0b624"
+  },
+  "family-pram": {
+    "approved": true,
+    "note": "Historical real photograph of baby in a wheeled pram; basket and wheel structure visible.",
+    "sha256": "0b40df46919df2a0f10365e381ac5a658b1eeb0e4efe625cec86777c0fa18832"
+  },
+  "family-cot": {
+    "approved": true,
+    "note": "Baby cot with surrounding vertical rails and bedding; distinguishes cot from ordinary bed.",
+    "sha256": "a6f45f1338d155c59be1293a554c9eff2f0c3e8c0c490a31914a286cf3da7d69"
+  },
+  "clothes-trousers": {
+    "approved": true,
+    "note": "Real person wearing full-length trousers; trouser legs and waist visible.",
+    "sha256": "681f9276944c9d2e92b4c7dc2e3debdabfe45b6b5dee672c4eb5daf5aed894c1"
+  },
+  "clothes-dress": {
+    "approved": true,
+    "note": "Physical full-length sleeved dress on museum mannequin, clearly one garment, photographed rather than drawn.",
+    "sha256": "d5cad88217176fa5cdac9bf232171a912fa4d9f5ec6a8d1ab33dc00db091cdcc"
+  },
+  "clothes-jacket": {
+    "approved": true,
+    "note": "Real black leather jacket, zipper and sleeve construction visible in close-up.",
+    "sha256": "d3afd0d757b4408256e31ee54327584a820eba96372299ae61783d676e2f752a"
+  },
+  "clothes-coat": {
+    "approved": true,
+    "note": "Person wearing heavy buttoned outer coat outdoors. Meaning uses general warm outer coat rather than asserting unseen length.",
+    "sha256": "9c4dc456d0f6ed1500a429ac04615dce9827dd5a09e6d5b98247a20cbaf55147"
+  },
+  "clothes-boot": {
+    "approved": true,
+    "note": "Rubber boots stored in a row; tall ankle/leg shafts clearly visible.",
+    "sha256": "cecfe743d31120dbc6d31c1ee68fd0a429fd34663cf4dc1576eacc89cf62eb20"
+  },
+  "clothes-hat": {
+    "approved": true,
+    "note": "Wide-brim straw sun hat photographed on wall; brim and crown visible.",
+    "sha256": "d0959d00e1970b587456c5f73ef3d19ea31037f1464c2b7a5f106d243d2932b0"
+  },
+  "clothes-cap": {
+    "approved": true,
+    "note": "Physical baseball cap with projecting bill and soft crown, isolated clearly.",
+    "sha256": "6cf5ef662aa37baa3680bb4294ecf2e70c1e181a08ae5d2774f8151fcaaec2fc"
+  },
+  "clothes-scarf": {
+    "approved": true,
+    "note": "Long knitted scarf with fringes on a bed; real fabric, not a design sketch.",
+    "sha256": "af50fb85af987b91ca00d6daf81881518b09fa8c46e4312673f6e112e23d5e1d"
+  },
+  "clothes-belt": {
+    "approved": true,
+    "note": "Black leather belts with buckles, isolated clearly; waist fastening function identifiable.",
+    "sha256": "f5e3c8a55c0b8699b63ebb277b7a3a57648912f1e3bd49be73470bcba06e779a"
+  },
+  "clothes-tie": {
+    "approved": true,
+    "note": "Red knotted necktie with long narrow cloth below knot; exact necktie sense.",
+    "sha256": "950c4fe38d1cbd74923b1e1005f73999967a6257a399b880f95814c68a6ba940"
+  },
+  "animals-dog": {
+    "approved": true,
+    "note": "Real dog held by a child; whole dog body and canine face clearly visible.",
+    "sha256": "4849ce2023cc0aa652b546215bbf9d9fcd1e1189f02002d67753ee6884d85fee"
+  },
+  "animals-goat": {
+    "approved": true,
+    "note": "Real goat resting on tree stump, horns and body visible; photo remains recognisable at card size.",
+    "sha256": "5daf1e3b934c6f04d1ad494c514d6455ddc8ca114eb9d7c1663652422efffd1f"
+  },
+  "animals-pig": {
+    "approved": true,
+    "note": "Real pig lying in earth, broad snout and body visible.",
+    "sha256": "b583d969ba8776a2ce84f8069ea04383a1f1a2e87ba325a190afabe9f148f022"
+  },
+  "animals-duck": {
+    "approved": true,
+    "note": "Real wood duck floating on water; broad bill and duck body visible.",
+    "sha256": "f842fad78e0e5400208ef9ec6c02e9ea11ca63a99faf5932d9c0ce60e15c081f"
+  },
+  "animals-mouse": {
+    "approved": true,
+    "note": "Real small mouse on snow, pointed snout, rounded ears and long tail visible.",
+    "sha256": "4f463e7e4ebc5f9aa9a08604e146691492b60d5a9a500804465ea7e0d5ed0b9f"
+  },
+  "animals-lion": {
+    "approved": true,
+    "note": "Real male lion with mane, head and forelegs visible; literal animal sense.",
+    "sha256": "6af49d2b01602901010ce1645cceb8a8319e8bcaaa5f6bb3633ab3ed6db02fcc"
+  },
+  "animals-tiger": {
+    "approved": true,
+    "note": "Real striped tiger lying beside water; clear tiger face and body markings.",
+    "sha256": "f2971887f1067802db79ac5eb6e784ec01e9fa5e8e2e06d48020335012691a1a"
+  },
+  "animals-giraffe": {
+    "approved": true,
+    "note": "Real giraffes in open habitat, long necks and spotted bodies visible.",
+    "sha256": "0a279bebadef4b4fc0f65327a4d3017c183045c843ab35e6f7fcbbebbc340eab"
+  },
+  "animals-bear": {
+    "approved": true,
+    "note": "Real brown bear standing in woodland; full body and characteristic head visible.",
+    "sha256": "6ab9c821ddbb5f6abc6c6ffec8163c184dcac7bc1f25f691ea1d0b8aa71483df"
+  },
+  "animals-fox": {
+    "approved": true,
+    "note": "Real red fox portrait with pointed ears, narrow muzzle and red coat.",
+    "sha256": "fbfc0d14ee2a3bfb038532caefb1b59933e1dbfbbf8ac947084609391dbe3c57"
+  },
+  "animals-wolf": {
+    "approved": true,
+    "note": "Real grey wolf portrait, source species verified; distinct from domestic pet dog.",
+    "sha256": "63f8443c964552df57851283847b57659ea1881903c8584f9af7f531cdd4347c"
+  },
+  "animals-deer": {
+    "approved": true,
+    "note": "Real red deer stag, body and large antlers visible.",
+    "sha256": "5f27f06765db3f51ca338a9ea080ff8c3ee9edc160e77602341702d83cae4a6b"
+  },
+  "animals-squirrel": {
+    "approved": true,
+    "note": "Real squirrel on tree trunk holding food; tail, small body and climbing context visible.",
+    "sha256": "1c32cdda38d619530128f8a055273cbbaab2af4d0ff0906ff7a778ff6328303b"
+  },
+  "sport-football": {
+    "approved": true,
+    "note": "Historical photograph of an association football match, players and kicked football visible; contextual sport, not American football.",
+    "sha256": "24cde713d40443f34cf7dcdfc15fa081d6338ec077c5b2146371b2e31318826b"
+  },
+  "sport-basketball": {
+    "approved": true,
+    "note": "Real basketball team on court, source identifies basketball players; contextual sport photo, no claim of an active shot.",
+    "sha256": "6168ec8d54ab0f4c717457f2f516c010eab0da99504121b2f39e8026744b3a04"
+  },
+  "sport-badminton": {
+    "approved": true,
+    "note": "Real player swinging badminton racket outdoors, source identifies badminton; contextual action.",
+    "sha256": "bcd9381b6d4f6f3c6a018335bc4aac95386ead3c607918f2c8e0ef39414dfba9"
+  },
+  "sport-volleyball": {
+    "approved": true,
+    "note": "Real beach volleyball match with high net, player and ball visible; valid volleyball variant.",
+    "sha256": "75e5fd3e82f91d0ba558f21108e70ac458c0c91bc9a8ab25ae303816ba3f8be1"
+  },
+  "sport-swim": {
+    "approved": true,
+    "note": "Child moving through pool using swimming board; exact supported swim action.",
+    "sha256": "b61f759bb3136267b57b15242c277378fecf0c8f433683bbb5250f7ce8696923"
+  },
+  "sport-run": {
+    "approved": true,
+    "note": "Real track athletes with running strides and airborne feet; exact run action.",
+    "sha256": "2d22c89d94a6f80ed51c29ae0d832aafca10e700f9b991fbf27b5d10b4417e6b"
+  },
+  "sport-jump": {
+    "approved": true,
+    "note": "Real athletes airborne over hurdles; exact jump action, not people merely standing by hurdles.",
+    "sha256": "666fb81ed8c7307d8b89f279fc679d985c8fa52c673f3d2fbfc9c56983364e3f"
+  },
+  "sport-kick": {
+    "approved": true,
+    "note": "Football player striking a ball with foot; ball and extended kicking leg visible.",
+    "sha256": "9aa7aa552fd1d98ef6a4790df0a82be251efca5548bce92120d98b2467d700a5"
+  },
+  "sport-catch": {
+    "approved": true,
+    "note": "Goalkeeper holding/catching ball above head in front of goal; silhouette still shows action clearly.",
+    "sha256": "bb250d7ff0a66b30bb46285b05aca9f488566871048ec80c420544f01260233a"
+  },
+  "sport-helmet": {
+    "approved": true,
+    "note": "Physical bicycle helmet with hard shell, vents and straps visible.",
+    "sha256": "b74ea0f6018e5ae4ddb13516a2249efc557bb75382946c24e8daacc23cf791d3"
+  },
+  "sport-trophy": {
+    "approved": true,
+    "note": "Physical sports cups and trophies in a display; cup shapes and award context visible.",
+    "sha256": "5b500fcd5f9e08c1d474c4f92be048f19b7325c55dac8e7f666895b6cf0f7159"
+  },
+  "sport-stadium": {
+    "approved": true,
+    "note": "Real football stadium with large spectator seating, field and floodlights.",
+    "sha256": "11fce685a6b7d0566e764087ee493676d5615eeb29d2412b305c601f94b90121"
+  },
+  "sport-referee": {
+    "approved": true,
+    "note": "Football referee in distinctive official shirt beside active player; role verified by source title.",
+    "sha256": "5dc095a7f2496aaa96528acf9f431254638935be3f260195fc691f852f801bf5"
+  },
+  "sport-stretch": {
+    "approved": true,
+    "note": "Real athlete seated with leg extended, hand supporting stretch; source identifies stretching leg muscles.",
+    "sha256": "aeb94e3072e8918e9dfaac489e0f0e1a1bb2cad136cfb408de3aa16f758240ad"
+  },
+  "sport-balance": {
+    "approved": true,
+    "note": "Real gymnast balancing on beam with one supporting leg and other raised; exact balance action.",
+    "sha256": "39c9b369243d13aed8462d8b0537dee4c80c797ed17654755b0554f9704f65c6"
+  },
+  "kitchen-cup": {
+    "approved": true,
+    "note": "Physical teacup with handle, rim and saucer visible; drinking cup sense.",
+    "sha256": "80f3573e77ee3139ef38760f5603dd80a2f217d8b05502fa4665c83a6fe7e0a8"
+  },
+  "kitchen-plate": {
+    "approved": true,
+    "note": "Physical shallow dinner plate, rim and flat eating surface visible.",
+    "sha256": "0b2cf602c8fd0167adc5e5a2d7fb9177086459dc14dd227b7545221782b4131c"
+  },
+  "kitchen-spoon": {
+    "approved": true,
+    "note": "Real cutlery drawer with several spoon bowls and handles clearly visible.",
+    "sha256": "82d55638c17c5f644e1601dd393e79616743fdf495e90700118efeffab400d6a"
+  },
+  "kitchen-fork": {
+    "approved": true,
+    "note": "Physical cutlery set, fork has visible pointed tines and handle; exact utensil sense.",
+    "sha256": "9cd7d168f668473f15d491ec748789514c75f8f4d2ac888c2116dabd17cc42d7"
+  },
+  "kitchen-knife": {
+    "approved": true,
+    "note": "Real kitchen knife with cutting blade and handle, photographed on board.",
+    "sha256": "b2728be23d3fa3ada2d2b46214f33b996378a3cedd2cc13fb395d7ef12d88040"
+  },
+  "kitchen-chopsticks": {
+    "approved": true,
+    "note": "Two chopsticks visibly lifting food from dish; exact utensil use.",
+    "sha256": "2dff016254a05286fd206b466ec6bd1dfd8ee907f05281aaa9648b17b44b0b88"
+  },
+  "kitchen-pan": {
+    "approved": true,
+    "note": "Physical shallow frying pan with long handle, isolated on hob.",
+    "sha256": "e3f9647583ef6b3eaa8635afa7cec9b49d5d431647458b0832d7bdd8e1f89100"
+  },
+  "kitchen-microwave": {
+    "approved": true,
+    "note": "Real domestic microwave oven with enclosed cavity, display and controls.",
+    "sha256": "c322404862e883d9efa0b485b6878c8058fa438179b13984a5785d964f17294c"
+  },
+  "kitchen-blender": {
+    "approved": true,
+    "note": "Real portable electric blender with fruit drink, blade appliance source verified.",
+    "sha256": "32b1e78dcad2ed74810c7389df2b5fc8c52d5814d8eef324fa30c191c2216769"
+  },
+  "kitchen-grater": {
+    "approved": true,
+    "note": "Real grater shredding cheese with visible rough perforated blade; correct tool and action.",
+    "sha256": "53760dc36ab5ab6329805e73362bbbe95644be9046e145445f3b73799f390fad"
+  },
+  "kitchen-colander": {
+    "approved": true,
+    "note": "Physical perforated metal colanders, holes and drainage shape clearly visible.",
+    "sha256": "bf2536a38c37e8f04bb2d341dd0cb3efefdd95c61a050eb5418f14ef0620c473"
+  },
+  "kitchen-apron": {
+    "approved": true,
+    "note": "Real worker wearing protective front apron; literal general apron sense, source is factory rather than cooking scene.",
+    "sha256": "6aab800c0c6c4bb542e8b93eb669d563f549988d0f014f13a7b4a1f63b276d62"
+  },
+  "kitchen-lid": {
+    "approved": true,
+    "note": "Physical glass lid covering cooking pot, knob and circular cover visible.",
+    "sha256": "69e28e8d2685d76b102a3b87dc4959c80390735dd5a59ece854a37ff83e6bd87"
+  },
+  "food-orange": {
+    "approved": true,
+    "article": "Orange (fruit)",
+    "note": "Expansion visual review: Whole orange and cut cross-section with bright orange flesh.",
+    "sha256": "75a0a6574957584109bf0ef2d33001abf8e7a617e78ac1d9fa1297d28dacd1af"
+  },
+  "food-grape": {
+    "approved": true,
+    "article": "Grape",
+    "note": "Expansion visual review: Close photograph of green and dark grapes in bunches.",
+    "sha256": "02dee16358cd88964813ac7bb75ca5a93435e07bd986a3c574fe89e65fa27beb"
+  },
+  "food-pear": {
+    "approved": true,
+    "article": "Pear",
+    "note": "Expansion visual review: Two pear-shaped fruits hanging on a leafy branch.",
+    "sha256": "5254aa6babfc48a534a580a052718c416bf9d4cb539e8fa7055b9163b3a86b29"
+  },
+  "food-peach": {
+    "approved": true,
+    "replaceQuery": "peaches fruit",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Whole peaches and cut peach with stone clearly visible.",
+    "sha256": "c5911294e64cdb6fdaee7a6e676c7b449e307cba04bb8985a2e8dd29f611eacc"
+  },
+  "food-pineapple": {
+    "approved": true,
+    "article": "Pineapple",
+    "note": "Expansion visual review: Real pineapple fruit growing among long leaves.",
+    "sha256": "910729f8bb9efb979347eb968110115325c522671e89ce79c4dde6e5cd9f0416"
+  },
+  "food-watermelon": {
+    "approved": true,
+    "article": "Watermelon",
+    "note": "Expansion visual review: Striped green watermelon on the ground beside its vine.",
+    "sha256": "6d5a79f9b3f1b2e3eeba784cd1d31c630e268c7dbc1bdb90ac7f0d0b5b676965"
+  },
+  "food-mango": {
+    "approved": true,
+    "article": "Mango",
+    "note": "Expansion visual review: Whole mango and cut yellow-orange flesh.",
+    "sha256": "06c594397cc6ad1fb4d3b99dee77fe0b3b45fb99d2e6ec0cdb973d85903b7ecd"
+  },
+  "food-avocado": {
+    "approved": true,
+    "article": "Avocado",
+    "note": "Expansion visual review: Dark-skinned avocado fruits hanging on a tree.",
+    "sha256": "6dbcba3d40fe242db229cc01c3e6beb8b206e1cad9f54fceef87501755a2021c"
+  },
+  "food-cucumber": {
+    "approved": true,
+    "article": "Cucumber",
+    "note": "Expansion visual review: Green cucumbers on the ground below cucumber leaves.",
+    "sha256": "980df320ab2521c29566c4d18414209393918d7691a18c2caf50e0584e70ec91"
+  },
+  "food-onion": {
+    "approved": true,
+    "article": "Onion",
+    "note": "Expansion visual review: Whole and sliced red and yellow onions.",
+    "sha256": "fd530d16df70c6fcebaec055c72d406977bd838bd5e73f87a997f0bba1d9b7c7"
+  },
+  "food-garlic": {
+    "approved": true,
+    "replaceQuery": "garlic bulbs",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Whole garlic bulbs with separate peeled clove.",
+    "sha256": "eca1754ba09c8d3c46f32bc33849a80aa4e722b04a61161c53152eff09f32292"
+  },
+  "food-pepper": {
+    "approved": true,
+    "article": "Bell pepper",
+    "note": "Expansion visual review: Green, red, and yellow bell peppers against plain background.",
+    "sha256": "32c016758a87aef97ea180dd36b760c0220b0185f73f871b363da258a99f66d3"
+  },
+  "food-cabbage": {
+    "approved": true,
+    "replaceQuery": "cabbage vegetable",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Round leafy cabbage heads piled together.",
+    "sha256": "638be77366ef4553491092852d2f97d96c7ea5521af6d45dea917d7d4d22e22e"
+  },
+  "food-broccoli": {
+    "approved": true,
+    "replaceQuery": "intitle:Broccoli florets",
+    "searchLimit": 20,
+    "candidate": 1,
+    "note": "Expansion visual review: Green broccoli heads and stems on grocery-store ice.",
+    "sha256": "fbf018fd8584faa75a41457f974984715672b3d0afff3af007e7b45c2970ffde"
+  },
+  "food-corn": {
+    "approved": true,
+    "replaceQuery": "corn cob food",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Cooked yellow corn cobs held in husks.",
+    "sha256": "e75407a998c4cc52456167c6675a78660adad9005dc926c134b919e8bab0b4ce"
+  },
+  "food-pea": {
+    "approved": true,
+    "file": "File:Peas in pods - Studio.jpg",
+    "note": "Expansion visual review: Opened green pea pods showing the round edible peas.",
+    "sha256": "9d4806e21115b37cc9ccd622bf100beb85618611541f7f2322bec7de391eaaa7"
+  },
+  "food-bean": {
+    "approved": true,
+    "article": "Bean",
+    "note": "Expansion visual review: Long green bean pods hanging on the plant.",
+    "sha256": "112441d92c2b576ae5cc761b15cb1568886220d405d3d463782c650a14c68a26"
+  },
+  "food-fish": {
+    "approved": true,
+    "article": "Fish as food",
+    "note": "Expansion visual review: Whole fish arranged in steaming pots as food.",
+    "sha256": "26ea49f2794460cdf99a35fe9415430dafafc3e7665b7f4a070ff1df23b7c7e3"
+  },
+  "food-beef": {
+    "approved": true,
+    "replaceQuery": "raw beef steak",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Raw minced beef as steak tartare, with egg yolk and accompaniments.",
+    "sha256": "0d88df48de3c8545000e70664929409789748bd39e0bb204950375d230fb75df"
+  },
+  "food-pork": {
+    "approved": true,
+    "article": "Pork",
+    "note": "Expansion visual review: Raw pork belly with distinct meat and fat layers on board.",
+    "sha256": "03aa7d35cf679664e5d3b404225945ad7fb8d3a55ab7bb9abc407e7519c3cbf3"
+  },
+  "food-sausage": {
+    "approved": true,
+    "article": "Sausage",
+    "note": "Expansion visual review: Sliced cooked sausages on a cold-food platter.",
+    "sha256": "4d37f8037d07ebf3c4899fca7f5c642d673af36e1745656b3080e5c371dfa068"
+  },
+  "food-pasta": {
+    "approved": true,
+    "article": "Pasta",
+    "note": "Expansion visual review: Several real dried pasta shapes including ribbons and spirals.",
+    "sha256": "99662a28d98a10e538615b4059685ed20ebb19f29e33ee90d664d20137507684"
+  },
+  "food-noodle": {
+    "approved": true,
+    "replaceQuery": "rice noodles bowl",
+    "searchLimit": 12,
+    "candidate": 2,
+    "note": "Expansion visual review: Long pale noodles visible in a bowl of soup.",
+    "sha256": "fad602c8bfa115830f12228150be2cd212ba4a3aa6cf7a3841bc200618d6d7b7"
+  },
+  "food-yogurt": {
+    "approved": true,
+    "article": "Yogurt",
+    "note": "Expansion visual review: Thick white plain yogurt on a white dish.",
+    "sha256": "4c0ec7be1ddf30a7725376b70706c637e1f07b318a841a868b75befbc00d3d22"
+  },
+  "food-butter": {
+    "approved": true,
+    "article": "Butter",
+    "note": "Expansion visual review: Yellow butter pieces melting in a pan.",
+    "sha256": "59ffd7f48c3626079fcd35aad5ca4ba0e2cae8a755a3953de4ba8d70e80a0dfc"
+  },
+  "food-honey": {
+    "approved": true,
+    "article": "Honey",
+    "note": "Expansion visual review: Jar of amber honey with honey dipper.",
+    "sha256": "ca1d9eed3ead1ed892c80b4d999f881ffa812176b6f84db8c35e6a4abc867aed"
+  },
+  "food-salt": {
+    "approved": true,
+    "replaceQuery": "intitle:table salt",
+    "searchLimit": 20,
+    "note": "Expansion visual review: Salt shaker beside a pile of fine white table salt.",
+    "sha256": "704b28ece0254ca87ff30b3c15ea86342b9432476ddf28415ab6385ef615d561"
+  },
+  "food-sugar": {
+    "approved": true,
+    "article": "Sugar",
+    "note": "Expansion visual review: Separate piles of white and brown sugar crystals.",
+    "sha256": "5ebb73f473aaa5e4296c44a86333cb3c1d2afab70200e47c84443b8c7a24f67e"
+  },
+  "food-chocolate": {
+    "approved": true,
+    "article": "Chocolate",
+    "note": "Expansion visual review: Real dark, milk, and white chocolate bars.",
+    "sha256": "cb098759b7b0ba6e98a47864ba57d81a07e40044b58b03a0711bcc77699c4583"
+  },
+  "food-cake": {
+    "approved": true,
+    "article": "Cake",
+    "note": "Expansion visual review: Layered iced cake with a wedge cut out.",
+    "sha256": "c35f1b78d08f87c374f3c46d1c97383ba6e8661b7fc0c4e04f421dc53e335cac"
+  },
+  "animals-monkey": {
+    "approved": true,
+    "article": "Monkey",
+    "note": "Expansion visual review: Real monkeys with young, hands and long tails visible.",
+    "sha256": "68d567cbab67968d9456c9e14518b818fea706961f5bd193e79a0e5a48fd3802"
+  },
+  "animals-panda": {
+    "approved": true,
+    "article": "Giant panda",
+    "note": "Expansion visual review: Black-and-white giant panda walking in its habitat.",
+    "sha256": "5c16d505471a3c7270d3ee6b3dba57f44ed239fbdee184b5d85bb56092785fa6"
+  },
+  "animals-kangaroo": {
+    "approved": true,
+    "article": "Kangaroo",
+    "note": "Expansion visual review: Kangaroo leaping with long back legs and thick tail.",
+    "sha256": "c73f205656080b3e739802abf0e7592a0e09faf7ceef8e6dde56d35aa6942304"
+  },
+  "animals-camel": {
+    "approved": true,
+    "article": "Camel",
+    "note": "Expansion visual review: Standing one-humped camel, hump and long neck visible.",
+    "sha256": "54ae8615948d0c6012326a29b8c9a6ac8b0800ba280c2ca6246541b3dab1ce4b"
+  },
+  "animals-hippopotamus": {
+    "approved": true,
+    "article": "Hippopotamus",
+    "note": "Expansion visual review: Large hippopotamus standing in shallow water.",
+    "sha256": "fec54a21c3e752b930c68b76d47996aa5738ae044e82f57a9215d0093873a43d"
+  },
+  "animals-rhinoceros": {
+    "approved": true,
+    "article": "Rhinoceros",
+    "note": "Expansion visual review: Real rhinoceros with nose horns in grassland.",
+    "sha256": "424d277d8f70e72be21662158ce797370b0eb5b8608ccbbf429c23f2df3ad19a"
+  },
+  "animals-crocodile": {
+    "approved": true,
+    "article": "Crocodile",
+    "note": "Expansion visual review: Close photograph of crocodile head and scaly body.",
+    "sha256": "e5214275e14b50b9a0964d69afff3edc6fa8f2dca181aca4e5e722de863d3f1e"
+  },
+  "animals-snake": {
+    "approved": true,
+    "article": "Snake",
+    "note": "Expansion visual review: Coiled green snake on branches.",
+    "sha256": "260d641ffc18d5608fa68b0efa13194358afd56c8ea408b23f73ca33327cbb6e"
+  },
+  "animals-lizard": {
+    "approved": true,
+    "article": "Lizard",
+    "note": "Expansion visual review: Small four-legged gecko with a long tail on plain background.",
+    "sha256": "cbf487ccee6f693a7d5050ec93fabebae289f0dc7a40b9529bf84c946c7410fe"
+  },
+  "animals-frog": {
+    "approved": true,
+    "article": "Frog",
+    "note": "Expansion visual review: Green red-eyed frog on a leaf.",
+    "sha256": "7a84b09f5c9c4559af94b59e72c00bea7c8c5212dcb16784e991194b9d74a99e"
+  },
+  "animals-tortoise": {
+    "approved": true,
+    "article": "Tortoise",
+    "note": "Expansion visual review: Large land tortoise with domed shell and thick legs.",
+    "sha256": "46900bb8b1257dbf55d5501222acc400d853e74915265061505a042e29e05b9c"
+  },
+  "animals-turtle": {
+    "approved": true,
+    "article": "Sea turtle",
+    "note": "Expansion visual review: Sea turtle swimming underwater above seabed.",
+    "sha256": "7cd4002e76bc7b192643d1e37f7f15b1be8e6988a5f34263fa47cd95ad5759bd"
+  },
+  "animals-dolphin": {
+    "approved": true,
+    "article": "Dolphin",
+    "note": "Expansion visual review: Real dolphin surfacing and splashing beside water.",
+    "sha256": "46e0911d17b023eed0ac6803c595cada23f13f1d714339ecd542f33f28e11571"
+  },
+  "animals-whale": {
+    "approved": true,
+    "article": "Whale",
+    "note": "Expansion visual review: Large whale breaching above sea surface.",
+    "sha256": "c3fa575856a3b701fa836c50d82c4d8a4a2106ed9bebd20f5ad323b93aa25b62"
+  },
+  "animals-shark": {
+    "approved": true,
+    "article": "Shark",
+    "note": "Expansion visual review: Side view of real shark swimming underwater.",
+    "sha256": "e30067f03fad79b7c31d1db98d9c4fd9b945e8ec510e661ac7654085bc52a1da"
+  },
+  "animals-octopus": {
+    "approved": true,
+    "article": "Octopus",
+    "note": "Expansion visual review: Real octopus on seabed with arms visible.",
+    "sha256": "b64bc69f0dd8fadfd27f5ef8380e225409433ecea705be969d605927b6555607"
+  },
+  "animals-crab": {
+    "approved": true,
+    "article": "Crab",
+    "note": "Expansion visual review: Whole crab with hard shell and large claws on dark background.",
+    "sha256": "aa46fb58eacef60f44334e62b997cb1524a138ad769e52aad32b17e4b3de646d"
+  },
+  "animals-penguin": {
+    "approved": true,
+    "article": "Penguin",
+    "note": "Expansion visual review: Black-and-white penguin standing beside water.",
+    "sha256": "8444778704bb447e6147cf3b985bd7dbbf01fd991ac8418fca0bf7717fc05a53"
+  },
+  "animals-owl": {
+    "approved": true,
+    "article": "Owl",
+    "note": "Expansion visual review: Real owl perched upright, large eyes and feather tufts visible.",
+    "sha256": "551e8072393032832ca22bd0a5e36a4c50ebdbdd470cb4bf56be5ef537241a19"
+  },
+  "animals-eagle": {
+    "approved": true,
+    "article": "Eagle",
+    "note": "Expansion visual review: Collage consists of photographs of several real eagle species.",
+    "sha256": "e47fbba73e37e0d608077cd5eee4102c558ca733ecdc467c4c05329e37347156"
+  },
+  "animals-parrot": {
+    "approved": true,
+    "article": "Parrot",
+    "note": "Expansion visual review: Brightly coloured parrot with curved beak perched on plant.",
+    "sha256": "5d237e8a1ac9208bfcab935dfda97cde8f5b61f345b0430ca2bdda3c596a0e5e"
+  },
+  "animals-pigeon": {
+    "approved": true,
+    "article": "Rock dove",
+    "note": "Expansion visual review: Grey rock pigeon with iridescent neck and pink feet.",
+    "sha256": "46463d6be8d023f1a5039ff0297dc31fbc42548b81528b4f20aeb3dd273600d1"
+  },
+  "animals-swan": {
+    "approved": true,
+    "article": "Swan",
+    "note": "Expansion visual review: White swan with long curved neck swimming on pond.",
+    "sha256": "de007781193c2c2b97756b76ce591232e799df88a276e7c692b9ff25af6d33da"
+  },
+  "animals-goose": {
+    "approved": true,
+    "article": "Goose",
+    "note": "Expansion visual review: Grey goose with long neck and webbed feet standing on grass.",
+    "sha256": "bf0badf87a589bf54c3288b8191b8810ca9461e2a05822736d66ffd1994953a5"
+  },
+  "animals-bee": {
+    "approved": true,
+    "article": "Bee",
+    "note": "Expansion visual review: Close real bee on a flower; insect body and pollen visible.",
+    "sha256": "cc71d31fbdccef587c8d3e15ea8145d7ac5a8f20e651affae472d3d31a4450f4"
+  },
+  "animals-ant": {
+    "approved": true,
+    "article": "Ant",
+    "note": "Expansion visual review: Macro photograph of an ant with antennae and six legs.",
+    "sha256": "e46c598621d5d384f9121e804c1ecdbd6d90ce279c0feefc4b4f5ef745b25ef2"
+  },
+  "animals-spider": {
+    "approved": true,
+    "article": "Spider",
+    "note": "Expansion visual review: Real spider with eight legs suspended in its web.",
+    "sha256": "410e802ce4ad4b8f7d7f313d088f4f460a07bd9799daa4370d03f264516596f3"
+  },
+  "animals-snail": {
+    "approved": true,
+    "article": "Snail",
+    "note": "Expansion visual review: Real snail with spiral shell and extended tentacles.",
+    "sha256": "fdf472e3107a4e45ff8ec6d305abfa3ef4764d9d86651a2dbd6d170ce31a8db6"
+  },
+  "animals-worm": {
+    "approved": true,
+    "article": "Earthworm",
+    "note": "Expansion visual review: Pink earthworm on damp soil.",
+    "sha256": "08c4d05a834a0a832f28f90dcfc2e978da6e6bfffde76644b211ca07de3b5e57"
+  },
+  "animals-hedgehog": {
+    "approved": true,
+    "article": "Hedgehog",
+    "note": "Expansion visual review: Real hedgehog with pointed face and dense spines.",
+    "sha256": "179a3bbfbb5e03e5b5e6a2c98d497f0d758d431bffc2016cce4106a770d2bee7"
+  },
+  "home-roof": {
+    "approved": true,
+    "article": "Roof",
+    "note": "Expansion visual review: Several real buildings with metal and tiled roofs visible.",
+    "sha256": "9846c5677c91c9c4ba4f0e726779b78460f03d0fe8c04babd58c3b0eb0838633"
+  },
+  "home-wall": {
+    "approved": true,
+    "replaceQuery": "intitle:brick wall",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Close photograph of a red brick wall.",
+    "sha256": "cdb21d913e9856d2b3b8e860d0e92ae40c5eefa1b657963b15b3b3e386dfec6e"
+  },
+  "home-floor": {
+    "approved": true,
+    "article": "Floor",
+    "note": "Expansion visual review: Close photograph of a wooden parquet floor.",
+    "sha256": "8f95590e050715320e03f72731b042cba76cda730ffd4a943465e03994a23d9c"
+  },
+  "home-ceiling": {
+    "approved": true,
+    "article": "Ceiling",
+    "note": "Expansion visual review: Photograph looking upward at an ornate architectural ceiling.",
+    "sha256": "af2a8576a68f68154cf369c6fc30d5d7be32d490484a5a6c3f181e3f7ed99273"
+  },
+  "home-carpet": {
+    "approved": true,
+    "article": "Carpet",
+    "note": "Expansion visual review: Real rectangular woven carpet lying on a tiled floor.",
+    "sha256": "0a26864e69e4ca4fd55da8f8609a9bd67cf3c833920503f113aa9ba131701b08"
+  },
+  "home-curtain": {
+    "approved": true,
+    "article": "Curtain",
+    "note": "Expansion visual review: Fabric curtains hanging beside a window.",
+    "sha256": "7cc14ce2ff707414fad4bc074277fe715cf3839e859da5e3d2cb16c98e5c840d"
+  },
+  "home-cushion": {
+    "approved": true,
+    "article": "Cushion",
+    "note": "Expansion visual review: Two patterned cushions resting on an upholstered chair.",
+    "sha256": "39f25adcdc57c5703dfff7bafff9e69c36a74b5b88d10313f63587b3ef49918d"
+  },
+  "home-wardrobe": {
+    "approved": true,
+    "replaceQuery": "intitle:wardrobe wooden",
+    "searchLimit": 12,
+    "candidate": 6,
+    "note": "Expansion visual review: Open real wooden wardrobe with hanging rail and coat hangers.",
+    "sha256": "37bb32e600f94096d1fa11b82d7edd19cd6e6a8afefc157d35b72789215ec8c8"
+  },
+  "home-cupboard": {
+    "approved": true,
+    "article": "Cupboard",
+    "note": "Expansion visual review: Glass-fronted wooden cupboard containing dishes.",
+    "sha256": "1743a7736ec3f8ec5ca287d035fd2b7644e202a65f89b35a906a4aa54f268d23"
+  },
+  "home-drawer": {
+    "approved": true,
+    "article": "Drawer",
+    "note": "Expansion visual review: Real chest of drawers with one drawer partly open.",
+    "sha256": "878fa383dcf50df56fdc21fe07c4f70d58b729665ec59b34440322ae95870128"
+  },
+  "home-clock": {
+    "approved": true,
+    "article": "Clock",
+    "note": "Expansion visual review: Ornate real wall clock with hands and numbered face.",
+    "sha256": "44a86416e92e0d061779eb1b705654d3d40c4f1e5b01a2f0774329a6290af510"
+  },
+  "home-vase": {
+    "approved": true,
+    "replaceQuery": "intitle:glass vase",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Glass vases in green and clear glass, openings visible.",
+    "sha256": "75afbad898e45322548d80a29f8c13f2b4e0ffcef51a5ee0031b02de46653b7f"
+  },
+  "home-rug": {
+    "approved": true,
+    "replaceQuery": "intitle:rug carpet",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Photograph of a colourful woven rug with fringed edges.",
+    "sha256": "f9b246bbc7b52fb589cedaf7f3f56cf6cfbadef5b3fa9e4132bfdb1607f556ca"
+  },
+  "home-mat": {
+    "approved": true,
+    "replaceQuery": "intitle:doormat",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real dark doormat at a doorway.",
+    "sha256": "cbf45cf09d74981699f86654939704b7ac420fbfb99ed6e927ab97326bd5693d"
+  },
+  "home-broom": {
+    "approved": true,
+    "article": "Broom",
+    "note": "Expansion visual review: Several straw brooms with long wooden handles.",
+    "sha256": "559e2def2dd1bf9c1189683078483b67cbfd4ab8e70ceebe019002980ebb8e58"
+  },
+  "home-mop": {
+    "approved": true,
+    "article": "Mop",
+    "note": "Expansion visual review: Several real floor mops leaning against a wall.",
+    "sha256": "ffa9ab9830e07e8dd9c40fe6dc6f13d4b96d2d4bec3381bee428f5a0d94aa61a"
+  },
+  "home-bucket": {
+    "approved": true,
+    "article": "Bucket",
+    "note": "Expansion visual review: Real metal buckets with handles beside a well.",
+    "sha256": "f22513667f1bb9d5a877cb9f7acb02ebf8f1e6d9ddd06dc947bcc4e8d48d33d2"
+  },
+  "home-sponge": {
+    "approved": true,
+    "article": "Sponge (tool)",
+    "note": "Expansion visual review: Real two-layer yellow cleaning sponge with scouring surface.",
+    "sha256": "b6a870cb5d8bb7b1659c4843e4a9b82988271439073a20f454dfbc32b5c83a51"
+  },
+  "home-towel": {
+    "approved": true,
+    "article": "Towel",
+    "note": "Expansion visual review: Stacked absorbent cloth towels in several colours.",
+    "sha256": "8c7f8dac23351acfe76020337b06e35f8422af78322a49604e3e6ef7a838d88f"
+  },
+  "home-soap": {
+    "approved": true,
+    "replaceQuery": "intitle:soap bar",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real white bar of soap on a blue background.",
+    "sha256": "9523984669c9a1adbc90cd75a9f0ed6774bbbc6f6dc41cf6682266b76f284462"
+  },
+  "home-shower": {
+    "approved": true,
+    "article": "Shower",
+    "note": "Expansion visual review: Person using a handheld shower in a tiled shower enclosure.",
+    "sha256": "49a53b5d96e89bbc2d25e5eec553686d855bfb28c42c71d2b62805c6cf907ae6"
+  },
+  "home-bathtub": {
+    "approved": true,
+    "article": "Bathtub",
+    "note": "Expansion visual review: White freestanding bathtub with taps.",
+    "sha256": "6e5805a71ed3405a18d5e132c8a37a2311c9a4cdac9d5b818cedb509cb5cc259"
+  },
+  "home-toilet": {
+    "approved": true,
+    "article": "Flush toilet",
+    "note": "Expansion visual review: Real white toilet bowl and cistern in a bathroom.",
+    "sha256": "d6680a83879329cf3b00337945b89c5d68c72afc9e3f53efc67af051c0e33223"
+  },
+  "home-radiator": {
+    "approved": true,
+    "replaceQuery": "intitle:heating radiator",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Several cast-iron room-heating radiators on display.",
+    "sha256": "5d2a1fa628fa6fdccefb4e0163319b1b4c48f9180a1c5c482bc054a9ceb23ad9"
+  },
+  "home-fan": {
+    "approved": true,
+    "article": "Fan (machine)",
+    "note": "Expansion visual review: Real electric standing fan with protective grille.",
+    "sha256": "a93737f04193fa4287b05e0d1042b31f826752ceac9ec62e8b306ed5f883ead3"
+  },
+  "home-plug": {
+    "approved": true,
+    "replaceQuery": "intitle:power plug",
+    "searchLimit": 12,
+    "candidate": 9,
+    "note": "Expansion visual review: Real power plug attached to cable, inserted in wall socket.",
+    "sha256": "a998b6141ce48ad32b8a2c014544d757be28df50e43e998ff86e2e21307ba628"
+  },
+  "home-key": {
+    "approved": true,
+    "replaceQuery": "intitle:keys lock",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Metal door key with tag beside door handle.",
+    "sha256": "ab8831acdbb64e797f876ae57119a2c1b0086f54c15a720ff8268564ce35892c"
+  },
+  "home-lock": {
+    "approved": true,
+    "article": "Lock and key",
+    "note": "Expansion visual review: Real padlock and its matching keys on a wooden surface.",
+    "sha256": "201a6607e02904ebb985b2b4db47a345dda9b2f3500f273b0648e6123cbbf61e"
+  },
+  "home-fence": {
+    "approved": true,
+    "replaceQuery": "intitle:picket fence",
+    "searchLimit": 12,
+    "note": "Expansion visual review: White wooden picket fence bordering a garden.",
+    "sha256": "5f6ced6800ab1aa24162a621874ef1293547b47c4636bfa3c333fbd377ffa7b5"
+  },
+  "home-gate": {
+    "approved": true,
+    "article": "Gate",
+    "note": "Expansion visual review: Large iron gate across the entrance of a building.",
+    "sha256": "09f1a38bed879707aabe3e7a37db3dabefa7bec8430b470bbc180b5df8d26ec2"
+  },
+  "clothes-blouse": {
+    "approved": true,
+    "article": "Blouse",
+    "note": "Expansion visual review: Person wearing a light striped short-sleeved blouse.",
+    "sha256": "bfa918a1d0b20ab8800e751fbc8e3816e9ba77a3b9126eb52357012e0f365759"
+  },
+  "clothes-cardigan": {
+    "approved": true,
+    "article": "Cardigan (sweater)",
+    "note": "Expansion visual review: Real historical photograph of man wearing button-front knitted cardigan.",
+    "sha256": "b57f19c5a6f983337429caf7a2fdda043dcc50e384f76ff7dd41928d1925c3ce"
+  },
+  "clothes-suit": {
+    "approved": true,
+    "article": "Suit",
+    "note": "Expansion visual review: Person wearing matching jacket and trousers in a three-piece suit.",
+    "sha256": "6d1bf2a185f247465d150e4b2f7127d4dcd90366802efc6651dfb5f618dc2d80"
+  },
+  "clothes-waistcoat": {
+    "approved": true,
+    "replaceQuery": "intitle:waistcoat vest",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real sleeveless button-front waistcoat displayed on torso form.",
+    "sha256": "e3a57f67c3a3e095e5b1a0c7e903a0d334432b21d8aa94845f0bf34a7def0b9b"
+  },
+  "clothes-raincoat": {
+    "approved": true,
+    "article": "Raincoat",
+    "note": "Expansion visual review: Person wearing a long yellow waterproof raincoat.",
+    "sha256": "fe6d29f32e3abf2f60125a98625560ef832d35c494a61669181781bdde057c2d"
+  },
+  "clothes-hoodie": {
+    "approved": true,
+    "article": "Hoodie",
+    "note": "Expansion visual review: Person wearing a grey hooded sweatshirt, hood raised.",
+    "sha256": "feb795653eb495f4f3e1a7a154377109702820851d9c333ae6fd4d025356c12f"
+  },
+  "clothes-pajamas": {
+    "approved": true,
+    "replaceQuery": "intitle:pajamas -cat -dog -Muslim -cartoon",
+    "searchLimit": 30,
+    "candidate": 9,
+    "note": "Expansion visual review: real historical photograph of children in sleepwear, with striped pajama trousers and button-front night clothing clearly visible.",
+    "sha256": "e5875bb981b30d152e6c7d9e94bcb903d5cdc896f0e212935a5dad182a350aa9"
+  },
+  "clothes-underwear": {
+    "approved": true,
+    "article": "Underwear",
+    "note": "Expansion visual review: Real pairs of boxer shorts and briefs laid out together.",
+    "sha256": "1d63db45fa189dfcd99631ad649684a236486524ce5310e1e22a1b908f22c374"
+  },
+  "clothes-bra": {
+    "approved": true,
+    "replaceQuery": "intitle:sports bra",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Person wearing a grey sports bra; garment clearly visible.",
+    "sha256": "0d51dac33bac284c20eae9db76f11545d08c8136b1a1819718a6e0a237af66bf"
+  },
+  "clothes-swimsuit": {
+    "approved": true,
+    "replaceQuery": "intitle:one-piece swimsuit",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real photograph of person wearing a one-piece swimsuit beside pool.",
+    "sha256": "f67d6d0819ed8af5ee94fd91cb24f9fcc5d6d016df4021509df409ecfefc4f15"
+  },
+  "clothes-bikini": {
+    "approved": true,
+    "article": "Bikini",
+    "note": "Expansion visual review: Real people wearing two-piece bikinis at the beach.",
+    "sha256": "b0c7050d0a7bc6b46a362ffaa489cb369450b391882850b5ebe20fe5265d895d"
+  },
+  "clothes-sandals": {
+    "approved": true,
+    "replaceQuery": "intitle:sandals leather",
+    "searchLimit": 12,
+    "candidate": 4,
+    "note": "Expansion visual review: Pair of modern brown leather open sandals with straps.",
+    "sha256": "afaed1681fa378c89ed645dc25cad1c8e002efdc55c990fb284efcb951defd3f"
+  },
+  "clothes-slipper": {
+    "approved": true,
+    "article": "Slipper",
+    "note": "Expansion visual review: Pair of soft dark house slippers on carpet.",
+    "sha256": "1bb3d027dc23a8f84a7eee706ca60b7a8b1a69e14de8b0770e37be6f2e6ae63a"
+  },
+  "clothes-trainer": {
+    "approved": true,
+    "article": "Sneakers",
+    "note": "Expansion visual review: Pair of real high-top sports shoes with laces.",
+    "sha256": "2c95f2d9ab15302d28ac64d918768b7c29bcb50fcd90113f0a7000c790ac3733"
+  },
+  "clothes-heel": {
+    "approved": true,
+    "article": "High-heeled shoe",
+    "note": "Expansion visual review: Pair of red high-heeled shoes.",
+    "sha256": "5519a5a345c7592b05c48c2e0c1e1bc336b5190006bebad39d59f80330792f10"
+  },
+  "clothes-shoelace": {
+    "approved": true,
+    "article": "Shoelaces",
+    "note": "Expansion visual review: Black shoelace with metal tips on white background.",
+    "sha256": "a34551f35e36ec1e208a24f50e09f78f2b45d2911f4c07fd3b2dddec6239b14f"
+  },
+  "clothes-pocket": {
+    "approved": true,
+    "article": "Pocket",
+    "note": "Expansion visual review: Close photograph of stitched back pocket on denim jeans.",
+    "sha256": "8f46a157b77630318d2d43f75ee4df830bbea1ab1c6dbaf8a3e7294a6f42fd63"
+  },
+  "clothes-sleeve": {
+    "approved": true,
+    "article": "Sleeve",
+    "note": "Expansion visual review: Historical real photograph of cyclist wearing blouse with visible gathered sleeves.",
+    "sha256": "53a04f01c8dbeb0a34a225835d391df7cd50d94ddbb46ac12253ac4c231d0485"
+  },
+  "clothes-collar": {
+    "approved": true,
+    "replaceQuery": "intitle:shirt collar",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Close photograph of folded white shirt collar.",
+    "sha256": "9a083b3235ac98b751d6f0645a43a5355dcac134f43b88d41c8e28552327fe96"
+  },
+  "clothes-hood": {
+    "approved": true,
+    "article": "Hood (headgear)",
+    "note": "Expansion visual review: Person wearing a yellow garment with hood over the head.",
+    "sha256": "fe0d7acdca652f88bcd41fa022a6b0fb2a95f26d843c26bd0c139dab4d4b8ddd"
+  },
+  "clothes-bracelet": {
+    "approved": true,
+    "replaceQuery": "intitle:silver bracelet",
+    "searchLimit": 12,
+    "candidate": 10,
+    "note": "Expansion visual review: Real silver bracelets with linked decorative pieces on dark surface.",
+    "sha256": "8f9360a7358fbc3b6c44daa47169077a8194a8e0b2041608eda9477a40446ffa"
+  },
+  "clothes-necklace": {
+    "approved": true,
+    "replaceQuery": "intitle:pearl necklace",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real pearl necklace displayed around a mannequin neck.",
+    "sha256": "37be18739cb5876b9915f9a27dd5a0628b74f0082b5a964ed4e0c511f1652668"
+  },
+  "clothes-earring": {
+    "approved": true,
+    "article": "Earring",
+    "note": "Expansion visual review: Real ear wearing several earrings, photograph contains numbered labels.",
+    "sha256": "8417cb6b4173fb5b14248755be970d81ec800827ed3723f65c1774113be7584b"
+  },
+  "clothes-ring": {
+    "approved": true,
+    "article": "Ring (jewellery)",
+    "note": "Expansion visual review: Real metal finger ring with oval decorative inset.",
+    "sha256": "3093618f07d1d4c6dc9037f5cf421918c1363f46df9e9e2b25ce97365294cd81"
+  },
+  "clothes-watch": {
+    "approved": true,
+    "article": "Watch",
+    "note": "Expansion visual review: Real wristwatch strapped to a wrist, face and bracelet visible.",
+    "sha256": "b270d991b7de466c7c1722ffc250b038ff30ab467ba2aa19a0df1a15a8e873f2"
+  },
+  "clothes-sunglasses": {
+    "approved": true,
+    "article": "Sunglasses",
+    "note": "Expansion visual review: Person wearing dark-lensed sunglasses in daylight.",
+    "sha256": "0252dce5b1e83fc07433bbe9de07c952ccccb79726dddd71fabc20e42b81f65f"
+  },
+  "clothes-handbag": {
+    "approved": true,
+    "article": "Handbag",
+    "note": "Expansion visual review: Real handled handbag displayed in a glass cabinet.",
+    "sha256": "24cc9688442114bc1f961c73879bd3bfe2179f42a319229e4fbd7c8ad5f80d2d"
+  },
+  "clothes-wallet": {
+    "approved": true,
+    "article": "Wallet",
+    "note": "Expansion visual review: Open wallet holding cards and banknotes.",
+    "sha256": "a8e27da3264c086e25e72d103e52312462e76d3d3dbda3bb769cb2183dd6b0de"
+  },
+  "clothes-buckle": {
+    "approved": true,
+    "replaceQuery": "intitle:belt buckle",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real ornate metal belt buckle with fastening components visible.",
+    "sha256": "d5524192e1c8fff4040d9a90daa9b8a9f3abff028d1bd964567eb91148299464"
+  },
+  "clothes-fabric": {
+    "approved": true,
+    "article": "Textile",
+    "note": "Expansion visual review: Real woven cloth on a loom with coloured threads.",
+    "sha256": "0ffdcb73308b5d7726155aeb4434d5260b32837cbdaf12c605f21b62951c9638"
+  },
+  "kitchen-spatula": {
+    "approved": true,
+    "replaceQuery": "intitle:kitchen spatula",
+    "searchLimit": 12,
+    "candidate": 3,
+    "note": "Expansion visual review: Real slotted cooking spatula with flat lifting blade and handle.",
+    "sha256": "db1300088abb5735e9dae5ecf0e3cdcdef097acd1949955cfc56d6fd81f0c497"
+  },
+  "kitchen-ladle": {
+    "approved": true,
+    "article": "Ladle (spoon)",
+    "note": "Expansion visual review: Real metal ladle with deep bowl and long handle.",
+    "sha256": "bf3f39a8f5dc284754c19765fe3e176acdd4332a449fbf1115c6c6332719221d"
+  },
+  "kitchen-whisk": {
+    "approved": true,
+    "article": "Whisk",
+    "note": "Expansion visual review: Several real wire-loop kitchen whisks.",
+    "sha256": "32677f54a63b4401068990fba0266d684ae50a672053f633247ed669ebedfd0b"
+  },
+  "kitchen-tongs": {
+    "approved": true,
+    "article": "Tongs",
+    "note": "Expansion visual review: Real metal kitchen tongs with two red gripping ends.",
+    "sha256": "a2a8fdcc7ec8a6d39d486c0cdd5aed498e6f4259ed181d9db45928ccbf461169"
+  },
+  "kitchen-strainer": {
+    "approved": true,
+    "replaceQuery": "intitle:tea strainer",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real fine-mesh tea strainer with handle.",
+    "sha256": "05b65ec2ee10a770a27dd031da04ef8e3d19e63bb09a54b6c54829ef77d0ced5"
+  },
+  "kitchen-sieve": {
+    "approved": true,
+    "article": "Sieve",
+    "note": "Expansion visual review: Real circular mesh sieves in several sizes.",
+    "sha256": "0af17a6e23147fe4361a24ea70ac4f6dc09deddeed3af69de72ddcb43da206a0"
+  },
+  "kitchen-funnel": {
+    "approved": true,
+    "article": "Funnel",
+    "note": "Expansion visual review: Real white plastic funnel with wide mouth and narrow outlet.",
+    "sha256": "17924b60cb932ef42c756ec12afe98d0ffac44365aa17731dcfa03ba1297ce48"
+  },
+  "kitchen-jug": {
+    "approved": true,
+    "replaceQuery": "intitle:water jug",
+    "searchLimit": 12,
+    "candidate": 9,
+    "note": "Expansion visual review: Pink ceramic jug with large handle and formed pouring spout.",
+    "sha256": "a730b3226ecf8eda57cc3dc18ff469d6840401de9e5b3aea319870785649f065"
+  },
+  "kitchen-pitcher": {
+    "approved": true,
+    "article": "Pitcher (container)",
+    "note": "Expansion visual review: Real ornate ceramic pitcher with handle and pouring lip.",
+    "sha256": "36fa85b67744ec97a17bcc1126d0faf7ab64572634d52418927e409d64f12df5"
+  },
+  "kitchen-teapot": {
+    "approved": true,
+    "article": "Teapot",
+    "note": "Expansion visual review: Real dark ceramic teapot with lid, handle, and spout.",
+    "sha256": "21876744cf97ee0fa3307303ad1fd9bf81c53568d13723f1535b8615d1905fb0"
+  },
+  "kitchen-mug": {
+    "approved": true,
+    "article": "Mug",
+    "note": "Expansion visual review: Real white handled mug holding a hot drink.",
+    "sha256": "87bab724df345962fea71bf0154f2cceceef234e9a64b749479722616c9a0c05"
+  },
+  "kitchen-saucer": {
+    "approved": true,
+    "article": "Saucer",
+    "note": "Expansion visual review: Real cup placed on its matching shallow saucer.",
+    "sha256": "50aab8c655dec355a44b315282b02a6886db9104e870e6743519ecb591710f4b"
+  },
+  "kitchen-jar": {
+    "approved": true,
+    "article": "Jar",
+    "note": "Expansion visual review: Real lidded glass jar containing food.",
+    "sha256": "d14999243c5f31f5bd8c4820964a8bb487bf3f561e1fb23eba66701036da0dcb"
+  },
+  "kitchen-bottle": {
+    "approved": true,
+    "article": "Bottle",
+    "note": "Expansion visual review: Real green glass bottle with narrow neck.",
+    "sha256": "e70f0edbd130a44ef13f1c4b70c0b3ddaf48a497f333b51bd1ad35b118870ead"
+  },
+  "kitchen-corkscrew": {
+    "approved": true,
+    "article": "Corkscrew",
+    "note": "Expansion visual review: Real corkscrew tools with visible spiral extraction screws.",
+    "sha256": "de19392c9035a5f2e6b6ed1e17cf1df7a0a5cbf661f8676c707975f270a1a9f2"
+  },
+  "kitchen-opener": {
+    "approved": true,
+    "replaceQuery": "intitle:bottle opener",
+    "searchLimit": 12,
+    "candidate": 8,
+    "note": "Expansion visual review: Collection of real metal bottle openers with cap-removal openings.",
+    "sha256": "fba85742efbb41e0fc3c1f94a24f0b10fa4a19dda556bec259960c8e568f4952"
+  },
+  "kitchen-chopping-board": {
+    "approved": true,
+    "article": "Cutting board",
+    "note": "Expansion visual review: Wooden chopping board with kitchen knife resting on it.",
+    "sha256": "e425673191f30389ecbf2565daa4cb7646a68b4f82d3a3e5034a3dc84464855e"
+  },
+  "kitchen-rolling-pin": {
+    "approved": true,
+    "article": "Rolling pin",
+    "note": "Expansion visual review: Hands using a real rolling pin to flatten dough.",
+    "sha256": "f570202315d8ec31fa052a55dfb76b89debc39a68c8165a05fecf172006459da"
+  },
+  "kitchen-baking-tin": {
+    "approved": true,
+    "replaceQuery": "intitle:cake pan",
+    "searchLimit": 12,
+    "candidate": 7,
+    "note": "Expansion visual review: Real metal tube cake tin with central column.",
+    "sha256": "d3ff16f033b4f4e15132f662554469762970ba7a4c6884ee3c5747236257effd"
+  },
+  "kitchen-scale": {
+    "approved": true,
+    "article": "Weighing scale",
+    "note": "Expansion visual review: Real balance weighing scale with pans and calibration weights.",
+    "sha256": "d0cd2826916b37e7e8edca295ba75c986ba5b20d49e3ba57c056bd2269ca93a8"
+  },
+  "kitchen-thermometer": {
+    "approved": true,
+    "article": "Meat thermometer",
+    "note": "Expansion visual review: Close real meat thermometer with temperature dial.",
+    "sha256": "e500e3deb8254229d189c13b8877efbf64f4477e97e4c111a7ca3a22782225c3"
+  },
+  "kitchen-timer": {
+    "approved": true,
+    "replaceQuery": "intitle:kitchen timer",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real oven timer dial with minute markings and alarm setting.",
+    "sha256": "93015905590fa0ab39716eebb7fcdb87531eeb39ae98df74628bf0e579ae750e"
+  },
+  "kitchen-dishwasher": {
+    "approved": true,
+    "article": "Dishwasher",
+    "note": "Expansion visual review: Real open dishwasher filled with dishes and cooking pans.",
+    "sha256": "a01a57dc6287d512e83d16f48d194df792abcb9412154d68660208da764cfec3"
+  },
+  "kitchen-freezer": {
+    "approved": true,
+    "replaceQuery": "intitle:chest freezer",
+    "searchLimit": 12,
+    "candidate": 9,
+    "note": "Expansion visual review: Real glass-top chest freezers displayed in an appliance store.",
+    "sha256": "ed53a49bb7d3aa65ab84d295777c7c234a40bde05583144b6ca59e827fa04d46"
+  },
+  "kitchen-stove": {
+    "approved": true,
+    "article": "Kitchen stove",
+    "note": "Expansion visual review: Real cooking stove with heated top and oven compartment.",
+    "sha256": "124bf13a6dbff14f5b1635e1f695ac89a9d2ed1a099bade6bf1b3479cd9b55d9"
+  },
+  "kitchen-wok": {
+    "approved": true,
+    "article": "Wok",
+    "note": "Expansion visual review: Real round-bottomed wok being used to stir-fry food.",
+    "sha256": "62c5f39e05ea47716d36d7d2475079fbac95c2ed159e07d4fcc404d3f7eb9fb0"
+  },
+  "kitchen-napkin": {
+    "approved": true,
+    "article": "Napkin",
+    "note": "Expansion visual review: Real cloth table napkin rolled beside plates and cutlery.",
+    "sha256": "d030ed983f6f4095280c811bc32d0f0a601250ece57e1ea4933a0433faccd051"
+  },
+  "kitchen-placemat": {
+    "approved": true,
+    "replaceQuery": "intitle:woven placemat",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real woven circular placemat with coloured embroidered pattern.",
+    "sha256": "19cf3e45c60a34b651a85216c6738a368fd2a78763d9bac32555a767f6c31988"
+  },
+  "kitchen-cutlery": {
+    "approved": true,
+    "article": "Cutlery",
+    "note": "Expansion visual review: Real spoon, fork, knife, and teaspoon on plain background.",
+    "sha256": "c0fba0cf32fd079bd84fee7beea62b99343bab43d107cba62f69381ddf6810dd"
+  },
+  "kitchen-trivet": {
+    "approved": true,
+    "article": "Trivet",
+    "note": "Expansion visual review: Real metal pot stands supporting cooking pots above a fire.",
+    "sha256": "eb6bea6b59e73bfd7023fe2a09467f593c74ccb8b630ec5cd6f043ce0d2332e4"
+  },
+  "nature-branch": {
+    "approved": true,
+    "article": "Branch",
+    "note": "Expansion visual review: Real bare tree branches with nest between woody stems.",
+    "sha256": "593a1d661ad5e2337f565800dc330a7600c480962f3598587b1550a0506b8431"
+  },
+  "nature-root": {
+    "approved": true,
+    "replaceQuery": "intitle:tree roots",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Exposed large tree roots extending into forest soil.",
+    "sha256": "9eb4ef297d0279a4fb2ef2a329df2de5f81fe35ab7e8fb95a9eb77908fc48b5d"
+  },
+  "nature-bark": {
+    "approved": true,
+    "article": "Bark (botany)",
+    "note": "Expansion visual review: Close real rough layered tree bark.",
+    "sha256": "6a31793f78e3337e20f82deb522e24866125ab54f2b7562f89ab986d75e986b9"
+  },
+  "nature-pebble": {
+    "approved": true,
+    "article": "Pebble",
+    "note": "Expansion visual review: Close real smooth rounded pebbles in different colours.",
+    "sha256": "9e7f68f818aac30643b56619c3529ecbcfc0911de9f447d6af61403552ff972a"
+  },
+  "nature-sand": {
+    "approved": true,
+    "replaceQuery": "intitle:sand grains",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Macro photograph of individual sand grains.",
+    "sha256": "afb2919cfe87f20b198a0ed43e437df5b441995e2d8dd9f0fcd90152588eec02"
+  },
+  "nature-soil": {
+    "approved": true,
+    "article": "Soil",
+    "note": "Expansion visual review: Real soil profile below a grassy surface.",
+    "sha256": "35409bf88721f72801619de07c82163dedf17cd174d9bf88f72cbdac08bcfbd5"
+  },
+  "nature-grass": {
+    "approved": true,
+    "article": "Grass",
+    "note": "Expansion visual review: Real narrow grass blades growing from soil.",
+    "sha256": "f1f5d34aa53e5b54fc2e6c235156027df1662a9f4d42858486b464b69cb367ee"
+  },
+  "nature-bush": {
+    "approved": true,
+    "replaceQuery": "intitle:shrub garden",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real low trimmed woody shrubs in a garden.",
+    "sha256": "838a640c4c3f285bceae8b72e4435c78190f9d8c44e7ab8468e660dcc7648634"
+  },
+  "nature-pond": {
+    "approved": true,
+    "article": "Pond",
+    "note": "Expansion visual review: Small still pond with grassy bank and reflections.",
+    "sha256": "4f1401687f2652e8e44a505deffc80c4f894c9942c4e86fd2b232e7d05f200fb"
+  },
+  "nature-stream": {
+    "approved": true,
+    "article": "Stream",
+    "note": "Expansion visual review: Clear narrow flowing water among rocks in a forest.",
+    "sha256": "28789f67866273e34b91dba0b7395f5984031945f28ce3475ae061dc94c7e521"
+  },
+  "nature-ocean": {
+    "approved": true,
+    "replaceQuery": "intitle:Pacific ocean waves",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real Pacific ocean surf meeting a rocky beach at sunset.",
+    "sha256": "90bd7487d2369e32ea5ec49befa1edfbc3edda9334c286beb5a29ebd3b06c827"
+  },
+  "nature-island": {
+    "approved": true,
+    "article": "Island",
+    "note": "Expansion visual review: Real satellite photograph of an island surrounded by blue sea.",
+    "sha256": "75abfe3134dfec4431cab66b39c90ef3317e8cd8412f3e854b2b5820e86520ea"
+  },
+  "nature-valley": {
+    "approved": true,
+    "replaceQuery": "intitle:river valley",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Wide grassy valley between high mountain slopes.",
+    "sha256": "a5c8083e395a3cda76b4f5455c321d2a8da1d484fc4b5e70d3567d30146a9a3e"
+  },
+  "nature-cliff": {
+    "approved": true,
+    "article": "Cliff",
+    "note": "Expansion visual review: Steep white coastal rock cliffs above the sea.",
+    "sha256": "f254798d06107b4756c96f9fcd2388317f1e7f59c70f0e41c1a962a11a89be7d"
+  },
+  "nature-cave": {
+    "approved": true,
+    "replaceQuery": "intitle:cave entrance",
+    "searchLimit": 12,
+    "candidate": 7,
+    "note": "Expansion visual review: Photograph looking out through dark natural cave entrance with rock walls visible.",
+    "sha256": "5ded7a47d4f047744024b321b9f2b19d7e1b04de8447d8b6b5abdb192c4e7dd0"
+  },
+  "nature-hill": {
+    "approved": true,
+    "article": "Hill",
+    "note": "Expansion visual review: Real rounded hills above a cultivated landscape.",
+    "sha256": "93284e72f73b49e47ba5405be7a369f1ccf9258d345ac86e33eb1994828e7f25"
+  },
+  "nature-field": {
+    "approved": true,
+    "article": "Field (agriculture)",
+    "note": "Expansion visual review: Agricultural field filled with sunflowers.",
+    "sha256": "3e24b8785e360b7b2f1313d171bc3412c0e2ac0515590e96e643f0fd019e152f"
+  },
+  "nature-meadow": {
+    "approved": true,
+    "article": "Meadow",
+    "note": "Expansion visual review: Grassy meadow with many yellow wild flowers.",
+    "sha256": "b25fd669a75fdbd3a87b7494b317455c95ac2a9ee6dfa6ea0fca21e93b864792"
+  },
+  "nature-coast": {
+    "approved": true,
+    "replaceQuery": "intitle:rocky coast",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real rocky coastal edge with land meeting sea.",
+    "sha256": "19def38ba61b39818ab4ea916ea7f95704d73d3c169ecaae528a13835669e986"
+  },
+  "nature-volcano": {
+    "approved": true,
+    "article": "Volcano",
+    "note": "Expansion visual review: Real smoking volcanic cone with snow-covered slopes.",
+    "sha256": "45d3550b269b90b8e99e3f19ad6b22aa46bad2840b37453f6283b8964cde2242"
+  },
+  "nature-glacier": {
+    "approved": true,
+    "article": "Glacier",
+    "note": "Expansion visual review: NASA aerial photograph of Geikie Plateau glacier in eastern Greenland.",
+    "sha256": "5ff5ca934f662734beab988f343179004b523857024cf00407f438c71bf351a3"
+  },
+  "nature-iceberg": {
+    "approved": true,
+    "article": "Iceberg",
+    "note": "Expansion visual review: Real floating iceberg with blue ice visible below water.",
+    "sha256": "344cc34666e375800eb6e74e97ec0a89bf48629ffebeddf41b2c54a7c5345b4b"
+  },
+  "nature-dew": {
+    "approved": true,
+    "article": "Dew",
+    "note": "Expansion visual review: Close real water drop on a clover leaf.",
+    "sha256": "52d1664cba78a414230f5107e58a675f8e90fa871866c7fe6b1e7020f04f54e3"
+  },
+  "nature-frost": {
+    "approved": true,
+    "article": "Frost",
+    "note": "Expansion visual review: Real white frost coating shaded grass.",
+    "sha256": "e9e92fc594768c3f2165a8b26801aa00db3dd8f916531c8a4671dc6e1bc13ac2"
+  },
+  "nature-snow": {
+    "approved": true,
+    "article": "Snow",
+    "note": "Expansion visual review: Deep real snow covering landscape around a train.",
+    "sha256": "82ab8f0f6a12265e1b9e76369f9fdecf5101f034aefa593ad7cb4a769b15210f"
+  },
+  "nature-lightning": {
+    "approved": true,
+    "article": "Lightning",
+    "note": "Expansion visual review: Real lightning bolts over water during a storm.",
+    "sha256": "88d28d523ddf8697d92ae2b811c98fa86a33bee52a3a139e9d892d0405e1fa0d"
+  },
+  "nature-sun": {
+    "approved": true,
+    "article": "Sun",
+    "note": "Expansion visual review: Real telescope photograph of the solar disc with sunspots.",
+    "sha256": "baccafcb2df2373f7f2c6d7f1438e86e41d132375124bd7347d53838fdbbfdcd"
+  },
+  "nature-moon": {
+    "approved": true,
+    "article": "Moon",
+    "note": "Expansion visual review: Real detailed telescope photograph of the full Moon.",
+    "sha256": "34808c1a0079f9ffa3d9d0357a64608c2df7461105cf166585a5ce4c7ac98f73"
+  },
+  "nature-star": {
+    "approved": true,
+    "replaceQuery": "intitle:night stars",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real night-sky photograph with many individual stars visible.",
+    "sha256": "df1e581d04e478111cdcb4e42a7af8319beda9332b21ba8ff21863d85e001dd5"
+  },
+  "nature-sky": {
+    "approved": true,
+    "article": "Sky",
+    "note": "Expansion visual review: Real star-filled night sky above a dark tree silhouette.",
+    "sha256": "ffc6bde3e45344aa78b7705d194c7feeead3031974ac74b230cbd73c03096836"
+  },
+  "sport-baseball": {
+    "approved": true,
+    "article": "Baseball",
+    "note": "Expansion visual review: Real baseball match with pitcher, batter, field, and bases visible.",
+    "sha256": "bb96e5efbcb70a7a742373e0164f2b41e81c4ef493fae832c4c536686879197b"
+  },
+  "sport-cricket": {
+    "approved": true,
+    "article": "Cricket",
+    "note": "Expansion visual review: Real cricket match with bowler, batter, and wickets on pitch.",
+    "sha256": "d3610228f6ff0fadd7d868535dec0faaad01206fc87b8a5d7c672d66356fa1d0"
+  },
+  "sport-rugby": {
+    "approved": true,
+    "article": "Rugby union",
+    "note": "Expansion visual review: Real rugby players contesting a scrum on grass field.",
+    "sha256": "877d892490cea312bc35fb6842b92a620fb979c5c211c8a551a485825c533cb0"
+  },
+  "sport-hockey": {
+    "approved": true,
+    "article": "Field hockey",
+    "note": "Expansion visual review: Real field hockey match with sticks and goals on blue pitch.",
+    "sha256": "29ec44214516d43c5a8c469d41efb2812d288c02911fdfeb990fc6672083b1de"
+  },
+  "sport-golf": {
+    "approved": true,
+    "article": "Golf",
+    "note": "Expansion visual review: Real golfer swinging a club on a golf course.",
+    "sha256": "fc2c5039b4d93652278aad855f98f0b24cdd298f26440279983142d73d037035"
+  },
+  "sport-boxing": {
+    "approved": true,
+    "article": "Boxing",
+    "note": "Expansion visual review: Historical real photograph of two boxers fighting in gloves.",
+    "sha256": "1720eafdbb81c55efd3dfd21068cbb29428b7406239b98c2b0aee780aeb290d8"
+  },
+  "sport-cycling": {
+    "approved": true,
+    "article": "Cycling",
+    "note": "Expansion visual review: Real person riding a bicycle outdoors.",
+    "sha256": "d66622783f9dceefec248265d56ee42fe99aeb60ecce103d9fceaa25c850f309"
+  },
+  "sport-skiing": {
+    "approved": true,
+    "replaceQuery": "intitle:downhill skiing",
+    "searchLimit": 12,
+    "candidate": 6,
+    "note": "Expansion visual review: Real downhill skier on skis with poles on snowy slope.",
+    "sha256": "def9b104ad2de656ca056242d41deccda5ad8d589a3970eccc85967554935747"
+  },
+  "sport-skating": {
+    "approved": true,
+    "article": "Ice skating",
+    "note": "Expansion visual review: Historical real photograph of people wearing ice skates on ice.",
+    "sha256": "50da386cbf4aa09b0e42c74d31be304fd32da0f9c705cd08c3f23d69440d76bd"
+  },
+  "sport-surfing": {
+    "approved": true,
+    "article": "Surfing",
+    "note": "Expansion visual review: Real surfer riding a large breaking wave.",
+    "sha256": "aff09e1ffce59516ca5270f99f25a2f1ca2bbe2b8e5461216ebb08d45bf71e9c"
+  },
+  "sport-sailing": {
+    "approved": true,
+    "article": "Sailing",
+    "note": "Expansion visual review: Real sailing boats moving under raised sails on water.",
+    "sha256": "69df7c5f7ea2a3ce9ae74508f4e49c54c4abd602f0c08a668f76feb65db15591"
+  },
+  "sport-rowing": {
+    "approved": true,
+    "replaceQuery": "intitle:rowing race",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real rowing race with crews using long oars.",
+    "sha256": "508f41011a80e339122e34b3354c93696db5641d0be6b5eedc2ed77894fedbec"
+  },
+  "sport-climbing": {
+    "approved": true,
+    "article": "Rock climbing",
+    "note": "Expansion visual review: Real rock climber ascending a steep rock face with rope.",
+    "sha256": "e29ce5197398c6e2ccf707f8a99c8998e4c961b3793b3e5d5f5f33fb10b3b992"
+  },
+  "sport-wrestling": {
+    "approved": true,
+    "article": "Wrestling",
+    "note": "Expansion visual review: Real wrestlers using holds in a mat competition.",
+    "sha256": "a92fac8841182a0053df59d2f19e6227f5048b4db46b23ab59fa1520e9c31354"
+  },
+  "sport-gymnastics": {
+    "approved": true,
+    "article": "Gymnastics",
+    "note": "Expansion visual review: Real gymnast performing on a balance beam.",
+    "sha256": "7f1dadcca8ccb70442a992ba2c06c39b5f577f74918c87cfdf1e2bd598f58f99"
+  },
+  "sport-yoga": {
+    "approved": true,
+    "article": "Yoga as exercise",
+    "note": "Expansion visual review: Real group practising yoga poses on mats outdoors.",
+    "sha256": "aef1d3655a3a57dd1cd8d7fbf51c7716610ac75a63b1426adcfd5030942b1743"
+  },
+  "sport-karate": {
+    "approved": true,
+    "article": "Karate",
+    "note": "Expansion visual review: Historical real photograph of a martial artist practising karate stance and kick.",
+    "sha256": "8276cf5bf45c0f9dbcb54943fc8aa54804786b4f18709226e035d54c0ad301cb"
+  },
+  "sport-judo": {
+    "approved": true,
+    "article": "Judo",
+    "note": "Expansion visual review: Historical real photograph of two judoka practising a hold.",
+    "sha256": "cb546f6f8341906c7da4d143d52fab1f972adac2478929647f7b6f40faa4f2a5"
+  },
+  "sport-fencing": {
+    "approved": true,
+    "replaceQuery": "intitle:fencing match",
+    "searchLimit": 12,
+    "candidate": 2,
+    "note": "Expansion visual review: Real competitors in fencing masks and white protective clothes duelling with swords.",
+    "sha256": "4d18a28ec9541c59b39446d53928ce58b374a387c8422042c71313d676750667"
+  },
+  "sport-archery": {
+    "approved": true,
+    "article": "Archery",
+    "note": "Expansion visual review: Real archers aiming bows and arrows in competition.",
+    "sha256": "07f23d19f600b2a678407d0d776185294926d9807378c091d4a8a3980aeb828d"
+  },
+  "sport-diving": {
+    "approved": true,
+    "article": "Diving (sport)",
+    "note": "Expansion visual review: Real divers rotating in the air in a diving competition.",
+    "sha256": "09d8e9bcfff80aa16d2a27917be3a0e3fb58017ef4a6ec5433b947e979a0dfa2"
+  },
+  "sport-sprint": {
+    "approved": true,
+    "replaceQuery": "intitle:100 metres final",
+    "searchLimit": 12,
+    "candidate": 2,
+    "note": "Expansion visual review: Real competitors at finish of a hundred-metre sprint race on marked running track.",
+    "sha256": "fa5bdc44a420bfef62be154d2bfb10695127a15b36cb899c1d18cb8a3632e5ca"
+  },
+  "sport-race": {
+    "approved": true,
+    "article": "Racing",
+    "note": "Expansion visual review: Real rowing crews racing in adjacent lanes on water.",
+    "sha256": "30a118411138e3ee80db25e182a10b82727f6a4986c7b79a39f6313d26cac9dd"
+  },
+  "sport-goal": {
+    "approved": true,
+    "replaceQuery": "intitle:football goal",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real football goal frame with net and goalkeeper.",
+    "sha256": "8fc750c3bdd91f46d94b18021d737b45a7ae4739196905a916ae1bac7252efd0"
+  },
+  "sport-net": {
+    "approved": true,
+    "replaceQuery": "intitle:tennis net",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real tennis court net with mesh and tennis balls beside it.",
+    "sha256": "9d4e0b13d339693ca389fad5c17d748f3af4f617f5df2e8450e561a31f467011"
+  },
+  "sport-ball": {
+    "approved": true,
+    "article": "Ball",
+    "note": "Expansion visual review: Collection of real sports balls including basketball, football, and tennis balls.",
+    "sha256": "b21678d0500fea0b5b93b6e1ef7a66e1be624e614f28161b94b44ccadfd01392"
+  },
+  "sport-whistle": {
+    "approved": true,
+    "article": "Whistle",
+    "note": "Expansion visual review: Real metal referee whistle on plain background.",
+    "sha256": "eff37ce851afb933fa16162ce63dfc601b7ab0fe2c1dfec7db54b2578e07ac58"
+  },
+  "sport-scoreboard": {
+    "approved": true,
+    "article": "Scoreboard",
+    "note": "Expansion visual review: Real electronic sports scoreboard showing match time and scores.",
+    "sha256": "441f51c986955917182d8625688c7a67b74baf46a4fb8fcecdd1252ae6164328"
+  },
+  "sport-treadmill": {
+    "approved": true,
+    "article": "Treadmill",
+    "note": "Expansion visual review: Real person walking or running on an exercise treadmill.",
+    "sha256": "6d553eb38aab88b419a117db0842e05cf39ea6176ba646d7313392d660553043"
+  },
+  "sport-dumbbell": {
+    "approved": true,
+    "replaceQuery": "intitle:dumbbells",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real person holding dumbbells with rows of dumbbells visible in gym.",
+    "sha256": "e031590cdb8ebf0f16c7a638c5c01bc021e832c35a3030feabc0785e47ee2a90"
+  },
+  "school-desk": {
+    "approved": true,
+    "article": "Desk",
+    "note": "Expansion visual review: Real wooden writing desk with drawers and open knee space.",
+    "sha256": "33b76aab66eef513dae6e9d014fa2a44dc20793ede3300bd000f80a03309d449"
+  },
+  "school-blackboard": {
+    "approved": true,
+    "article": "Blackboard",
+    "note": "Expansion visual review: Real teacher beside a dark blackboard covered with chalk writing.",
+    "sha256": "5f4b64690d24ae66dc9aa6171ab3008ce9d51df14ec20aedc16c9bfe85815c7c"
+  },
+  "school-whiteboard": {
+    "approved": true,
+    "article": "Whiteboard",
+    "note": "Expansion visual review: Real person writing equations with a marker on a whiteboard.",
+    "sha256": "271ec2b70c10dcb83a82fef0f41e8a88051dfef8059402f1678c35b7303603aa"
+  },
+  "school-chalk": {
+    "approved": true,
+    "replaceQuery": "intitle:chalk sticks",
+    "searchLimit": 12,
+    "candidate": 1,
+    "note": "Expansion visual review: Real coloured chalk sticks lying beside chalk marks.",
+    "sha256": "ef9bb295fc31b9e65e98a9ae1bcd3a004b154252f7ff448abd5c6c3d46561519"
+  },
+  "school-marker": {
+    "approved": true,
+    "article": "Marker pen",
+    "note": "Expansion visual review: Close real fibre-tip marker pen with green ink.",
+    "sha256": "910e131c410c4ad8628d13b0719c7b0f94f94196d5a93df2d0d9f4f369efc973"
+  },
+  "school-crayon": {
+    "approved": true,
+    "article": "Crayon",
+    "note": "Expansion visual review: Real coloured wax crayons arranged in a row.",
+    "sha256": "21b87295294ea60987ff8dbf13920d059f412e6237a1c3ef27c77f4bce846502"
+  },
+  "school-paintbrush": {
+    "approved": true,
+    "article": "Paintbrush",
+    "note": "Expansion visual review: Real paintbrushes in containers, bristles visible.",
+    "sha256": "9ccb07136a6e78092cbed45582ca37b749b9e0761fb542b4ea493941054cc730"
+  },
+  "school-protractor": {
+    "approved": true,
+    "replaceQuery": "intitle:protractor",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real transparent semicircular protractor with angle markings.",
+    "sha256": "d2b3ec90fa82c0e41adba45fd767daab6adfb6d3551979c8131261c8fa8b05f3"
+  },
+  "school-compass": {
+    "approved": true,
+    "article": "Compass (drawing tool)",
+    "note": "Expansion visual review: Real two-armed drawing compasses with sharp point and pencil holder.",
+    "sha256": "6dd13bc5eae4012b2a0e3a6fa4bae0b4806e4852a387e2f4c80a7661933b3192"
+  },
+  "school-textbook": {
+    "approved": true,
+    "article": "Textbook",
+    "note": "Expansion visual review: Real school textbooks laid out on a table.",
+    "sha256": "c485b47d2cadac3ba9edf488f33862fdfa01898a43765068b93f26f738c372cd"
+  },
+  "school-dictionary": {
+    "approved": true,
+    "article": "Dictionary",
+    "note": "Expansion visual review: Real stack of bilingual dictionary books with dictionary titles visible.",
+    "sha256": "c5a0a779aeec355a1b0ed4c19a80cc124b4372a4cb23c9c85319bf62b1e74349"
+  },
+  "school-folder": {
+    "approved": true,
+    "article": "File folder",
+    "note": "Expansion visual review: Real yellow document folder with closing elastic.",
+    "sha256": "0cac663b792b14e111eb617e8d2510acdd9efbbe58d694099f9241f60d53d67e"
+  },
+  "school-binder": {
+    "approved": true,
+    "replaceQuery": "intitle:ring binder",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real ring binder holding punched paper sheets.",
+    "sha256": "be16cfb541ade7d69fb76ae1b9375690b18e174bc2116c8782683771b6b8bfc6"
+  },
+  "school-clipboard": {
+    "approved": true,
+    "article": "Clipboard",
+    "note": "Expansion visual review: Real wooden clipboard with metal paper clip.",
+    "sha256": "9028402b9cd3aed8533af4dec4b8216bda086e0d3b97eadf3156f267f2ee622a"
+  },
+  "school-stapler": {
+    "approved": true,
+    "article": "Stapler",
+    "note": "Expansion visual review: Real desk stapler with a strip of metal staples beside it.",
+    "sha256": "4647cd718f76b10366793dbb6d2177f113074e9ba537f76ee05802d50ef965a3"
+  },
+  "school-computer": {
+    "approved": true,
+    "replaceQuery": "intitle:desktop computer",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real desktop computer with monitor, keyboard, and system case.",
+    "sha256": "92ca56b83ca086d7dfb4a76dcb45c850efe5eb63c9f5d534f252391681ef877c"
+  },
+  "school-keyboard": {
+    "approved": true,
+    "replaceQuery": "intitle:computer keyboard",
+    "searchLimit": 12,
+    "candidate": 3,
+    "note": "Expansion visual review: Real computer keyboard with labelled letter and number keys.",
+    "sha256": "70d0c22003ce9f9db7c3b011eb049eb340bbf6eaaa29626f31e68243cc768009"
+  },
+  "school-mouse": {
+    "approved": true,
+    "replaceQuery": "intitle:computer mouse",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real wired computer mouse with buttons and USB cable.",
+    "sha256": "d90b4e2472353fdbb227c2c35f646eb3b66b284eb67e8f0013cbbde6e278b08f"
+  },
+  "school-screen": {
+    "approved": true,
+    "replaceQuery": "intitle:computer monitor",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real desktop monitor displaying a colour test image.",
+    "sha256": "d2a744229a0cdaa0635327306848e7eb9c7a26e58fb4958cfb99b2941a2c0404"
+  },
+  "school-printer": {
+    "approved": true,
+    "replaceQuery": "intitle:laser printer",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Real office laser printing and copying machines.",
+    "sha256": "1cbad3a24f3c25319aa3ee1468ba1824bca84c3598969133f425d7763f143b75"
+  },
+  "school-projector": {
+    "approved": true,
+    "article": "Video projector",
+    "note": "Expansion visual review: Real video projector with visible lens and control buttons.",
+    "sha256": "e9df960e18b9bc796242e9ca01648d5eb53f02181645ca800fad933009efcb4a"
+  },
+  "school-teacher": {
+    "approved": true,
+    "article": "Teacher",
+    "note": "Expansion visual review: Real teacher seated at school desk with students around him.",
+    "sha256": "d2aec6a6818722bee6e6e596a7ad7f953072a2c1d7f08eec6dcd21da86e80821"
+  },
+  "school-student": {
+    "approved": true,
+    "article": "Student",
+    "note": "Expansion visual review: Real students sitting and talking on school campus.",
+    "sha256": "5c20cd29835fcc119d57933122f226a8f9744549c162ba0e5a9bc2b16a818a3c"
+  },
+  "school-laboratory": {
+    "approved": true,
+    "replaceQuery": "intitle:chemistry laboratory",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Historical real photograph of pupils conducting experiments with laboratory glassware.",
+    "sha256": "2942865d055ba38db2e1166e1a04155b1c8748dae3e531b380f0e34d20e4c5bb"
+  },
+  "school-playground": {
+    "approved": true,
+    "article": "Playground",
+    "note": "Expansion visual review: Real outdoor children's play area with play structures.",
+    "sha256": "97f5f0d1630b4b2deac90b67638b31dcb8d72a4fdc289e866099afdd27a3636b"
+  },
+  "school-canteen": {
+    "approved": true,
+    "article": "Cafeteria",
+    "note": "Expansion visual review: Real school or campus dining hall with people eating at tables.",
+    "sha256": "debde075c738ebddbcca6ba9afb68c5f72679d3c1f404404715c8bd86e135440"
+  },
+  "school-auditorium": {
+    "approved": true,
+    "article": "Auditorium",
+    "note": "Expansion visual review: Real large auditorium with rows of seats and a stage.",
+    "sha256": "a0ae3b6c716c55bb4d6aad497e1b822f7675ae6471b497d0e3bb98c8797c4c0a"
+  },
+  "school-corridor": {
+    "approved": true,
+    "article": "Hallway",
+    "note": "Expansion visual review: Real indoor corridor with classroom doors along the sides.",
+    "sha256": "b7b59bc2e51b9be9ea8fab064ed249f32d4da7a16d34183af36dfea22ee7a927"
+  },
+  "school-locker": {
+    "approved": true,
+    "article": "Locker",
+    "note": "Expansion visual review: Real bank of individually lockable storage cupboards.",
+    "sha256": "b70758d9d7c301634f4f9b1c09ec627ec1e7a856c62fbd900d149d61a849a4a3"
+  },
+  "school-diploma": {
+    "approved": true,
+    "replaceQuery": "intitle:university diploma",
+    "searchLimit": 12,
+    "note": "Expansion visual review: Photograph of a real university diploma with graduate name and degree text.",
+    "sha256": "69c9a7ed2f58153f9feba25016093df332cbe4b7db9a48fb72ecb1eb66c613a5"
+  },
+  "travel-taxi": {
+    "approved": false,
+    "replaceQuery": "intitle:taxi cab",
+    "searchLimit": 12
+  },
+  "travel-tram": {
+    "approved": false,
+    "article": "Tram"
+  },
+  "travel-ferry": {
+    "approved": false,
+    "article": "Ferry"
+  },
+  "travel-boat": {
+    "approved": false,
+    "article": "Boat"
+  },
+  "travel-plane": {
+    "approved": false,
+    "article": "Airbus A320 family"
+  },
+  "travel-ship": {
+    "approved": false,
+    "replaceQuery": "intitle:passenger ship",
+    "searchLimit": 12
+  },
+  "travel-helicopter": {
+    "approved": false,
+    "article": "Helicopter"
+  },
+  "travel-scooter": {
+    "approved": false,
+    "article": "Scooter (motorcycle)"
+  },
+  "travel-motorcycle": {
+    "approved": false,
+    "article": "Motorcycle"
+  },
+  "travel-car": {
+    "approved": false,
+    "article": "Car"
+  },
+  "travel-van": {
+    "approved": false,
+    "article": "Van"
+  },
+  "travel-metro": {
+    "approved": false,
+    "article": "Rapid transit"
+  },
+  "travel-station": {
+    "approved": false,
+    "article": "Train station"
+  },
+  "travel-terminal": {
+    "approved": false,
+    "article": "Airport terminal"
+  },
+  "travel-port": {
+    "approved": false,
+    "article": "Port"
+  },
+  "travel-tunnel": {
+    "approved": false,
+    "article": "Tunnel"
+  },
+  "travel-road": {
+    "approved": false,
+    "article": "Road"
+  },
+  "travel-street": {
+    "approved": false,
+    "replaceQuery": "intitle:city street",
+    "searchLimit": 12,
+    "candidate": 1
+  },
+  "travel-pavement": {
+    "approved": false,
+    "replaceQuery": "intitle:sidewalk street",
+    "searchLimit": 12
+  },
+  "travel-crossing": {
+    "approved": false,
+    "article": "Pedestrian crossing"
+  },
+  "travel-roundabout": {
+    "approved": false,
+    "replaceQuery": "intitle:roundabout junction",
+    "searchLimit": 12,
+    "candidate": 1
+  },
+  "travel-fountain": {
+    "approved": false,
+    "article": "Trevi Fountain"
+  },
+  "travel-monument": {
+    "approved": false,
+    "article": "Monument"
+  },
+  "travel-museum": {
+    "approved": false,
+    "article": "Museum"
+  },
+  "travel-castle": {
+    "approved": false,
+    "article": "Castle"
+  },
+  "travel-palace": {
+    "approved": false,
+    "article": "Palace"
+  },
+  "travel-cathedral": {
+    "approved": false,
+    "article": "Cathedral"
+  },
+  "travel-temple": {
+    "approved": false,
+    "article": "Temple"
+  },
+  "travel-tower": {
+    "approved": false,
+    "article": "Tower"
+  },
+  "travel-campsite": {
+    "approved": false,
+    "article": "Campsite"
+  },
+  "family-toy": {
+    "approved": false,
+    "article": "Toy"
+  },
+  "family-doll": {
+    "approved": false,
+    "article": "Doll"
+  },
+  "family-teddy": {
+    "approved": false,
+    "article": "Teddy bear"
+  },
+  "family-puzzle": {
+    "approved": false,
+    "article": "Jigsaw puzzle"
+  },
+  "family-balloon": {
+    "approved": false,
+    "article": "Toy balloon"
+  },
+  "family-candle": {
+    "approved": false,
+    "article": "Candle"
+  },
+  "family-bib": {
+    "approved": false,
+    "replaceQuery": "intitle:baby bib",
+    "searchLimit": 12
+  },
+  "family-nappy": {
+    "approved": false,
+    "article": "Diaper"
+  },
+  "family-pacifier": {
+    "approved": false,
+    "article": "Pacifier"
+  },
+  "family-playpen": {
+    "approved": false,
+    "article": "Playpen"
+  },
+  "family-kiss": {
+    "approved": false,
+    "article": "Kiss"
+  },
+  "family-cuddle": {
+    "approved": false,
+    "replaceQuery": "filetype:bitmap parent child cuddling -painting -engraving -Cassatt -Scholtz -Smith -Louvre",
+    "searchLimit": 30
+  },
+  "family-feed": {
+    "approved": false,
+    "replaceQuery": "baby spoon feeding",
+    "searchLimit": 12
+  },
+  "family-carry": {
+    "approved": false,
+    "article": "Babywearing"
+  },
+  "family-hold": {
+    "approved": false,
+    "article": "Holding hands"
+  },
+  "family-read": {
+    "approved": false,
+    "replaceQuery": "filetype:bitmap father reading child book -painting -engraving -Cassatt -Scholtz -Smith -Louvre",
+    "searchLimit": 30
+  },
+  "family-play": {
+    "approved": false,
+    "replaceQuery": "filetype:bitmap children playing toys -painting -engraving -Cassatt -Scholtz -Smith -Louvre",
+    "searchLimit": 30
+  },
+  "family-cook": {
+    "approved": false,
+    "article": "Cooking"
+  },
+  "family-wash": {
+    "approved": false,
+    "article": "Hand washing"
+  },
+  "family-brush": {
+    "approved": false,
+    "article": "Tooth brushing"
+  },
+  "family-comb": {
+    "approved": false,
+    "replaceQuery": "filetype:bitmap combing hair child -painting -engraving -Cassatt -Scholtz -Smith -Louvre",
+    "searchLimit": 30
+  },
+  "family-sleep": {
+    "approved": false,
+    "replaceQuery": "sleeping baby cot",
+    "searchLimit": 12
+  },
+  "family-wake": {
+    "approved": false,
+    "replaceQuery": "filetype:bitmap waking up bed -painting -engraving -Cassatt -Scholtz -Smith -Louvre",
+    "searchLimit": 30
+  },
+  "family-sit": {
+    "approved": false,
+    "replaceQuery": "family sitting sofa",
+    "searchLimit": 12
+  },
+  "family-stand": {
+    "approved": false,
+    "article": "Standing"
+  },
+  "family-walk": {
+    "approved": false,
+    "article": "Walking"
+  },
+  "family-clap": {
+    "approved": false,
+    "article": "Clapping"
+  },
+  "family-dance": {
+    "approved": false,
+    "article": "Dance"
+  },
+  "family-sing": {
+    "approved": false,
+    "article": "Singing"
+  },
+  "family-wave": {
+    "approved": false,
+    "replaceQuery": "waving hand person",
+    "searchLimit": 12
+  }
+}

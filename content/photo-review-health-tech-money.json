@@ -1,0 +1,436 @@
+{
+  "health-head": {
+    "file": "File:Richard Bong photo portrait head and shoulders.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real historical portrait of Richard Bong; the whole head and its position above the shoulders are visible. Rejected sculpted portrait heads.",
+    "sha256": "566efb543b7dc69e7b3b2abfe6b5e1fda1dbef2e2351d54ef014f1a39ca2e1de"
+  },
+  "health-hair": {
+    "file": "File:Southeast Asian straight hair close-up.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Close-up photograph of straight dark Southeast Asian scalp hair; visible strands, not pubic hair. Explicitly replaced the unrelated initial search result.",
+    "sha256": "1b8c7d1210040d39208fce3e9cc54e2369ad3e8dc0e4f149ff98e0d02d5434f6"
+  },
+  "health-arm": {
+    "file": "File:Extended arm.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of an outstretched human arm with shoulder, elbow, wrist and hand visible. Replaced painted anatomical studies.",
+    "sha256": "5d4531ed88648ecdf21fe6dd0cbb6603aba14328927fd8c69f7e95c3530d02e7"
+  },
+  "health-back": {
+    "file": "File:Female back and spine.png",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of an adult woman lying prone; the back and spine contour are visible, with no sexual activity or genital detail. Replaced anatomy drawings.",
+    "sha256": "12810a6ff907150ff04443539a6c117310e013921c75a878e334074a0c885aff"
+  },
+  "health-eye": {
+    "file": "File:Human eye close up, anterior view.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of a human eye with brown iris and dark pupil. Replaced the unrelated beetle image.",
+    "sha256": "cd019b564dc9dfa4e133b7b8437429470998363431a2b3760dcef4c625ac2ff3"
+  },
+  "health-nostril": {
+    "article": "Nostril",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up from below the nose; both dark nasal openings are clearly visible. Replaced the sculpture and the insufficiently clear face crop.",
+    "sha256": "fef3d089c3e6eb5c31dd0ca59e3201a62e381929d9c74191e639bd75b42bc704"
+  },
+  "health-hip": {
+    "file": "File:Hands on hips (31905819797).jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of dancers standing with hands on their hips; contextual body-location example. Replaced a concrete statuette.",
+    "sha256": "ce2e387004a84b0211d3af146f762f7fa39fd4a6e0c8c6bf08676a5179a537d8"
+  },
+  "health-knee": {
+    "file": "File:Human knees.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of human legs with knees bent at right angles; the joint location is clear. Replaced a loose cartilage specimen.",
+    "sha256": "9ad0af98ea9bcaa3ae49797c2e6a99f34229733b8ad332ebb0e9b11623217dbc"
+  },
+  "health-mouth": {
+    "file": "File:Tongue.agr.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of an open human mouth; lips, teeth and tongue identify the opening. Replaced human-statue event photography.",
+    "sha256": "2194311b285d0552427498ed4c7bf2eafa094ba43353e38927347068ac7e8cbc"
+  },
+  "health-muscle": {
+    "replaceQuery": "intitle:biceps -femoris -Braus -Gray -diagram -cadaver -drawing -anterior -svg",
+    "searchLimit": 30,
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a flexed upper arm with biceps contour visible. Replaced anatomy illustrations and cadaver dissections.",
+    "sha256": "128db492c4bb4090cf26238e399d5ba7ba46dde0f92577fa23d992c3c5a2bd8a"
+  },
+  "health-palm": {
+    "file": "File:Ibuprofen tablets in palm of hand.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of tablets resting on an open palm; palm surface and fingers clearly visible. Replaced an ambiguous skin-only macro and a vocabulary graphic.",
+    "sha256": "4e9d0502a8c720fd8e1e6e3c03287ed2d37eef0abf2766c3336ddf2f56bbf6b8"
+  },
+  "health-tooth": {
+    "file": "File:Lower wisdom tooth.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of an extracted lower wisdom tooth on black, with white crown and roots visible. Replaced a labelled vocabulary-card graphic.",
+    "sha256": "b327ce6a611ac4c99340013a185cf6e014b05fa7210e57421f9d2431a74bc5f7"
+  },
+  "health-scalpel": {
+    "article": "Scalpel",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of multiple surgical scalpels and narrow metal blades, not an illustrated historical instrument chart.",
+    "sha256": "894d1e1725d618fa57f5d79d818bf0076120be3f42b041c55b491e9f613e0fbd"
+  },
+  "health-thumb": {
+    "article": "Thumb signal",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a thumbs-up gesture; short thick thumb stands apart from curled fingers. Replaced unrelated clinical images.",
+    "sha256": "11f407d77f42f80834b97b60e6bf9d716472d39e94db067217c375f787d080c8"
+  },
+  "health-wheelchair": {
+    "article": "Wheelchair",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a person seated in a manual wheelchair with large rear wheels and foot supports. Replaced a park bench image.",
+    "sha256": "30152bb386b453e09156712c451e69ea90d1d0ee5c0509b238416d825a57c4ce"
+  },
+  "health-wrist": {
+    "replaceQuery": "intitle:wrist -fracture -SLAC -Scapholunate -radiograph -surgery -watch -xray -diagram",
+    "searchLimit": 30,
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a person typing on a laptop; visible wrists connect hands and forearms. Context example states the typing situation, not an X-ray.",
+    "sha256": "1b68a65b2df6654a55246534fee441f3fb7b052702eb587ccdd5fe0a64c06636"
+  },
+  "health-elbow": {
+    "replaceQuery": "\"human elbow\" -dissection -cadaver -Gray -Braus -radiograph -drawing -Rossi -motorcycle",
+    "searchLimit": 30,
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of articulated human humerus, radius and ulna; Commons describes actual human bones mounted with copper wire. Context explicitly identifies an anatomical specimen photograph, not a drawing or plastic model.",
+    "sha256": "e6d427ac0448b4ca7c2837a7895795bb5849091ad09a8349829c0f334781c34d"
+  },
+  "health-crutch": {
+    "article": "Crutch",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a person standing with forearm crutches; handles, cuffs and ground supports clearly visible.",
+    "sha256": "903997828ea200196c051cfdb9c80a94ab88bd567fd023c35f72a7cd854b398b"
+  },
+  "health-hand": {
+    "file": "File:HK human being male 手背 hand back August 2023 Px3.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of the back of a relaxed human hand resting near a knee; distinct fingers and hand outline visible.",
+    "sha256": "1c733554d01185fcfdc0658354be78bbc0507780495fb26a070a3df675723ffc"
+  },
+  "health-fingernail": {
+    "file": "File:Fingernails2.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a hand against black with several fingernails clearly visible.",
+    "sha256": "82f2d0e479471795f245b3553bded10b1a9ec6d6deda8b426d7f6dc25f831298"
+  },
+  "health-syringe": {
+    "article": "Syringe",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a medical syringe on blue, with barrel, plunger, measurement marks and needle visible.",
+    "sha256": "1da1c0cd83e1f58944120eafb378eccc0d6a9b97b74cd5587184c1ddca85e2b3"
+  },
+  "health-toothbrush": {
+    "article": "Toothbrush",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up photograph of toothbrush bristles and part of handle.",
+    "sha256": "9ad2b6f1f62534136fd3ba9ac51979c791d58629e8447950103f14dd0ff7ecd8"
+  },
+  "health-toe": {
+    "article": "Toe",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up photograph of the front of a human foot with big toe and four smaller toes visible. Replaced a historical map whose Dutch title contained toe.",
+    "sha256": "f76b887d7af7ef1bbece5e3029fefbede17e023a55f75be604be7bf7ebd4aef7"
+  },
+  "health-finger": {
+    "file": "File:Fingernails2.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a hand with four extended fingers and thumb; finger lengths and joints are clear. Replaced a spider-dominated macro.",
+    "sha256": "82f2d0e479471795f245b3553bded10b1a9ec6d6deda8b426d7f6dc25f831298"
+  },
+  "health-foot": {
+    "file": "File:Girls heel.jpg",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real side-view photograph of a bare foot on paving; heel, arch and toes visibly form one foot.",
+    "sha256": "f0623e4f7c6cd504b2401ddbe2c9e0cef77a34f646551b1ef5790e31e523aa03"
+  },
+  "health-bandage": {
+    "article": "Bandage",
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Photographic composite showing a real roll of gauze and gauze wrapped around a gloved hand; both components are photographs, not drawn graphics. The rolled medical-strip sense is explicit.",
+    "sha256": "c2f150f917c8c466881be3aafccd6006bf7dc4f26db89f833b00dd63be83b325"
+  },
+  "health-face": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real portrait of an elderly Gambian woman; eyes, nose, mouth and facial outline are visible together.",
+    "sha256": "2e0bb56f2e097945ba13b9bff0052477c00e439693d8b809aec4e4c7279da651"
+  },
+  "health-forehead": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of Brian David Gilbert; forehead skin is visible directly above the eyebrows, not a diagram.",
+    "sha256": "a87f1719e650ea88707fdd08f7408c7ea9d05b408d8eb05eb49d5ae254411904"
+  },
+  "health-eyebrow": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of hair curving above a human eye, with a piercing; the eyebrow itself is clearly visible.",
+    "sha256": "4f6953b2ed2eaa0eda19a1451a0812db590be3df4fbabadebee6dd8de652ae47"
+  },
+  "health-eyelash": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real macro photograph of upper and lower eyelid hairs beside an eye.",
+    "sha256": "9260607abf86eba1d1ac824a8ddf9dbe8d9e843e7e699bd05fa808298e9e4bc8"
+  },
+  "health-nose": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of a face with the nose centrally visible between the eyes.",
+    "sha256": "ba979d54601e0b5ac33efc3338a86007bf5b0ee3859a2e514fa0a70ab12fcf9b"
+  },
+  "health-cheek": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real portrait of a smiling child; both cheeks are visible below the eyes and beside the mouth.",
+    "sha256": "bc1ca17f8950c7ec3f5795343f7536812d03de053419c142213d0493a00a001f"
+  },
+  "health-lip": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of closed upper and lower human lips. Facial hair is incidental; the lips themselves are clear.",
+    "sha256": "d16fcdad329610ca69e41aec270a049be1809a3a87994bd72b422220fda71632"
+  },
+  "health-tongue": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of a human tongue protruding from an open mouth.",
+    "sha256": "2194311b285d0552427498ed4c7bf2eafa094ba43353e38927347068ac7e8cbc"
+  },
+  "health-chin": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of lower face; the chin is visible below the lower lip, not an illustration.",
+    "sha256": "29eb21d743f870383a9c9d0dc28dbef45108466bade73799f072ac14890a3b7b"
+  },
+  "health-jaw": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a human skull with a distinct toothed lower jaw; anatomical bony-structure sense. Not a drawing or rendered anatomy diagram.",
+    "sha256": "0981d217471f020f8fe46f3d565abf10a59b015f97cd785fb0855fc16e9923a1"
+  },
+  "health-neck": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real black-and-white photograph of a human neck and collarbone region; source metadata explicitly identifies a photograph.",
+    "sha256": "4fb20e57550cc6be02d08ed3a452f526b112546b3ce8b35ccf55a4390341afa6"
+  },
+  "health-shoulder": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of a person with arm extended; the shoulder contour joins the arm to the upper torso.",
+    "sha256": "2166b56367f0906aa7cd3ee0050c0b773e1bb6684bcc96af57df077b4c8360a7"
+  },
+  "health-chest": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of an adult male upper torso; front chest above the abdomen is clearly visible.",
+    "sha256": "96e96e9aaa8f8c04e5bd338467e96a3b9a53319414d73c538c1205c52f874139"
+  },
+  "health-waist": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real US military photograph documenting waist measurement with a tape; the tape marks the middle of the body, not a trouser size illustration.",
+    "sha256": "e6b24926183ec8e8db6caa5fc44529ef86fd531f381564cc57e714d308a2eb89"
+  },
+  "health-leg": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real event photograph showing people’s legs below clothing; upper and lower legs visible, not a skeleton or statue.",
+    "sha256": "7e74902f68d10f5bde800fb4ded4bfe9933dc85d6a421ba2ffb4898afc970e99"
+  },
+  "health-ankle": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real clinical photograph of a mildly swollen ankle, with small arrow annotations. The underlying image is a photograph showing the joint above the foot, not a diagram.",
+    "sha256": "203f91aeed3170311aedc0cde40f0b02f3c85086fbac8ae3842b6db1a5fbb941"
+  },
+  "health-heel": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real side-view photograph of a bare foot; rounded back of the foot is clearly visible below the ankle, not a shoe heel.",
+    "sha256": "f0623e4f7c6cd504b2401ddbe2c9e0cef77a34f646551b1ef5790e31e523aa03"
+  },
+  "health-skin": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up photograph of human skin texture and fine surface lines, sourced as a CC0 photograph.",
+    "sha256": "31deb351e0b2483f30f00e55a90cf7b70a39d747874b17edb98cbbbee50d71ed"
+  },
+  "health-beard": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real portrait with long facial hair covering chin and cheeks; beard sense distinct from scalp hair.",
+    "sha256": "1437d3f504d1140d2bab87769addbb1f0a56ccec4bb0b1aff12526bbe2da3488"
+  },
+  "health-moustache": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real close-up of a man’s upper lip with visible hair between nose and lip; moustache sense distinct from beard.",
+    "sha256": "d16fcdad329610ca69e41aec270a049be1809a3a87994bd72b422220fda71632"
+  },
+  "health-stethoscope": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real historical photograph of Dr Virginia Apgar examining a baby with a stethoscope; tubing, earpieces and examination are visible. Context example identifies the actual medical situation.",
+    "sha256": "e04140b3a60b5020c7c48efb5b86a14de1ce3105c405ec48f8f62c3f0b9319f9"
+  },
+  "health-plaster": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of adhesive medical strips and packaging; two dressings with central pads are visible. Not building plaster or a cast.",
+    "sha256": "09a1336b7a05fe717ef5751fbdc99f9e946c01204b59c5e26a7fa0338bfdd3d9"
+  },
+  "health-toothpaste": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a labelled toothpaste tube, not a toothpaste illustration.",
+    "sha256": "72b9b6a66b0267fbe1b514c2af1ece234ea4565b04aa7a3c7f439c3412a894e1"
+  },
+  "health-stretcher": {
+    "approved": true,
+    "note": "Viewed health review sheets and replacement images. Real photograph of a wheeled ambulance stretcher inside an ambulance, documented in a medical museum.",
+    "sha256": "cc403f6534603751f0f403beadffa0460d1c6f2d5800f5524e1a004066f73a77"
+  },
+  "tech-laptop": {
+    "article": "Laptop"
+  },
+  "tech-tablet": {
+    "article": "Tablet computer"
+  },
+  "tech-smartphone": {
+    "article": "Smartphone"
+  },
+  "tech-telephone": {
+    "article": "Telephone"
+  },
+  "tech-handset": {
+    "article": "Handset"
+  },
+  "tech-touchscreen": {
+    "article": "Touchscreen"
+  },
+  "tech-monitor": {
+    "file": "File:EIZO Foris FG2421 VGA computer monitor displaying test pattern.png"
+  },
+  "tech-speaker": {
+    "replaceQuery": "\"loudspeaker\" -diagram -drawing -symbol -svg -patent",
+    "searchLimit": 20
+  },
+  "tech-microphone": {
+    "article": "Microphone"
+  },
+  "tech-webcam": {
+    "article": "Webcam"
+  },
+  "tech-headphone": {
+    "article": "Headphones"
+  },
+  "tech-headset": {
+    "file": "File:Headphones with Microphone.jpg"
+  },
+  "tech-earphone": {
+    "replaceQuery": "\"earbuds\" -diagram -drawing -logo",
+    "searchLimit": 20
+  },
+  "tech-camera": {
+    "article": "Nikon D850"
+  },
+  "tech-lens": {
+    "article": "Camera lens"
+  },
+  "tech-tripod": {
+    "article": "Tripod (photography)"
+  },
+  "tech-battery": {
+    "article": "AA battery"
+  },
+  "tech-charger": {
+    "article": "Battery charger"
+  },
+  "tech-adapter": {
+    "article": "Gender changer"
+  },
+  "tech-cable": {
+    "file": "File:USB-cable.jpg"
+  },
+  "tech-connector": {
+    "article": "Electrical connector"
+  },
+  "tech-socket": {
+    "article": "AC power plugs and sockets"
+  },
+  "tech-router": {
+    "article": "Router (computing)"
+  },
+  "tech-modem": {
+    "article": "Modem"
+  },
+  "tech-server": {
+    "article": "Server room"
+  },
+  "tech-scanner": {
+    "article": "Image scanner"
+  },
+  "tech-photocopier": {
+    "article": "Photocopier"
+  },
+  "tech-hard-drive": {
+    "article": "Hard disk drive"
+  },
+  "tech-flash-drive": {
+    "article": "USB flash drive"
+  },
+  "tech-memory-card": {
+    "article": "Memory card"
+  },
+  "tech-motherboard": {
+    "article": "Motherboard"
+  },
+  "tech-processor": {
+    "article": "Central processing unit"
+  },
+  "tech-chip": {
+    "article": "Integrated circuit"
+  },
+  "tech-circuit-board": {
+    "article": "Printed circuit board"
+  },
+  "tech-transistor": {
+    "article": "Transistor"
+  },
+  "tech-diode": {
+    "replaceQuery": "\"diode\" -symbol -diagram -drawing -curve -svg -circuit",
+    "searchLimit": 20
+  },
+  "tech-resistor": {
+    "article": "Resistor"
+  },
+  "tech-capacitor": {
+    "article": "Capacitor"
+  },
+  "tech-fuse": {
+    "article": "Fuse (electrical)"
+  },
+  "tech-switch": {
+    "article": "Switch"
+  },
+  "tech-remote": {
+    "article": "Remote control"
+  },
+  "tech-drone": {
+    "article": "Quadcopter"
+  },
+  "tech-robot": {
+    "article": "Industrial robot"
+  },
+  "tech-joystick": {
+    "replaceQuery": "\"joystick\" -logo -diagram -drawing -patent -svg",
+    "searchLimit": 20
+  },
+  "tech-gamepad": {
+    "article": "Gamepad"
+  },
+  "tech-console": {
+    "article": "PlayStation 2"
+  },
+  "tech-antenna": {
+    "article": "Antenna (radio)"
+  },
+  "tech-smartwatch": {
+    "article": "Smartwatch"
+  },
+  "tech-sensor": {
+    "replaceQuery": "\"CMOS sensor\" -diagram -drawing -render -curve",
+    "searchLimit": 20
+  },
+  "tech-satellite": {
+    "article": "Hubble Space Telescope"
+  }
+}

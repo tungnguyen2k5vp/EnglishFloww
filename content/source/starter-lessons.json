@@ -1,0 +1,55 @@
+{
+  "articles": [
+    {
+      "id":"ef2-reading-market","title":"A Saturday lunch from the market","subtitle":"Mai chọn đồ ăn, kiểm tra giá và nấu bữa trưa cùng em trai.","level":"A1","topic":"Đồ ăn","kind":"Đời sống","scene":"cafe","minutes":3,
+      "image":{"assetId":"photo-food-carrot","alt":"Cà rốt tươi trên thớt trong bếp","kind":"literal"},
+      "targetWordIds":["ef2-food-apple","ef2-food-bread","ef2-food-rice","ef2-food-carrot","ef2-food-tomato","ef2-food-egg","ef2-food-soup","ef2-food-peel"],
+      "paragraphs":[
+        {"en":"On Saturday morning, Mai takes a small bag to the market. She wants to make lunch with her younger brother, Nam. Before she leaves, they look in the fridge. There are two eggs and some rice, but there are no vegetables.","vi":"Sáng thứ Bảy, Mai mang một chiếc túi nhỏ đi chợ. Cô muốn nấu bữa trưa cùng em trai Nam. Trước khi đi, hai chị em xem trong tủ lạnh. Có hai quả trứng và một ít gạo, nhưng không có rau."},
+        {"en":"At the market, Mai buys a carrot, three tomatoes and four apples. She checks the price before paying. The seller puts the food directly in Mai's bag. On her way home, she buys a small loaf of bread from a bakery near the bridge.","vi":"Ở chợ, Mai mua một củ cà rốt, ba quả cà chua và bốn quả táo. Cô xem giá trước khi trả tiền. Người bán cho đồ ăn thẳng vào túi của Mai. Trên đường về, cô mua một ổ bánh mì nhỏ ở tiệm bánh gần cây cầu."},
+        {"en":"At home, Nam washes the tomatoes while Mai peels the carrot. They cook a vegetable soup and boil the eggs. They eat the soup with bread and keep the rice for dinner. After lunch, they share an apple and write a short shopping list for next week.","vi":"Về nhà, Nam rửa cà chua trong khi Mai gọt cà rốt. Hai chị em nấu súp rau và luộc trứng. Họ ăn súp với bánh mì rồi để gạo lại nấu bữa tối. Sau bữa trưa, họ chia nhau một quả táo và viết danh sách mua sắm ngắn cho tuần tới."}
+      ],
+      "questions":[
+        {"prompt":"Why does Mai go to the market?","options":["To buy vegetables for lunch.","To meet a teacher.","To sell her old fridge."],"answer":"To buy vegetables for lunch.","explanation":"Hai chị em muốn nấu bữa trưa nhưng trong tủ lạnh không có rau; Mai đi chợ mua cà rốt và cà chua."},
+        {"prompt":"What do Mai and Nam already have at home?","options":["Four apples and bread.","Two eggs and some rice.","Carrots and tomatoes."],"answer":"Two eggs and some rice.","explanation":"Đoạn đầu nói rõ trong tủ lạnh có hai quả trứng và một ít gạo."},
+        {"prompt":"How many tomatoes does Mai buy?","options":["Four.","Two.","Three."],"answer":"Three.","explanation":"Đoạn hai ghi: a carrot, three tomatoes and four apples. Ba là số cà chua; bốn là số táo."},
+        {"prompt":"Where does Mai buy the bread?","options":["At a bakery near the bridge.","At a hotel beside the lake.","At the railway station."],"answer":"At a bakery near the bridge.","explanation":"Mai mua ổ bánh mì ở tiệm bánh gần cây cầu trên đường về."},
+        {"prompt":"What do they do with the rice?","options":["They put it in the soup.","They give it to the seller.","They keep it for dinner."],"answer":"They keep it for dinner.","explanation":"Đoạn cuối phân biệt rõ: ăn súp với bánh mì, còn gạo được để lại cho bữa tối."}
+      ]
+    },
+    {
+      "id":"ef2-reading-train","title":"A useful mistake at the station","subtitle":"Linh và Ben kiểm tra lại sân ga để không lên nhầm tàu.","level":"A2","topic":"Du lịch","kind":"Tình huống","scene":"travel","minutes":3,
+      "image":{"assetId":"photo-travel-platform","alt":"Sân ga với tàu chở khách","kind":"literal"},
+      "targetWordIds":["ef2-travel-ticket","ef2-travel-train","ef2-travel-platform","ef2-travel-map","ef2-travel-backpack","ef2-travel-bridge","ef2-travel-hotel","ef2-travel-delayed"],
+      "paragraphs":[
+        {"en":"Linh and Ben are taking a train to a town by a lake. They have booked a hotel for one night. Linh keeps the tickets in her backpack, and Ben carries a paper map. They reach the station early enough to buy some water before their journey.","vi":"Linh và Ben đi tàu đến một thị trấn bên hồ. Họ đã đặt khách sạn cho một đêm. Linh để vé trong ba lô, còn Ben mang bản đồ giấy. Họ đến ga đủ sớm để mua nước trước chuyến đi."},
+        {"en":"Ben looks at an old message on his phone and walks towards platform two. Linh checks the departure board and notices a different number: platform four. Their train is not delayed, but its platform has changed. They ask a station worker, who confirms the new information.","vi":"Ben xem tin nhắn cũ trên điện thoại rồi đi về sân ga số hai. Linh kiểm tra bảng khởi hành và thấy một số khác: sân ga số bốn. Tàu không bị chậm nhưng đã đổi sân ga. Họ hỏi nhân viên nhà ga và được xác nhận thông tin mới."},
+        {"en":"They cross the footbridge and reach the correct platform with ten minutes to spare. On the train, Ben marks the hotel on the map. He thanks Linh for checking the board. Next time, they agree to use the latest station information instead of relying only on an earlier message.","vi":"Họ qua cầu đi bộ và đến đúng sân ga khi còn dư mười phút. Trên tàu, Ben đánh dấu khách sạn trên bản đồ. Anh cảm ơn Linh đã kiểm tra bảng khởi hành. Họ thống nhất lần sau sẽ dùng thông tin mới nhất tại ga thay vì chỉ dựa vào tin nhắn trước đó."}
+      ],
+      "questions":[
+        {"prompt":"Where are Linh and Ben going?","options":["To an airport hotel.","To a town beside a lake.","To a village in a desert."],"answer":"To a town beside a lake.","explanation":"Câu mở đầu xác định điểm đến là một thị trấn bên hồ."},
+        {"prompt":"Why does Ben first walk towards platform two?","options":["A worker gives him that number.","He reads an old phone message.","The paper map shows that platform."],"answer":"He reads an old phone message.","explanation":"Ben xem tin nhắn cũ; anh chưa dùng thông tin cập nhật trên bảng khởi hành."},
+        {"prompt":"What has changed about their train?","options":["Its platform.","Its destination.","Its departure day."],"answer":"Its platform.","explanation":"Bài nói rõ tàu không bị chậm; sân ga đổi từ số hai sang số bốn."},
+        {"prompt":"How much time is left when they reach platform four?","options":["One hour.","Two minutes.","Ten minutes."],"answer":"Ten minutes.","explanation":"Cụm with ten minutes to spare cho biết họ còn dư mười phút."},
+        {"prompt":"What do they learn from this experience?","options":["Never carry a paper map.","Check the latest station information.","Book every train at the station."],"answer":"Check the latest station information.","explanation":"Đoạn cuối nêu quyết định sử dụng thông tin mới nhất tại ga thay vì chỉ dựa vào tin nhắn cũ."}
+      ]
+    },
+    {
+      "id":"ef2-reading-river","title":"The two meanings of bank","subtitle":"Một buổi quan sát bờ sông giúp nhóm học phân biệt nghĩa trong ngữ cảnh.","level":"B1","topic":"Thiên nhiên","kind":"Học tập","scene":"garden","minutes":4,
+      "image":{"assetId":"photo-nature-bank-river","alt":"Bờ cỏ cạnh một con sông","kind":"literal"},
+      "targetWordIds":["ef2-nature-bank-river","ef2-travel-bank-money","ef2-nature-river","ef2-nature-tree","ef2-nature-leaf","ef2-nature-seed","ef2-nature-erode","ef2-school-evidence","ef2-school-collaborate"],
+      "paragraphs":[
+        {"en":"When our English class plans a visit to the river bank, one student asks whether we need to bring money. We laugh, but the question is useful. The word bank can describe a business that looks after money, or the land beside a river. The surrounding words tell us which meaning is intended.","vi":"Khi lớp tiếng Anh lên kế hoạch ra bờ sông, một bạn hỏi chúng tôi có cần mang tiền không. Cả lớp cười, nhưng câu hỏi ấy hữu ích. Từ bank có thể chỉ một cơ sở giữ tiền hoặc phần đất cạnh con sông. Những từ xung quanh cho biết nghĩa nào đang được dùng."},
+        {"en":"At the river, we work in pairs. One person takes photographs while the other records what they can see. We notice tree roots holding soil together and small plants growing close to the water. After heavy rain, fast water can erode an unprotected bank. Our teacher asks us to collect evidence rather than guess how much soil has disappeared.","vi":"Ở sông, chúng tôi làm việc theo cặp. Một người chụp ảnh, người kia ghi lại những gì quan sát được. Chúng tôi thấy rễ cây giữ đất và cây nhỏ mọc sát mặt nước. Sau mưa lớn, dòng nước nhanh có thể làm xói mòn bờ không được bảo vệ. Giáo viên yêu cầu thu thập bằng chứng thay vì đoán lượng đất đã mất."},
+        {"en":"Back in class, we compare our notes and choose the clearest pictures. A photograph of a grassy slope beside flowing water illustrates the river meaning. A photograph of a bank building illustrates the financial meaning. We save each meaning with its own example. This makes our vocabulary cards more useful than a single translation without context.","vi":"Trở lại lớp, chúng tôi so sánh ghi chép và chọn những bức ảnh rõ nhất. Ảnh một sườn cỏ bên dòng nước minh họa nghĩa bờ sông. Ảnh tòa nhà ngân hàng minh họa nghĩa tài chính. Chúng tôi lưu từng nghĩa cùng ví dụ riêng. Nhờ vậy, thẻ từ hữu ích hơn một bản dịch đơn lẻ không có ngữ cảnh."}
+      ],
+      "questions":[
+        {"prompt":"Why does a student ask about money?","options":["The class must pay to enter a bank.","The student connects bank with its financial meaning.","The teacher wants them to open accounts."],"answer":"The student connects bank with its financial meaning.","explanation":"Câu hỏi xuất phát từ hai nghĩa khác nhau của bank; chuyến đi thực tế là tới bờ sông."},
+        {"prompt":"What helps the students decide which meaning is intended?","options":["The number of letters.","The price of the photograph.","The surrounding words."],"answer":"The surrounding words.","explanation":"Đoạn đầu nói surrounding words tell us which meaning is intended: phải dựa vào ngữ cảnh."},
+        {"prompt":"How do the pairs divide their work at the river?","options":["One photographs and the other takes notes.","One buys tickets and the other cooks.","Both count money in a bank building."],"answer":"One photographs and the other takes notes.","explanation":"Đoạn hai mô tả một người chụp ảnh, người còn lại ghi lại điều quan sát được."},
+        {"prompt":"What does the teacher ask them to collect?","options":["Money for a trip.","Evidence of changes at the river bank.","All the seeds beside the water."],"answer":"Evidence of changes at the river bank.","explanation":"Giáo viên yêu cầu bằng chứng thay vì đoán lượng đất bị xói mòn; bài không yêu cầu lấy hạt giống."},
+        {"prompt":"Why do they save two separate vocabulary entries for bank?","options":["The same word has two different meanings and contexts.","They need to double their study score.","One spelling is British and the other is American."],"answer":"The same word has two different meanings and contexts.","explanation":"Mỗi nghĩa có ảnh và ví dụ riêng; đó là phân biệt nghĩa, không phải nhân đôi tiến độ hay khác biệt chính tả."}
+      ]
+    }
+  ]
+}

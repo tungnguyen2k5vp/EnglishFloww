@@ -51,5 +51,6 @@ state.vocabulary.session = startStudy(state, "qa-source", "learn", Date.now(), [
 const session = state.vocabulary.session;
 assert.equal(checkStudy(state, session.id, 0, " HIGH   SCHOOL ").vocabulary!.session!.correct, true);
 assert.equal(checkStudy(state, session.id, 0, "high schools").vocabulary!.session!.correct, false);
-assert.equal(checkStudy(state, session.id, 0, "high school!!!").vocabulary!.session!.correct, false);
+assert.equal(checkStudy(state, session.id, 0, "high school!!!").vocabulary!.session!.correct, true);
+assert.equal(checkStudy(state, session.id, 0, "high! school").vocabulary!.session!.correct, false);
 console.log("PASS: real reference corpus, five user words, source senses/IPA/examples, morphology, safe keys, bounded bulk, failed/corrupt reads with retry, backup and strict spelling");
