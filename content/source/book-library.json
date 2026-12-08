@@ -1,0 +1,12 @@
+﻿[
+{"id":"pinocchio","title":"Pinocchio","author":"Carlo Collodi","file":"pinocchio.txt","source":"https://www.gutenberg.org/ebooks/500","category":"Adventure","color":"#216d82"},
+{"id":"david-copperfield","title":"David Copperfield","author":"Charles Dickens","file":"david-copperfield.txt","source":"https://www.gutenberg.org/ebooks/766","category":"Classic","color":"#994734"},
+{"id":"alice","title":"Alice’s Adventures in Wonderland","author":"Lewis Carroll","file":"alice.txt","source":"https://www.gutenberg.org/ebooks/11","category":"Adventure","color":"#516a42"},
+{"id":"secret-garden","title":"The Secret Garden","author":"Frances Hodgson Burnett","textUrl":"https://www.gutenberg.org/ebooks/17396.txt.utf-8","source":"https://www.gutenberg.org/ebooks/17396","category":"Classic","color":"#496c4c"},
+{"id":"wizard-oz","title":"The Wonderful Wizard of Oz","author":"L. Frank Baum","textUrl":"https://www.gutenberg.org/ebooks/55.txt.utf-8","source":"https://www.gutenberg.org/ebooks/55","category":"Adventure","color":"#596941"},
+{"id":"peter-pan","title":"Peter Pan","author":"J. M. Barrie","textUrl":"https://www.gutenberg.org/ebooks/16.txt.utf-8","source":"https://www.gutenberg.org/ebooks/16","category":"Adventure","color":"#276d70"},
+{"id":"treasure-island","title":"Treasure Island","author":"Robert Louis Stevenson","textUrl":"https://www.gutenberg.org/ebooks/120.txt.utf-8","source":"https://www.gutenberg.org/ebooks/120","category":"Adventure","color":"#956a38"},
+{"id":"anne-green-gables","title":"Anne of Green Gables","author":"L. M. Montgomery","textUrl":"https://www.gutenberg.org/ebooks/45.txt.utf-8","source":"https://www.gutenberg.org/ebooks/45","category":"Classic","color":"#5a704a"},
+{"id":"little-women","title":"Little Women","author":"Louisa May Alcott","textUrl":"https://www.gutenberg.org/ebooks/514.txt.utf-8","source":"https://www.gutenberg.org/ebooks/514","category":"Classic","color":"#854c63"},
+{"id":"wind-willows","title":"The Wind in the Willows","author":"Kenneth Grahame","textUrl":"https://www.gutenberg.org/ebooks/289.txt.utf-8","source":"https://www.gutenberg.org/ebooks/289","category":"Adventure","color":"#3d6972"}
+]

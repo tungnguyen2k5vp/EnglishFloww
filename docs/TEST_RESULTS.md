@@ -1,5 +1,7 @@
 # Verification
 
+Latest release evidence for 1.9.0-beta.5 is in [the 7 December implementation checkpoint](implementation-checkpoint.md). The sections below are historical results.
+
 ## Local assessment and expanded library — 1.7.0 (8), 2026-10-25
 
 [APK](../releases/EnglishFlow-Android-1.7.0.apk): **307,775,657 bytes**, SHA-256 `b7da9d04c65331f9e42583af63dd0302ed635a6261a28f18583ec26e62755dae`. APK v2 debug signature verifies; pulled installed copy has the identical hash. [Machine-readable verification](../releases/verification-1.7.0.json), [preview from installed Android WebView](../releases/Learning-preview-1.7.0.jpg).

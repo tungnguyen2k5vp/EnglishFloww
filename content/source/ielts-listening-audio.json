@@ -1,0 +1,45 @@
+{
+  "sourceSha256": "f3a7344d11e9ef35c205e300e5a4ce8efcb4ba1ed430cbb2b5c7a44b1c50d0b6",
+  "sections": {
+    "listening-full-1-part-1": {
+      "path": "/content/ielts-audio/listening-full-1-part-1.mp3",
+      "seconds": 295.96,
+      "sha256": "39f4e9973fdf293e32be409bec8eed420b95d06e45977d903572cd6ae2e24949"
+    },
+    "listening-full-1-part-2": {
+      "path": "/content/ielts-audio/listening-full-1-part-2.mp3",
+      "seconds": 332.1,
+      "sha256": "05fc2ddffa8d42c6902aebae15adbfb12f3988ba8596bf3a9a9f892f866e63c0"
+    },
+    "listening-full-1-part-3": {
+      "path": "/content/ielts-audio/listening-full-1-part-3.mp3",
+      "seconds": 248.27,
+      "sha256": "de1eb086b4ea66ccb1989a069d8e3e99ff1e342d4885a04fad7e60a9a5d787b0"
+    },
+    "listening-full-1-part-4": {
+      "path": "/content/ielts-audio/listening-full-1-part-4.mp3",
+      "seconds": 327.42,
+      "sha256": "d7ceb1b235d1ff59a672f1d2291f9b412f5888ff104fe818dc5db8e3e003538e"
+    },
+    "listening-full-2-part-1": {
+      "path": "/content/ielts-audio/listening-full-2-part-1.mp3",
+      "seconds": 273.69,
+      "sha256": "d8b3aa301d1a2deda94c71fd7aca9d95ecf91639388c0192542907c2927ca244"
+    },
+    "listening-full-2-part-2": {
+      "path": "/content/ielts-audio/listening-full-2-part-2.mp3",
+      "seconds": 294.09,
+      "sha256": "817a8d018598d8e8933efaca9baf9d4c097e70cdc735f728de50d0a8944e9538"
+    },
+    "listening-full-2-part-3": {
+      "path": "/content/ielts-audio/listening-full-2-part-3.mp3",
+      "seconds": 224.05,
+      "sha256": "cfd5680408e08a9b27ed88694bff7467bc948fb3e9d5618ec6899198641b5671"
+    },
+    "listening-full-2-part-4": {
+      "path": "/content/ielts-audio/listening-full-2-part-4.mp3",
+      "seconds": 310.87,
+      "sha256": "ebe8375d1917fddf4d52d6cec64d632c294acf03e81f7ff9e7b22c0f77832f99"
+    }
+  }
+}

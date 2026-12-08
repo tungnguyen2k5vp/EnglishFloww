@@ -155,7 +155,6 @@ export function advanceStudy(s: AppState, id: string, i: number, skip = false, n
   if (next === s && !skip) return put(s,{ ...session, committed:x.committed, skipped:[...new Set([...x.skipped,w.id])] });
   return put(next,session);
 }
-export const studyChoices = (_s: AppState, t: VocabTask, _i: number) => t.options ?? [];
 export function parseWordLines(text: string) {
   const lines = text.split(/\r?\n/).map(t => t.trim()).filter(Boolean);
   if (lines.length > 100) throw Error("Mỗi bộ từ chỉ được thêm tối đa 100 từ một lần.");

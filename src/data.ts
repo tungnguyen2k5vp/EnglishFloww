@@ -7,6 +7,7 @@ import type {
   Question,
 } from "./model";
 import { libraryWords, openArticles, openMedia } from "./open-content-data.ts";
+import { expansionWords } from "./library-expansion.ts";
 import { extraGrammar } from "./curriculum.ts";
 import { curatedArticles, curatedGrammar, curatedMedia, curatedWords } from "./curated-content.ts";
 
@@ -349,7 +350,7 @@ export const words: Word[] = [...new Map([...rows.map(
     level,
     topic,
   }),
-), ...libraryWords, ...curatedWords].map(w=>[w.id,w] as const)).values()];
+), ...expansionWords, ...libraryWords, ...curatedWords].map(w=>[w.id,w] as const)).values()];
 export const seedCollections: Collection[] = [
   {
     id: "daily",

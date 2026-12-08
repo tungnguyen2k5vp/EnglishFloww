@@ -1,6 +1,7 @@
+import { GrammarBlocks } from "./grammar-blocks";
 import { PackCatalog } from "./PackCatalog";
 import { ContentPhoto } from "./ContentPhoto";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { ArrowRight, BookA, BookOpen, Check, ChevronDown, ChevronRight, Download, Headphones, Languages, MoreVertical, Pause, Play, Plus, Repeat, Search, Settings2, Share2, SkipBack, SkipForward, Star, UserRound, Volume2, X } from "lucide-react";
 import { articles, mediaLessons, grammarLessons } from "./data";
 import { speakingScenarios, writingPrompts } from "./learning-content";
@@ -17,28 +18,35 @@ import type { Skill, Word } from "./model";
 
 export function Sheet({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => { ref.current?.showModal(); }, []);
-  return <dialog ref={ref} className="phone-sheet" onCancel={e => { e.preventDefault(); onClose(); }} onClick={e => { if (e.target === e.currentTarget) onClose(); }}><div className="row between"><h2>{title}</h2><button className="icon-button" aria-label="Đóng" onClick={onClose}><X /></button></div>{children}</dialog>;
+  const label=useId();
+  useEffect(() => { const dialog=ref.current; dialog?.showModal(); return()=>dialog?.close(); }, []);
+  return <dialog ref={ref} className="phone-sheet" aria-labelledby={label} onCancel={e => { e.preventDefault(); onClose(); }} onClick={e => { if (e.target === e.currentTarget) onClose(); }}><div className="row between"><h2 id={label}>{title}</h2><button className="icon-button" aria-label="Đóng" onClick={onClose}><X /></button></div>{children}</dialog>;
 }
 
 export function Grammar({ id, navigate }: { id: string | null; navigate: Navigate }) {
   const { state } = useStore();
-  const [onlyWeak,setOnlyWeak]=useState(false), weak=weakGrammarIds(state);
-  const lessons=grammarLessons.filter(l=>!onlyWeak||weak.has(l.id));
+  const [onlyWeak,setOnlyWeak]=useState(false),[onlySaved,setOnlySaved]=useState(false), weak=weakGrammarIds(state);
+  const [query,setQuery]=useState(()=>sessionStorage.getItem("grammar-query")??"");
+  const lessons=grammarLessons.filter(l=>(!onlyWeak||weak.has(l.id))&&(!onlySaved||state.bookmarks.includes(l.id))&&normalize(l.title+" "+l.category+" "+l.formula).includes(normalize(query)));
+  useEffect(()=>{sessionStorage.setItem("grammar-query",query);},[query]);
   const groups = [...new Set(lessons.map(l => l.category))];
   const [opened, setOpened] = useState(() => { try { return Number(sessionStorage.getItem("grammar-group") ?? -1); } catch { return -1; } });
   useEffect(() => { try { sessionStorage.setItem("grammar-group", String(opened)); } catch { /* Expansion works without storage. */ } }, [opened]);
   const lesson = grammarLessons.find(l => l.id === id);
   if (id && !lesson) return <Empty title="Không tìm thấy bài học"><button className="button" onClick={() => navigate("grammar")}>Về danh mục</button></Empty>;
-  return lesson ? <article className="grammar-article"><h2>{lesson.title}</h2><span className="eyebrow">{lesson.category} · {lesson.level}</span><p>{lesson.explanation}</p><div className="grammar-formula">{lesson.formula}</div><h3>Ví dụ và cách dùng</h3>{lesson.examples.map(ex => <p key={ex}>{ex}</p>)}{lesson.commonErrors?.map((error,i)=><div className="grammar-error" key={i}><p>Sai: {error.incorrect}</p><p>Đúng: {error.correct}</p><p>{error.why}</p></div>)}{lesson.comparison&&<p>{lesson.comparison}</p>}{!!lesson.prerequisites?.length&&<><h3>Ôn kiến thức trước</h3><div className="grammar-prerequisites">{lesson.prerequisites.map(id=><button className="text-button" key={id} onClick={()=>navigate("grammar",id)}>{grammarLessons.find(l=>l.id===id)?.title}</button>)}</div></>}<h3>Tự kiểm tra</h3><Quiz key={lesson.id} questions={lesson.questions} target={lesson.id} kind="grammar" /><ContentCredits /><button className="button full" onClick={() => navigate("grammar", undefined, { returnTo: true })}>Các chủ đề ngữ pháp</button></article> : <><div className="learning-hero"><h2>{grammarLessons.length} bài ngữ pháp</h2><p>Giải thích · ví dụ · bài kiểm tra có lời giải</p><small>{new Set(state.events.filter(e => e.kind === "grammar").map(e => e.target)).size} bài đã luyện</small></div><div className="chips"><button className={!onlyWeak?"active":""} onClick={()=>setOnlyWeak(false)}>Tất cả</button><button className={onlyWeak?"active":""} disabled={!weak.size&&!onlyWeak} onClick={()=>setOnlyWeak(true)}>Cần củng cố ({weak.size})</button></div>{onlyWeak&&!lessons.length&&<Empty title="Đã củng cố các bài cần luyện">Chọn Tất cả để học chủ điểm tiếp theo.</Empty>}<div className="grammar-groups">{groups.map((g, i) => <details key={g} open={opened === i}><summary onClick={e => { e.preventDefault(); setOpened(opened === i ? -1 : i); }}>{g}<ChevronDown size={18} /></summary><div>{lessons.filter(l => l.category === g).map(l => <button key={l.id} onClick={() => navigate("grammar", l.id)}>{l.title}{state.events.some(e => e.kind === "grammar" && e.target === l.id) ? <Check size={17} /> : <ChevronRight size={17} />}</button>)}</div></details>)}</div></>;
+  return lesson ? <article className="grammar-article"><div className="row between"><h2>{lesson.title}</h2><BookmarkButton id={lesson.id}/></div><p className="muted">{lesson.category} · {lesson.level}</p><GrammarBlocks lesson={lesson} />{!!lesson.prerequisites?.length&&<><h3>Ôn kiến thức trước</h3><div className="grammar-prerequisites">{lesson.prerequisites.map(id=><button className="text-button" key={id} onClick={()=>navigate("grammar",id)}>{grammarLessons.find(l=>l.id===id)?.title}</button>)}</div></>}<h3>Tự kiểm tra</h3><Quiz key={lesson.id} questions={lesson.questions} target={lesson.id} kind="grammar" /><ContentCredits /><button className="button full" onClick={() => navigate("grammar", undefined, { returnTo: true })}>Các chủ đề ngữ pháp</button></article> : <><div className="learning-hero"><h2>{grammarLessons.length} bài ngữ pháp</h2><p>Giải thích · ví dụ · bài kiểm tra có lời giải</p><small>{new Set(state.events.filter(e => e.kind === "grammar").map(e => e.target)).size} bài đã luyện</small></div><label className="phone-search"><Search size={20}/><input aria-label="Tìm bài ngữ pháp" placeholder="Tìm tên bài hoặc chủ đề" value={query} onChange={e=>setQuery(e.target.value)}/></label><div className="chips"><button className={!onlyWeak?"active":""} onClick={()=>setOnlyWeak(false)}>Tất cả</button><button className={onlyWeak?"active":""} disabled={!weak.size&&!onlyWeak} onClick={()=>setOnlyWeak(true)}>Cần củng cố ({weak.size})</button><button aria-pressed={onlySaved} className={onlySaved?"active":""} onClick={()=>setOnlySaved(!onlySaved)}>Đã lưu</button></div>{!lessons.length&&!onlyWeak&&<Empty title="Không tìm thấy bài phù hợp">Đổi từ khóa hoặc bộ lọc để xem thêm bài.</Empty>}{onlyWeak&&!lessons.length&&<Empty title="Đã củng cố các bài cần luyện">Chọn Tất cả để học chủ điểm tiếp theo.</Empty>}<div className="grammar-groups">{groups.map((g, i) => <details key={g} open={query.trim()?undefined:opened === i} ref={el=>{if(el&&query.trim())el.open=true;}}><summary onClick={e => { if(!query.trim()){e.preventDefault(); setOpened(opened === i ? -1 : i);} }}>{g}<ChevronDown size={18} /></summary><div>{lessons.filter(l => l.category === g).map(l => <button key={l.id} onClick={() => navigate("grammar", l.id)}>{l.title}{state.events.some(e => e.kind === "grammar" && e.target === l.id) ? <Check size={17} /> : <ChevronRight size={17} />}</button>)}</div></details>)}</div></>;
 }
 
 export function WordStats({navigate, collectionId}: {navigate:Navigate; collectionId?:string}) {
   const {state} = useStore(), now = Date.now(), stats = vocabularyStats(state, now, collectionId ?? null);
   const rate = (n: number | null) => n === null ? "Chưa đánh giá" : n + "%";
+  const members=collectionId?new Set(state.collections.find(c=>c.id===collectionId)?.wordIds):null;
+  const cards=Object.values(state.saved).filter(c=>!members||members.has(c.wordId));
+  const evidence=(skill:Skill)=>cards.filter(c=>!c.suspended&&skillLevel(c.skills?.[skill],now)>=2).length;
   return <><section className="word-statistics"><h2>Thống kê từ vựng của bạn</h2><p>Từ đã bắt đầu học</p><strong className="word-total">{stats.started}<small>/{stats.total}</small></strong>
+    <dl className="vocab-evidence"><div><dt>Nhớ</dt><dd>{evidence("recognition")}</dd></div><div><dt>Hiểu</dt><dd>{evidence("meaningRecall")}</dd></div><div><dt>Áp dụng</dt><dd>{evidence("context")}</dd></div></dl>
     <p>{stats.unstarted} chưa học · {stats.reinforcing} đang củng cố · {stats.mastered} thành thạo</p>
-    <details><summary>Kết quả gợi nhớ</summary><p>Đúng lần đầu {rate(stats.firstRate)} · Đúng khi làm lại {rate(stats.retryRate)}</p><p>Nhớ khi ôn dài hạn {rate(stats.retention)} · {stats.weak} từ hay sai</p><p>Hôm nay học từ vựng {Math.floor(stats.vocabSeconds / 60)} phút {stats.vocabSeconds % 60} giây · Mục tiêu học chung {state.profile.goal} phút</p></details>
+    <details><summary>Kết quả gợi nhớ</summary><p>Ba số trên đếm từ đã có bằng chứng cách ngày trong các bài nhận diện, nhớ nghĩa và dùng theo ngữ cảnh.</p><p>Đúng lần đầu {rate(stats.firstRate)} · Đúng khi làm lại {rate(stats.retryRate)}</p><p>Nhớ khi ôn dài hạn {rate(stats.retention)} · {stats.weak} từ hay sai</p><p>Hôm nay học từ vựng {Math.floor(stats.vocabSeconds / 60)} phút {stats.vocabSeconds % 60} giây · Mục tiêu học chung {state.profile.goal} phút</p></details>
     <button className="text-button" onClick={() => navigate("progress")}>Xem tiến độ học tập <ChevronRight size={16}/></button></section>
     <section className="phone-due"><strong>{stats.due}<small> từ</small></strong><p>Đã đến hạn ôn tập · {stats.overdue} quá hạn từ hôm trước</p><button className="button" onClick={() => navigate("review",collectionId)}>Ôn tập ngay</button></section></>;
 }

@@ -1,0 +1,16 @@
+﻿.phone-transcript .row { flex-wrap: wrap; gap: 8px 18px; }
+.phone-transcript .row .text-button { min-height: 44px; }
+.mobile-app .phone-transcript .media-transcript-text .word-link {
+  -webkit-user-select: text;
+  user-select: text;
+}
+.media-targets { padding-block: 12px; margin-block: 14px; border-block: 1px solid var(--line); }
+.media-targets summary { padding-block: 9px; cursor: pointer; font-weight: 650; }
+.media-targets fieldset { border: 0; padding: 0; margin-block: 8px; }
+.media-targets fieldset label { min-height: 44px; gap: 10px; }
+.media-targets input { flex-shrink: 0; }
+.media-targets .field { margin-block: 12px; }
+.phone-media-detail .media-audio-cover { padding: 0; overflow: hidden; background: var(--surface); color: var(--ink); }
+.phone-media-detail .media-audio-cover .content-photo { height: 168px; border-radius: 0; }
+.phone-media-detail .media-audio-cover > svg { margin-top: 16px; color: var(--green); }
+.phone-media-detail .media-audio-cover > p { margin: 0; padding: 8px; color: var(--muted); }

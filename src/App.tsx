@@ -3,6 +3,8 @@ import {
   BarChart3,
   BookA,
   BookOpen,
+  LibraryBig,
+  PanelsTopLeft,
   ChevronRight,
   CircleHelp,
   GraduationCap,
@@ -22,10 +24,17 @@ import { LookupDialog } from "./components";
 import { Vocabulary, Review } from "./Vocabulary";
 import { Reading } from "./Reading";
 import { Media } from "./Media";
+import { BookLibrary } from "./BookLibrary";
+import { IeltsExams } from "./IeltsExams";
+import { StoryLibrary } from "./StoryLibrary";
+import { WordFlashcards } from "./FlashcardBrowser";
+import type { Navigate as LearningNavigate } from "./MobileApp";
 import { Practice } from "./Practice";
 import { Settings } from "./Settings";
 import { statistics } from "./domain";
 import { useStore } from "./store";
+import "./vocabulary.css";
+import "./desktop-learning.css";
 
 const nav = [
   { id: "home", label: "Hôm nay", Icon: House },
@@ -35,14 +44,23 @@ const nav = [
   { id: "listening", label: "Nghe & Video", Icon: Headphones },
   { id: "practice", label: "Luyện tập", Icon: GraduationCap },
   { id: "progress", label: "Tiến độ học tập", Icon: BarChart3 },
+  { id: "books", label: "Sách EPUB", Icon: LibraryBig },
+  { id: "ielts", label: "Luyện thi IELTS", Icon: GraduationCap },
+  { id: "flashcards", label: "Flashcards", Icon: PanelsTopLeft },
 ] as const;
+const storyPages = [
+  { id: "bilingual", label: "Truyện song ngữ" },
+  { id: "mixed", label: "Truyện chêm từ" },
+  { id: "news", label: "Tin song ngữ" },
+] as const;
+const routeLabels = { settings: "Cài đặt", review: "Ôn tập" };
+const desktopRoutes = [...nav, ...storyPages].map(item => item.id);
+function isDesktopPage(page: string): page is Page {
+  return desktopRoutes.some(id => id === page) || page === "settings" || page === "review";
+}
 function route() {
   const [candidate, id] = location.hash.slice(1).split("/");
-  const page = [...nav.map((n) => n.id), "settings", "review"].includes(
-    candidate as Page,
-  )
-    ? (candidate as Page)
-    : "home";
+  const page = isDesktopPage(candidate) ? candidate : "home";
   let decoded: string | null = null;
   try {
     decoded = id ? decodeURIComponent(id) : null;
@@ -59,6 +77,10 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [help, setHelp] = useState(false);
   const stats = statistics(state);
+  const story = storyPages.find(item => item.id === current.page);
+  const label = current.page === "settings" || current.page === "review"
+    ? routeLabels[current.page]
+    : story?.label ?? nav.find(item => item.id === current.page)?.label;
   useEffect(() => {
     const listener = () => {
       setCurrent(route());
@@ -69,8 +91,8 @@ export default function App() {
     return () => window.removeEventListener("hashchange", listener);
   }, []);
   useEffect(() => {
-    document.title = `${nav.find((n) => n.id === current.page)?.label ?? (current.page === "review" ? "Ôn tập" : "Cài đặt")} · EnglishFlow`;
-  }, [current.page]);
+    document.title = `${label} · EnglishFlow`;
+  }, [label]);
   useEffect(() => {
     if (!menu) return;
     const previous = document.activeElement as HTMLElement | null;
@@ -95,6 +117,15 @@ export default function App() {
       searches: [term, ...s.searches.filter((w) => w !== term)].slice(0, 8),
     }));
   }
+  const navigateLearning: LearningNavigate = (page, id) => {
+    if (page === "dictionary" && id) {
+      onLookup(id);
+    } else if (isDesktopPage(page)) {
+      navigate(page, id);
+    } else {
+      location.assign("/mobile.html#" + page + (id ? "/" + encodeURIComponent(id) : ""));
+    }
+  };
   return (
     <div className="app-shell">
       <a
@@ -202,10 +233,7 @@ export default function App() {
             </button>
             <span className="breadcrumb">
               Không gian học tập <ChevronRight size={14} />
-              <strong>
-                {nav.find((n) => n.id === current.page)?.label ??
-                  (current.page === "review" ? "Ôn tập" : "Cài đặt")}
-              </strong>
+              <strong>{label}</strong>
             </span>
           </div>
           <div className="topbar-actions">
@@ -276,6 +304,15 @@ export default function App() {
               onVocabulary={() => navigate("vocabulary")}
             />
           )}
+          {((current.page === "reading" && !current.id) || story) && (
+            <nav className="desktop-reading-nav" aria-label="Thể loại đọc">
+              {[{ id: "reading", label: "Bài đọc" }, ...storyPages].map(item => <a key={item.id} href={"#" + item.id} aria-current={item.id === current.page ? "page" : undefined}>{item.label}</a>)}
+            </nav>
+          )}
+          {story && <StoryLibrary key={story.id} kind={story.id} id={current.id} navigate={navigate} onLookup={onLookup} />}
+          {current.page === "books" && <BookLibrary id={current.id} navigate={navigateLearning} onLookup={onLookup} />}
+          {current.page === "ielts" && <IeltsExams id={current.id} navigate={navigateLearning} onLookup={onLookup} />}
+          {current.page === "flashcards" && <WordFlashcards id={current.id} navigate={navigateLearning} />}
           {current.page === "reading" && (
             <Reading
               activeId={current.id}

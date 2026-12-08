@@ -219,6 +219,8 @@ export function DictionaryEntry({ word: incoming, initialCollectionId, context }
   const word = wordIndex(state).get(incoming.id) ?? state.customWords.find(w => senseKey(w) === senseKey(incoming)) ?? incoming;
   const saved = state.saved[word.id];
   const [image,setImage]=useState(word.image);
+  const [folderName,setFolderName]=useState<string|null>(null);
+  const language=state.dictionary?.language??state.profile.nativeLanguage??"vi";
   function changeImage(next:SenseImage) {
     setImage(next);
     if(wordIndex(state).has(word.id)) update(s=>({...s,wordEdits:{...s.wordEdits,[word.id]:{meaning:word.meaning,example:word.example,ipa:word.ipa,pos:word.pos,...s.wordEdits?.[word.id],image:next}}}));
@@ -231,7 +233,6 @@ export function DictionaryEntry({ word: incoming, initialCollectionId, context }
     <div className="dictionary-entry">
       <div className="row between">
         <div>
-          <span className="eyebrow">ENGLISH → TIẾNG VIỆT</span>
           <h2>{word.term}</h2>
           <span className="muted">
             {word.ipa} · {word.pos}
@@ -240,20 +241,20 @@ export function DictionaryEntry({ word: incoming, initialCollectionId, context }
         <button
           className="sound-button"
           aria-label={`Phát âm ${word.term}`}
-          onClick={() => speak(word.term, notice)}
+          onClick={() => speak(word.term, notice, state.dictionary?.accent)}
         >
           <Volume2 size={23} />
         </button>
       </div>
       <div className="definition">
         {!word.source && <Badge>{word.level}</Badge>}
-        <h3>{word.meaning}</h3>
-        {word.definition&&<p lang="en">{word.definition}</p>}
+        <h3 lang={language === "en"&&word.definition ? "en" : "vi"}>{language === "en"&&word.definition ? word.definition : word.meaning}</h3>
+        {word.definition&&<p lang={language === "en"?"vi":"en"}>{language === "en"?word.meaning:word.definition}</p>}
         <p>“{word.example}”</p>
         {word.exampleVi&&<p className="translation">{word.exampleVi}</p>}
         {!!word.collocations?.length&&<p className="word-collocations">{word.collocations.join(" · ")}</p>}
         <WordPronunciation word={word} />
-        <small>Phát âm: giọng TTS tiếng Anh trên thiết bị.{word.ipaSource&&<> <a href={word.ipaSource} target="_blank" rel="noreferrer">Nguồn IPA</a></>}</small>
+        <small>Phát âm: giọng TTS tiếng Anh trên thiết bị.{word.ipaSource&&(/^https:\/\//iu.test(word.ipaSource)?<> <a href={word.ipaSource} target="_blank" rel="noreferrer">Nguồn IPA</a></>:<> Nguồn IPA: {word.ipaSource}</>)}</small>
         {word.lemma && <p>Dạng của {word.lemma} · chọn nghĩa theo ngữ cảnh.</p>}
         {word.source && <small>{word.source} · IPA theo mục từ; ví dụ từ nguồn có nội dung được tạo tự động. <a href="/dictionary/attribution.html" target="_blank" rel="noreferrer">Nguồn dữ liệu</a></small>}
       </div>
@@ -273,6 +274,7 @@ export function DictionaryEntry({ word: incoming, initialCollectionId, context }
           ))}
         </select>
       </label>
+      {folderName===null?<button className="text-button" onClick={()=>setFolderName("")}><Plus size={17}/>Tạo bộ từ mới</button>:<form onSubmit={e=>{e.preventDefault();const name=folderName.trim();if(!name||state.collections.some(c=>normalize(c.name)===normalize(name))){notice("Nhập tên bộ từ mới chưa được dùng.");return;}const id="folder-"+crypto.randomUUID();if(update(s=>({...s,collections:[...s.collections,{id,name,description:"Bộ từ của bạn",level:s.profile.level,topic:"Cá nhân",wordIds:[]}]}))){setCollection(id);setFolderName(null);}}}><label className="field">Tên bộ từ mới<input autoFocus required maxLength={80} value={folderName} onChange={e=>setFolderName(e.target.value)}/></label><div className="row"><button className="button secondary">Tạo bộ từ</button><button type="button" className="text-button" onClick={()=>setFolderName(null)}>Hủy</button></div></form>}
       <button
         className={saved ? "button secondary full" : "button full"}
         onClick={() => {
@@ -331,7 +333,7 @@ export function LookupDialog({
   initialCollectionId?: string;
   context?: WordContext;
 }) {
-  const { state } = useStore();
+  const { state,update,notice } = useStore();
   const dialog = useRef<HTMLDialogElement>(null);
   const [query, setQuery] = useState(term);
   const all=allWords(state), exact=all.find(w=>w.id===term);
@@ -340,6 +342,9 @@ export function LookupDialog({
   const [found, setFound] = useState<Word[]>([]), [loading, setLoading] = useState(false), [lookupError, setLookupError] = useState("");
   const [sense, setSense] = useState("");
   const [retry, setRetry] = useState(0);
+  const [showSettings,setShowSettings]=useState(false);
+  const settings=state.dictionary??{language:state.profile.nativeLanguage??"vi",autoSpeak:false,accent:"en-US"} as const;
+  const lastSpoken=useRef("");
   const choices=[...new Map([...local,...found].map(w=>[w.id,w])).values()];
   const entry = choices.find(w=>w.id===sense)??choices[0];
   useEffect(() => {
@@ -354,10 +359,12 @@ export function LookupDialog({
     return () => dialog.current?.close();
   }, []);
   useEffect(() => setQuery(term), [term]);
+  useEffect(()=>{if(!settings.autoSpeak||!entry||lastSpoken.current===entry.term)return;lastSpoken.current=entry.term;speak(entry.term,notice,settings.accent);},[entry?.term,settings.autoSpeak,settings.accent]);
   return (
     <dialog
       ref={dialog}
       className="lookup-dialog"
+      aria-label="Tra từ điển"
       onCancel={onClose}
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
@@ -370,6 +377,8 @@ export function LookupDialog({
       >
         <X />
       </button>
+      <div className="row dictionary-preferences"><button className="chip" aria-pressed={settings.language==="vi"} onClick={()=>update(s=>({...s,dictionary:{...settings,language:"vi"}}))}>VI</button><button className="chip" aria-pressed={settings.language==="en"} onClick={()=>update(s=>({...s,dictionary:{...settings,language:"en"}}))}>EN</button><button className="text-button" aria-expanded={showSettings} onClick={()=>setShowSettings(!showSettings)}>Cài đặt từ điển</button></div>
+      {showSettings&&<div className="dictionary-voice-settings"><label className="checkbox"><input type="checkbox" checked={settings.autoSpeak} onChange={e=>update(s=>({...s,dictionary:{...settings,autoSpeak:e.target.checked}}))}/>Tự phát âm khi tra</label><label className="field">Giọng ưu tiên<select value={settings.accent} onChange={e=>update(s=>({...s,dictionary:{...settings,accent:e.target.value as "en-US"|"en-GB"}}))}><option value="en-US">US</option><option value="en-GB">UK</option></select></label></div>}
       {choices.length > 1 && <label className="field">Chọn nghĩa trong ngữ cảnh<select aria-label="Chọn nghĩa từ điển" value={entry?.id} onChange={e => setSense(e.target.value)}>{choices.map(w => <option key={w.id} value={w.id}>{w.term} · {w.pos} · {w.meaning}</option>)}</select></label>}
       {loading ? <p role="status">Đang tra từ…</p> : lookupError ? <p role="alert">{lookupError}<button className="text-button" onClick={() => setRetry(retry + 1)}>Thử lại</button></p> : entry ? (
         <DictionaryEntry key={entry.id} word={entry} initialCollectionId={initialCollectionId} context={context} />

@@ -37,6 +37,7 @@ public final class MainActivity extends Activity {
     private AudioManager audioManager;
     private File recording;
     private boolean pendingRecord;
+    private boolean pendingReminderPermission;
     private boolean destroyed;
     private final ExecutorService scoreWorker = Executors.newSingleThreadExecutor();
     private final AtomicInteger scoreGeneration = new AtomicInteger();
@@ -152,7 +153,29 @@ public final class MainActivity extends Activity {
             @Override public void onDone(String id) { audioManager.abandonAudioFocus(focusListener); audioEvent("speech-finished", null); }
             @Override public void onError(String id) { audioManager.abandonAudioFocus(focusListener); audioEvent("error", "Giọng đọc không khả dụng. Kiểm tra gói giọng tiếng Anh trong Android."); }
         });
-        web.loadUrl("https://" + HOST + "/mobile.html");
+        ReminderReceiver.schedule(this);
+        web.loadUrl("https://" + HOST + "/mobile.html" + launchRoute(getIntent()));
+    }
+
+    private static String launchRoute(Intent intent) {
+        String route = intent == null ? null : intent.getStringExtra("route");
+        return "#review".equals(route) || "#vocabulary".equals(route) || VocabularyWidget.validRoute(route) ? route : "";
+    }
+    @Override protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        String route = launchRoute(intent);
+        if (!route.isEmpty() && web != null) web.evaluateJavascript("location.hash=" + org.json.JSONObject.quote(route),null);
+    }
+    private void reminderEvent(String message) {
+        if (destroyed || web == null) return;
+        org.json.JSONObject detail = ReminderReceiver.status(this);
+        try {
+            if (pendingReminderPermission) detail.put("permission","pending");
+            if (message != null) detail.put("message",message);
+        } catch (org.json.JSONException ignored) { }
+        String json = detail.toString();
+        web.post(() -> { if (!destroyed) web.evaluateJavascript("window.dispatchEvent(new CustomEvent('ef-reminder',{detail:" + json + "}))",null); });
     }
 
     private WebResourceResponse blocked() {
@@ -229,6 +252,26 @@ public final class MainActivity extends Activity {
     }
 
     public final class Device {
+        @JavascriptInterface public String reminderStatus() { return ReminderReceiver.status(MainActivity.this).toString(); }
+        @JavascriptInterface public boolean configureReminder(boolean enabled,String time,String end) {
+            if (!ReminderSchedule.valid(time,end) || destroyed) return false;
+            runOnUiThread(() -> {
+                if (!ReminderReceiver.configure(MainActivity.this,enabled,time,end)) { reminderEvent("Không lưu được lịch nhắc. Hãy thử lại."); return; }
+                if (!enabled) { pendingReminderPermission=false; reminderEvent("Đã tắt lịch nhắc và hủy thông báo đang hiển thị."); return; }
+                if (android.os.Build.VERSION.SDK_INT>=33 && checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS)!=PackageManager.PERMISSION_GRANTED) {
+                    if (!pendingReminderPermission) {
+                        pendingReminderPermission=true;
+                        reminderEvent("Hãy chọn quyền thông báo trong hộp thoại Android.");
+                        requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS},13);
+                    }
+                } else {
+                    ReminderReceiver.schedule(MainActivity.this);
+                    reminderEvent("granted".equals(ReminderReceiver.permission(MainActivity.this)) ? "Đã đặt lịch nhắc gần giờ bắt đầu. Android có thể trì hoãn; không gửi ngoài khung giờ." : "Thông báo đang bị chặn. Mở Cài đặt Android để cho phép; chưa có lịch hoạt động.");
+                }
+            });
+            return true;
+        }
+        @JavascriptInterface public boolean updateVocabularyWidget(String json) { return VocabularyWidget.save(MainActivity.this,json); }
         @JavascriptInterface public void cancelAssessment() { scoreGeneration.incrementAndGet(); }
         @JavascriptInterface public void assessPronunciation(String text, String requestId) {
             if (destroyed || requestId == null || !requestId.matches("[a-zA-Z0-9-]{1,80}")) return;
@@ -319,7 +362,7 @@ public final class MainActivity extends Activity {
             });
         }
         @JavascriptInterface public synchronized boolean beginBinary(String name) {
-            if(name==null||!name.matches("[a-zA-Z0-9._-]{1,100}\\.efpack")||exportFile!=null||exportBytes!=null)return false;
+            if(name==null||(!name.matches("[a-zA-Z0-9._-]{1,100}\\.efpack")&&!name.equals("englishflow-backup.json")&&!name.equals("englishflow-books.json"))||exportFile!=null||exportBytes!=null)return false;
             try{exportFile=File.createTempFile("ef-export-",".efpack",getCacheDir());exportFileName=name;binaryFinishing=false;return true;}catch(IOException e){return false;}
         }
         @JavascriptInterface public synchronized boolean writeBinary(String encoded) {
@@ -328,7 +371,7 @@ public final class MainActivity extends Activity {
         }
         @JavascriptInterface public synchronized boolean finishBinary() {
             if(exportFile==null||binaryFinishing)return false;binaryFinishing=true;
-            runOnUiThread(()->{try{startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).setType("application/octet-stream").addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_TITLE,exportFileName),11);}catch(android.content.ActivityNotFoundException e){if(exportFile!=null)exportFile.delete();exportFile=null;binaryFinishing=false;toast("Không mở được trình lưu tệp.");}});return true;
+            runOnUiThread(()->{try{startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT).setType(exportFileName.endsWith(".json")?"application/json":"application/octet-stream").addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_TITLE,exportFileName),11);}catch(android.content.ActivityNotFoundException e){if(exportFile!=null)exportFile.delete();exportFile=null;binaryFinishing=false;toast("Không mở được trình lưu tệp.");}});return true;
         }
         @JavascriptInterface public synchronized void cancelBinary() {if(!binaryFinishing&&exportFile!=null){exportFile.delete();exportFile=null;}}
         @JavascriptInterface public boolean download(String name, String text) {
@@ -355,6 +398,15 @@ public final class MainActivity extends Activity {
     }
     @Override public void onRequestPermissionsResult(int request, String[] permissions, int[] results) {
         super.onRequestPermissionsResult(request, permissions, results);
+        if (request == 13) {
+            boolean requested=pendingReminderPermission;
+            pendingReminderPermission=false;
+            if (!requested) return;
+            boolean granted=results.length>0 && results[0]==PackageManager.PERMISSION_GRANTED;
+            if (!granted) ReminderReceiver.prefs(this).edit().putBoolean("enabled",false).commit();
+            ReminderReceiver.schedule(this);
+            reminderEvent(granted ? "Đã cho phép thông báo. Lịch nhắc chạy gần giờ bắt đầu khi có từ đến hạn." : "Chưa được cấp quyền thông báo. Lịch nhắc đã tắt; bạn vẫn có thể ôn trong ứng dụng.");
+        }
         if (request == 12) {
             boolean requested = pendingRecord;
             pendingRecord = false;
@@ -402,7 +454,7 @@ public final class MainActivity extends Activity {
         scoreWorker.execute(() -> { try { pronunciation.close(); } catch (Exception ignored) { } });
         audioEvent("stopped", null);
     }
-    @Override protected void onResume() { super.onResume(); if (web != null) web.onResume(); }
+    @Override protected void onResume() { super.onResume(); if (web != null) { web.onResume(); ReminderReceiver.schedule(this); VocabularyWidget.refresh(this); reminderEvent(null); } }
     @Override protected void onDestroy() {
         stopAudio();
         destroyed = true;

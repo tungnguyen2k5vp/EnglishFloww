@@ -1,0 +1,202 @@
+﻿# Paper 1
+## Part 1 · Community workshop booking
+A: Good morning, Wren Community Workshop. This is Paula. Are you calling about membership, or one of our short courses?
+B: One of the courses, I think. I saw a poster for bicycle maintenance and another for furniture repair. The bicycle one would be useful, but my sister has given me an old bench and I'd like to learn how to repair it properly.
+A: Furniture repair it is. We need a surname for the register. Will the booking be for you or for your sister?
+B: Just me. It's Hartwell. That's H, A, R, T, W, E, L, L. My sister is lending me the bench, but she won't attend.
+A: Thanks. Let's look at the calendar. The Tuesday course is full and doesn't start again until next month. We still have two places in the Thursday evening class. It doesn't run at weekends.
+B: Thursdays are good. I thought it began at six and that might be a problem, but the poster was hard to read.
+A: The first session is at seven. You can come fifteen minutes early if you'd like us to show you around. The gates stay open until the instructor leaves.
+B: Lovely. How much do I have to pay when I book? The website mentions a registration charge.
+A: You might have seen the separate membership page. The class itself costs forty-five pounds, including materials. There's no registration charge. We take a ten-pound deposit now, and the remaining balance at the first session.
+B: Fine. Is there a minimum age? My niece is seventeen and has asked about a place next term.
+A: The minimum is sixteen. We used to require participants to be eighteen but changed the rule when we added a general safety briefing. We wouldn't take anyone younger than sixteen, even with a parent.
+B: All right. What do I need to bring? I have some safety glasses and a pair of leather gloves.
+A: We provide both of those. Bring an apron because we can't lend those out. And wear shoes that cover your toes. You're welcome to bring some water, but please eat before you come. Food isn't permitted in the work area.
+B: How do I find the entrance? I know the large doors facing the car park. Are those the ones?
+A: Those doors are for deliveries. Follow the wall past the gates and use the entrance next to the pharmacy. People sometimes stop at the library first, because it has the same green entrance sign.
+B: I normally come by bus. Is there a shelter at the end of the road?
+A: Yes. Get off at Oak Street. The bus stops by the museum on the way, but that's too early. From Oak Street you can see the pharmacy across the road. Don't cross until you reach the marked crossing.
+B: And will I be expected to bring the bench on the first evening? It's quite heavy.
+A: Please leave it at home for the first session. Bring a photograph instead, so the instructor can see the damage and advise you. We don't want people carrying large items before we've worked out where to store them.
+B: Great. I’ll take one in daylight and get there a little early. Could I pay the deposit by card now?
+--
+1|Enter the caller's surname. ONE WORD.|Hartwell|She spells Hartwell for the register.
+1|Which evening is the course? ONE WORD.|Thursday|Tuesday is full. The caller takes the Thursday option.
+1|The first session starts at ____ o'clock. ONE WORD OR A NUMBER.|seven/7|The instructor begins at seven. Earlier arrival is optional.
+1|What is the course fee in pounds? ONE WORD OR A NUMBER.|45/forty-five|Forty-five pounds covers the course and materials.
+1|What deposit is payable at booking, in pounds? ONE WORD OR A NUMBER.|10/ten|The amount taken now is ten pounds.
+1|What is the current minimum age? ONE WORD OR A NUMBER.|16/sixteen|The minimum changed from eighteen to sixteen.
+1|Bring an ____ to the workshop. ONE WORD.|apron|Glasses and gloves are provided. The learner needs an apron.
+1|The entrance is next to the ____. ONE WORD.|pharmacy|The delivery doors and library are landmarks to avoid.
+2|Which bus stop should the learner use?|Oak Street|The museum is an earlier stop. Oak Street is across from the pharmacy.|Oak Street;The museum;The library
+1|Bring a ____ of the bench to the first meeting. ONE WORD.|photograph|She should leave the bench at home and bring a photograph.
+
+## Part 2 · A day at Millbank Wetlands
+A: Good morning, everybody. Before we start the walk through Millbank Wetlands, I'd like to explain why the site looks a little different this year. The boardwalk across the reed bed survived the winter, and all of the trail markers were replaced last spring. It is the old observation tower that has closed. Engineers found a problem with the stairs. We're keeping the walking routes open while the tower is out of use, and there's a raised viewing deck further around the lake.
+A: If you're new here, ignore the name on the old visitor map. It shows entry through the ticket office, beside the bus turnaround. That building is now staff-only. You'll start today's visit from the glass doors at the education centre. To get there when you return, use the footpath to your right. The footpath on your left is a short service route. It looks inviting, but it ends at a locked fence.
+A: Our volunteers laid out three trails for different interests. Round the first bend you'll see a fork. The Blue Trail goes above the water on wooden boards. That's where you're most likely to see herons feeding. It isn't particularly sheltered, so take a hat if the sun comes out; some people return with photographs of the birds standing just below eye level. Noise travels across that open water, so keep conversations quiet and give people with binoculars time to look.
+A: Take the Green Trail if the birds aren't your main reason for coming. That path goes along the bank to a meadow, where you'll find native orchids. The trail is a little longer but doesn't go near deep water. The Yellow Trail climbs above the meadow. Its highlight is the remains of a watermill. The machinery was taken away when the mill shut, but the stone channel is still visible. The yellow marks are painted onto small posts, so look down to spot them.
+A: If you find a blue flag beside a path, don't move it. Volunteers put flags beside places that become slippery after rain. The flags have nothing to do with bird nesting, and they don't close the path. They warn you to take slower steps. We can't lend walking poles, though you can borrow binoculars at the education centre. You'll need to leave a deposit at the desk. You get that money back when the binoculars are returned.
+A: At midday a ranger will meet visitors who booked onto the insect walk. That group assembles beside the pond, a little beyond the wooden shelter. People regularly assume that the meeting point is the picnic lawn. That's where you can eat later, but the ranger won't be waiting there. If you have a pushchair, allow a few more minutes to reach the pond from the entrance.
+A: One final arrangement applies only if you brought a dog. We allow dogs on two trails provided they stay on a lead. They can't go through the Blue Trail because the boards are too narrow. The bowls at the education centre are for dogs to drink from. Please don't let them drink from the pond, even if the water looks clear.
+A: If you want to tell us about your visit, there's a survey card on the desk. People sometimes put it in the glass jar by the door, but that's for donations. The survey goes in the green box. We read the comments every Friday and pass maintenance issues directly to the ranger. Thanks, and let's get started.
+--
+2|Why is the observation tower closed?|There is a problem with its stairs.|Engineers found a stair defect and closed the tower.|Its signs have been removed.;There is a problem with its stairs.;It is reserved for a school visit.
+2|Where do visitors enter now?|Education centre|The glass doors at the education centre are in use. The old ticket office is staff-only.|Ticket office;Bus turnaround;Education centre
+3|Match the Blue Trail to the feature it is best known for.|Herons feeding|She recommends the Blue Trail for seeing herons feed.|Native orchids;An old mill;Herons feeding;An insect exhibit
+3|Match the Green Trail to the feature it is best known for.|Native orchids|The Green Trail follows the bank to the orchid meadow.|Native orchids;An old mill;Herons feeding;An insect exhibit
+3|Match the Yellow Trail to the feature it is best known for.|An old mill|The Yellow Trail climbs to the remains of the watermill.|Native orchids;An old mill;Herons feeding;An insect exhibit
+2|What does a blue flag indicate?|A slippery spot|Flags warn of slippery places after rain.|A nesting site;A slippery spot;A closed path
+1|Visitors who borrow binoculars leave a ____. ONE WORD.|deposit|The desk asks for money and returns it when the binoculars come back.
+1|The ranger meets the insect group beside the ____. ONE WORD.|pond|The group meets at the pond, not on the picnic lawn.
+2|Which trail is unavailable to dogs?|Blue Trail|The Blue Trail's boards are too narrow, so dogs cannot use it.|Green Trail;Yellow Trail;Blue Trail
+1|Put the completed survey in the ____ box. ONE WORD.|green|The green box accepts surveys. The jar takes donations.
+
+## Part 3 · Planning an urban sound study
+B: We've got twenty minutes before the tutorial. Can we settle our method before we meet Rachel? Our original plan was to measure three busy roads, but we aren't allowed to stand beside the junction on King Street.
+C: I'd still like to compare places where the sound changes throughout the day. We could use the market square and the courtyard behind the college. The square becomes busy at lunchtime, while the courtyard gets used just before lectures. Would two locations be enough if we had enough readings?
+B: Rachel said two was fine. She rejected our suggestion of a car park, though. Not because it was noisy, but because of fumes and the difficulty of finding a safe place to stand. The two places you've just suggested have public benches outside pedestrian routes.
+C: Good. What's the main question? Originally I was interested in an average, but that's probably not meaningful if one dog barking can send a figure sky high.
+B: That's why I think we should look at variation between times of day. It’s closer to how people actually experience a place. We should avoid making a claim about health. We can describe what we measured, but we can't diagnose anything.
+C: I can borrow two recorders from the department, although we'd have to keep the batteries charged. Do we need two?
+B: One is sufficient. In fact, using the same calibrated meter for both sites makes the comparison cleaner. We don't need to record people talking. I want the numerical readings. We can note sources of noise in a separate log if we're confident we know what we heard.
+C: Shall we both stand at the same point every time?
+B: Yes. Somebody suggested making a chalk mark, but the college won't allow anything on its paving. Let's photograph the position from two angles. We can match the back of the bench to the same paving joint when we come back. That's more reliable than trusting ourselves to remember by sight.
+C: You said batteries earlier. I'd like to check that the logging clock hasn't drifted. Last term my camera was ten minutes wrong and I only discovered it while writing up.
+B: Good point. We'll synchronise the meter to a phone before each visit. And let's carry a paper sheet with the planned times, so a flat phone doesn't mean we miss a slot. That sheet could also prompt us to note weather. Wind can make a big difference.
+C: What if we're there when it rains? The courtyard has a covered walkway.
+B: We shouldn't move a meter undercover, because the pavement and ceiling reflect sound differently. Let's postpone rain readings to our reserve day. Mild wind is fine with the cover on the microphone. When there are strong gusts, put a note on the record instead of quietly deleting a high number.
+C: Can you deal with the first inspection on Monday? I have a lab session then.
+B: I can do it first thing. I'd like you to draft the risk assessment before that, since the department won't let me collect equipment without one. I can check it on Sunday.
+C: Fine. Then we'll bring a preliminary plot to the tutorial next week. A table would be enough technically, but a plot will show whether our timings capture changes. If the timings turn out badly, we'll show that limitation honestly and plan a second round.
+--
+2|Why did the tutor exclude the car park?|It was hard to work there safely.|Fumes and lack of a safe standing point were the stated reasons.|It had an unreliable noise level.;It was hard to work there safely.;It was too far from the bus route.
+2|What will the project focus on?|How levels change by time of day|The students choose variation over an overall average or a health claim.|Average levels across the city;How levels change by time of day;The relationship between noise and health
+2|Why will they use one meter for both sites?|To make the readings more comparable|They want the same calibrated device for a fair comparison.|To make the readings more comparable;So neither student needs to charge batteries;To gather a usable recording of conversations
+1|They will ____ the meter's position. ONE WORD.|photograph|Two photographs will record the exact position. Chalk marks aren't allowed.
+1|Synchronise the meter's clock with a ____. ONE WORD.|phone|A phone provides the reference time before each visit.
+1|They will record observations about ____ on the paper sheet. ONE WORD.|weather|The sheet prompts them to record weather, particularly wind.
+2|What happens if it rains?|They move the visit to the reserve day.|Moving under cover would change the acoustics, so they postpone.|They move the visit to the reserve day.;They move the meter under cover.;They delete the noisiest measurements.
+2|How should strong gusts be treated?|Note them in the record.|They should document strong gusts, not remove suspicious readings silently.|Turn the meter off every time.;Note them in the record.;Delete the highest reading.
+2|Who will draft the risk assessment?|The student with the lab session|The student unavailable on Monday agrees to write it before the equipment is collected.|Both students together after Monday;The student with the lab session;The tutor
+1|Bring a preliminary ____ to the next tutorial. ONE WORD.|plot|They select a plot to see whether the timings show variation.
+
+## Part 4 · The science of seed storage
+A: Today we'll look at why a seed bank is more than a room full of jars. The first lesson is that a seed is alive even when it looks inactive. A bank doesn't try to make a plant grow; it tries to delay that process without killing the embryo. The first step for most species is drying. We remove moisture gently, often under controlled air conditions. If we freeze damp seed, ice may damage cells. Drying makes it safer to lower the temperature afterwards.
+A: You might expect the main problem to be finding a cupboard that is cold enough. In practice, information about the sample is equally important. A tray may contain two lots of the same species, but one came from a dry hillside and the other from a river valley. We record each population's location, the date, and details of the habitat. That record can help a restoration team choose material from conditions resembling the site it's trying to restore.
+A: How do we know if stored seeds are still alive? We run a germination test on a small sample, which is placed in suitable conditions. A high result doesn't prove that every seed in the lot can grow. It does give us an estimate we can compare with other results from the same lot. If the proportion falls, staff decide whether to produce fresh seed while they still have enough viable plants to do it.
+A: Not every seed responds well to the same treatment. Take a large tropical seed, which may die if you dry it below a certain level. Such species are often maintained in living collections. A specialist can sometimes store tissue from a plant at a very low temperature, but that method is still difficult for many species. Specialists aren't simply looking for a colder room. They're trying to preserve living tissue without injuring it as temperatures change.
+A: There's also a trade-off when we collect in the field. A collector could make a strong sample by harvesting everything available from one small population. But taking too much might damage reproduction in the original habitat. We collect from several plants, and leave most of their ripe seeds behind. Capturing variation matters more than having a pile of identical material from one convenient plant.
+A: Then there's security. A store might be flooded, or an electrical fault might stop a cooling system. The most effective safeguard is a duplicate sample in a different bank. Two rooms in the same building don't protect against the same flood, nor does a copy of the label preserve living material. Maintaining that second copy takes extra work because its identity and records have to stay connected with the original.
+A: Finally, storing a seed isn't the same as bringing back the plant's home. If there is no suitable soil or the plants' pollinators are missing, a restoration may still fail. A stored collection gives people options, while conservation in the wild protects the relationships that let those populations survive naturally. A good restoration programme needs both kinds of work. The bank can't take the place of habitat management, and it was never meant to.
+--
+1|Before most seeds are cooled, staff remove ____. ONE WORD.|moisture|Drying reduces moisture so that ice is less likely to damage cells.
+2|Why is a precise record of the sample's origin useful?|It helps restorers select material for similar conditions.|Locations and habitats guide selection for a restoration site.|It reveals exactly how many seeds are viable.;It helps restorers select material for similar conditions.;It shows when to freeze every seed.
+1|Viability is estimated using a ____ test. ONE WORD.|germination|Staff estimate the proportion able to sprout in a small test.
+2|What can staff do when viability declines?|Grow plants to obtain fresh seed.|They can produce new seeds while enough of the original collection remains viable.|Grow plants to obtain fresh seed.;Increase the humidity indefinitely.;Mix the sample with an unrecorded lot.
+1|Tropical species that cannot tolerate drying may be kept in ____ collections. ONE WORD.|living|Living collections are one approach to keeping these species.
+2|What is difficult about preserving tissue at low temperatures?|Keeping it alive through changes in temperature|The difficulty is avoiding tissue damage during temperature changes.|Keeping its label in the right place;Finding jars large enough for a whole tree;Keeping it alive through changes in temperature
+2|Why collect seed from several plants?|To represent natural variation|The speaker prioritises variation over repeatedly sampling a convenient plant.|To avoid monitoring the original population;To represent natural variation;To collect only seeds of the same size
+1|Back up the collection by placing a ____ sample in a separate bank. ONE WORD.|duplicate|A duplicate at a separate site protects against incidents that affect one building.
+1|Restoration may fail without suitable soil or the right ____. ONE WORD.|pollinators|The speaker identifies pollinators as an example of an ecological relationship required.
+2|What is the lecture's main conclusion?|Seed banks complement habitat conservation.|Stored seeds alone cannot replace natural habitats and their ecological relationships.|Every wild seed needs to be stored.;Seed banks complement habitat conservation.;Cold rooms are no longer important.
+ 
+# Paper 2
+## Part 1 · Booking a community kitchen
+A: Welcome to the Northbridge Centre. Are you looking to book space for a regular group or a single occasion?
+C: A single evening. We’re getting neighbours together to make food for a fundraiser. Our apartment kitchen can't hold more than four people. Is the centre kitchen available next month?
+A: At the moment there are quite a few slots. We can choose a room once we've got the booking details. Who will be responsible on the night?
+C: That’s me. My first name is Dana and my surname is Morley. M, O, R, L, E, Y. My neighbour Will is doing the shopping, but please put me as the main contact.
+A: Fine. We charge by the hour. The standard rate is twenty-eight pounds, but you qualify for a lower rate if you're running a fundraiser for a registered charity. The reduced rate is twenty pounds per hour.
+C: That's good news. We'd like a Monday, if possible. There are twelve people on the list, although two might drop out.
+A: Mondays are used by the youth club. Wednesday is the earliest free evening and Friday is also available. On Friday the centre closes early, which may not suit you if you need to finish after eight.
+C: Wednesday, in that case. When could we start?
+A: You can go in at half past five as long as the cleaner has finished. Put six as the time your volunteers should arrive. That gives you half an hour to check the equipment and arrange the tables.
+C: What exactly do we have to bring? We’ve got good knives and can borrow some pans from the café.
+A: You won't need either. We supply pans and there are knives for food preparation. You will need your own containers for taking the finished dishes away. Please don't leave anything in the centre's fridge overnight. Volunteers will be back there in the morning.
+C: Understood. Can we use a side door to unload? The bags of ingredients will be heavy.
+A: The small door works on a button that only opens from inside. Unload at the main entrance, and then move your car to the car park by the station. The two spaces outside the library are for people with mobility permits. It’s fine to stop briefly at the entrance, but don't leave a car there while you cook.
+C: Does the outside door stay open until we finish?
+A: No, it locks automatically after seven. I'll leave a key with reception. The receptionist will need to see identification before handing it over. A library card won't do, because it doesn't have a photograph.
+C: I'll bring my driving licence. How can my group pay you?
+A: We'll email an invoice once we've agreed the date. You can pay by bank transfer. Please use your surname as the reference, so we can match the payment. Cash is no longer accepted.
+--
+1|Enter the organiser's surname. ONE WORD.|Morley|Dana spells Morley and asks to be the main contact.
+1|The reduced rate is ____ pounds an hour. ONE WORD OR A NUMBER.|20/twenty|Twenty pounds is the charity rate. Twenty-eight is the standard rate.
+1|Which evening does the caller choose? ONE WORD.|Wednesday|Monday is occupied and Friday closes too early, so they agree on Wednesday.
+1|Volunteers should arrive at ____ o'clock. ONE WORD OR A NUMBER.|6/six|The organiser can enter at 5:30, but others arrive at six.
+1|The group should bring its own ____. ONE WORD.|containers|Pans and knives are provided. Containers are needed to take dishes away.
+2|Where should the organiser unload the ingredients?|At the main entrance|The side door opens only from the inside.|At the station;At the main entrance;Outside the library
+1|The recommended car park is by the ____. ONE WORD.|station|Drivers must move their car to the station car park after unloading.
+1|Collect the key from ____. ONE WORD.|reception|The key is left with the receptionist.
+1|The ID used to collect the key must show a ____. ONE WORD.|photograph|The library card does not have a photograph, so it won't do.
+1|What should the organiser enter as the payment reference? ONE WORD.|surname|A surname in the transfer reference lets staff match the payment.
+
+## Part 2 · Using the Harbour Repair Fair
+A: Welcome to the Harbour Repair Fair. If this is your first time here, the idea is simple. You bring a broken item and one of our volunteers helps you decide what to do with it. We don't promise to fix everything. Our aim is to give people enough confidence to diagnose a simple problem themselves. You're encouraged to sit with the volunteer and see what happens. We don't offer a drop-off repair service, even if you're only staying for a short while.
+A: First, stop at the registration desk. It used to be inside the main hall, but that's now crowded with workbenches. Today the reception team is in the entrance lobby. Give them your name and tell them what you brought. They will give you a card with a number. Keep the card until the end of your visit, even if your first repair attempt has already finished.
+A: We've arranged the desks by item. Table one looks after clothes and bags. Look for the shelf with jars of buttons. Someone who brings a torn jacket should go there even if the jacket has a metal zip and looks like a job for the tools table. We ask visitors to wash wearable items beforehand if they can.
+A: Table two takes small electrical items, such as lamps and toasters. Please don't bring a damaged plug into the children's corner to try it in a socket. Only the electrical volunteers are allowed to test equipment. The table with the blue sign is table three. That's for bicycles; volunteers there can adjust brakes or show you how to replace a tube. Bring your bike through the rear gate. The front entrance is too narrow for people to carry bicycles through it safely.
+A: While you're waiting, there is a demonstration at eleven in the small room beside the café. This morning's volunteer will show how to identify a broken zip. It isn't a sewing class; she won't show you how to replace the whole zip. Please leave by the side door after the demonstration so the next group can enter from the café.
+A: How much should you pay? Repairs and advice are free. Some volunteers have spare parts, and they'll tell you the cost before using any. If you decide to donate, there's a box beside the exit. Your donation helps cover venue hire. We keep it separate from the money for spare parts, and there's no suggested minimum.
+A: Sometimes an item simply isn't safe to repair, or we don't have the part here today. In that case we give you a written note explaining the problem. It’s there to help you describe the fault to a professional. The note isn't a guarantee, and it doesn't entitle you to a discount at a shop. If a repair isn't possible at all, ask us where to dispose of the item locally.
+--
+2|What is the main purpose of the fair?|To help visitors learn to identify common faults|Visitors are invited to observe and learn how to diagnose problems.|To offer temporary storage for broken items;To provide free replacement products;To help visitors learn to identify common faults
+2|Where is registration today?|In the entrance lobby|The main hall is now occupied by workbenches, so registration is in the lobby.|In the main hall;In the entrance lobby;Beside the café
+1|Keep your numbered ____ until you leave. ONE WORD.|card|Visitors keep the card even after a first repair attempt.
+3|Match Table One to the items it handles.|Clothes and bags|The first table has buttons and deals with clothing and bags.|Bicycles;Clothes and bags;Small electrical items;Wooden furniture
+3|Match Table Two to the items it handles.|Small electrical items|She gives lamps and toasters as examples of items handled there.|Bicycles;Clothes and bags;Small electrical items;Wooden furniture
+3|Match Table Three to the items it handles.|Bicycles|Table three has a blue sign and deals with bicycle brakes and tubes.|Bicycles;Clothes and bags;Small electrical items;Wooden furniture
+2|Which entrance should cyclists use?|The rear gate|The front door is too narrow to take bicycles through.|The café entrance;The front entrance;The rear gate
+2|What does the 11:00 demonstration teach?|How to identify a damaged zip|The speaker says the demonstration identifies a broken zip and stops short of replacing it.|How to identify a damaged zip;How to replace an entire zip;How to sew buttons onto a coat
+2|What do donations help pay for?|Venue hire|Donations for venue hire are separate from money for spare parts.|Spare parts;Venue hire;Replacement tools for local shops
+2|What is the written note for?|Describing the fault to a professional|Visitors can use it to explain what the volunteers identified.|Getting a shop discount;Proving the item is guaranteed;Describing the fault to a professional
+
+## Part 3 · Designing a campus food-waste survey
+B: The tutor liked our idea but asked us to define the project better. In the proposal I wrote that we'd find out why students waste food, but interviewing friends won’t give us enough evidence for that.
+C: We could focus on what gets left over rather than why. Plates show us what diners leave, but they don't show what happens in the kitchen, for example when too many meals are prepared.
+B: That's a distinction we can explain in the report. Let's measure only the waste on customers' plates. Kitchen waste would need permission to work behind the counter, and our deadline is too close for that. We'll say exactly what our survey covers.
+C: Do we need to empty every plate into one container? I was imagining a single figure each day.
+B: That total could go up just because more people ate lunch. We’ll need the number of meals served. We can divide each day's total by that count so it's possible to compare days. The catering manager says she can give us that number at the end of each lunchtime.
+C: Good. What goes onto the scales? We could ask students to sort everything themselves, but some of them would leave a whole tray at the wrong station.
+B: Have a volunteer do the sorting. We should exclude paper and packaging and, for this project, remove bones too. Those aren't things people could normally have eaten. Sauces and small scraps of bread should still be counted. We need to tell the volunteers about this distinction before they start.
+C: Will the café staff mind us working near the usual returns point?
+B: They'd rather we set up against the far wall. The door next to the counter is an emergency exit. We can put a clear sign by the normal returns point, then let one volunteer show diners where to take their trays.
+C: If we only study one lunchtime, most of our waste could be down to one dish that wasn't popular.
+B: Exactly. Let's measure over five weekdays, with the same opening and closing time each day. We can ask for the menus and describe any changes, but our sample is too small to say a particular food causes waste.
+C: Could we test the method this Friday? I can borrow a set of scales and make the sign. You’re much better than I am at drawing up an instruction sheet. Can you write that?
+B: Yes. Let's use the trial to check whether our two scales give the same result for a known weight. We'll run the first real session next Monday, provided the scales agree and the manager is happy with where we've put the table.
+C: How will we show the data to the manager at the end? A page full of numbers is hard to read.
+B: We'll produce a graph comparing the weight per meal on each day. We can put the raw figures in an appendix, and label any day when the collection was interrupted. If we lose part of one session, the manager should be able to see which day was affected.
+--
+2|Which waste will the survey measure?|Food left on customers' plates|The study scope excludes food wasted during preparation or overproduction.|All campus food waste;Food left on customers' plates;Meals the kitchen prepares but cannot sell
+2|Why will the students record the number of meals served?|To compare days with different numbers of diners|Food waste per meal controls for the number of people who ate.|To compare days with different numbers of diners;To limit the available sample to ten diners;To calculate the kitchen's profit
+2|Who will physically sort the waste?|A volunteer|The discussion rejects asking diners to sort their own trays.|The catering manager;Each diner;A volunteer
+1|Apart from paper and packaging, they will exclude ____. ONE WORD.|bones|Bones are removed because people would not normally eat them.
+2|Why must the survey team stay away from the door beside the counter?|It is an emergency exit.|Staff prefer the far wall because the other position is by the emergency exit.|It is an emergency exit.;It is the kitchen's only delivery door.;There is no electrical socket there.
+1|How many weekdays will the actual survey cover? ONE WORD OR A NUMBER.|5/five|They agree to measure over five weekdays with the same timetable.
+2|What limitation do they recognise when considering menus?|They cannot establish that a particular dish causes waste.|They can describe the menus but don't have enough data to infer causation.|They must leave the menus out of the report.;They cannot establish that a particular dish causes waste.;They can compare menus only if every dish costs the same.
+2|Which job does the student who offers to make the sign ask the other student to do?|Write the instructions|One student volunteers for the sign and asks the other for the instruction sheet.|Borrow the scales;Speak to the diners;Write the instructions
+1|For the scale check, use a known ____. ONE WORD.|weight|During the trial the scales must agree for a known weight.
+1|The raw figures will go in an ____. ONE WORD.|appendix|The report shows a graph in the main text and leaves raw numbers for an appendix.
+
+## Part 4 · How geologists read a lake core
+A: Imagine pushing a long tube down into the bottom of a quiet lake. When you lift it out, it can hold a column of mud, formed from material settling over many years. We refer to this column as a sediment core. Usually the material at the bottom is older and the material at the top is younger. That basic sequence lets us reconstruct change before people thought of measuring the lake regularly. But the age difference between two centimetres of mud isn't always the same. Some years leave more sediment than others.
+A: One kind of evidence we seek is pollen. Because many plants make grains with recognisable shapes, scientists can estimate which types of vegetation were present around the lake at different times. They also know pollen can travel a long way on the wind. A few grains from a distant tree do not prove that the tree grew beside the lake. We look for changes in the mixture of grains and compare several samples, instead of interpreting one unusual grain as a major event.
+A: Suppose the pollen record shows grass becoming more common and trees becoming scarcer. One possible explanation is that local people cleared woodland. Another is that conditions became too dry for some trees. If the same layers also contain charcoal, it may indicate that fire played a role. Even then, charcoal alone doesn't tell us whether a fire was started by people or lightning. Good records allow us to discuss several explanations instead of choosing one prematurely.
+A: What can interfere with the sequence? A large flood can wash a thick mass of sediment into a lake in a single day. That event adds thickness, not necessarily age. Sometimes it also brings material eroded from much older deposits upstream. We look carefully at such layers and mark them in our notes. Another difficulty is animals that burrow in the sediment. Their activity can mix layers that formed separately. For very fine changes, a core with little mixing is particularly valuable.
+A: Dating the material takes more than assuming a constant rate. One method tests certain plant fragments to learn how long ago those plants stopped taking up carbon. Pieces of leaves are often useful because they grew for a short time. Wood can be more difficult. It may have grown decades before it broke off and reached the lake. The age of a piece of wood is therefore not always the age of the layer holding it.
+A: Finally, we rarely trust a story that depends on one tube. We compare a second core from the same lake, and if we can, records from other nearby sites. When the evidence agrees, our conclusions are more secure. If it disagrees, the differences could be local, or the problem could be in the way a sample was collected. Disagreement gives us a question to investigate, and we should tell readers where the evidence leaves doubt.
+--
+1|Material from the bottom of a normal core is generally ____. ONE WORD.|older|Sediment gradually accumulates, so the oldest material tends to be at the bottom.
+2|What can the shapes of pollen grains help identify?|The types of vegetation|Recognisable pollen shapes reveal kinds of plants represented in the sample.|The speed of the wind;The depth of the water;The types of vegetation
+2|Why should a few grains from one tree be interpreted cautiously?|The pollen may have travelled from far away.|Wind can carry grains beyond the locality where the parent tree grew.|The pollen may have travelled from far away.;They always come from the youngest layer.;The shapes of all tree pollen grains are identical.
+1|A possible sign of fire in sediment is ____. ONE WORD.|charcoal|The lecturer says charcoal may show a role for fire without revealing its cause.
+2|What can a flood do to the record?|Deposit a thick layer very quickly|A flood may lay down a thick layer in one day, so thickness doesn't imply age.|Deposit a thick layer very quickly;Stop water receiving any sediment;Remove all the pollen carried by wind
+1|Animals may disturb the layers when they ____. ONE WORD.|burrow|Burrowing mixes deposits from different periods.
+1|Researchers may date pieces of ____ because they grew for a short time. ONE WORD.|leaves|The lecture contrasts short-lived leaves with wood that might predate the sediment.
+2|Why might the age of a piece of wood be misleading?|It could be older than the layer around it.|The wood may have formed decades before it entered the lake.|It could be older than the layer around it.;It cannot contain any carbon.;Wood grows only after sediment has accumulated.
+2|How can researchers make their conclusions more secure?|Compare them with evidence from other samples.|The speaker recommends a second core or records from nearby sites.|Exclude records that disagree.;Use a longer tube in the same spot every year.;Compare them with evidence from other samples.
+2|How should the researchers treat disagreement between records?|Report the uncertainty and investigate the difference.|Disagreement identifies a new question and should be disclosed.|Report the uncertainty and investigate the difference.;Average contradictory results without comment.;Treat the oldest record as automatically right.
+

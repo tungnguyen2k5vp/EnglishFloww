@@ -130,6 +130,7 @@ export type StudyEvent = {
   mistakes?: string[];
 };
 export type AppState = {
+  exerciseDrafts?: Record<string, string>;
   writing?: Record<string, { text: string; elapsed: number; submitted?: boolean; checked?: boolean }>;
   vocabulary?: { settings: VocabSettings; session?: VocabSession };
   version: 1;
@@ -139,8 +140,29 @@ export type AppState = {
     name: string;
     goal: number;
     level: Level;
-    theme: "light" | "dark";
+    theme: "light" | "dark" | "system";
+    certificate?: "General" | "TOEIC" | "IELTS";
+    nativeLanguage?: "vi" | "en";
+    interests?: string[];
+    reminder?: { enabled: boolean; time: string; end: string };
   };
+  reader?: { size: number; line: number; spacing: number; font: "sans" | "serif"; theme: "app" | "sepia" | "dark" };
+  annotations?: Record<string, { position: number; quote: string; note: string }[]>;
+  flashcards?: {
+    front: "word" | "meaning"; image: boolean; example: boolean; meaning: boolean;
+    frontImage?: boolean; frontExample?: boolean; frontMeaning?: boolean;
+    audioFront: boolean; audioBack: boolean; flipSeconds: number; nextSeconds: number;
+    stars: string[]; checkpoints: Record<string, { wordId: string; queue: string[]; flipped: boolean }>;
+  };
+  notifications?: { id: string; type: "review" | "plan"; title: string; body: string; at: number; readAt?: number; link: "review" | "plan" }[];
+  tutor?: {
+    persona: "Linh" | "An" | "Mai";
+    translate: boolean;
+    thread: string;
+    conversations: { id: string; title: string; scenario: string; at: number; messages: { role: "user" | "assistant"; content: string }[] }[];
+  };
+  webLinks?: { url: string; title: string; at: number; saved: boolean }[];
+  dictionary?: { language: "vi" | "en"; autoSpeak: boolean; accent: "en-US" | "en-GB" };
   saved: Record<string, SavedWord>;
   collections: Collection[];
   customWords: Word[];

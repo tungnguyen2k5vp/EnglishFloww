@@ -1,0 +1,19 @@
+.app-shell > .sidebar { overflow-y: auto; }
+.app-shell > .sidebar > * { flex-shrink: 0; }
+.desktop-reading-nav { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+.desktop-reading-nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 8px; margin-bottom: -1px; border-bottom: 2px solid transparent; color: var(--muted); }
+.desktop-reading-nav a:hover, .desktop-reading-nav a[aria-current="page"] { color: var(--green); border-color: var(--green); }
+.app-shell :is(.story-library, .ef-books) .phone-search { display: flex; align-items: center; gap: 10px; width: min(100%, 420px); padding: 0 12px; min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.app-shell :is(.story-library, .ef-books) .phone-search input { flex: 1; min-width: 0; padding-block: 9px; border: 0; background: transparent; color: var(--ink); }
+.app-shell .ef-books .catalog-banner { background: var(--green-soft); color: var(--ink); padding: 22px; border-radius: 12px; margin-bottom: 20px; }
+.app-shell .ef-books .catalog-banner svg { display: none; }
+.app-shell .ef-books .catalog-banner p { margin-top: 6px; color: var(--muted); }
+.app-shell :is(.ef-books, .word-flashcards) .phone-footnote { margin-block: 16px; color: var(--muted); line-height: 1.6; }
+.app-shell .phone-sheet { width: min(580px, calc(100% - 24px)); max-height: 85dvh; padding: 20px; border: 1px solid var(--line); border-radius: 14px; color: var(--ink); background: var(--surface); }
+.app-shell .phone-sheet::backdrop { background: #14241a80; }
+.app-shell .phone-sheet :is(.vocab-setting, .flashcards-option) { gap: 10px; }
+@media (max-width: 480px) {
+  .desktop-reading-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .app-shell .story-filters label { flex-basis: 42%; }
+}
+.app-shell .ef-book-paragraph { scroll-margin-top: 132px; }

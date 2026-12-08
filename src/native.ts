@@ -18,6 +18,9 @@ declare global {
       stopAudio(): void;
       assessPronunciation?(text: string, requestId: string): void;
       cancelAssessment?(): void;
+      configureReminder?(enabled:boolean,time:string,end:string):boolean;
+      reminderStatus?():string;
+      updateVocabularyWidget?(json:string):boolean;
     };
     englishFlowBack?: () => boolean;
   }

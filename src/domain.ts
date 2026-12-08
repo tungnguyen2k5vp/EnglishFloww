@@ -3,6 +3,7 @@ import type { AppState, Question, SavedWord, StudyEvent, Word, WordContext, Sens
 import { migrateVocabulary, validCard, validLog, validVocabulary } from "./vocabulary-migration.ts";
 import { dayKey, vocabularyStats } from "./vocabulary-library.ts";
 import { validTime } from "./vocabulary-scheduler.ts";
+import { validExerciseDrafts } from "./exercise-practice.ts";
 export { DAY, newSaved, schedule } from "./vocabulary-scheduler.ts";
 export { dayKey } from "./vocabulary-library.ts";
 export const STORAGE_KEY = "englishflow.v1";
@@ -146,9 +147,30 @@ export function validateState(value: unknown): AppState {
     (p.goal as number) < 5 ||
     (p.goal as number) > 120 ||
     !level(p.level) ||
-    !["light", "dark"].includes(p.theme as string)
+    !["light", "dark", "system"].includes(p.theme as string) ||
+    p.certificate !== undefined && !["General", "TOEIC", "IELTS"].includes(p.certificate as string) ||
+    p.nativeLanguage !== undefined && !["vi", "en"].includes(p.nativeLanguage as string) ||
+    p.interests !== undefined && (!Array.isArray(p.interests) || p.interests.length > 30 || !p.interests.every(x => str(x,100))) ||
+    p.reminder !== undefined && (!record(p.reminder) || typeof p.reminder.enabled !== "boolean" || !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(p.reminder.time)) || !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(p.reminder.end)) || String(p.reminder.time) >= String(p.reminder.end))
   )
     fail();
+  if (value.reader !== undefined) {
+    const r = value.reader;
+    if (!record(r) || !num(r.size) || (r.size as number) < 14 || (r.size as number) > 32 || !num(r.line) || (r.line as number) < 1.2 || (r.line as number) > 2.5 || !num(r.spacing) || (r.spacing as number) > 3 || !["sans","serif"].includes(r.font as string) || !["app","sepia","dark"].includes(r.theme as string)) fail();
+  }
+  if (value.annotations !== undefined && (!record(value.annotations) || Object.keys(value.annotations).length > 1000 || !Object.entries(value.annotations).every(([id, list]) => safeId(id) && Array.isArray(list) && list.length <= 100 && list.every(a => record(a) && num(a.position) && str(a.quote,1000) && str(a.note,2000))))) fail();
+  if (value.notifications !== undefined && (!Array.isArray(value.notifications) || value.notifications.length > 200 || new Set(value.notifications.map(n => record(n) ? n.id : undefined)).size !== value.notifications.length || !value.notifications.every(n => record(n) && safeId(n.id) && ["review","plan"].includes(n.type as string) && str(n.title,100) && str(n.body,500) && validTime(n.at) && (n.readAt === undefined || validTime(n.readAt)) && ["review","plan"].includes(n.link as string)))) fail();
+  if (value.tutor !== undefined) {
+    const t = value.tutor;
+    if (!record(t) || !["Linh","An","Mai"].includes(t.persona as string) || typeof t.translate !== "boolean" || !str(t.thread,100) || !Array.isArray(t.conversations) || t.conversations.length > 12 || !t.conversations.every(c => record(c) && safeId(c.id) && str(c.title,100) && str(c.scenario,1000) && validTime(c.at) && Array.isArray(c.messages) && c.messages.length <= 24 && c.messages.every(m => record(m) && ["user","assistant"].includes(m.role as string) && str(m.content,12000) && m.content.trim()))) fail();
+  }
+  if (value.webLinks !== undefined && (!Array.isArray(value.webLinks) || value.webLinks.length > 80 || !value.webLinks.every(link => record(link) && str(link.url,1500) && /^https:\/\//u.test(link.url) && str(link.title,150) && validTime(link.at) && typeof link.saved === "boolean"))) fail();
+  if (value.dictionary !== undefined && (!record(value.dictionary) || !["vi","en"].includes(value.dictionary.language as string) || typeof value.dictionary.autoSpeak !== "boolean" || !["en-US","en-GB"].includes(value.dictionary.accent as string))) fail();
+  if (value.flashcards !== undefined) {
+    const f = value.flashcards;
+    if (record(f) && !["frontImage", "frontExample", "frontMeaning"].every(k => f[k] === undefined || typeof f[k] === "boolean")) fail();
+    if (!record(f) || !["word","meaning"].includes(f.front as string) || !["image","example","meaning","audioFront","audioBack"].every(k => typeof f[k] === "boolean") || !["flipSeconds","nextSeconds"].every(k => num(f[k]) && (f[k] as number) <= 60) || !Array.isArray(f.stars) || f.stars.length > 10000 || !f.stars.every(safeId) || !record(f.checkpoints) || Object.keys(f.checkpoints).length > 200 || !Object.entries(f.checkpoints).every(([id,c]) => safeId(id) && record(c) && safeId(c.wordId) && typeof c.flipped === "boolean" && Array.isArray(c.queue) && c.queue.length <= 10000 && c.queue.every(safeId) && new Set(c.queue).size === c.queue.length)) fail();
+  }
   if (
     !Array.isArray(value.customWords) ||
     value.customWords.length > 10000 ||
@@ -189,6 +211,7 @@ export function validateState(value: unknown): AppState {
       Object.keys(w).every(k => ["meaning","ipa","pos","example","image","definition","exampleVi"].includes(k)) && str(w.meaning,1000) && w.meaning.trim() && str(w.ipa,150) && str(w.pos,50) && str(w.example,1000) &&
       (w.image === undefined || validateImage(w.image)) && (w.definition === undefined || str(w.definition,1000)) && (w.exampleVi === undefined || str(w.exampleVi,1000))))) fail();
   const collectionIds = new Set(value.collections.map((c) => c.id));
+  if (value.exerciseDrafts !== undefined && !validExerciseDrafts(value.exerciseDrafts)) fail();
   if (value.writing !== undefined && (!record(value.writing) || Object.keys(value.writing).length > 100 || !Object.entries(value.writing).every(([id, draft]) => safeId(id) && record(draft) && str(draft.text, 20000) && num(draft.elapsed) && (draft.elapsed as number) <= 604800 && (draft.submitted === undefined || typeof draft.submitted === "boolean") && (draft.checked === undefined || typeof draft.checked === "boolean")))) fail();
   if (value.vocabulary !== undefined && !validVocabulary(value.vocabulary, ids, collectionIds, legacy, validateWord)) fail();
   if (collectionIds.size !== value.collections.length || !record(value.saved))

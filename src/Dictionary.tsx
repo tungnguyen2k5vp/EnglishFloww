@@ -7,21 +7,20 @@ import {
   SearchBox,
   allWords,
 } from "./components";
-import { dictionaryService } from "./dictionary-service";
+import { DICTIONARY_HEADWORDS } from "./dictionary-service";
+import { useDictionarySearch } from "./useDictionarySearch";
 import { useStore } from "./store";
 import type { Word } from "./model";
 
 export function Dictionary() {
   const { state, update } = useStore();
   const [query, setQuery] = useState("");
-  const [selected, setSelected] = useState<string | null>(null);
+  const [selected, setSelected] = useState<Word | null>(null);
   const dictionary = allWords(state);
-  const results = query.trim()
-    ? dictionaryService.search(dictionary, query)
-    : dictionary.slice(0, 12);
-  const word = dictionary.find((w) => w.id === selected);
+  const {results,loading,error,retry} = useDictionarySearch(dictionary,query);
+  const word = selected && (dictionary.find(w=>w.id===selected.id) ?? selected);
   function open(w: Word) {
-    setSelected(w.id);
+    setSelected(w);
     update((s) => ({
       ...s,
       searches: [w.term, ...s.searches.filter((x) => x !== w.term)].slice(0, 8),
@@ -31,7 +30,6 @@ export function Dictionary() {
     <>
       <div className="page-heading">
         <div>
-          <span className="eyebrow">THE RIGHT WORD OPENS A DOOR</span>
           <h1>
             Hiểu từng từ mới<span className="heading-dot">.</span>
           </h1>
@@ -49,7 +47,7 @@ export function Dictionary() {
           label="Tìm từ điển"
         />
         <span className="small muted">
-          {dictionary.length} mục từ trong từ điển cục bộ · Có hỗ trợ cụm từ
+          {DICTIONARY_HEADWORDS.toLocaleString("vi-VN")} mục từ Anh–Việt ngoại tuyến · Có hỗ trợ cụm từ
         </span>
       </div>
       {state.searches.length > 0 && (
@@ -62,8 +60,6 @@ export function Dictionary() {
               key={s}
               onClick={() => {
                 setQuery(s);
-                const found = dictionaryService.lookup(dictionary, s);
-                if (found) open(found);
               }}
             >
               {s}
@@ -85,11 +81,13 @@ export function Dictionary() {
             </h2>
             <span className="small muted">{results.length} từ</span>
           </div>
+          {loading && <p role="status">Đang tra từ…</p>}
+          {error && <p role="alert">{error}<button className="text-button" onClick={retry}>Thử lại</button></p>}
           <div className="dictionary-results">
             {results.map((w) => (
               <button
                 key={w.id}
-                className={`dictionary-result ${selected === w.id ? "active" : ""}`}
+                className={`dictionary-result ${selected?.id === w.id ? "active" : ""}`}
                 onClick={() => open(w)}
               >
                 <div>
@@ -106,10 +104,9 @@ export function Dictionary() {
               </button>
             ))}
           </div>
-          {!results.length && (
-            <Empty title="Chưa có từ này trong bộ mẫu">
-              Từ điển cục bộ không bao phủ mọi từ tiếng Anh. Thử “habit”,
-              “journey” hoặc nhập từ vựng riêng trong trang Từ vựng.
+          {!loading && !error && !results.length && (
+            <Empty title="Chưa tìm thấy từ">
+              Kiểm tra chính tả hoặc thêm từ và nghĩa vào bộ từ cá nhân.
             </Empty>
           )}
         </section>

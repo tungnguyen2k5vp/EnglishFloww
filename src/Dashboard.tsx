@@ -23,6 +23,12 @@ export type Page =
   | "listening"
   | "practice"
   | "progress"
+  | "books"
+  | "ielts"
+  | "flashcards"
+  | "bilingual"
+  | "mixed"
+  | "news"
   | "settings";
 export type Navigate = (page: Page, id?: string) => void;
 

@@ -14,7 +14,7 @@ const files = [
   "/icon.svg",
   "/manifest.webmanifest",
   ...assets,
-  ...(await Promise.all(["content", "fonts", "art"].map(bundled))).flat(),
+  ...(await Promise.all(["content", "fonts", "art", "books/library"].map(bundled))).flat(),
   ...JSON.parse(await readFile("dist/content/starter-files.json","utf8")).files,
 ];
 const hash = createHash("sha256");

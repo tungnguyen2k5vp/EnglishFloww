@@ -22,6 +22,8 @@
 .media-catalog .content-photo{width:108px;min-width:108px;height:90px}.media-catalog .content-photo img{height:100%;object-fit:cover}
 .media-audio-cover .content-photo{width:100%;max-height:220px}.media-audio-cover .content-photo img{max-height:220px;object-fit:cover}
 .article-cover>.content-photo,.recommendations>button>.content-photo{height:100%}.article-cover>.content-photo img,.recommendations>button>.content-photo img{height:100%;object-fit:cover;max-height:none}
+.recommendations > button > .content-photo figcaption { display:none; }
+.recommendations > button > .content-photo .photo-pending { font-size:0; min-height:100%; aspect-ratio:1; background:var(--green-soft); }
 .grammar-error{margin:20px 0;padding:16px;background:var(--surface,#f2f5f8);border-radius:12px;line-height:1.6}
 .media-packs progress{width:100%}.media-packs input[type=file]{max-width:100%}
 .phone-reader h1{text-wrap:balance}.reader-subtitle{text-wrap:pretty}.phone-reader .article-meta b{font-size:11px;color:#255f92}
@@ -74,3 +76,6 @@
 @media(max-width:480px){.catalog-pack-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.catalog-pack-grid .pack-card > strong{font-size:15px;padding:10px}.catalog-pack-cover{flex-wrap:wrap;gap:8px;padding:14px 10px}.catalog-pack-cover > span{font-size:15px;min-width:70px}.catalog-pack-grid .content-photo{height:110px}}
 .phone-app:is([data-page="catalog"],[data-page="practice"],[data-page="settings"]) .floating-dictionary { display: none; }
 .phone-transcript section { scroll-margin-top: 90px; scroll-margin-bottom: 235px; }
+.dictionary-preferences { flex-wrap:wrap; padding-right:34px; margin-bottom:12px; }
+.dictionary-preferences .chip[aria-pressed="true"] { background:var(--green-soft); color:var(--green-dark); }
+.dictionary-voice-settings { padding:12px; margin-bottom:12px; border:1px solid var(--line); border-radius:12px; }

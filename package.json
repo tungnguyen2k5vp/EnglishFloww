@@ -1,15 +1,17 @@
 {
   "name": "englishflow",
-  "version": "1.9.0-beta.4",
+  "version": "1.9.0-beta.5",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5178 --strictPort",
+    "dev:services": "node --env-file-if-exists=.env server/local-services.mjs",
     "build": "tsc --noEmit && vite build && node scripts/build-sw.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4178",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types tests/domain.test.ts && node --experimental-strip-types tests/word-chain.test.ts && node --experimental-strip-types tests/vocabulary-study.test.ts && node --experimental-strip-types tests/dictionary.test.ts && node --experimental-strip-types tests/learning.test.ts && node --experimental-strip-types tests/assessment.test.ts",
     "test:e2e": "node scripts/e2e.mjs",
+    "test:upgrade": "node --experimental-strip-types tests/reference-upgrade.test.ts && node --experimental-strip-types tests/library-expansion.test.ts && node --experimental-strip-types tests/epub.test.ts && node --experimental-strip-types tests/ielts-exam.test.ts && node --experimental-strip-types tests/video-practice.test.ts && node --experimental-strip-types tests/exercise-practice.test.ts && node tests/game-rooms.test.mjs && node tests/local-services.test.mjs",
     "test:reliability": "node scripts/reliability.mjs",
     "test:mobile": "node --experimental-strip-types scripts/mobile-e2e.mjs",
     "test:android": "node scripts/android-smoke.mjs",

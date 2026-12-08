@@ -7,10 +7,13 @@ import {
   Trash2,
   Upload,
 } from "lucide-react";
-import { initialState, validateState } from "./domain";
-import { download, readStudyDraft, useStore } from "./store";
-import type { AppState } from "./model";
+import { initialState } from "./domain";
+import { download, readStudyDraft, useStore, writeStudyDraft } from "./store";
 import { MediaPacks } from "./MediaPacks";
+import { LearningPreferences } from "./LearningPreferences";
+import { parseLearningBackup, restoreLearningBackup, serializeLearningBackup } from "./learning-backup";
+import { exportBookLibrary, restoreBookLibrary } from "./epub";
+import { device, downloadBinary } from "./native";
 
 export function Settings() {
   const { state, update, notice } = useStore();
@@ -20,18 +23,37 @@ export function Settings() {
   const [theme, setTheme] = useState(state.profile.theme);
   const [deleting, setDeleting] = useState(false);
   const [deleteText, setDeleteText] = useState("");
-  const [pending, setPending] = useState<AppState | null>(null);
+  const [pending, setPending] = useState<ReturnType<typeof parseLearningBackup> | null>(null);
+  const [showBookBackup, setShowBookBackup] = useState(false);
+  const [preferenceKey, refreshPreferences] = useState(0);
   function restore(file?: File) {
     if (!file) return;
-    if (file.size > 10_000_000) {
-      notice("Bản sao lưu tối đa 10 MB.");
+    setPending(null);
+    if (file.size > 32_000_000) {
+      notice("Bản sao lưu học tập tối đa 32 MB.");
       return;
     }
     file
       .text()
-      .then((text) => setPending(validateState(JSON.parse(text))))
-      .catch((e) => notice(e.message));
+      .then((text) => setPending(parseLearningBackup(text)))
+      .catch((e) => notice(`Bản sao lưu không hợp lệ. ${e.message}`));
   }
+  const exportBackup = async () => {
+    try {
+      const session = state.vocabulary?.session;
+      const text = serializeLearningBackup(session ? { ...state, vocabulary: { ...state.vocabulary!, session: { ...session, answer: readStudyDraft(session) } } } : state);
+      if (text.length <= 8_000_000) download("englishflow-backup.json", text);
+      else await downloadBinary("englishflow-backup.json", new Blob([text], { type: "application/json" }));
+    } catch (error) { notice(String(error)); }
+  };
+  const restoreBooks = async (file?:File) => {
+    if (!file) return;
+    try {
+      if (file.size > 100_000_000) throw Error("Bản sao sách vượt giới hạn 100 MB.");
+      await restoreBookLibrary(JSON.parse(await file.text()));
+      notice("Đã nhập sách, dấu trang và vị trí đọc từ bản sao.");
+    } catch (error) { notice(String(error)); }
+  };
   return (
     <>
       <div className="page-heading">
@@ -45,6 +67,7 @@ export function Settings() {
       </div>
       <div className="settings-grid">
         <MediaPacks/>
+        <LearningPreferences key={preferenceKey}/>
         <form
           className="panel"
           onSubmit={(e) => {
@@ -61,7 +84,7 @@ export function Settings() {
             if (
               update((s) => ({
                 ...s,
-                profile: { name: name.trim(), goal, level, theme },
+                profile: { ...s.profile, name: name.trim(), goal, level, theme },
               }))
             )
               notice("Đã lưu sở thích học tập.");
@@ -112,6 +135,7 @@ export function Settings() {
             >
               <option value="light">Sáng · Garden</option>
               <option value="dark">Tối · Forest</option>
+              <option value="system">Theo hệ thống</option>
             </select>
           </label>
           <label className="field">
@@ -136,12 +160,7 @@ export function Settings() {
             <div className="stacked-actions">
               <button
                 className="button secondary"
-                onClick={() =>
-                  download(
-                    "englishflow-backup.json",
-                    JSON.stringify(state.vocabulary?.session ? { ...state,vocabulary:{...state.vocabulary,session:{...state.vocabulary.session,answer:readStudyDraft(state.vocabulary.session)}} } : state),
-                  )
-                }
+                onClick={() => void exportBackup()}
               >
                 <Download size={17} /> Xuất toàn bộ dữ liệu
               </button>
@@ -161,22 +180,24 @@ export function Settings() {
               <div className="feedback">
                 <h3>Khôi phục bản sao lưu?</h3>
                 <p>
-                  {Object.keys(pending.saved).length} từ đã lưu ·{" "}
-                  {pending.events.length} sự kiện. Thao tác này sẽ thay thế dữ
+                  {Object.keys(pending.state.saved).length} từ đã lưu ·{" "}
+                  {pending.state.events.length} sự kiện. Thao tác này sẽ thay thế dữ
                   liệu hiện tại. Xuất dữ liệu hiện tại trước nếu cần giữ lại.
                 </p>
                 <div className="row">
                   <button
                     className="button"
                     onClick={() => {
-                      if (update(() => pending)) {
-                        setName(pending.profile.name);
-                        setGoal(pending.profile.goal);
-                        setLevel(pending.profile.level);
-                        setTheme(pending.profile.theme);
-                        setPending(null);
+                      try {
+                        if (!restoreLearningBackup(pending, saved => update(() => saved))) return;
+                        const profile = pending.state.profile;
+                        if (JSON.stringify(profile.reminder) !== JSON.stringify(state.profile.reminder)) device()?.configureReminder?.(false, "19:00", "22:00");
+                        setName(profile.name); setGoal(profile.goal); setLevel(profile.level); setTheme(profile.theme);
+                        refreshPreferences(n => n + 1); setPending(null);
+                        const session=pending.state.vocabulary?.session;
+                        if (session) try { writeStudyDraft(session,session.answer); } catch { /* The restored session still holds its last answer. */ }
                         notice("Đã khôi phục dữ liệu và hồ sơ học tập.");
-                      }
+                      } catch (error) { notice(`Không khôi phục được bản sao. ${String(error)}`); }
                     }}
                   >
                     Thay thế bằng bản sao lưu
@@ -190,6 +211,9 @@ export function Settings() {
                 </div>
               </div>
             )}
+            <p className="small muted">Sách EPUB và vị trí đọc có bản sao riêng. Tệp media và bản ghi âm được quản lý trong từng thư viện.</p>
+            <button className="text-button" aria-expanded={showBookBackup} onClick={()=>setShowBookBackup(!showBookBackup)}>Sao lưu thư viện sách</button>
+            {showBookBackup&&<div className="stacked-actions"><button className="button secondary" onClick={async()=>{try{const text=JSON.stringify(await exportBookLibrary());if(text.length>64*1024*1024)throw Error("Thư viện vượt giới hạn bản sao 64 MiB.");await downloadBinary("englishflow-books.json",new Blob([text],{type:"application/json"}));}catch(error){notice(String(error));}}}><Download size={17}/>Xuất sách và vị trí đọc</button><label className="button secondary file-button"><Upload size={17}/>Nhập bản sao sách<input type="file" accept=".json,application/json" onChange={e=>{void restoreBooks(e.target.files?.[0]);e.target.value="";}}/></label></div>}
           </section>
           <section className="panel ai-settings">
             <h3>Gia sư AI chưa được cấu hình</h3>
@@ -221,6 +245,8 @@ export function Settings() {
                     disabled={deleteText !== "XÓA"}
                     onClick={() => {
                       if (update(initialState)) {
+                        device()?.configureReminder?.(false, "19:00", "22:00");
+                        refreshPreferences(n=>n+1);
                         setName("Bạn");
                         setGoal(15);
                         setLevel("B1");

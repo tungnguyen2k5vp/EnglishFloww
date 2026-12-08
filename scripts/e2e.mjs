@@ -139,12 +139,21 @@ try {
   await page.locator(".answer").first().click();
   await page.getByRole("button", { name: "Kiểm tra", exact: true }).click();
   await expect(page.locator(".feedback")).toContainText("Chưa đúng");
-  await page.getByRole("button", { name: "Xem kết quả" }).click();
-  await expect(page.locator(".quiz-summary")).toContainText("1 / 2 câu đúng");
+  const quiz = page.locator(".quiz-panel");
+  const questionCount = Number(await quiz.locator("progress").getAttribute("max"));
+  let correctAnswers = 1;
+  for (let question = 2; question < questionCount; question++) {
+    await quiz.getByRole("button", { name: "Câu tiếp theo" }).click();
+    await quiz.locator(".answer").first().click();
+    await quiz.getByRole("button", { name: "Kiểm tra", exact: true }).click();
+    if (await quiz.locator(".feedback.good").count()) correctAnswers++;
+  }
+  await quiz.getByRole("button", { name: "Xem kết quả" }).click();
+  await expect(page.locator(".quiz-summary")).toContainText(correctAnswers + " / " + questionCount + " câu đúng");
   check("Quiz score, immediate explanations and mistake review");
   await go("practice");
   await page.getByRole("button", { name: /Present simple/ }).click();
-  await page.locator(".answer").filter({ hasText: "studies" }).click();
+  await page.locator(".answer").filter({ hasText: "eats" }).click();
   await page.getByRole("button", { name: "Kiểm tra", exact: true }).click();
   await expect(page.locator(".feedback")).toContainText("Chính xác");
   check("Grammar lesson and answer explanation");
@@ -153,6 +162,7 @@ try {
     await page
       .getByRole("button", { name: "Luyện từ vựng", exact: true })
       .click();
+    await page.getByRole("combobox", { name: "Nguồn từ luyện tập" }).selectOption("saved");
     await page.getByRole("button", { name: mode, exact: true }).click();
     await page.getByRole("button", { name: "Bắt đầu", exact: true }).click();
     await page.getByRole("textbox", { name: "Đáp án của bạn" }).fill("habit");
@@ -214,7 +224,7 @@ try {
   await page
     .getByRole("textbox", { name: "Tìm từ điển" })
     .fill("no-such-word-xyz");
-  await expect(page.getByText("Chưa có từ này trong bộ mẫu")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Chưa tìm thấy từ" })).toBeVisible();
   await page.getByRole("button", { name: "Xóa tìm kiếm", exact: true }).click();
   await expect(page.locator(".dictionary-result")).toHaveCount(12);
   check("Search empty and clear states");
@@ -237,7 +247,7 @@ try {
     localStorage.getItem("englishflow.v1"),
   );
   await page
-    .locator("input[type=file]")
+    .getByRole("button", { name: "Khôi phục từ bản sao lưu" })
     .setInputFiles({
       name: "broken.json",
       mimeType: "application/json",

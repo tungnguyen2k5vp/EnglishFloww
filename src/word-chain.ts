@@ -12,3 +12,38 @@ export function chainTurn(history: string[], input: string, bank = chainWords, w
   if (!withBot) return { history: next, won: !reply };
   return reply ? { history: [...next, reply] } : { history: next, won: true };
 }
+
+export const chainVariants = [
+  {id:'basic',name:'Cơ bản',target:40,seconds:30,maxLength:30,noEndingS:false},
+  {id:'slow',name:'Bắt đầu chậm rãi',target:40,seconds:45,maxLength:6,noEndingS:false},
+  {id:'no-plurals',name:'Nói không với số nhiều',target:50,seconds:30,maxLength:30,noEndingS:true},
+  {id:'sprint',name:'Chạy nước rút',target:50,seconds:10,maxLength:30,noEndingS:false},
+  {id:'highscore',name:'Cao điểm',target:50,seconds:20,maxLength:30,noEndingS:false},
+] as const;
+export type ChainVariantId=typeof chainVariants[number]['id'];
+export type ChainDifficulty='easy'|'medium'|'hard';
+export type ChainGame={ruleId:ChainVariantId;history:string[];scores:[number,number];turn:0|1;deadline:number;status:'active'|'finished';winner:0|1|null;reason?:'target'|'timeout'|'blocked'|'quit'};
+export const chainRule=(id:string)=>chainVariants.find(r=>r.id===id)??chainVariants[0];
+export function chainCandidates(game:ChainGame,bank:readonly string[]=chainWords){const rule=chainRule(game.ruleId);return bank.filter(w=>w[0]===game.history.at(-1)?.at(-1)&&!game.history.includes(w)&&w.length<=rule.maxLength&&(!rule.noEndingS||!w.endsWith('s')));}
+export function newChainGame(ruleId:ChainVariantId='basic',now=Date.now()):ChainGame{return {ruleId,history:['apple'],scores:[0,0],turn:0,deadline:now+chainRule(ruleId).seconds*1000,status:'active',winner:null};}
+export function expireChainGame(game:ChainGame,now=Date.now()):ChainGame{return game.status==='active'&&now>=game.deadline?{...game,status:'finished',winner:game.turn===0?1:0,reason:'timeout'}:game;}
+export function playChainMove(game:ChainGame,input:string,now=Date.now(),bank:readonly string[]=chainWords):{game:ChainGame;error?:string}{
+  const current=expireChainGame(game,now);if(current.status!=='active')return {game:current,error:'Ván đã kết thúc.'};
+  const word=input.trim().toLowerCase(),rule=chainRule(current.ruleId);
+  if(!/^[a-z]{2,30}$/.test(word)||!bank.includes(word))return {game:current,error:'Từ chưa có trong bộ từ ngoại tuyến.'};
+  if(current.history.includes(word))return {game:current,error:'Từ này đã được dùng.'};
+  if(word.length>rule.maxLength)return {game:current,error:`Chế độ này chỉ nhận từ tối đa ${rule.maxLength} chữ cái.`};
+  if(rule.noEndingS&&word.endsWith('s'))return {game:current,error:'Chế độ này không nhận từ kết thúc bằng S.'};
+  if(word[0]!==current.history.at(-1)!.at(-1))return {game:current,error:`Từ phải bắt đầu bằng ${current.history.at(-1)!.at(-1)!.toUpperCase()}.`};
+  // ponytail: EnglishFlow awards one point per letter; change this rule only with a versioned room protocol.
+  const scores:[number,number]=[...current.scores];scores[current.turn]+=word.length;
+  const next:ChainGame={...current,history:[...current.history,word],scores,turn:current.turn===0?1:0,deadline:now+rule.seconds*1000};
+  if(scores[current.turn]>=rule.target)return {game:{...next,status:'finished',winner:current.turn,reason:'target'}};
+  if(!chainCandidates(next,bank).length)return {game:{...next,status:'finished',winner:current.turn,reason:'blocked'}};
+  return {game:next};
+}
+export function chooseChainBot(game:ChainGame,difficulty:ChainDifficulty,bank:readonly string[]=chainWords){
+  const candidates=chainCandidates(game,bank).map(word=>({word,replies:chainCandidates({...game,history:[...game.history,word]},bank).length}));
+  candidates.sort((a,b)=>a.replies-b.replies||a.word.localeCompare(b.word));
+  return difficulty==='hard'?candidates[0]?.word:difficulty==='easy'?candidates.at(-1)?.word:candidates[Math.floor(candidates.length/2)]?.word;
+}

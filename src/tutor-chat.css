@@ -1,0 +1,16 @@
+.tutor-chat { max-width: 720px; margin-inline:auto; }
+.tutor-chat-tools { display:flex; justify-content:space-between; align-items:center; }
+.tutor-greeting { text-align:center; padding:18px 0 10px; }
+.tutor-avatar { box-sizing:content-box; padding:18px; border-radius:50%; color:var(--green); background:var(--green-soft); }
+.tutor-greeting h2 { margin:14px 0 6px; }
+.tutor-greeting p { color:var(--muted); }
+.tutor-links { margin:14px 0 24px; }
+.tutor-links button { display:grid; align-items:center; grid-template-columns:24px 1fr 18px; gap:12px; color:var(--ink); background:var(--surface); text-align:start; border:0; border-bottom:1px solid var(--line); padding:12px 8px; width:100%; min-height:48px; }
+.tutor-links svg { color:var(--green); }
+.tutor-messages { display:grid; gap:10px; margin:12px 0; }
+.tutor-messages article { padding:12px 14px; max-width:94%; border-radius:14px; background:var(--cream); }
+.tutor-messages article.user { justify-self:end; background:var(--green-soft); }
+.tutor-messages p { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.55; }
+.tutor-compose { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:8px; }
+.tutor-compose .field { margin:0; }
+.tutor-compose textarea { resize:vertical; min-height:50px; }

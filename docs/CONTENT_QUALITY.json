@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "photoPolicy": "Per user instruction on 5 December, photos are optional for new vocabulary; existing reviewed photos retained and users can add their own.",
+  "date": "2026-12-07",
+  "photoPolicy": "Photos are optional for new vocabulary. Existing reviewed photos and the personal photo picker remain available.",
   "targets": {
     "packs": 60,
     "memberships": 3000,
@@ -10,16 +10,19 @@
     "humanRecordings": 20,
     "videos": 20,
     "grammar": 80,
-    "distinctQuestions": 1500
+    "distinctQuestions": 1500,
+    "bilingualStories": 20,
+    "mixedStories": 20,
+    "books": 10
   },
   "actual": {
     "packs": 60,
-    "memberships": 1860,
-    "uniqueSenses": 1589,
+    "memberships": 3297,
+    "uniqueSenses": 2913,
     "photographedSenses": 498,
     "fullyPhotographedPacks": 9,
-    "qualifiedPacksOfAtLeastFifty": 30,
-    "qualifiedMemberships": 1500,
+    "qualifiedPacksOfAtLeastFifty": 60,
+    "qualifiedMemberships": 3297,
     "uniqueCuratedSenses": 1386,
     "examPacks": {
       "TOEIC": {
@@ -46,12 +49,25 @@
     "grammarWithTenQuestions": 80,
     "distinctLessonQuestions": 1429,
     "contextualVocabularyQuestions": 1386,
-    "distinctQuestions": 2815
+    "distinctQuestions": 2815,
+    "packHeadwordPos": 2503,
+    "expansionSenses": 1342,
+    "bilingualStories": 20,
+    "mixedStories": 20,
+    "archiveNews": 8,
+    "books": 10,
+    "ieltsSets": 27,
+    "ieltsMiniReading": 10,
+    "ieltsMiniListening": 10,
+    "ieltsFullReading": 2,
+    "ieltsFullListening": 2,
+    "ieltsQuestionMemberships": 287
   },
   "notes": [
-    "Old packs are counted separately from the new photographed batches; most legacy senses still lack photographs.",
-    "A1–B2 are EnglishFlow editorial estimates, not CEFR certification.",
-    "Synthetic audio uses measured PCM boundaries. Human recordings have verified provenance and editorial transcript comparison; paragraph timestamps remain ASR estimates, not a manual listening audit.",
-    "Identical reading/listening question stems with the same answer count once."
+    "Vocabulary expansion and new story texts have automated checks and machine editorial review. Their individual entries have not been reviewed by a human editor.",
+    "A1–B2 are EnglishFlow level estimates.",
+    "Synthetic audio uses measured PCM boundaries. Human recordings have verified provenance and editorial transcript comparison. Some paragraph timestamps are ASR estimates.",
+    "Identical reading/listening question stems with the same answer count once. IELTS question memberships are reported separately from that metric.",
+    "Full IELTS Listening recordings are synthetic original practice audio. The four-skill mock uses four separate timed attempts and reports raw scores or self-assessment."
   ]
 }

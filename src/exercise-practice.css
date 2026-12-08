@@ -1,0 +1,26 @@
+﻿.exercise-title { margin-block: 17px 13px; }
+.exercise-title .exercise-heading { margin-block: 0 4px; overflow-wrap: anywhere; }
+.exercise-title > p, .exercise-instructions, .exercise-items label small { color: var(--muted); }
+.exercise-title > p { margin: 0; font-size: .875rem; }
+.exercise-instructions { margin: 16px 0; line-height: 1.5; }
+.exercise-dock { border: 0; padding: 0; margin: 0; min-width: 0; }
+.exercise-gap input { outline-offset: 2px; }
+.gap-article.exercise-phrases input { width: min(180px, 55vw); }
+.exercise-items { display: grid; gap: 16px; margin-block: 12px 20px; }
+.exercise-items > section, .exercise-shadow { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--surface); min-width: 0; }
+.exercise-items > section > p, .exercise-shadow > p { margin: 8px 0; line-height: 1.6; }
+.exercise-items textarea { box-sizing: border-box; width: 100%; padding: 10px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; resize: vertical; font: inherit; }
+.exercise-items textarea:disabled, .exercise-questions fieldset:disabled { opacity: 1; }
+.exercise-items textarea.gap-correct { border-color: #169954; }
+.exercise-items textarea.gap-incorrect { border-color: #e3454c; }
+.exercise-key { color: var(--ink); font-weight: 650; background: var(--canvas, var(--line)); overflow-wrap: anywhere; padding-inline: 4px; border-radius: 3px; }
+.exercise-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-block: 12px; }
+.exercise-result { border-top: 1px solid var(--line); padding-block: 12px; }
+.exercise-result > h3 { margin: 0 0 8px; }
+.exercise-questions h3 { margin-bottom: 0; }
+.exercise-questions fieldset { margin: 0; min-width: 0; border: 1px solid var(--line); border-radius: 12px; padding: 7px 12px; }
+.exercise-questions legend { padding-inline: 3px; font-weight: 650; }
+.exercise-questions label { display: flex; gap: 8px; align-items: center; min-height: 42px; }
+.exercise-questions input { width: auto; flex-shrink: 0; }
+.exercise-shadow .assessment-panel { margin-top: 10px; }
+

@@ -1,0 +1,2933 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "ef-story-01",
+      "contentType": "bilingual",
+      "title": "The spare umbrella",
+      "titleVi": "Chiếc ô dự phòng",
+      "topic": "Đời sống",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Đời sống",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Lan saw a boy waiting outside the library. Rain was falling, and he had no umbrella.",
+          "vi": "Lan nhìn thấy một cậu bé đợi ngoài thư viện. Trời đang mưa và cậu không có ô."
+        },
+        {
+          "en": "She offered him her spare umbrella. He wrote his name on a library card and promised to return it on Friday.",
+          "vi": "Cô cho cậu mượn chiếc ô dự phòng. Cậu viết tên lên thẻ thư viện và hứa trả vào thứ Sáu."
+        },
+        {
+          "en": "On Friday, the umbrella came back with a small drawing of a sunny street. Lan pinned the drawing above her desk. A wet afternoon had given her a new friend.",
+          "vi": "Thứ Sáu, chiếc ô được trả lại cùng bức vẽ nhỏ về con phố đầy nắng. Lan ghim bức vẽ phía trên bàn. Một buổi chiều mưa đã mang đến cho cô một người bạn mới."
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-study-library",
+        "ef2-school-desk",
+        "lib-word-city-street",
+        "ef2-health-back",
+        "ef2-ielts-ielts-desk-noun",
+        "ef2-ielts-ielts-friend-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-01-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Thứ Sáu, chiếc ô được trả lại cùng bức vẽ nhỏ về con phố đầy nắng. Lan ghim bức vẽ phía trên bàn. Một buổi chiều mưa đã mang đến cho cô một người bạn mới.",
+            "Lan nhìn thấy một cậu bé đợi ngoài thư viện. Trời đang mưa và cậu không có ô.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Thứ Sáu, chiếc ô được trả lại cùng bức vẽ nhỏ về con phố đầy nắng. Lan ghim bức vẽ phía trên bàn. Một buổi chiều mưa đã mang đến cho cô một người bạn mới.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: On Friday, the umbrella came back with a small drawing of a sunny street. Lan pinned the drawing above her desk. A wet afternoon had given her a new friend."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-02",
+      "contentType": "bilingual",
+      "title": "A different route",
+      "titleVi": "Một lối đi khác",
+      "topic": "Du lịch",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Du lịch",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Minh missed the bus to the museum. He could wait an hour or walk through a neighbourhood he did not know.",
+          "vi": "Minh lỡ xe buýt đến bảo tàng. Anh có thể đợi một giờ hoặc đi bộ qua khu phố lạ."
+        },
+        {
+          "en": "He asked a shopkeeper for directions. She showed him a quiet path beside a canal. Along the way, he found an old bridge that was not on his map.",
+          "vi": "Anh hỏi người bán hàng đường đi. Bà chỉ anh con đường yên tĩnh bên kênh. Dọc đường, anh thấy cây cầu cũ không có trên bản đồ."
+        },
+        {
+          "en": "Minh reached the museum before it closed. His favourite photograph that day was not an exhibit: it was the bridge. Next time, he decided, he would leave time for a walk.",
+          "vi": "Minh đến bảo tàng trước giờ đóng cửa. Tấm ảnh anh thích nhất hôm đó không phải hiện vật mà là cây cầu. Anh quyết định lần sau sẽ dành thời gian đi bộ."
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-travel-map",
+        "ef2-travel-bridge",
+        "ef2-travel-bus",
+        "lib-word-city-museum",
+        "ef2-family-walk",
+        "ef2-ielts-ielts-quiet-adjective"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-02-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Minh đến bảo tàng trước giờ đóng cửa. Tấm ảnh anh thích nhất hôm đó không phải hiện vật mà là cây cầu. Anh quyết định lần sau sẽ dành thời gian đi bộ.",
+            "Minh lỡ xe buýt đến bảo tàng. Anh có thể đợi một giờ hoặc đi bộ qua khu phố lạ.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Minh đến bảo tàng trước giờ đóng cửa. Tấm ảnh anh thích nhất hôm đó không phải hiện vật mà là cây cầu. Anh quyết định lần sau sẽ dành thời gian đi bộ.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: Minh reached the museum before it closed. His favourite photograph that day was not an exhibit: it was the bridge. Next time, he decided, he would leave time for a walk."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-03",
+      "contentType": "bilingual",
+      "title": "The quiet table",
+      "titleVi": "Chiếc bàn yên tĩnh",
+      "topic": "Học tập",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Học tập",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Hoa could not concentrate in the busy café. Her exam was two days away, and every conversation seemed louder than her notes.",
+          "vi": "Hoa không thể tập trung trong quán cà phê đông đúc. Chỉ còn hai ngày nữa là thi và cuộc trò chuyện nào cũng át cả bài vở."
+        },
+        {
+          "en": "At the library, the only free table was beside an elderly man. He smiled and moved his books to make room. For an hour, they worked without speaking.",
+          "vi": "Ở thư viện, chiếc bàn còn chỗ duy nhất nằm cạnh một ông lão. Ông mỉm cười, dọn sách nhường chỗ. Suốt một giờ, họ làm việc mà không nói chuyện."
+        },
+        {
+          "en": "Before leaving, Hoa thanked him. He said he was learning to read music, one page each day. Hoa stopped worrying about finishing everything at once and returned to her first difficult question.",
+          "vi": "Trước khi về, Hoa cảm ơn ông. Ông nói mình đang học đọc nhạc, mỗi ngày một trang. Hoa thôi lo phải làm xong mọi thứ ngay lập tức và quay lại câu hỏi khó đầu tiên."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-home-table",
+        "lib-word-study-library",
+        "ef2-school-concentrate",
+        "ef2-family-read",
+        "ef2-ielts-ielts-exam-noun",
+        "ef2-ielts-ielts-question-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-03-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Trước khi về, Hoa cảm ơn ông. Ông nói mình đang học đọc nhạc, mỗi ngày một trang. Hoa thôi lo phải làm xong mọi thứ ngay lập tức và quay lại câu hỏi khó đầu tiên.",
+            "Hoa không thể tập trung trong quán cà phê đông đúc. Chỉ còn hai ngày nữa là thi và cuộc trò chuyện nào cũng át cả bài vở.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Trước khi về, Hoa cảm ơn ông. Ông nói mình đang học đọc nhạc, mỗi ngày một trang. Hoa thôi lo phải làm xong mọi thứ ngay lập tức và quay lại câu hỏi khó đầu tiên.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: Before leaving, Hoa thanked him. He said he was learning to read music, one page each day. Hoa stopped worrying about finishing everything at once and returned to her first difficult question."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-04",
+      "contentType": "bilingual",
+      "title": "Soup for six",
+      "titleVi": "Nồi súp cho sáu người",
+      "topic": "Ẩm thực",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Ẩm thực",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Nam planned dinner for two, but four cousins arrived unexpectedly. He looked at the small bowl of vegetables on the counter.",
+          "vi": "Nam định nấu bữa tối cho hai người, nhưng bốn người anh em họ bất ngờ đến. Anh nhìn bát rau nhỏ trên kệ."
+        },
+        {
+          "en": "Instead of ordering food, everyone helped. One cousin brought beans, another bought bread, and the youngest washed the carrots. Nam added water and slowly stirred the soup.",
+          "vi": "Thay vì gọi đồ ăn, mọi người cùng giúp. Một người mang đậu, người khác mua bánh mì, còn em nhỏ nhất rửa cà rốt. Nam thêm nước rồi khuấy súp từ từ."
+        },
+        {
+          "en": "There was enough for six, with a little left over. Nobody called it a perfect recipe, but everyone asked to cook together again. Nam wrote six names at the top of his recipe book.",
+          "vi": "Có đủ cho sáu người, còn thừa một ít. Không ai gọi đó là công thức hoàn hảo, nhưng ai cũng muốn lại cùng nấu. Nam viết tên sáu người ở đầu sổ công thức."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-food-bread",
+        "ef2-food-soup",
+        "ef2-travel-book-room",
+        "ef2-school-book",
+        "ef2-kitchen-bowl",
+        "lib-word-home-cook"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-04-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Có đủ cho sáu người, còn thừa một ít. Không ai gọi đó là công thức hoàn hảo, nhưng ai cũng muốn lại cùng nấu. Nam viết tên sáu người ở đầu sổ công thức.",
+            "Nam định nấu bữa tối cho hai người, nhưng bốn người anh em họ bất ngờ đến. Anh nhìn bát rau nhỏ trên kệ.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Có đủ cho sáu người, còn thừa một ít. Không ai gọi đó là công thức hoàn hảo, nhưng ai cũng muốn lại cùng nấu. Nam viết tên sáu người ở đầu sổ công thức.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: There was enough for six, with a little left over. Nobody called it a perfect recipe, but everyone asked to cook together again. Nam wrote six names at the top of his recipe book."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-05",
+      "contentType": "bilingual",
+      "title": "The repaired radio",
+      "titleVi": "Chiếc radio được sửa",
+      "topic": "Công nghệ",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Công nghệ",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Mai wanted to replace her grandfather’s broken radio. He asked her to wait until they had looked inside it together.",
+          "vi": "Mai muốn thay chiếc radio hỏng của ông. Ông bảo cô đợi đến khi hai ông cháu cùng xem bên trong."
+        },
+        {
+          "en": "They unplugged it and found a loose connection. A repair worker checked it safely and replaced one small part. The radio played again that afternoon.",
+          "vi": "Họ rút phích cắm và thấy một mối nối bị lỏng. Thợ sửa kiểm tra an toàn rồi thay một bộ phận nhỏ. Chiều hôm ấy, radio lại phát được."
+        },
+        {
+          "en": "Mai spent less than she had expected. More importantly, she learned why her grandfather kept the radio: it had travelled with him to his first job. She kept its old case and bought him a new set of batteries.",
+          "vi": "Mai tốn ít tiền hơn dự tính. Quan trọng hơn, cô hiểu vì sao ông giữ chiếc radio: nó đã theo ông đến công việc đầu tiên. Cô giữ vỏ máy cũ và mua cho ông bộ pin mới."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-family-grandfather",
+        "ef2-ielts-ielts-job-noun",
+        "ef2-ielts-ielts-connection-noun",
+        "ef2-toeic-ef-toeic-a2-office-39",
+        "ef2-toeic-ef-toeic-a2-travel-33",
+        "ef2-toeic-ef-toeic-a2-shopping-46"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-05-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Mai tốn ít tiền hơn dự tính. Quan trọng hơn, cô hiểu vì sao ông giữ chiếc radio: nó đã theo ông đến công việc đầu tiên. Cô giữ vỏ máy cũ và mua cho ông bộ pin mới.",
+            "Mai muốn thay chiếc radio hỏng của ông. Ông bảo cô đợi đến khi hai ông cháu cùng xem bên trong.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Mai tốn ít tiền hơn dự tính. Quan trọng hơn, cô hiểu vì sao ông giữ chiếc radio: nó đã theo ông đến công việc đầu tiên. Cô giữ vỏ máy cũ và mua cho ông bộ pin mới.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: Mai spent less than she had expected. More importantly, she learned why her grandfather kept the radio: it had travelled with him to his first job. She kept its old case and bought him a new set of batteries."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-06",
+      "contentType": "bilingual",
+      "title": "A garden on the roof",
+      "titleVi": "Khu vườn trên mái",
+      "topic": "Môi trường",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Môi trường",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "The roof of An’s building was empty and hot. She suggested planting herbs there, but the neighbours worried about water and weight.",
+          "vi": "Mái nhà của An trống trải và nóng bức. Cô đề xuất trồng rau thơm, nhưng hàng xóm lo về nước và sức nặng."
+        },
+        {
+          "en": "They asked the building manager for a safety check and started with three light containers in an approved area. Each family agreed to water them on a different day.",
+          "vi": "Họ nhờ ban quản lý kiểm tra an toàn rồi bắt đầu bằng ba thùng nhẹ ở khu vực được cho phép. Mỗi gia đình nhận tưới vào một ngày khác nhau."
+        },
+        {
+          "en": "After a month, they shared their first handful of mint. The roof was not a farm, but it had become a place to talk. They decided to care for those three containers before adding more.",
+          "vi": "Sau một tháng, họ chia nhau nắm bạc hà đầu tiên. Mái nhà không phải trang trại, nhưng đã thành nơi trò chuyện. Họ quyết định chăm tốt ba thùng trước khi trồng thêm."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-home-roof",
+        "ef2-lit-water",
+        "lib-word-home-family",
+        "ef2-ielts-ielts-weight-noun",
+        "ef2-ielts-ielts-safety-noun",
+        "ef2-ielts-ielts-care-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-06-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Sau một tháng, họ chia nhau nắm bạc hà đầu tiên. Mái nhà không phải trang trại, nhưng đã thành nơi trò chuyện. Họ quyết định chăm tốt ba thùng trước khi trồng thêm.",
+            "Mái nhà của An trống trải và nóng bức. Cô đề xuất trồng rau thơm, nhưng hàng xóm lo về nước và sức nặng.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Sau một tháng, họ chia nhau nắm bạc hà đầu tiên. Mái nhà không phải trang trại, nhưng đã thành nơi trò chuyện. Họ quyết định chăm tốt ba thùng trước khi trồng thêm.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: After a month, they shared their first handful of mint. The roof was not a farm, but it had become a place to talk. They decided to care for those three containers before adding more."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-07",
+      "contentType": "bilingual",
+      "title": "The honest estimate",
+      "titleVi": "Bản dự toán trung thực",
+      "topic": "Công việc",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Công việc",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Tuan’s team was asked to finish a website by Monday. He knew the payment page still needed careful testing.",
+          "vi": "Nhóm Tuấn được yêu cầu hoàn thành website trước thứ Hai. Anh biết trang thanh toán vẫn cần kiểm tra kỹ."
+        },
+        {
+          "en": "He showed the client what already worked and explained the remaining risk. Together they chose a smaller launch without online payments. The full payment feature would follow after testing.",
+          "vi": "Anh cho khách xem phần đã chạy và giải thích rủi ro còn lại. Họ thống nhất ra mắt bản nhỏ hơn chưa có thanh toán trực tuyến. Tính năng thanh toán đầy đủ sẽ có sau khi kiểm tra."
+        },
+        {
+          "en": "The first launch was modest but reliable. A week later, the payment page passed its checks. The client thanked Tuan for giving a useful choice instead of an impossible promise.",
+          "vi": "Lần ra mắt đầu khiêm tốn nhưng đáng tin cậy. Một tuần sau, trang thanh toán vượt qua kiểm tra. Khách cảm ơn Tuấn vì đưa ra lựa chọn hữu ích thay vì lời hứa bất khả thi."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-ielts-ielts-page-noun",
+        "ef2-ielts-ielts-follow-verb",
+        "lib-word-work-reliable",
+        "ef2-toeic-ef-toeic-a2-office-27",
+        "ef2-toeic-ef-toeic-a2-travel-45",
+        "lib-word-money-payment"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-07-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Lần ra mắt đầu khiêm tốn nhưng đáng tin cậy. Một tuần sau, trang thanh toán vượt qua kiểm tra. Khách cảm ơn Tuấn vì đưa ra lựa chọn hữu ích thay vì lời hứa bất khả thi.",
+            "Nhóm Tuấn được yêu cầu hoàn thành website trước thứ Hai. Anh biết trang thanh toán vẫn cần kiểm tra kỹ.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Lần ra mắt đầu khiêm tốn nhưng đáng tin cậy. Một tuần sau, trang thanh toán vượt qua kiểm tra. Khách cảm ơn Tuấn vì đưa ra lựa chọn hữu ích thay vì lời hứa bất khả thi.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: The first launch was modest but reliable. A week later, the payment page passed its checks. The client thanked Tuan for giving a useful choice instead of an impossible promise."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-08",
+      "contentType": "bilingual",
+      "title": "The borrowed bicycle",
+      "titleVi": "Chiếc xe đạp mượn",
+      "topic": "Con người",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Con người",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Bao borrowed his sister’s bicycle for a short trip. On the way home, a tyre went flat.",
+          "vi": "Bảo mượn xe đạp của chị để đi một chuyến ngắn. Trên đường về, một lốp bị xẹp."
+        },
+        {
+          "en": "He considered leaving it outside a shop, but his sister needed it in the morning. He called her, explained what had happened, and walked it to a repair stall.",
+          "vi": "Cậu nghĩ đến việc để xe ngoài cửa hàng, nhưng sáng mai chị cần dùng. Cậu gọi điện giải thích rồi dắt xe đến chỗ sửa."
+        },
+        {
+          "en": "The repair took twenty minutes. Bao returned late and paid for the new tube. His sister was glad he had called. The next weekend, she lent him the bicycle again.",
+          "vi": "Việc sửa mất hai mươi phút. Bảo về muộn và trả tiền thay săm. Chị vui vì cậu đã gọi. Cuối tuần sau, chị lại cho cậu mượn xe."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-travel-bicycle",
+        "ef2-ielts-ielts-home-noun",
+        "ef2-ielts-ielts-weekend-noun",
+        "ef2-ielts-ielts-trip-noun",
+        "ef2-toeic-ef-toeic-a2-office-38",
+        "lib-word-shopping-shop"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-08-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Việc sửa mất hai mươi phút. Bảo về muộn và trả tiền thay săm. Chị vui vì cậu đã gọi. Cuối tuần sau, chị lại cho cậu mượn xe.",
+            "Bảo mượn xe đạp của chị để đi một chuyến ngắn. Trên đường về, một lốp bị xẹp.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Việc sửa mất hai mươi phút. Bảo về muộn và trả tiền thay săm. Chị vui vì cậu đã gọi. Cuối tuần sau, chị lại cho cậu mượn xe.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: The repair took twenty minutes. Bao returned late and paid for the new tube. His sister was glad he had called. The next weekend, she lent him the bicycle again."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-09",
+      "contentType": "bilingual",
+      "title": "One clear question",
+      "titleVi": "Một câu hỏi rõ ràng",
+      "topic": "Giao tiếp",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Giao tiếp",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "At her first community meeting, Linh did not understand the plan for a new playground. Everyone else seemed ready to vote.",
+          "vi": "Trong buổi họp khu phố đầu tiên, Linh chưa hiểu kế hoạch xây sân chơi mới. Dường như mọi người đã sẵn sàng bỏ phiếu."
+        },
+        {
+          "en": "She raised her hand and asked who would maintain the equipment. The room became quiet. Several neighbours admitted that they had wondered about the same thing.",
+          "vi": "Cô giơ tay hỏi ai sẽ bảo trì thiết bị. Căn phòng im lặng. Vài người thừa nhận họ cũng băn khoăn như vậy."
+        },
+        {
+          "en": "The group postponed the vote until it had a maintenance budget. Linh left without a final decision, but with a clearer plan. Asking one question had helped the whole street.",
+          "vi": "Nhóm hoãn bỏ phiếu để lập ngân sách bảo trì. Linh ra về khi chưa có quyết định cuối cùng, nhưng kế hoạch đã rõ hơn. Một câu hỏi đã giúp cả khu phố."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-school-playground",
+        "lib-word-city-street",
+        "ef2-health-hand",
+        "ef2-ielts-ielts-question-noun",
+        "lib-word-study-understand",
+        "ef2-ielts-ielts-group-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-09-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Nhóm hoãn bỏ phiếu để lập ngân sách bảo trì. Linh ra về khi chưa có quyết định cuối cùng, nhưng kế hoạch đã rõ hơn. Một câu hỏi đã giúp cả khu phố.",
+            "Trong buổi họp khu phố đầu tiên, Linh chưa hiểu kế hoạch xây sân chơi mới. Dường như mọi người đã sẵn sàng bỏ phiếu.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Nhóm hoãn bỏ phiếu để lập ngân sách bảo trì. Linh ra về khi chưa có quyết định cuối cùng, nhưng kế hoạch đã rõ hơn. Một câu hỏi đã giúp cả khu phố.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: The group postponed the vote until it had a maintenance budget. Linh left without a final decision, but with a clearer plan. Asking one question had helped the whole street."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-10",
+      "contentType": "bilingual",
+      "title": "A smaller celebration",
+      "titleVi": "Bữa tiệc nhỏ hơn",
+      "topic": "Tài chính",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Tài chính",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Huy wanted a birthday party at a restaurant, but the cost was larger than his monthly savings. He nearly paid with borrowed money.",
+          "vi": "Huy muốn tổ chức sinh nhật ở nhà hàng, nhưng chi phí cao hơn tiền tiết kiệm mỗi tháng. Anh suýt vay tiền để trả."
+        },
+        {
+          "en": "He made a budget and invited friends to a picnic instead. Everyone brought one dish. When rain arrived, they moved under the covered area of a local park.",
+          "vi": "Anh lập ngân sách rồi mời bạn đi dã ngoại. Mỗi người mang một món. Khi trời mưa, họ chuyển vào khu có mái che trong công viên."
+        },
+        {
+          "en": "They played games until sunset. Huy went home with no debt and several funny photographs. The following month, he could still pay for the course he had been saving for.",
+          "vi": "Họ chơi đến lúc mặt trời lặn. Huy về nhà không mang nợ và có nhiều ảnh vui. Tháng sau, anh vẫn đủ tiền trả khóa học mình đã dành dụm."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-family-birthday",
+        "ef2-ielts-ielts-course-noun",
+        "ef2-ielts-ielts-home-noun",
+        "ef2-ielts-ielts-money-noun",
+        "ef2-ielts-ielts-pay-verb",
+        "lib-word-food-restaurant"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-10-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Họ chơi đến lúc mặt trời lặn. Huy về nhà không mang nợ và có nhiều ảnh vui. Tháng sau, anh vẫn đủ tiền trả khóa học mình đã dành dụm.",
+            "Huy muốn tổ chức sinh nhật ở nhà hàng, nhưng chi phí cao hơn tiền tiết kiệm mỗi tháng. Anh suýt vay tiền để trả.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Họ chơi đến lúc mặt trời lặn. Huy về nhà không mang nợ và có nhiều ảnh vui. Tháng sau, anh vẫn đủ tiền trả khóa học mình đã dành dụm.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: They played games until sunset. Huy went home with no debt and several funny photographs. The following month, he could still pay for the course he had been saving for."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-11",
+      "contentType": "bilingual",
+      "title": "The missing label",
+      "titleVi": "Chiếc nhãn bị thiếu",
+      "topic": "Khoa học",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Khoa học",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Two jars stood on the classroom windowsill. One plant was taller, but the labels showing their watering schedules had fallen off.",
+          "vi": "Hai lọ cây đặt trên bậu cửa lớp. Một cây cao hơn, nhưng nhãn ghi lịch tưới đã rơi mất."
+        },
+        {
+          "en": "The students wanted to announce which schedule worked best. Their teacher asked whether they could identify the jars with confidence. They could not.",
+          "vi": "Học sinh muốn công bố lịch tưới nào tốt hơn. Giáo viên hỏi liệu các em có chắc lọ nào ứng với lịch nào không. Các em không biết chắc."
+        },
+        {
+          "en": "They reported the missing information and repeated the experiment with waterproof labels. The new results took longer, but this time another class could follow their method. An honest mistake became a better experiment.",
+          "vi": "Các em ghi nhận phần thông tin thiếu rồi làm lại với nhãn chống nước. Kết quả mới mất nhiều thời gian hơn, nhưng lớp khác có thể làm theo phương pháp. Sai sót được thừa nhận đã giúp thí nghiệm tốt hơn."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-school-classroom",
+        "lib-word-science-experiment",
+        "ef2-school-teacher",
+        "ef2-ielts-ielts-follow-verb",
+        "ef2-ielts-ielts-plant-noun",
+        "ef2-ielts-ielts-plant-verb"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-11-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Các em ghi nhận phần thông tin thiếu rồi làm lại với nhãn chống nước. Kết quả mới mất nhiều thời gian hơn, nhưng lớp khác có thể làm theo phương pháp. Sai sót được thừa nhận đã giúp thí nghiệm tốt hơn.",
+            "Hai lọ cây đặt trên bậu cửa lớp. Một cây cao hơn, nhưng nhãn ghi lịch tưới đã rơi mất.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Các em ghi nhận phần thông tin thiếu rồi làm lại với nhãn chống nước. Kết quả mới mất nhiều thời gian hơn, nhưng lớp khác có thể làm theo phương pháp. Sai sót được thừa nhận đã giúp thí nghiệm tốt hơn.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: They reported the missing information and repeated the experiment with waterproof labels. The new results took longer, but this time another class could follow their method. An honest mistake became a better experiment."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-12",
+      "contentType": "bilingual",
+      "title": "A headline and a source",
+      "titleVi": "Tiêu đề và nguồn tin",
+      "topic": "Truyền thông",
+      "level": "B2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Truyền thông",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A dramatic headline appeared in Vy’s group chat. It claimed that every school in the city would close the next day.",
+          "vi": "Một tiêu đề gây sốc xuất hiện trong nhóm chat của Vy. Nó nói tất cả trường trong thành phố sẽ đóng cửa hôm sau."
+        },
+        {
+          "en": "Before sharing it, Vy checked the date and opened the original notice. It concerned one school and had been published the previous year. She sent the notice to the group with a brief explanation.",
+          "vi": "Trước khi chia sẻ, Vy kiểm tra ngày rồi mở thông báo gốc. Thông báo chỉ nói về một trường và được đăng năm trước. Cô gửi thông báo cho nhóm kèm giải thích ngắn."
+        },
+        {
+          "en": "One friend removed the misleading post. Another saved the official information page. No exciting rumour remained, but the children went to school at the right time.",
+          "vi": "Một người bạn xóa bài gây hiểu lầm. Người khác lưu trang thông tin chính thức. Tin đồn hấp dẫn không còn, nhưng bọn trẻ đã đến trường đúng giờ."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-ielts-ielts-school-noun",
+        "ef2-ielts-ielts-page-noun",
+        "ef2-ielts-ielts-group-noun",
+        "ef2-ielts-ielts-friend-noun",
+        "ef2-ielts-ielts-city-noun",
+        "ef2-ielts-ielts-information-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-12-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Một người bạn xóa bài gây hiểu lầm. Người khác lưu trang thông tin chính thức. Tin đồn hấp dẫn không còn, nhưng bọn trẻ đã đến trường đúng giờ.",
+            "Một tiêu đề gây sốc xuất hiện trong nhóm chat của Vy. Nó nói tất cả trường trong thành phố sẽ đóng cửa hôm sau.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Một người bạn xóa bài gây hiểu lầm. Người khác lưu trang thông tin chính thức. Tin đồn hấp dẫn không còn, nhưng bọn trẻ đã đến trường đúng giờ.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: One friend removed the misleading post. Another saved the official information page. No exciting rumour remained, but the children went to school at the right time."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-13",
+      "contentType": "bilingual",
+      "title": "Room for a neighbour",
+      "titleVi": "Chỗ cho người hàng xóm",
+      "topic": "Xã hội",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Xã hội",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "A new family moved into the flat beside Thu’s. At first, she only heard boxes scraping along the floor.",
+          "vi": "Một gia đình mới chuyển đến căn hộ cạnh Thu. Ban đầu, cô chỉ nghe tiếng kéo thùng trên sàn."
+        },
+        {
+          "en": "She left a note offering help with the lift schedule. The father thanked her and asked where to recycle the cardboard. Together they carried the flattened boxes downstairs.",
+          "vi": "Cô để lại lời nhắn đề nghị giúp đặt lịch thang máy. Người bố cảm ơn rồi hỏi chỗ tái chế bìa carton. Họ cùng mang những thùng đã gấp xuống dưới."
+        },
+        {
+          "en": "A week later, Thu found a small plant outside her door with a thank-you card. She knocked next door to invite the family for tea. The corridor finally felt like a shared space.",
+          "vi": "Một tuần sau, Thu thấy chậu cây nhỏ và thiệp cảm ơn trước cửa. Cô gõ cửa mời cả nhà uống trà. Hành lang cuối cùng đã có cảm giác là không gian chung."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-home-door",
+        "lib-word-nature-recycle",
+        "ef2-family-father",
+        "ef2-home-floor",
+        "ef2-school-corridor",
+        "lib-word-home-family"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-13-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Một tuần sau, Thu thấy chậu cây nhỏ và thiệp cảm ơn trước cửa. Cô gõ cửa mời cả nhà uống trà. Hành lang cuối cùng đã có cảm giác là không gian chung.",
+            "Một gia đình mới chuyển đến căn hộ cạnh Thu. Ban đầu, cô chỉ nghe tiếng kéo thùng trên sàn.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Một tuần sau, Thu thấy chậu cây nhỏ và thiệp cảm ơn trước cửa. Cô gõ cửa mời cả nhà uống trà. Hành lang cuối cùng đã có cảm giác là không gian chung.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: A week later, Thu found a small plant outside her door with a thank-you card. She knocked next door to invite the family for tea. The corridor finally felt like a shared space."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-14",
+      "contentType": "bilingual",
+      "title": "The second audition",
+      "titleVi": "Buổi thử vai thứ hai",
+      "topic": "Giải trí",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Giải trí",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Phuc forgot his lines at a theatre audition. He went home certain that he would never act again.",
+          "vi": "Phúc quên lời trong buổi thử vai. Cậu về nhà, tin rằng mình sẽ không diễn nữa."
+        },
+        {
+          "en": "A friend asked him to practise a shorter scene. They recorded it, listened to the pauses, and tried again. Two weeks later, the theatre advertised a small role.",
+          "vi": "Một người bạn rủ cậu tập cảnh ngắn hơn. Họ ghi âm, nghe lại những chỗ ngập ngừng rồi thử tiếp. Hai tuần sau, nhà hát tuyển một vai nhỏ."
+        },
+        {
+          "en": "Phuc attended the second audition and remembered every line. He did not get the lead, but he accepted the small role with a smile. On opening night, his friend sat in the front row.",
+          "vi": "Phúc đến buổi thử vai thứ hai và nhớ hết lời. Cậu không được vai chính nhưng vui vẻ nhận vai nhỏ. Đêm công diễn, bạn cậu ngồi hàng đầu."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-family-smile",
+        "ef2-ielts-ielts-practise-verb",
+        "ef2-ielts-ielts-friend-noun",
+        "ef2-ielts-ielts-home-noun",
+        "ef2-toeic-ef-toeic-a2-shopping-47",
+        "ef2-toeic-ef-toeic-b1-recruitment-18"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-14-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Phúc đến buổi thử vai thứ hai và nhớ hết lời. Cậu không được vai chính nhưng vui vẻ nhận vai nhỏ. Đêm công diễn, bạn cậu ngồi hàng đầu.",
+            "Phúc quên lời trong buổi thử vai. Cậu về nhà, tin rằng mình sẽ không diễn nữa.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Phúc đến buổi thử vai thứ hai và nhớ hết lời. Cậu không được vai chính nhưng vui vẻ nhận vai nhỏ. Đêm công diễn, bạn cậu ngồi hàng đầu.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: Phuc attended the second audition and remembered every line. He did not get the lead, but he accepted the small role with a smile. On opening night, his friend sat in the front row."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-15",
+      "contentType": "bilingual",
+      "title": "Finishing together",
+      "titleVi": "Cùng nhau về đích",
+      "topic": "Thể thao",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Thể thao",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "During a school race, Yen noticed her friend slowing down. They were both far behind the fastest runners.",
+          "vi": "Trong cuộc chạy ở trường, Yến thấy bạn chậm lại. Cả hai đã ở xa sau những người nhanh nhất."
+        },
+        {
+          "en": "Her friend wanted to stop because she had started too quickly. Yen suggested walking to the next tree, then running slowly to the corner. They repeated the plan.",
+          "vi": "Bạn cô muốn dừng vì lúc đầu chạy quá nhanh. Yến đề nghị đi bộ đến cây tiếp theo rồi chạy chậm đến góc đường. Họ lặp lại cách đó."
+        },
+        {
+          "en": "They crossed the finish line together. Their time was not a record, but neither had given up. For the next race, they agreed to practise a steadier pace.",
+          "vi": "Họ cùng qua vạch đích. Thời gian không phải kỷ lục, nhưng cả hai đều không bỏ cuộc. Họ thống nhất tập giữ nhịp đều hơn cho lần sau."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-nature-tree",
+        "lib-word-sport-race",
+        "ef2-ielts-ielts-school-noun",
+        "ef2-ielts-ielts-practise-verb",
+        "ef2-ielts-ielts-friend-noun",
+        "ef2-ielts-ielts-far-adverb"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-15-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Họ cùng qua vạch đích. Thời gian không phải kỷ lục, nhưng cả hai đều không bỏ cuộc. Họ thống nhất tập giữ nhịp đều hơn cho lần sau.",
+            "Trong cuộc chạy ở trường, Yến thấy bạn chậm lại. Cả hai đã ở xa sau những người nhanh nhất.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Họ cùng qua vạch đích. Thời gian không phải kỷ lục, nhưng cả hai đều không bỏ cuộc. Họ thống nhất tập giữ nhịp đều hơn cho lần sau.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: They crossed the finish line together. Their time was not a record, but neither had given up. For the next race, they agreed to practise a steadier pace."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-16",
+      "contentType": "bilingual",
+      "title": "A coat worth keeping",
+      "titleVi": "Chiếc áo đáng giữ",
+      "topic": "Trang phục",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Trang phục",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Dao found a tear in her favourite coat. The shop window showed a new coat that cost almost a week’s wages.",
+          "vi": "Đào thấy áo khoác yêu thích bị rách. Tủ kính cửa hàng có chiếc áo mới giá gần bằng lương một tuần."
+        },
+        {
+          "en": "She took the old coat to a tailor. He suggested a neat patch inside the pocket, where it would barely show. Dao chose strong thread instead of buying a replacement.",
+          "vi": "Cô mang áo cũ đến thợ may. Ông đề nghị vá gọn bên trong túi, chỗ khó nhìn thấy. Đào chọn chỉ bền thay vì mua áo thay thế."
+        },
+        {
+          "en": "The coat was ready the next afternoon. Dao wore it on a cold walk and could still recognise every familiar detail. Keeping something useful felt better than she had expected.",
+          "vi": "Chiều hôm sau, áo đã sửa xong. Đào mặc nó đi dạo trong trời lạnh, vẫn nhận ra từng chi tiết quen thuộc. Giữ lại đồ còn hữu ích khiến cô vui hơn dự tính."
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-home-window",
+        "ef2-clothes-coat",
+        "ef2-clothes-pocket",
+        "ef2-family-walk",
+        "ef2-ielts-ielts-cost-noun",
+        "ef2-toeic-ef-toeic-a2-office-39"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-16-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Chiều hôm sau, áo đã sửa xong. Đào mặc nó đi dạo trong trời lạnh, vẫn nhận ra từng chi tiết quen thuộc. Giữ lại đồ còn hữu ích khiến cô vui hơn dự tính.",
+            "Đào thấy áo khoác yêu thích bị rách. Tủ kính cửa hàng có chiếc áo mới giá gần bằng lương một tuần.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Chiều hôm sau, áo đã sửa xong. Đào mặc nó đi dạo trong trời lạnh, vẫn nhận ra từng chi tiết quen thuộc. Giữ lại đồ còn hữu ích khiến cô vui hơn dự tính.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: The coat was ready the next afternoon. Dao wore it on a cold walk and could still recognise every familiar detail. Keeping something useful felt better than she had expected."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-17",
+      "contentType": "bilingual",
+      "title": "After the storm",
+      "titleVi": "Sau cơn bão",
+      "topic": "Thiên nhiên",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Thiên nhiên",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "After the storm, a branch blocked the narrow path to the village clinic. Older residents could not walk around it safely.",
+          "vi": "Sau cơn bão, một cành cây chắn lối hẹp đến trạm y tế. Người lớn tuổi không thể đi vòng một cách an toàn."
+        },
+        {
+          "en": "The neighbours marked the danger and called the local maintenance team. While waiting, they showed visitors a safe alternative route. Nobody tried to move the heavy branch alone.",
+          "vi": "Hàng xóm đánh dấu chỗ nguy hiểm rồi gọi đội bảo trì địa phương. Trong lúc đợi, họ chỉ khách lối đi an toàn khác. Không ai tự di chuyển cành nặng."
+        },
+        {
+          "en": "By evening, the path was clear. The group kept their temporary signs for another emergency. They had learned that helping sometimes meant organising a safe response, rather than rushing in.",
+          "vi": "Đến tối, đường đã thông. Nhóm giữ lại biển tạm để dùng khi cần. Họ hiểu rằng giúp đỡ đôi khi là tổ chức ứng phó an toàn thay vì vội lao vào."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-nature-branch",
+        "ef2-family-walk",
+        "ef2-ielts-ielts-group-noun",
+        "ef2-ielts-ielts-sometimes-adverb",
+        "ef2-ielts-ielts-village-noun",
+        "ef2-ielts-ielts-clinic-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-17-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Đến tối, đường đã thông. Nhóm giữ lại biển tạm để dùng khi cần. Họ hiểu rằng giúp đỡ đôi khi là tổ chức ứng phó an toàn thay vì vội lao vào.",
+            "Sau cơn bão, một cành cây chắn lối hẹp đến trạm y tế. Người lớn tuổi không thể đi vòng một cách an toàn.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Đến tối, đường đã thông. Nhóm giữ lại biển tạm để dùng khi cần. Họ hiểu rằng giúp đỡ đôi khi là tổ chức ứng phó an toàn thay vì vội lao vào.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: By evening, the path was clear. The group kept their temporary signs for another emergency. They had learned that helping sometimes meant organising a safe response, rather than rushing in."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-18",
+      "contentType": "bilingual",
+      "title": "A fair comparison",
+      "titleVi": "Một phép so sánh công bằng",
+      "topic": "Học thuật",
+      "level": "B2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Học thuật",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Le compared two language courses using their advertised success rates. One appeared much better than the other.",
+          "vi": "Lê so sánh hai khóa ngôn ngữ qua tỷ lệ thành công quảng cáo. Một khóa có vẻ tốt hơn hẳn."
+        },
+        {
+          "en": "Then she read how success was measured. The first course counted attendance; the second used a final speaking task. Their figures answered different questions and could not be compared directly.",
+          "vi": "Sau đó cô đọc cách đo thành công. Khóa đầu tính việc đi học; khóa sau dùng bài nói cuối khóa. Hai số liệu trả lời những câu hỏi khác nhau nên không thể so trực tiếp."
+        },
+        {
+          "en": "Le asked both schools for sample lessons and assessment criteria. She chose the course whose tasks matched her needs. The largest percentage had not been the most useful piece of evidence.",
+          "vi": "Lê xin bài học mẫu và tiêu chí đánh giá của cả hai trường. Cô chọn khóa có nhiệm vụ phù hợp nhu cầu. Phần trăm cao nhất không phải bằng chứng hữu ích nhất."
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-academic-evidence",
+        "ef2-family-read",
+        "ef2-ielts-ielts-course-noun",
+        "ef2-ielts-ielts-sample-noun",
+        "ef2-ielts-ielts-percentage-noun",
+        "lib-word-work-task"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-18-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Lê xin bài học mẫu và tiêu chí đánh giá của cả hai trường. Cô chọn khóa có nhiệm vụ phù hợp nhu cầu. Phần trăm cao nhất không phải bằng chứng hữu ích nhất.",
+            "Lê so sánh hai khóa ngôn ngữ qua tỷ lệ thành công quảng cáo. Một khóa có vẻ tốt hơn hẳn.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Lê xin bài học mẫu và tiêu chí đánh giá của cả hai trường. Cô chọn khóa có nhiệm vụ phù hợp nhu cầu. Phần trăm cao nhất không phải bằng chứng hữu ích nhất.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: Le asked both schools for sample lessons and assessment criteria. She chose the course whose tasks matched her needs. The largest percentage had not been the most useful piece of evidence."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-19",
+      "contentType": "bilingual",
+      "title": "The first customer",
+      "titleVi": "Vị khách đầu tiên",
+      "topic": "Kinh doanh",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Kinh doanh",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Trinh opened a tiny bicycle repair shop. On the first morning, only one customer arrived with a loose brake.",
+          "vi": "Trinh mở tiệm sửa xe đạp nhỏ. Sáng đầu tiên chỉ có một khách đến với chiếc phanh lỏng."
+        },
+        {
+          "en": "She explained the repair and agreed a price before starting. When she noticed another worn part, she showed the customer and asked permission instead of adding an unexpected charge.",
+          "vi": "Cô giải thích cách sửa và thống nhất giá trước. Khi thấy bộ phận khác bị mòn, cô chỉ cho khách và hỏi ý kiến thay vì tự thêm phí."
+        },
+        {
+          "en": "The customer returned the following week with a neighbour. Trinh’s sign was still small, but her appointment book had two new names. Trust had brought the shop its next beginning.",
+          "vi": "Tuần sau khách quay lại cùng người hàng xóm. Biển hiệu của Trinh vẫn nhỏ, nhưng sổ hẹn có thêm hai tên. Niềm tin đã mang đến bước khởi đầu tiếp theo cho tiệm."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-travel-bicycle",
+        "ef2-travel-book-room",
+        "ef2-school-book",
+        "ef2-ielts-ielts-book-noun",
+        "lib-word-home-neighbour",
+        "ef2-ielts-ielts-book-verb"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-19-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Tuần sau khách quay lại cùng người hàng xóm. Biển hiệu của Trinh vẫn nhỏ, nhưng sổ hẹn có thêm hai tên. Niềm tin đã mang đến bước khởi đầu tiếp theo cho tiệm.",
+            "Trinh mở tiệm sửa xe đạp nhỏ. Sáng đầu tiên chỉ có một khách đến với chiếc phanh lỏng.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Tuần sau khách quay lại cùng người hàng xóm. Biển hiệu của Trinh vẫn nhỏ, nhưng sổ hẹn có thêm hai tên. Niềm tin đã mang đến bước khởi đầu tiếp theo cho tiệm.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: The customer returned the following week with a neighbour. Trinh’s sign was still small, but her appointment book had two new names. Trust had brought the shop its next beginning."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-story-20",
+      "contentType": "bilingual",
+      "title": "An evening without alerts",
+      "titleVi": "Buổi tối không thông báo",
+      "topic": "Sức khỏe",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Sức khỏe",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "Every evening, Khoa tried to read while his phone kept lighting up. He finished many messages but very few pages.",
+          "vi": "Mỗi tối, Khoa cố đọc sách trong khi điện thoại liên tục sáng. Anh trả lời nhiều tin nhưng đọc được rất ít trang."
+        },
+        {
+          "en": "He told his family how to reach him in an emergency, then silenced nonessential alerts for half an hour. At first, he reached for the phone without thinking.",
+          "vi": "Anh cho gia đình biết cách liên hệ khi khẩn cấp rồi tắt thông báo không cần thiết trong nửa giờ. Ban đầu, anh vẫn vô thức với tay lấy điện thoại."
+        },
+        {
+          "en": "By the end of the week, he had finished a chapter. He did not abandon his phone; he gave reading a protected place in his evening. The next chapter no longer felt impossible.",
+          "vi": "Cuối tuần, anh đọc xong một chương. Anh không bỏ điện thoại mà dành một khoảng thời gian riêng cho sách mỗi tối. Chương tiếp theo không còn có vẻ bất khả thi."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-family-read",
+        "ef2-ielts-ielts-chapter-noun",
+        "lib-word-home-family",
+        "ef2-ielts-ielts-emergency-noun",
+        "ef2-toeic-ef-toeic-a2-office-16"
+      ],
+      "questions": [
+        {
+          "id": "ef-story-20-meaning",
+          "type": "choice",
+          "prompt": "Đoạn kết của câu chuyện nói gì?",
+          "options": [
+            "Cuối tuần, anh đọc xong một chương. Anh không bỏ điện thoại mà dành một khoảng thời gian riêng cho sách mỗi tối. Chương tiếp theo không còn có vẻ bất khả thi.",
+            "Mỗi tối, Khoa cố đọc sách trong khi điện thoại liên tục sáng. Anh trả lời nhiều tin nhưng đọc được rất ít trang.",
+            "Câu chuyện chưa có kết thúc."
+          ],
+          "answer": "Cuối tuần, anh đọc xong một chương. Anh không bỏ điện thoại mà dành một khoảng thời gian riêng cho sách mỗi tối. Chương tiếp theo không còn có vẻ bất khả thi.",
+          "explanation": "Đáp án diễn đạt đầy đủ đoạn kết: By the end of the week, he had finished a chapter. He did not abandon his phone; he gave reading a protected place in his evening. The next chapter no longer felt impossible."
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    }
+  ],
+  "mixed": [
+    {
+      "id": "ef-mixed-01",
+      "contentType": "mixed",
+      "title": "Chiếc vé cuối cùng",
+      "titleVi": "Chiếc vé cuối cùng",
+      "topic": "Du lịch",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Du lịch",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Vừa đến ga, Hà phát hiện mình đã để quên chiếc ticket trên bàn bếp. Cô muốn chạy về ngay, nhưng chuyến tàu chỉ còn mười phút nữa. Nhân viên hỏi cô có giữ email xác nhận không. Hà tìm được mã đặt chỗ và xuất trình giấy tờ đúng yêu cầu. Nhân viên kiểm tra rồi cấp lại vé theo quy định. Hà lên tàu vừa kịp lúc. Tối ấy, cô tạo một thư mục riêng cho giấy tờ chuyến đi, để lần sau không phải chạy trong lo lắng."
+        }
+      ],
+      "targets": [
+        {
+          "term": "ticket",
+          "meaning": "vé",
+          "senseId": "lib-word-travel-ticket"
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-travel-ticket"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-1-order",
+          "type": "order",
+          "prompt": "Hà đã tìm được vé trước khi tàu rời ga.",
+          "tokens": [
+            "Ha",
+            "found",
+            "her",
+            "ticket",
+            "before",
+            "the",
+            "train",
+            "left"
+          ],
+          "answer": "Ha found her ticket before the train left.",
+          "explanation": "Ha found her ticket before the train left. — Hà đã tìm được vé trước khi tàu rời ga.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-02",
+      "contentType": "mixed",
+      "title": "Giờ nghỉ thật sự",
+      "titleVi": "Giờ nghỉ thật sự",
+      "topic": "Sức khỏe",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Sức khỏe",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Đến trưa, Bình vẫn nhìn màn hình dù mắt đã mỏi. Anh nói mình sẽ nghỉ sau khi xong một việc nữa, nhưng việc mới cứ đến. Đồng nghiệp rủ anh dành một break ngắn ở sân. Họ đi chậm, uống nước và không bàn công việc. Khi trở lại, Bình phát hiện lỗi nhỏ mà cả sáng anh bỏ qua. Anh hoàn thành báo cáo đúng giờ. Từ hôm đó, anh đặt giờ nghỉ trong lịch, coi đó là phần giúp làm việc bền vững chứ không phải phần thưởng chỉ dành cho ngày rảnh."
+        }
+      ],
+      "targets": [
+        {
+          "term": "break",
+          "meaning": "giờ nghỉ",
+          "senseId": "lib-word-wellbeing-break"
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-wellbeing-break"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-2-order",
+          "type": "order",
+          "prompt": "Bình nghỉ một lát bên ngoài văn phòng.",
+          "tokens": [
+            "Binh",
+            "took",
+            "a",
+            "short",
+            "break",
+            "outside",
+            "the",
+            "office"
+          ],
+          "answer": "Binh took a short break outside the office.",
+          "explanation": "Binh took a short break outside the office. — Bình nghỉ một lát bên ngoài văn phòng.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-03",
+      "contentType": "mixed",
+      "title": "Bức thư chưa gửi",
+      "titleVi": "Bức thư chưa gửi",
+      "topic": "Giao tiếp",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Giao tiếp",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Lệ đọc một message ngắn của bạn rồi tưởng bạn đang giận mình. Cô gõ câu trả lời gay gắt nhưng dừng tay trước khi gửi. Thay vào đó, cô hỏi bạn có thể gọi điện vài phút không. Hóa ra bạn đang ở bệnh viện cùng mẹ nên viết vội. Lệ xóa bản nháp, hỏi thăm và đề nghị mang cơm đến. Tối ấy, hai người ngồi cùng nhau ở hành lang bệnh viện. Lệ hiểu rằng một dòng chữ ngắn không thể nói hết hoàn cảnh của người viết."
+        }
+      ],
+      "targets": [
+        {
+          "term": "message",
+          "meaning": "tin nhắn",
+          "senseId": "ef2-toeic-ef-toeic-a2-office-15"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-toeic-ef-toeic-a2-office-15"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-3-order",
+          "type": "order",
+          "prompt": "Lệ gọi cho bạn trước khi gửi tin nhắn.",
+          "tokens": [
+            "Le",
+            "called",
+            "her",
+            "friend",
+            "before",
+            "sending",
+            "the",
+            "message"
+          ],
+          "answer": "Le called her friend before sending the message.",
+          "explanation": "Le called her friend before sending the message. — Lệ gọi cho bạn trước khi gửi tin nhắn.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-04",
+      "contentType": "mixed",
+      "title": "Hạt giống nhỏ",
+      "titleVi": "Hạt giống nhỏ",
+      "topic": "Môi trường",
+      "level": "A2",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Môi trường",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Ông đưa cho Na một seed và một chiếc cốc có lỗ thoát nước. Na gieo hạt rồi sáng nào cũng đào lên xem đã nảy mầm chưa. Ông giải thích rễ cần được yên. Na thôi đào đất, chỉ giữ độ ẩm vừa phải theo hướng dẫn. Một tuần sau, hai lá xanh nhú lên. Khi cây đủ lớn, hai ông cháu chuyển nó ra vườn. Na không còn mong cây lớn chỉ sau một đêm; cô bé vui vì mỗi sáng đều có thể thấy một thay đổi nhỏ."
+        }
+      ],
+      "targets": [
+        {
+          "term": "seed",
+          "meaning": "hạt giống",
+          "senseId": "ef2-nature-seed"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-nature-seed"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-4-order",
+          "type": "order",
+          "prompt": "Na nhìn một hạt nhỏ lớn thành cây.",
+          "tokens": [
+            "Na",
+            "watched",
+            "a",
+            "small",
+            "seed",
+            "grow",
+            "into",
+            "a",
+            "plant"
+          ],
+          "answer": "Na watched a small seed grow into a plant.",
+          "explanation": "Na watched a small seed grow into a plant. — Na nhìn một hạt nhỏ lớn thành cây.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-05",
+      "contentType": "mixed",
+      "title": "Buổi họp đúng giờ",
+      "titleVi": "Buổi họp đúng giờ",
+      "topic": "Công việc",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Công việc",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Cuộc họp tuần trước kéo dài mà chưa ai biết phải làm gì tiếp. Tuần này, Dũng gửi agenda trước một ngày, ghi rõ ba câu hỏi cần quyết định. Mọi người chuẩn bị số liệu và đọc trước tài liệu. Khi câu chuyện đi xa chủ đề, Dũng ghi nó vào danh sách bàn sau. Sau ba mươi phút, nhóm đã thống nhất người phụ trách và thời hạn. Anh gửi ghi chú ngắn cho cả nhóm. Chiều hôm đó, mọi người có thời gian thực hiện công việc thay vì tiếp tục nói về nó."
+        }
+      ],
+      "targets": [
+        {
+          "term": "agenda",
+          "meaning": "chương trình họp",
+          "senseId": "ef2-toeic-ef-toeic-b1-projects-02"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-toeic-ef-toeic-b1-projects-02"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-5-order",
+          "type": "order",
+          "prompt": "Dũng chia sẻ chương trình trước cuộc họp tuần.",
+          "tokens": [
+            "Dung",
+            "shared",
+            "the",
+            "agenda",
+            "before",
+            "the",
+            "weekly",
+            "meeting"
+          ],
+          "answer": "Dung shared the agenda before the weekly meeting.",
+          "explanation": "Dung shared the agenda before the weekly meeting. — Dũng chia sẻ chương trình trước cuộc họp tuần.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-06",
+      "contentType": "mixed",
+      "title": "Chiếc ví ở chợ",
+      "titleVi": "Chiếc ví ở chợ",
+      "topic": "Xã hội",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Xã hội",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Sau khi mua rau, Phương thấy một wallet dưới ghế đá. Trong ví có tiền và thẻ có tên chủ. Cô mang nó đến quầy quản lý chợ, ghi lại nơi nhặt được và để lại số liên hệ. Cuối chiều, một người phụ nữ gọi cảm ơn vì đã nhận lại ví sau khi xác minh. Phương từ chối phần thưởng, chỉ nhờ chị kiểm tra đủ giấy tờ. Hôm sau đi chợ, cô thấy tấm biển mới chỉ nơi tiếp nhận đồ thất lạc. Một việc nhỏ đã giúp khu chợ có cách xử lý rõ ràng hơn."
+        }
+      ],
+      "targets": [
+        {
+          "term": "wallet",
+          "meaning": "ví tiền",
+          "senseId": "ef2-clothes-wallet"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-clothes-wallet"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-6-order",
+          "type": "order",
+          "prompt": "Phương giao chiếc ví thất lạc cho quản lý chợ.",
+          "tokens": [
+            "Phuong",
+            "handed",
+            "the",
+            "lost",
+            "wallet",
+            "to",
+            "the",
+            "market",
+            "manager"
+          ],
+          "answer": "Phuong handed the lost wallet to the market manager.",
+          "explanation": "Phuong handed the lost wallet to the market manager. — Phương giao chiếc ví thất lạc cho quản lý chợ.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-07",
+      "contentType": "mixed",
+      "title": "Một phép thử nhỏ",
+      "titleVi": "Một phép thử nhỏ",
+      "topic": "Khoa học",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Khoa học",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Tú nghĩ cây gần cửa sổ sẽ lớn nhanh hơn cây trong góc. Cậu thiết kế một experiment với hai cây cùng loại, cùng đất và lượng nước. Mỗi ngày, cậu đo chiều cao vào cùng thời điểm rồi ghi vào sổ. Sau hai tuần, kết quả khác dự đoán ban đầu. Tú kiểm tra lại và nhận ra cây ngoài cửa còn bị nắng nóng làm khô đất nhanh hơn. Cậu ghi rõ giới hạn này trong báo cáo. Lần thử tiếp theo sẽ đo cả độ ẩm đất, để câu hỏi được trả lời cẩn thận hơn."
+        }
+      ],
+      "targets": [
+        {
+          "term": "experiment",
+          "meaning": "thí nghiệm",
+          "senseId": "lib-word-science-experiment"
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-science-experiment"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-7-order",
+          "type": "order",
+          "prompt": "Tú ghi kết quả thí nghiệm trồng cây.",
+          "tokens": [
+            "Tu",
+            "recorded",
+            "the",
+            "results",
+            "of",
+            "his",
+            "plant",
+            "experiment"
+          ],
+          "answer": "Tu recorded the results of his plant experiment.",
+          "explanation": "Tu recorded the results of his plant experiment. — Tú ghi kết quả thí nghiệm trồng cây.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-08",
+      "contentType": "mixed",
+      "title": "Món quà vừa đủ",
+      "titleVi": "Món quà vừa đủ",
+      "topic": "Tài chính",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Tài chính",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Nhóm bạn muốn mua quà sinh nhật cho cô giáo cũ. Có người đề nghị món đắt tiền, nhưng vài bạn đang tìm việc. My đề xuất thống nhất budget mà ai cũng thấy thoải mái, và cho phép đóng góp lời chúc thay tiền. Họ mua một cuốn sổ đơn giản rồi viết kỷ niệm vào từng trang. Cô giáo đọc chậm từng lời, nhận ra cả những học sinh đã lâu không gặp. Món quà không lớn, nhưng không ai phải vay tiền hay ngại ngùng. Cả nhóm quyết định giữ cách làm ấy cho những lần sau."
+        }
+      ],
+      "targets": [
+        {
+          "term": "budget",
+          "meaning": "ngân sách",
+          "senseId": "lib-word-money-budget"
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-money-budget"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-8-order",
+          "type": "order",
+          "prompt": "Nhóm bạn thống nhất ngân sách cho món quà.",
+          "tokens": [
+            "The",
+            "friends",
+            "agreed",
+            "on",
+            "a",
+            "budget",
+            "for",
+            "the",
+            "gift"
+          ],
+          "answer": "The friends agreed on a budget for the gift.",
+          "explanation": "The friends agreed on a budget for the gift. — Nhóm bạn thống nhất ngân sách cho món quà.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-09",
+      "contentType": "mixed",
+      "title": "Đổi mật khẩu",
+      "titleVi": "Đổi mật khẩu",
+      "topic": "Công nghệ",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Công nghệ",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Khánh nhận email yêu cầu nhập password vào một trang lạ để tránh khóa tài khoản. Cậu suýt làm theo vì thư trông rất giống thông báo thật. Nhưng địa chỉ gửi có một lỗi chính tả. Cậu không bấm đường dẫn, tự mở ứng dụng chính thức rồi kiểm tra thông báo. Tài khoản vẫn bình thường. Khánh báo thư đáng ngờ và bật xác thực bổ sung theo hướng dẫn của dịch vụ. Sau đó, cậu giải thích cho bố mẹ cách kiểm tra tương tự. Một phút dừng lại đã tránh được một lần giao thông tin cho người lạ."
+        }
+      ],
+      "targets": [
+        {
+          "term": "password",
+          "meaning": "mật khẩu",
+          "senseId": "sky-137106"
+        }
+      ],
+      "targetSenseIds": [
+        "sky-137106"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-9-order",
+          "type": "order",
+          "prompt": "Khánh kiểm tra người gửi trước khi nhập mật khẩu.",
+          "tokens": [
+            "Khanh",
+            "checked",
+            "the",
+            "sender",
+            "before",
+            "entering",
+            "his",
+            "password"
+          ],
+          "answer": "Khanh checked the sender before entering his password.",
+          "explanation": "Khanh checked the sender before entering his password. — Khánh kiểm tra người gửi trước khi nhập mật khẩu.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-10",
+      "contentType": "mixed",
+      "title": "Tập lại từ đầu",
+      "titleVi": "Tập lại từ đầu",
+      "topic": "Thể thao",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Thể thao",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Sau thời gian nghỉ dài, Thảo trở lại lớp yoga và thấy balance của mình kém hơn trước. Cô cố làm động tác khó rồi phải dừng lại. Giáo viên đưa lựa chọn đơn giản hơn với điểm tựa chắc chắn, và nhắc cô không tập qua cơn đau. Thảo chọn mức phù hợp thay vì so với người bên cạnh. Sau vài tuần tập đều, cô đứng vững hơn. Cô vẫn dùng điểm tựa khi cần. Buổi tập thành công giờ là buổi cô hiểu cơ thể mình, chứ không phải buổi cô làm động tác khó nhất."
+        }
+      ],
+      "targets": [
+        {
+          "term": "balance",
+          "meaning": "sự thăng bằng",
+          "senseId": "sky-200015"
+        }
+      ],
+      "targetSenseIds": [
+        "sky-200015"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-10-order",
+          "type": "order",
+          "prompt": "Thảo tập giữ thăng bằng với điểm tựa an toàn.",
+          "tokens": [
+            "Thao",
+            "practised",
+            "her",
+            "balance",
+            "with",
+            "a",
+            "safe",
+            "support"
+          ],
+          "answer": "Thao practised her balance with a safe support.",
+          "explanation": "Thao practised her balance with a safe support. — Thảo tập giữ thăng bằng với điểm tựa an toàn.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-11",
+      "contentType": "mixed",
+      "title": "Cuốn sách chuyền tay",
+      "titleVi": "Cuốn sách chuyền tay",
+      "topic": "Học tập",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Học tập",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Hương đọc mãi không xong chapter đầu của cuốn sách tiếng Anh. Cô dừng ở mọi từ mới và quên mất câu chuyện. Bạn cùng phòng đề nghị đọc một đoạn ngắn trước, đoán ý chính rồi chỉ tra những từ cản trở việc hiểu. Hai người trao đổi điều mình hiểu sau mỗi trang. Cuối tuần, Hương kể được nội dung cả chương bằng lời của mình. Cô vẫn còn nhiều từ chưa biết, nhưng đã muốn đọc tiếp. Cuốn sách không còn là danh sách từ khó mà trở lại thành một câu chuyện."
+        }
+      ],
+      "targets": [
+        {
+          "term": "chapter",
+          "meaning": "chương sách",
+          "senseId": "ef2-ielts-ielts-chapter-noun"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-ielts-ielts-chapter-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-11-order",
+          "type": "order",
+          "prompt": "Hương đọc xong chương đầu cùng bạn.",
+          "tokens": [
+            "Huong",
+            "finished",
+            "the",
+            "first",
+            "chapter",
+            "with",
+            "her",
+            "friend"
+          ],
+          "answer": "Huong finished the first chapter with her friend.",
+          "explanation": "Huong finished the first chapter with her friend. — Hương đọc xong chương đầu cùng bạn.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-12",
+      "contentType": "mixed",
+      "title": "Số liệu biết nói",
+      "titleVi": "Số liệu biết nói",
+      "topic": "Học thuật",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Học thuật",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Lớp của Đức khảo sát thời gian đi học và tính average là ba mươi phút. Đức định viết rằng ai cũng đi học khoảng nửa giờ. Khi nhìn bảng gốc, cậu thấy một bạn chỉ mất năm phút còn một bạn mất hơn một giờ. Cậu vẽ thêm biểu đồ và ghi cả khoảng dao động. Báo cáo cuối cùng giải thích rằng số trung bình tóm tắt dữ liệu nhưng không mô tả mọi người. Giáo viên khen cách trình bày rõ giới hạn. Đức giữ cả bảng gốc để người đọc có thể tự kiểm tra."
+        }
+      ],
+      "targets": [
+        {
+          "term": "average",
+          "meaning": "giá trị trung bình",
+          "senseId": "ef2-ielts-ielts-average-noun"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-ielts-ielts-average-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-12-order",
+          "type": "order",
+          "prompt": "Đức so sánh số trung bình với toàn bộ dữ liệu.",
+          "tokens": [
+            "Duc",
+            "compared",
+            "the",
+            "average",
+            "with",
+            "the",
+            "full",
+            "data"
+          ],
+          "answer": "Duc compared the average with the full data.",
+          "explanation": "Duc compared the average with the full data. — Đức so sánh số trung bình với toàn bộ dữ liệu.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-13",
+      "contentType": "mixed",
+      "title": "Chuyến đi có trách nhiệm",
+      "titleVi": "Chuyến đi có trách nhiệm",
+      "topic": "Du lịch",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Du lịch",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Trong chuyến đi rừng, một người muốn rẽ khỏi đường để chụp hoa hiếm. Lan hỏi guide trước khi bước theo. Hướng dẫn viên giải thích khu vực ấy đang phục hồi và dấu chân có thể làm hỏng cây non. Cả nhóm quay về lối được phép, dùng ống kính từ xa thay vì đến gần. Cuối ngày, họ vẫn có ảnh đẹp và không để lại rác. Lan chia sẻ ảnh kèm lời nhắc tôn trọng quy định địa phương. Điều cô nhớ nhất là khu rừng vẫn yên như lúc họ đến."
+        }
+      ],
+      "targets": [
+        {
+          "term": "guide",
+          "meaning": "hướng dẫn viên",
+          "senseId": "sky-213143"
+        }
+      ],
+      "targetSenseIds": [
+        "sky-213143"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-13-order",
+          "type": "order",
+          "prompt": "Lan theo hướng dẫn viên trên lối đã đánh dấu.",
+          "tokens": [
+            "Lan",
+            "followed",
+            "the",
+            "guide",
+            "along",
+            "the",
+            "marked",
+            "path"
+          ],
+          "answer": "Lan followed the guide along the marked path.",
+          "explanation": "Lan followed the guide along the marked path. — Lan theo hướng dẫn viên trên lối đã đánh dấu.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-14",
+      "contentType": "mixed",
+      "title": "Cánh cửa mở lại",
+      "titleVi": "Cánh cửa mở lại",
+      "topic": "Nhà ở",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Nhà ở",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Trước khi thuê phòng, Sơn đọc contract và thấy chưa ghi ai chịu phí sửa máy lạnh. Chủ nhà nói có thể bàn sau, nhưng Sơn muốn thống nhất trước khi ký. Họ cùng bổ sung điều khoản rõ ràng về hỏng do sử dụng và hỏng do thiết bị cũ. Sơn chụp hiện trạng phòng với sự đồng ý của chủ nhà, mỗi bên giữ một bản. Hai tháng sau, máy lạnh gặp sự cố. Nhờ thỏa thuận đã ghi, việc sửa được xử lý nhanh. Cuộc trò chuyện cẩn thận ban đầu đã tránh một tranh cãi về sau."
+        }
+      ],
+      "targets": [
+        {
+          "term": "contract",
+          "meaning": "hợp đồng",
+          "senseId": "lib-word-business-contract"
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-business-contract"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-14-order",
+          "type": "order",
+          "prompt": "Sơn đọc hợp đồng trước khi thuê phòng.",
+          "tokens": [
+            "Son",
+            "read",
+            "the",
+            "contract",
+            "before",
+            "renting",
+            "the",
+            "room"
+          ],
+          "answer": "Son read the contract before renting the room.",
+          "explanation": "Son read the contract before renting the room. — Sơn đọc hợp đồng trước khi thuê phòng.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-15",
+      "contentType": "mixed",
+      "title": "Không chỉ là tiêu đề",
+      "titleVi": "Không chỉ là tiêu đề",
+      "topic": "Truyền thông",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Truyền thông",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Một bài đăng nói thư viện sắp đóng cửa vĩnh viễn khiến cả lớp lo lắng. Ngọc tìm source gốc thay vì chuyển tiếp ngay. Thông báo chính thức nói thư viện chỉ đóng ba ngày để sửa điện và đã có điểm trả sách tạm. Cô gửi đường dẫn cho lớp, trích đúng phần lịch và chỉ rõ ngày đăng. Người đã chia sẻ tin đầu sửa lại nội dung. Khi thư viện mở cửa, cả lớp cùng trả sách đúng hạn. Ngọc nhận ra việc kiểm tra nguồn đôi khi chỉ mất vài phút nhưng tiết kiệm rất nhiều lo lắng."
+        }
+      ],
+      "targets": [
+        {
+          "term": "source",
+          "meaning": "nguồn tin",
+          "senseId": "ef2-ielts-ielts-source-noun"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-ielts-ielts-source-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-15-order",
+          "type": "order",
+          "prompt": "Ngọc kiểm tra nguồn gốc của thông báo.",
+          "tokens": [
+            "Ngoc",
+            "checked",
+            "the",
+            "original",
+            "source",
+            "of",
+            "the",
+            "announcement"
+          ],
+          "answer": "Ngoc checked the original source of the announcement.",
+          "explanation": "Ngoc checked the original source of the announcement. — Ngọc kiểm tra nguồn gốc của thông báo.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-16",
+      "contentType": "mixed",
+      "title": "Buổi biểu diễn nhỏ",
+      "titleVi": "Buổi biểu diễn nhỏ",
+      "topic": "Giải trí",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Giải trí",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Lần đầu đàn trước audience, Long run đến mức tay lạnh đi. Cậu xin một phút, hít thở chậm rồi nhìn người bạn ở hàng ghế đầu. Bản nhạc bắt đầu hơi vấp, nhưng Long tiếp tục thay vì quay lại từ đầu. Khi nốt cuối vang lên, mọi người vỗ tay. Cậu cúi chào và cảm ơn người đệm đàn. Sau buổi diễn, Long ghi lại chỗ cần tập thêm. Cậu chưa thành nghệ sĩ giỏi chỉ trong một tối, nhưng đã biết mình có thể hoàn thành một bài nhạc trước người nghe."
+        }
+      ],
+      "targets": [
+        {
+          "term": "audience",
+          "meaning": "khán giả",
+          "senseId": "sky-199071"
+        }
+      ],
+      "targetSenseIds": [
+        "sky-199071"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-16-order",
+          "type": "order",
+          "prompt": "Long chơi bài đầu tiên trước một nhóm khán giả nhỏ.",
+          "tokens": [
+            "Long",
+            "played",
+            "his",
+            "first",
+            "song",
+            "for",
+            "a",
+            "small",
+            "audience"
+          ],
+          "answer": "Long played his first song for a small audience.",
+          "explanation": "Long played his first song for a small audience. — Long chơi bài đầu tiên trước một nhóm khán giả nhỏ.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-17",
+      "contentType": "mixed",
+      "title": "Chiếc cốc dùng lại",
+      "titleVi": "Chiếc cốc dùng lại",
+      "topic": "Đời sống",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Đời sống",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Quán gần nhà bắt đầu giảm giá cho khách mang cốc riêng. Nhi mang cốc đi nhưng quên rửa sau lần dùng trước, nên hôm ấy vẫn phải lấy cốc dùng một lần. Cô không bỏ cuộc. Tối về, cô rửa cốc và đặt cạnh chìa khóa. Tuần sau, việc mang cốc sạch đã dễ hơn. Nhân viên hỏi cô có muốn refill nước lọc không. Nhi nhận lời rồi ngồi đọc sách. Một thói quen mới không bắt đầu hoàn hảo, nhưng cách chuẩn bị nhỏ đã giúp nó tồn tại lâu hơn."
+        }
+      ],
+      "targets": [
+        {
+          "term": "refill",
+          "meaning": "đổ đầy lại",
+          "senseId": "ef-exp-refill"
+        }
+      ],
+      "targetSenseIds": [
+        "ef-exp-refill"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-17-order",
+          "type": "order",
+          "prompt": "Nhi mang cốc sạch để lấy thêm nước.",
+          "tokens": [
+            "Nhi",
+            "brought",
+            "a",
+            "clean",
+            "cup",
+            "for",
+            "a",
+            "refill"
+          ],
+          "answer": "Nhi brought a clean cup for a refill.",
+          "explanation": "Nhi brought a clean cup for a refill. — Nhi mang cốc sạch để lấy thêm nước.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-18",
+      "contentType": "mixed",
+      "title": "Lời cảm ơn cụ thể",
+      "titleVi": "Lời cảm ơn cụ thể",
+      "topic": "Con người",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Con người",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Vy muốn cảm ơn chị gái vì đã giúp mình ôn thi, nhưng chỉ viết được một câu rất chung. Cô nghĩ lại những buổi tối chị ngồi nghe mình trình bày và chỉ ra chỗ chưa rõ. Trong lá thư mới, Vy kể chính xác sự support ấy đã giúp cô bớt sợ bài nói thế nào. Chị đọc thư rồi cất vào ngăn bàn. Hôm sau, đến lượt chị cần tập thuyết trình cho công việc. Vy ngồi xuống nghe như chị từng làm. Lời cảm ơn đã trở thành một hành động được tiếp nối."
+        }
+      ],
+      "targets": [
+        {
+          "term": "support",
+          "meaning": "sự hỗ trợ",
+          "senseId": "ef2-ielts-ielts-support-noun"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-ielts-ielts-support-noun"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-18-order",
+          "type": "order",
+          "prompt": "Vy cảm ơn chị vì sự hỗ trợ kiên nhẫn.",
+          "tokens": [
+            "Vy",
+            "thanked",
+            "her",
+            "sister",
+            "for",
+            "her",
+            "patient",
+            "support"
+          ],
+          "answer": "Vy thanked her sister for her patient support.",
+          "explanation": "Vy thanked her sister for her patient support. — Vy cảm ơn chị vì sự hỗ trợ kiên nhẫn.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-19",
+      "contentType": "mixed",
+      "title": "Ý kiến khác biệt",
+      "titleVi": "Ý kiến khác biệt",
+      "topic": "Tư duy",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Tư duy",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Trong buổi thảo luận, Hải không đồng ý với kết luận của nhóm nhưng sợ làm mọi người khó chịu. Cậu xin xem evidence và chỉ ra một kết quả chưa phù hợp. Nhóm trưởng hỏi thêm thay vì gạt đi. Họ kiểm tra lại cách chọn mẫu và phát hiện đã bỏ sót một nhóm người. Báo cáo được sửa để nêu rõ giới hạn và đề xuất khảo sát tiếp. Hải không thắng một cuộc tranh luận; cả nhóm có một kết luận đáng tin hơn. Sau buổi ấy, họ dành riêng thời gian cho câu hỏi phản biện trong mỗi cuộc họp."
+        }
+      ],
+      "targets": [
+        {
+          "term": "evidence",
+          "meaning": "bằng chứng",
+          "senseId": "lib-word-academic-evidence"
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-academic-evidence"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-19-order",
+          "type": "order",
+          "prompt": "Hải đề nghị nhóm xem xét bằng chứng.",
+          "tokens": [
+            "Hai",
+            "asked",
+            "the",
+            "group",
+            "to",
+            "examine",
+            "the",
+            "evidence"
+          ],
+          "answer": "Hai asked the group to examine the evidence.",
+          "explanation": "Hai asked the group to examine the evidence. — Hải đề nghị nhóm xem xét bằng chứng.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    },
+    {
+      "id": "ef-mixed-20",
+      "contentType": "mixed",
+      "title": "Vị khách quay lại",
+      "titleVi": "Vị khách quay lại",
+      "topic": "Kinh doanh",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "tags": [
+        "Kinh doanh",
+        "Vietnamese-English",
+        "original-story"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "en": "",
+          "vi": "Tiệm bánh của Diệp nhận feedback rằng món mới quá ngọt. Ban đầu cô buồn vì đã thử công thức nhiều lần. Cô cảm ơn khách, hỏi rõ khẩu vị và mời vài người thử hai phiên bản có nhãn riêng. Kết quả cho thấy nhiều người thích bản ít đường hơn, nhưng không phải tất cả. Diệp giữ hai lựa chọn và ghi mô tả rõ. Vị khách đầu quay lại, chọn bản nhẹ vị rồi mua thêm cho bạn. Diệp học được cách dùng phản hồi để cải thiện mà không xem một ý kiến là tiếng nói của mọi người."
+        }
+      ],
+      "targets": [
+        {
+          "term": "feedback",
+          "meaning": "phản hồi",
+          "senseId": "ef2-toeic-ef-toeic-b1-recruitment-27"
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-toeic-ef-toeic-b1-recruitment-27"
+      ],
+      "questions": [
+        {
+          "id": "ef-mixed-20-order",
+          "type": "order",
+          "prompt": "Diệp dùng phản hồi của khách để cải thiện công thức.",
+          "tokens": [
+            "Diep",
+            "used",
+            "customer",
+            "feedback",
+            "to",
+            "improve",
+            "her",
+            "recipe"
+          ],
+          "answer": "Diep used customer feedback to improve her recipe.",
+          "explanation": "Diep used customer feedback to improve her recipe. — Diệp dùng phản hồi của khách để cải thiện công thức.",
+          "options": []
+        }
+      ],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Authored and checked for paragraph alignment, answer consistency and complete endings by an AI assistant; not human reviewed.",
+        "version": 1
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "ef-news-01",
+      "contentType": "news",
+      "title": "NASA releases the first Webb images",
+      "titleVi": "NASA công bố những ảnh Webb đầu tiên",
+      "topic": "Khoa học",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Khoa học",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2022-07-12",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T04:38:32.169Z",
+      "provider": "NASA",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe/",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "NASA released the first full-colour images and spectroscopic data from the James Webb Space Telescope on 12 July 2022. The release introduced observations of distant galaxies, star formation and an exoplanet atmosphere. This archive entry helps learners distinguish the date of a discovery announcement from the date on which they read it.",
+          "vi": "Ngày 12 tháng 7 năm 2022, NASA công bố những ảnh màu và dữ liệu quang phổ đầu tiên của Kính thiên văn Không gian James Webb. Đợt công bố giới thiệu quan sát thiên hà xa, sự hình thành sao và khí quyển ngoại hành tinh. Mục lưu trữ giúp người học phân biệt ngày công bố với ngày mình đọc tin."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-nature-star",
+        "ef2-family-read",
+        "ef2-ielts-ielts-data-noun",
+        "ef2-toeic-ef-toeic-a2-travel-45",
+        "sky-143072"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:32.169Z",
+        "status": "reachable",
+        "bytes": 277271,
+        "sha256": "f4ce9a904623969accbbc08272ba3c78b8c3b119f6cf37590307796393ed979e"
+      }
+    },
+    {
+      "id": "ef-news-02",
+      "contentType": "news",
+      "title": "India lands Chandrayaan-3 near the lunar south pole",
+      "titleVi": "Ấn Độ hạ cánh Chandrayaan-3 gần cực nam Mặt Trăng",
+      "topic": "Khoa học",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Khoa học",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2023-08-23",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T04:38:32.840Z",
+      "provider": "ISRO",
+      "sourceUrl": "https://www.isro.gov.in/Chandrayaan3.html",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "India’s Chandrayaan-3 mission achieved a soft landing on the Moon on 23 August 2023. ISRO’s mission page provides official mission information. The landing site was in the Moon’s southern high-latitude region; calling it the exact south pole would be misleading. This is an EnglishFlow learning summary, not a copied news report.",
+          "vi": "Nhiệm vụ Chandrayaan-3 của Ấn Độ hạ cánh mềm xuống Mặt Trăng ngày 23 tháng 8 năm 2023. Trang nhiệm vụ của ISRO cung cấp thông tin chính thức. Vị trí hạ cánh nằm ở vùng vĩ độ cao phía nam; gọi đó là đúng cực nam sẽ gây hiểu lầm. Đây là tóm tắt học tập của EnglishFlow, không phải bài báo sao chép."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-nature-moon",
+        "ef2-ielts-ielts-page-noun",
+        "ef2-ielts-ielts-information-noun",
+        "ef2-toeic-ef-toeic-b1-projects-03",
+        "ef-exp-landing",
+        "sky-165092"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:32.840Z",
+        "status": "reachable",
+        "bytes": 24067,
+        "sha256": "95afeefc8daf8d5acc071d7148f23de2ede72ce1d3003eb29d249bdf18485613"
+      }
+    },
+    {
+      "id": "ef-news-03",
+      "contentType": "news",
+      "title": "WHO ends the COVID-19 global health emergency status",
+      "titleVi": "WHO chấm dứt tình trạng khẩn cấp y tế toàn cầu về COVID-19",
+      "topic": "Sức khỏe",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Sức khỏe",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2023-05-05",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T04:38:33.136Z",
+      "provider": "WHO",
+      "sourceUrl": "https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "On 5 May 2023, WHO announced that COVID-19 no longer constituted a public health emergency of international concern. That decision did not mean the disease had disappeared or that every health risk had ended. Read the original statement for the organisation’s wording and recommendations at the time.",
+          "vi": "Ngày 5 tháng 5 năm 2023, WHO thông báo COVID-19 không còn cấu thành tình trạng khẩn cấp y tế công cộng gây quan ngại quốc tế. Quyết định không có nghĩa bệnh đã biến mất hay mọi rủi ro sức khỏe đã hết. Hãy đọc tuyên bố gốc để xem cách diễn đạt và khuyến nghị của tổ chức vào thời điểm đó."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-family-read",
+        "ef2-ielts-ielts-health-noun",
+        "ef2-ielts-ielts-disease-noun",
+        "ef2-ielts-ielts-emergency-noun",
+        "ef2-ielts-ielts-public-adjective",
+        "ef2-ielts-ielts-international-adjective"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:33.136Z",
+        "status": "reachable",
+        "bytes": 238107,
+        "sha256": "60b014afb644aedc8d87abe58a1b11d73fe918e2a638853ee25e83f074a03f38"
+      }
+    },
+    {
+      "id": "ef-news-04",
+      "contentType": "news",
+      "title": "Paris hosts the 2024 Olympic Games",
+      "titleVi": "Paris tổ chức Thế vận hội 2024",
+      "topic": "Thể thao",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Thể thao",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2024-07-26",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": null,
+      "provider": "Olympics",
+      "sourceUrl": "https://olympics.com/en/olympic-games/paris-2024",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "The Paris 2024 Olympic Games opened on 26 July 2024. The opening ceremony took place along the River Seine rather than entirely inside a stadium. The official Games page is the source for event information and results. This entry is an archive learning summary and does not describe an upcoming event.",
+          "vi": "Thế vận hội Paris 2024 khai mạc ngày 26 tháng 7 năm 2024. Lễ khai mạc diễn ra dọc sông Seine thay vì hoàn toàn trong sân vận động. Trang Thế vận hội chính thức là nguồn thông tin sự kiện và kết quả. Đây là tóm tắt học tập lưu trữ, không mô tả sự kiện sắp diễn ra."
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-nature-river",
+        "ef2-sport-stadium",
+        "ef2-ielts-ielts-page-noun",
+        "ef2-ielts-ielts-source-noun",
+        "ef2-ielts-ielts-information-noun",
+        "ef2-toeic-ef-toeic-b1-projects-03"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:33.345Z",
+        "status": "unavailable",
+        "error": "fetch failed"
+      }
+    },
+    {
+      "id": "ef-news-05",
+      "contentType": "news",
+      "title": "OSIRIS-REx returns an asteroid sample",
+      "titleVi": "OSIRIS-REx đưa mẫu tiểu hành tinh về Trái Đất",
+      "topic": "Khoa học",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Khoa học",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2023-09-24",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T04:38:33.656Z",
+      "provider": "NASA",
+      "sourceUrl": "https://science.nasa.gov/mission/osiris-rex/",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "A capsule carrying material collected from asteroid Bennu landed in Utah on 24 September 2023. NASA’s OSIRIS-REx mission returned the sample so researchers could study it with instruments on Earth. The mission page contains later updates as analysis continues. The publication date here refers to the return event, not every update on that page.",
+          "vi": "Khoang chứa vật liệu thu từ tiểu hành tinh Bennu hạ cánh ở Utah ngày 24 tháng 9 năm 2023. Nhiệm vụ OSIRIS-REx của NASA đưa mẫu về để các nhà nghiên cứu phân tích bằng thiết bị trên Trái Đất. Trang nhiệm vụ có các cập nhật sau đó. Ngày ở đây là ngày mẫu trở về, không phải ngày của mọi cập nhật trên trang."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-ielts-ielts-page-noun",
+        "ef2-ielts-ielts-study-verb",
+        "ef2-ielts-ielts-return-verb",
+        "ef2-ielts-ielts-analysis-noun",
+        "ef2-ielts-ielts-sample-noun",
+        "ef2-ielts-ielts-publication-noun"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:33.656Z",
+        "status": "reachable",
+        "bytes": 301124,
+        "sha256": "8eb04b9239476a9bea548cfd69a8809a47d1f4f7af32efd09bbac3a8d50e02ca"
+      }
+    },
+    {
+      "id": "ef-news-06",
+      "contentType": "news",
+      "title": "UNESCO adds Hoi An to its Creative Cities Network",
+      "titleVi": "UNESCO đưa Hội An vào Mạng lưới Thành phố Sáng tạo",
+      "topic": "Văn hóa",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Văn hóa",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2023-10-31",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": null,
+      "provider": "UNESCO",
+      "sourceUrl": "https://www.unesco.org/en/creative-cities/hoi-an",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "Hoi An joined UNESCO’s Creative Cities Network in 2023 in the field of crafts and folk art. The designation concerns creative activity and cooperation between cities. It is separate from Hoi An Ancient Town’s World Heritage status. Use the official city profile to explore that distinction and learn vocabulary about cultural heritage.",
+          "vi": "Hội An gia nhập Mạng lưới Thành phố Sáng tạo của UNESCO năm 2023 trong lĩnh vực thủ công và nghệ thuật dân gian. Danh hiệu liên quan đến hoạt động sáng tạo và hợp tác giữa các thành phố. Nó khác với danh hiệu Di sản Thế giới của Đô thị cổ Hội An. Hồ sơ chính thức giúp tìm hiểu sự khác biệt và từ vựng về di sản văn hóa."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-nature-field",
+        "ef2-ielts-ielts-learn-verb",
+        "ef2-ielts-ielts-town-noun",
+        "ef2-ielts-ielts-city-noun",
+        "ef2-ielts-ielts-network-noun",
+        "ef2-ielts-ielts-cooperation-noun"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:37.703Z",
+        "status": "unavailable",
+        "error": "fetch failed"
+      }
+    },
+    {
+      "id": "ef-news-07",
+      "contentType": "news",
+      "title": "COP28 concludes in Dubai",
+      "titleVi": "COP28 kết thúc tại Dubai",
+      "topic": "Môi trường",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Môi trường",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2023-12-13",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T04:38:39.170Z",
+      "provider": "UNFCCC",
+      "sourceUrl": "https://unfccc.int/cop28",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "The COP28 climate conference concluded in Dubai in December 2023. Its first global stocktake assessed collective progress under the Paris Agreement. The official conference pages contain decisions and background documents. This short EnglishFlow summary is for language learning; readers should consult those decisions before making claims about specific obligations.",
+          "vi": "Hội nghị khí hậu COP28 kết thúc tại Dubai tháng 12 năm 2023. Đợt đánh giá toàn cầu đầu tiên xem xét tiến bộ chung theo Thỏa thuận Paris. Trang hội nghị chính thức có các quyết định và tài liệu nền. Tóm tắt ngắn của EnglishFlow phục vụ học ngôn ngữ; người đọc nên xem văn bản quyết định trước khi khẳng định nghĩa vụ cụ thể."
+        }
+      ],
+      "targetSenseIds": [
+        "lib-word-nature-climate",
+        "ef2-ielts-ielts-global-adjective",
+        "lib-word-study-progress",
+        "ef2-toeic-ef-toeic-b1-recruitment-06",
+        "ef2-toeic-ef-toeic-b1-projects-03",
+        "ef2-toeic-ef-toeic-b1-projects-14"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:39.170Z",
+        "status": "reachable",
+        "bytes": 212,
+        "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d"
+      }
+    },
+    {
+      "id": "ef-news-08",
+      "contentType": "news",
+      "title": "World Book and Copyright Day",
+      "titleVi": "Ngày Sách và Bản quyền Thế giới",
+      "topic": "Giáo dục",
+      "level": "B1",
+      "levelSource": "EnglishFlow editorial estimate",
+      "language": "en",
+      "tags": [
+        "Giáo dục",
+        "archive",
+        "original-summary"
+      ],
+      "createdAt": "2026-12-07",
+      "publishedAt": "2024-04-23",
+      "updatedAt": "2026-12-07",
+      "retrievedAt": "2026-12-07T04:38:40.571Z",
+      "provider": "UNESCO",
+      "sourceUrl": "https://www.unesco.org/en/days/world-book-and-copyright",
+      "rightsMode": "original-summary-with-source-link",
+      "minutes": 2,
+      "paragraphs": [
+        {
+          "en": "World Book and Copyright Day is observed on 23 April. UNESCO uses the occasion to celebrate books, reading and authorship. Copyright and access to reading are related but different topics: a publicly accessible page is not automatically free to copy. This archive entry points to UNESCO’s overview and offers an original learning summary.",
+          "vi": "Ngày Sách và Bản quyền Thế giới được tổ chức vào 23 tháng 4. UNESCO dùng dịp này để tôn vinh sách, việc đọc và tác giả. Bản quyền và khả năng tiếp cận việc đọc có liên quan nhưng khác nhau: trang xem công khai không tự động được phép sao chép. Mục lưu trữ dẫn đến trang tổng quan UNESCO và cung cấp tóm tắt học tập tự biên soạn."
+        }
+      ],
+      "targetSenseIds": [
+        "ef2-travel-book-room",
+        "ef2-travel-accessible",
+        "ef2-school-book",
+        "ef2-family-celebrate",
+        "ef2-ielts-ielts-book-noun",
+        "ef2-ielts-ielts-page-noun"
+      ],
+      "questions": [],
+      "provenance": {
+        "author": "EnglishFlow editorial assistant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://github.com/tungnguyen2k5vp/EnglishFloww",
+        "review": "machine-reviewed",
+        "reviewNote": "Original summary of a dated public event; machine-reviewed, source URL provided for independent verification. Source publisher text and media are not reproduced.",
+        "version": 1
+      },
+      "sourceCheck": {
+        "checkedAt": "2026-12-07T04:38:40.571Z",
+        "status": "reachable",
+        "bytes": 283961,
+        "sha256": "4bb26026eb8a85dde178f77ca90218ddb3e437a6974d9a6c2eb2915caa110066"
+      }
+    }
+  ]
+}

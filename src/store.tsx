@@ -156,7 +156,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     };
   }, []);
   useEffect(() => {
-    document.documentElement.dataset.theme = state.profile.theme;
+    const media = matchMedia("(prefers-color-scheme: dark)");
+    const apply = () => { document.documentElement.dataset.theme = state.profile.theme === "system" ? media.matches ? "dark" : "light" : state.profile.theme; };
+    apply(); media.addEventListener("change",apply);
+    return () => media.removeEventListener("change",apply);
   }, [state.profile.theme]);
   useEffect(() => {
     if (message) {
